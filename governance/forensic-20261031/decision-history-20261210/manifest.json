@@ -1,0 +1,73 @@
+{
+  "scope": "UTC 2026-09-10 through 2026-12-10, frozen observed refs; later changes excluded, not a proof of unreachable objects",
+  "project_cut": "1008e2faafd46cfdebe78638dad5226ef8711a3a",
+  "code_cut": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "observed_refs": 47,
+  "project": 6294,
+  "code": 2349,
+  "shared": 1849,
+  "extra": 10,
+  "unique": 6804,
+  "internal_parent_edges": 7416,
+  "outside_parent_edges": 5,
+  "cycles": 0,
+  "clock_inversions": 0,
+  "validation": "All 9 commit CSV blobs fetched back and parsed; SHA union, membership, parent graph and timestamps checked; no semantic full-coverage claim",
+  "semantic_status": "UNREVIEWED_BY_DEFAULT; partial reviewed evidence in discovery-events.csv and notes",
+  "discovery_events": 56,
+  "discovery_code_events": 27,
+  "discovery_state": "a1db8fcce69afa19cec27f08a2c27076ebfe55ea",
+  "next": "Continue semantic per-SHA diff adjudication and resume existing document cursor GENERATE_DOC_BUNDLE_0006; do not rebuild inventory. Delta after project_cut separately.",
+  "files": [
+    {
+      "path": "01-20260910-20260920.csv",
+      "blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+      "rows": 718
+    },
+    {
+      "path": "02-20260921-20261010.csv",
+      "blob": "d7055642d4e720d21956899c9248186b5a692160",
+      "rows": 1039
+    },
+    {
+      "path": "03-20261011-20261015.csv",
+      "blob": "85f188cfc9fe479884dfd04c0dca6cf20f0cd3df",
+      "rows": 814
+    },
+    {
+      "path": "04-20261016-20261019.csv",
+      "blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "rows": 230
+    },
+    {
+      "path": "05-20261020-20261021.csv",
+      "blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "rows": 1280
+    },
+    {
+      "path": "06-20261022-20261026.csv",
+      "blob": "0b5d39535d70908a40bf1dbf188e1cbfba0b1e70",
+      "rows": 814
+    },
+    {
+      "path": "07-20261027-20261031.csv",
+      "blob": "89541df0a15a2f31bd8c1ba23205cb8f23664458",
+      "rows": 923
+    },
+    {
+      "path": "08-20261101-20261210.csv",
+      "blob": "087611267ac12a2fce66a9e3d9d2e4522bcea838",
+      "rows": 976
+    },
+    {
+      "path": "09-extra-refs.csv",
+      "blob": "c846ed073c0778d79a533d1e93caad958b5f174e",
+      "rows": 10
+    },
+    {
+      "path": "discovery-events.csv",
+      "blob": "c08d1ce05878fc6ce2d6fc1d6bdbed7e3c8625f3",
+      "rows": 56
+    }
+  ]
+}

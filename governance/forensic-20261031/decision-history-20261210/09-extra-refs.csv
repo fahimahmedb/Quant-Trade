@@ -1,0 +1,11 @@
+sha,committer_utc,parents,title,refs,semantic_status,financial_impact
+"eb6a791dd5e5387b21ea343b25f1c31b73991754","2026-11-01T13:40:50Z","","Notes added by 'git notes add'","notes/meta-audit","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"9ceff5336ba35f61530ab01bbe8f6f8f3b5cb8b0","2026-11-01T17:19:45Z","28e588f59853aaa4c48efc2264969994a0c44799","ops: expose bounded maintenance workflow on current default","retired-default-tag","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"bde28f906f374761f99c1647659e29a499eca81e","2026-11-02T03:07:21Z","9ceff5336ba35f61530ab01bbe8f6f8f3b5cb8b0","Update README.md","retired-default-tag","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"b8fc15a5c4ca0fdb5e5f1087acdbfc045453e4d1","2026-11-05T00:50:53Z","0295b6ab746468c7b98b50d73ce92b2d0b66e812","experiment: add bounded Yahoo 1m ETF pair data and economic prequalification","tag/PR55","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"1d6ae80a6762a710c1f698b696fd524cdc0e552d","2026-11-05T00:50:59Z","b8fc15a5c4ca0fdb5e5f1087acdbfc045453e4d1","experiment: run isolated Yahoo ETF pair probe on branch push and retain artifacts","tag/PR55","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"0f837ccf12cf83e10257291684bfe4918b1a1bb7","2026-11-05T01:07:28Z","1d6ae80a6762a710c1f698b696fd524cdc0e552d","experiment: enable isolated PR-triggered Yahoo prequalification without canonical merge","tag/PR55","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"2b117f286c350d153cbb78cb4beee27c9d8001d0","2026-11-22T00:40:52Z","d7b135bc0f725c65950e8437a77285bc3f6e954a","Research: add reproducible frozen sector momentum/volatility economic smoke-test runner","PR62","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"4777ccbe0d1bfe8089529de73205d3a4b2ef592b","2026-11-22T00:41:21Z","2b117f286c350d153cbb78cb4beee27c9d8001d0","Research: correct synthetic self-test assertion count","PR62","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"b99d1045138d207048525577ad7e8a58cd9565f3","2026-11-22T00:41:59Z","4777ccbe0d1bfe8089529de73205d3a4b2ef592b","Research: persist historic sector-MV pilot outcomes and independent accounting check","PR62","UNREVIEWED_BY_DEFAULT","UNKNOWN"
+"5602bf692a935a6595b3df2216e482c8f8014480","2026-11-22T00:42:33Z","b99d1045138d207048525577ad7e8a58cd9565f3","Research: execute one bounded source-bound historical pilot with read-only Actions","PR62","UNREVIEWED_BY_DEFAULT","UNKNOWN"
