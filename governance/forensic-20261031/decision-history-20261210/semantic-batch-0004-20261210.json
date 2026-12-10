@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "scope": "Chronological diff-based first adjudication, documentation only; not exhaustive semantic verification.",
+  "source_head": "3808cdfd362474bfaf6a432fb7c46dfd16b47d5f",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "74b3ea19ef9afb7b1a65e521785b75e41b3491c6",
+  "commit_review": {
+    "count": 30,
+    "cumulative_count": 118,
+    "rows": [
+      {
+        "sha": "01e26c40288aefbd7b1e02595a36964fc89cc29e",
+        "utc": "2026-09-13T22:27:50Z",
+        "parents": "cd3d6e40183fffc69d54c301caf8c6c0a2e3a514",
+        "title": "fix: include post-fill frictions in final risk state",
+        "refs": "code project",
+        "status": "CODE_REPAIR",
+        "observed": "risk.py: remove own sleeve before target, include frictions in final risk state, consistent price inputs.",
+        "impact": "Code repair; later independent review shows further causal gaps.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "7ccaeddbd105307064e72c600520cc25326f89d0",
+        "utc": "2026-09-13T22:30:43Z",
+        "parents": "01e26c40288aefbd7b1e02595a36964fc89cc29e",
+        "title": "ci: stage red-team integrity patch runner",
+        "refs": "code project",
+        "status": "CI_PATCH_STAGED",
+        "observed": "One-shot red-team apply workflow invokes script then commits/pushes review branch.",
+        "impact": "Workflow creation != execution.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "2061c4812486649070254c814e4c82dc7d1cf5d6",
+        "utc": "2026-09-13T22:31:13Z",
+        "parents": "7ccaeddbd105307064e72c600520cc25326f89d0",
+        "title": "chore: stage reviewer repair patch",
+        "refs": "code project",
+        "status": "PATCH_STAGED",
+        "observed": "Asserted textual repair driver, detached Ledger.from_document decision snapshot, multi-file repair.",
+        "impact": "Staging != target source change.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4ee51cdd214a6ccf93e0e81a832118c9963fdf18",
+        "utc": "2026-09-13T22:31:19Z",
+        "parents": "2061c4812486649070254c814e4c82dc7d1cf5d6",
+        "title": "ci: apply coherent reviewer repair patch",
+        "refs": "code project",
+        "status": "CI_PATCH_STAGED",
+        "observed": "Reviewer apply workflow invokes patch, stages src/tests, diff check, commits.",
+        "impact": "No result claimed at this SHA.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1722ec6b8d5088f756f69392194fe9b8bd1404e9",
+        "utc": "2026-09-13T22:31:30Z",
+        "parents": "4ee51cdd214a6ccf93e0e81a832118c9963fdf18",
+        "title": "fix: repair V1 causal and persistence invariants",
+        "refs": "code project",
+        "status": "CODE_REPAIR",
+        "observed": "Detached ledger snapshot for same decision time, frozen cohort durable integrity block; clock/desk/journal/test changes.",
+        "impact": "Further red-team validation needed; no run directly at this SHA.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b4c6b1294860c2662e7c48b48306d9b7b31de997",
+        "utc": "2026-09-13T22:31:35Z",
+        "parents": "1722ec6b8d5088f756f69392194fe9b8bd1404e9",
+        "title": "test: encode remaining V1 integrity repairs",
+        "refs": "code project",
+        "status": "PATCH_STAGED",
+        "observed": "Red-team patch driver encodes close-time vs next-open causal separation and final risk.",
+        "impact": "No source repair inferred until application.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d01ea2c0b4f9209cccf6e609071571f2669b76fe",
+        "utc": "2026-09-13T22:31:38Z",
+        "parents": "b4c6b1294860c2662e7c48b48306d9b7b31de997",
+        "title": "red-team: stage integrity patch applicator",
+        "refs": "code project",
+        "status": "PATCH_STAGED",
+        "observed": "Independent patch applicator asserts exact old text and removes itself after application.",
+        "impact": "Not proof of execution.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4b5da1dd43b71496f3aca4c050c126ec1ad15975",
+        "utc": "2026-09-13T22:31:50Z",
+        "parents": "d01ea2c0b4f9209cccf6e609071571f2669b76fe",
+        "title": "red-team: launch integrity patch",
+        "refs": "code project",
+        "status": "CI_PATCH_FAILURE",
+        "observed": "Workflow launch; run 34787075269 failed; refresh probe 34787075924 passed while peak/data/main proof still failed.",
+        "impact": "Different probes separate; no qualification.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "48077a1af5688fddafd179b4045f699b45651663",
+        "utc": "2026-09-13T22:33:49Z",
+        "parents": "4b5da1dd43b71496f3aca4c050c126ec1ad15975",
+        "title": "chore: stage reviewer follow-up regressions",
+        "refs": "code project",
+        "status": "PATCH_STAGED",
+        "observed": "Follow-up driver removes wall-clock test comparison, recomputes peak from authoritative NAV history.",
+        "impact": "Potential correction to phantom peak.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "fb36b34352120b4c268d2fa06d658bd66c8c0d56",
+        "utc": "2026-09-13T22:33:55Z",
+        "parents": "48077a1af5688fddafd179b4045f699b45651663",
+        "title": "ci: apply reviewer follow-up patch",
+        "refs": "code project",
+        "status": "CI_PATCH_STAGED",
+        "observed": "Follow-up workflow applies script and commits tests/src.",
+        "impact": "No run verified at this SHA.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a9c525fe878d29bd95397ffeb9f5d806c2bb5920",
+        "utc": "2026-09-13T22:33:56Z",
+        "parents": "fb36b34352120b4c268d2fa06d658bd66c8c0d56",
+        "title": "red-team: remove invalid patch workflow",
+        "refs": "code project",
+        "status": "CI_CONFIG_REMOVAL",
+        "observed": "Invalid patch workflow removed.",
+        "impact": "No evidence runtime repair.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c5fef62075254f25c457a04f541035f61f88c148",
+        "utc": "2026-09-13T22:34:05Z",
+        "parents": "a9c525fe878d29bd95397ffeb9f5d806c2bb5920",
+        "title": "red-team: execute integrity patch",
+        "refs": "code project",
+        "status": "CI_PATCH_EXECUTED_FAILURE",
+        "observed": "Run 34787185716 job 103804669485: applicator failed, tests/demo/schema/diff/push skipped.",
+        "impact": "No successful patch from this run.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "511ef0aba30d36cb82c4d5b9259aeeb56c0d10bf",
+        "utc": "2026-09-13T22:35:29Z",
+        "parents": "c5fef62075254f25c457a04f541035f61f88c148",
+        "title": "red-team: prepare final demonstrated repairs",
+        "refs": "code project",
+        "status": "PATCH_STAGED",
+        "observed": "Final reviewer repair driver revised, same-session NAV restatement logic included.",
+        "impact": "Staging only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4baa8c2ecfb0d134bf77303d76eae7be3928a76a",
+        "utc": "2026-09-13T22:35:40Z",
+        "parents": "511ef0aba30d36cb82c4d5b9259aeeb56c0d10bf",
+        "title": "red-team: trigger final repair applicator",
+        "refs": "code project",
+        "status": "CI_PATCH_EXECUTED_SUCCESS",
+        "observed": "Reviewer workflow run 34787264786 job 103804882804: asserted patch and commit success. Other proof gates at same SHA still fail.",
+        "impact": "Patch success distinct from qualification.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d3761b80ed0a253a9bdf81bed430e3bfcb6d07cd",
+        "utc": "2026-09-13T22:35:49Z",
+        "parents": "4baa8c2ecfb0d134bf77303d76eae7be3928a76a",
+        "title": "fix: close final V1 red-team defects",
+        "refs": "code project",
+        "status": "CODE_REPAIR",
+        "observed": "Ledger recomputes peak_nav from authoritative history; adversarial test updated.",
+        "impact": "Corrects phantom peaks after restatement; proof follows.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ecb0e04e3010439654b9430398f058503d66befb",
+        "utc": "2026-09-13T22:36:19Z",
+        "parents": "d3761b80ed0a253a9bdf81bed430e3bfcb6d07cd",
+        "title": "chore: clean red-team scratch harnesses",
+        "refs": "code project",
+        "status": "CLEANUP",
+        "observed": "Removes scratch workflows and temporary patch scripts, keeps target source/tests.",
+        "impact": "Cleanup, not removal of core tests.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8d7d0a553419adfe0647d8d4751d829c392f8da5",
+        "utc": "2026-09-13T22:36:35Z",
+        "parents": "ecb0e04e3010439654b9430398f058503d66befb",
+        "title": "ci: run final cleaned V1 proof gate",
+        "refs": "code project",
+        "status": "CI_GATE_EXECUTED_SUCCESS",
+        "observed": "Final cleaned V1 proof workflow clean-tree check; run 34787309675 job 103805003090 all unit/demo/schema/diff/clean checks success.",
+        "impact": "Exact checkpoint verified, not subsequent heads or economic proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "0b11a7854b0423ce8f009a0a8ea22fdffee815c6",
+        "utc": "2026-09-13T22:36:46Z",
+        "parents": "8d7d0a553419adfe0647d8d4751d829c392f8da5",
+        "title": "test: lock final independent red-team invariants",
+        "refs": "code project",
+        "status": "TEST_CODE",
+        "observed": "Adversarial phantom peak and multiple strategy decision-boundary regression.",
+        "impact": "Tests added.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ababb1208bd63fb3caf4cd1c1a659c6a315c1dab",
+        "utc": "2026-09-13T22:36:59Z",
+        "parents": "0b11a7854b0423ce8f009a0a8ea22fdffee815c6",
+        "title": "test: pin Book peak restatement integrity",
+        "refs": "code project",
+        "status": "TEST_CODE",
+        "observed": "Separate Book same-session restatement regression.",
+        "impact": "Duplicate added.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "311ce156c93c9d1b07d22fb5d31edc8c20cad2bf",
+        "utc": "2026-09-13T22:37:27Z",
+        "parents": "ababb1208bd63fb3caf4cd1c1a659c6a315c1dab",
+        "title": "test: remove duplicate Book restatement regression",
+        "refs": "code project",
+        "status": "TEST_DEDUP",
+        "observed": "Removes duplicate Book restatement regression.",
+        "impact": "One redundant suite removed; original retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9feb687843cc0a3f3c7b6949ff9bd4d31eacc660",
+        "utc": "2026-09-13T22:39:37Z",
+        "parents": "311ce156c93c9d1b07d22fb5d31edc8c20cad2bf",
+        "title": "fix: recover torn append-only state after process crash",
+        "refs": "code project",
+        "status": "CODE_REPAIR",
+        "observed": "State JSONL torn final append recovery, committed corruption still loud.",
+        "impact": "Crash boundary repair.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "22ee0f2813b79eb397dfeebbe479ec11053b4ae4",
+        "utc": "2026-09-13T22:39:43Z",
+        "parents": "9feb687843cc0a3f3c7b6949ff9bd4d31eacc660",
+        "title": "test: prove torn JSONL recovery without hiding corruption",
+        "refs": "code project",
+        "status": "TEST_CODE",
+        "observed": "Torn tail repaired on next append; malformed committed line remains error.",
+        "impact": "Regression added.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "aefb1b1f2682b12249303bc34a512cba0f67faf1",
+        "utc": "2026-09-13T22:41:09Z",
+        "parents": "22ee0f2813b79eb397dfeebbe479ec11053b4ae4",
+        "title": "fix: reject malformed session keys and impossible OHLC bars",
+        "refs": "code project",
+        "status": "CODE_REPAIR",
+        "observed": "Reject malformed date and impossible execution OHLC geometry.",
+        "impact": "Data validation strengthened.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "7159edea2899ffb82fddb215c42408245da465a8",
+        "utc": "2026-09-13T22:41:20Z",
+        "parents": "aefb1b1f2682b12249303bc34a512cba0f67faf1",
+        "title": "test: reject malformed time and impossible execution bars",
+        "refs": "code project",
+        "status": "TEST_CODE",
+        "observed": "Regression invalid session date and open outside bar range.",
+        "impact": "Test code only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "63d9093d4797679b4aacd4c382b3a3630771b28c",
+        "utc": "2026-09-13T22:43:23Z",
+        "parents": "7159edea2899ffb82fddb215c42408245da465a8",
+        "title": "red-team: stage calendar-valid fixture repair",
+        "refs": "code project",
+        "status": "PATCH_STAGED",
+        "observed": "Repair fixture calendar dates using datetime/timedelta; weekends explicitly synthetic.",
+        "impact": "No exchange-calendar claim.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ef98650f9bfcc5f12f50070a95f6a444d4aeb8e4",
+        "utc": "2026-09-13T22:43:29Z",
+        "parents": "63d9093d4797679b4aacd4c382b3a3630771b28c",
+        "title": "red-team: execute calendar-valid fixture repair",
+        "refs": "code project",
+        "status": "CI_PATCH_STAGED",
+        "observed": "Apply fixture repair workflow with unittest then commit.",
+        "impact": "Run not directly verified in this row.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b750b8785262636b7e69ab3ee6f4ee8be952d645",
+        "utc": "2026-09-13T22:44:03Z",
+        "parents": "ef98650f9bfcc5f12f50070a95f6a444d4aeb8e4",
+        "title": "test: use calendar-valid synthetic session dates",
+        "refs": "code project",
+        "status": "FIXTURE_REPAIR",
+        "observed": "Synthetic calendar-valid dates replace invalid dates, one-shot patch files removed.",
+        "impact": "Makes validator test meaningful; no actual market calendar guarantee.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "53a3a27750d7107cfc264f5002b55279baca9d51",
+        "utc": "2026-09-13T22:46:40Z",
+        "parents": "b750b8785262636b7e69ab3ee6f4ee8be952d645",
+        "title": "docs: record independent V1 red-team verdict and proof",
+        "refs": "code project",
+        "status": "REPORT_WITH_GATE_SUCCESS",
+        "observed": "V1_RED_TEAM_REPORT: NOT MERGEABLE due stale status despite technical pass. Run 34787786400 job 103806317452 all listed checks succeeded.",
+        "impact": "13 defects recorded; separate status truth blocker. No P&L or capital authority.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "240e83105d9b4a3d81a787aac462daaf67da0fb5",
+        "utc": "2026-09-13T22:56:38Z",
+        "parents": "53a3a27750d7107cfc264f5002b55279baca9d51",
+        "title": "ci: gate committed status artifacts against canonical replay",
+        "refs": "code project",
+        "status": "CI_AND_REPLAY_CODE",
+        "observed": "status_artifacts.py reconstructs clean state from committed inputs; compares generated status in CI; test inventory count != execution.",
+        "impact": "Adds status freshness check; not permanent live runtime.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "371451b679ebc68d1cf8a1abf96af4975ffe4e94",
+        "utc": "2026-09-13T23:01:16Z",
+        "parents": "240e83105d9b4a3d81a787aac462daaf67da0fb5",
+        "title": "docs: regenerate canonical V1 status truth",
+        "refs": "code project",
+        "status": "REGENERATED_STATUS_GATE_FAILURE",
+        "observed": "Canonical replay 377 sessions, 521 evaluation fills, NAV 993757.74, P&L -6242.26, 0 capital fills. Run 34788469154 job 103808183636 status freshness/unit/demo/schema success; diff check failure, clean tree skipped.",
+        "impact": "Truthfulness mismatch addressed numerically; full gate still fails.",
+        "financial_impact": "HISTORICAL_MODELED_ONLY"
+      }
+    ],
+    "next_sha": "88c1f841c51821eb1f3a7badab9905985d4e8b11",
+    "next_index_line": 120
+  },
+  "historical_evidence": [
+    {
+      "sha": "53a3a27750d7107cfc264f5002b55279baca9d51",
+      "path": "V1_RED_TEAM_REPORT.md",
+      "blob": "597a74155cf18b445abf8d95068129cbaa18bcc9",
+      "verdict": "NOT MERGEABLE",
+      "reported_defects": 13,
+      "status_blocker": "pre-red-team state artifacts stale",
+      "canonical_replay_reported": {
+        "capital_nav": 1000000,
+        "capital_fills": 0,
+        "evaluation_nav": 993757.74,
+        "counterfactual_pnl": -6242.26,
+        "desk_sessions": 377
+      },
+      "limits": "Report and run metadata inspected; raw ledger not independently replayed."
+    },
+    {
+      "sha": "371451b679ebc68d1cf8a1abf96af4975ffe4e94",
+      "path": "CHIEF_BRIEF.md and STATE.md",
+      "replay_reported": {
+        "evaluation_fills": 521,
+        "evaluation_nav": 993757.74,
+        "counterfactual_pnl": -6242.26,
+        "capital_fills": 0
+      },
+      "difference_reconciled": true
+    }
+  ],
+  "run_evidence": [
+    {
+      "run": 34787075269,
+      "conclusion": "failure"
+    },
+    {
+      "run": 34787075924,
+      "conclusion": "success",
+      "scope": "frozen cohort refresh probe"
+    },
+    {
+      "run": 34787185716,
+      "job": 103804669485,
+      "applicator": "failure",
+      "remaining": "skipped"
+    },
+    {
+      "run": 34787264786,
+      "job": 103804882804,
+      "patch": "success",
+      "commit": "success"
+    },
+    {
+      "run": 34787309675,
+      "job": 103805003090,
+      "unit": "success",
+      "demo": "success",
+      "schema": "success",
+      "diff": "success",
+      "clean": "success"
+    },
+    {
+      "run": 34787786400,
+      "job": 103806317452,
+      "unit": "success",
+      "demo": "success",
+      "schema": "success",
+      "diff": "success",
+      "clean": "success"
+    },
+    {
+      "run": 34788469154,
+      "job": 103808183636,
+      "status": "success",
+      "unit": "success",
+      "demo": "success",
+      "schema": "success",
+      "diff": "failure",
+      "clean": "skipped"
+    }
+  ],
+  "process_correction": "Record staged patch, patch application, actual test, and mergeability as separate events. Test gate success on one exact SHA is not transferable to descendants. Reported negative counterfactual P&L not realized loss or proven avoided loss. Reconcile stale status artifacts against replay outputs; no actual current runtime inferred.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
