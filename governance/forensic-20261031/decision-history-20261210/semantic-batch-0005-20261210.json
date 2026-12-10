@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "scope": "Chronological diff-based first adjudication, documentation only. Transport chunks checked as transport, not decoded or individually semantically adjudicated.",
+  "source_head": "3808cdfd362474bfaf6a432fb7c46dfd16b47d5f",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "fc42c6576e7204d841c8490f4a06c7b96450751f",
+  "commit_review": {
+    "count": 45,
+    "cumulative_count": 163,
+    "rows": [
+      {
+        "sha": "88c1f841c51821eb1f3a7badab9905985d4e8b11",
+        "utc": "2026-09-13T23:07:54Z",
+        "parents": "371451b679ebc68d1cf8a1abf96af4975ffe4e94",
+        "title": "ci: normalize canonical brief for diff gate",
+        "refs": "code project",
+        "status": "CODE_REPAIR_GATE_SUCCESS",
+        "observed": "Normalize CHIEF_BRIEF and status generator for whitespace diff gate; run 34788806926 green.",
+        "impact": "Closes last diff gate defect at checkpoint.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+        "utc": "2026-09-13T23:13:55Z",
+        "parents": "88c1f841c51821eb1f3a7badab9905985d4e8b11",
+        "title": "docs: close out V1 red-team review pending exact-head proof",
+        "refs": "code project",
+        "status": "EXACT_HEAD_TECHNICAL_GATE_SUCCESS",
+        "observed": "Red-team report conditional MERGEABLE iff exact HEAD gate green. Run 34789100308 job 103809885457 verifies status, unit, demo, schemas, diff, clean tree success.",
+        "impact": "14 demonstrated defects repaired according to report; narrow V1 technical gate only; not merge/activation/economic proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c129bd7d20c992d5e5ce78a0ea8a1b5d2b010fa8",
+        "utc": "2026-09-13T23:48:07Z",
+        "parents": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+        "title": "docs: add provider-independent Builder role contract",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "BUILDER_ROLE.md provider-independent engineering contract; Blue/Red/Builder/runtime authority split.",
+        "impact": "No implementation or financial authority implied.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "abfcf100bc49ecb5300165c6c792726cf482be7e",
+        "utc": "2026-09-14T06:39:31Z",
+        "parents": "c129bd7d20c992d5e5ce78a0ea8a1b5d2b010fa8",
+        "title": "build: stage SEC Form-4 payload part 00",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Adds .bootstrap/sec_payload.part00.",
+        "impact": "Payload bytes staged; not SEC census.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a37856118278afaec4c6f30abc12a26e939fafc2",
+        "utc": "2026-09-14T06:41:07Z",
+        "parents": "abfcf100bc49ecb5300165c6c792726cf482be7e",
+        "title": "build: stage SEC Form-4 payload part 01",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Adds .bootstrap/sec_payload.part01.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "5ef1b34f840103581f274879b4b74cffb172065f",
+        "utc": "2026-09-14T06:41:46Z",
+        "parents": "a37856118278afaec4c6f30abc12a26e939fafc2",
+        "title": "build: stage SEC Form-4 payload part 02",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Adds .bootstrap/sec_payload.part02.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "dd0ade0ac619287a689a8cc05f93e0a8bdecfcd6",
+        "utc": "2026-09-14T06:42:20Z",
+        "parents": "5ef1b34f840103581f274879b4b74cffb172065f",
+        "title": "build: stage SEC Form-4 payload part 03",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Adds .bootstrap/sec_payload.part03.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "3158d635ce5525c6eb4a0a0a720989aa83142f02",
+        "utc": "2026-09-14T06:42:53Z",
+        "parents": "dd0ade0ac619287a689a8cc05f93e0a8bdecfcd6",
+        "title": "build: stage SEC Form-4 payload part 04",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Adds .bootstrap/sec_payload.part04.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "f31fca5026ab5e44e438a6859f292ca17b0383a0",
+        "utc": "2026-09-14T06:43:16Z",
+        "parents": "3158d635ce5525c6eb4a0a0a720989aa83142f02",
+        "title": "build: stage SEC Form-4 payload part 05",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Adds .bootstrap/sec_payload.part05.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "7cd43bcdf87f7ccc8c1fc2ec2e92b6c6991c6a3c",
+        "utc": "2026-09-14T06:43:30Z",
+        "parents": "f31fca5026ab5e44e438a6859f292ca17b0383a0",
+        "title": "build: stage SEC Form-4 V2-A payload",
+        "refs": "project",
+        "status": "CI_CONFIG_FAILURE",
+        "observed": "Bootstrap workflow decodes staged base64/tar, tests and attempts commit. Run 34814659631 failure.",
+        "impact": "No implementation delivery from this run.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ca118fa4904f737f4bd59854e49bd332bedbe6c9",
+        "utc": "2026-09-14T06:43:59Z",
+        "parents": "7cd43bcdf87f7ccc8c1fc2ec2e92b6c6991c6a3c",
+        "title": "build: run SEC Form-4 V2-A bootstrap",
+        "refs": "project",
+        "status": "CI_MATERIALIZATION_FAILURE",
+        "observed": "Bootstrap trigger changed, run 34814693907 job 103882838753 materialization failed; validation and commit skipped.",
+        "impact": "Transport failure, not hypothesis rejection.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9957a3a15820b262e39422c6b23ab283c6c3d013",
+        "utc": "2026-09-14T06:45:16Z",
+        "parents": "ca118fa4904f737f4bd59854e49bd332bedbe6c9",
+        "title": "build: fix staged SEC Form-4 payload checksum",
+        "refs": "project",
+        "status": "TRANSPORT_REPAIR_COMMIT_FAILURE",
+        "observed": "Replaces part00. Run 34814786608 job 103883098620 materialization and unit validation succeeded; durable commit failed.",
+        "impact": "Successful build not durable integration.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b18a6ee70aa5012a52a33fd38456eb50c64f8afd",
+        "utc": "2026-09-14T06:45:51Z",
+        "parents": "9957a3a15820b262e39422c6b23ab283c6c3d013",
+        "title": "build: bootstrap materialize SEC Form-4 V2-A",
+        "refs": "project",
+        "status": "CI_MATERIALIZATION_SUCCESS",
+        "observed": "Bootstrap workflow handles cleanup and stale proof path; run 34814829221 job 103883218890 materialize, validation, durable commit success.",
+        "impact": "Narrow implementation materialization, not completed data census.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "7c0bda7277951eb8be3c2041ac093d1afe1296f1",
+        "utc": "2026-09-14T06:46:03Z",
+        "parents": "b18a6ee70aa5012a52a33fd38456eb50c64f8afd",
+        "title": "build: add deterministic SEC Form-4 census gate",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Materialized SEC census parser, scripts, schemas, mission and tests; removes six parts. Frozen 2020–2026H1, original Form4, two insiders/10 sessions, EDGAR observability.",
+        "impact": "Outcome-blind census only, no returns/P&L.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "34aaa51c13a4070c0c26bbe632f33f46edf10107",
+        "utc": "2026-09-14T06:48:30Z",
+        "parents": "7c0bda7277951eb8be3c2041ac093d1afe1296f1",
+        "title": "ci: add SEC Form-4 clean census proof gate",
+        "refs": "project",
+        "status": "CI_BASELINE_FAILURE",
+        "observed": "Census gate pins calendar, V1 baseline, acquisition and exact-head checks. Run 34815012627 job 103883769061 baseline failed; acquisition/commit skipped.",
+        "impact": "Cannot infer SEC source failure from this run.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "130002d1fd5fd44a8f5007630fe7d2272a1f993e",
+        "utc": "2026-09-14T06:52:14Z",
+        "parents": "34aaa51c13a4070c0c26bbe632f33f46edf10107",
+        "title": "ci: refresh V1 status inventory before SEC census proof",
+        "refs": "project",
+        "status": "CI_ACQUISITION_FAILURE",
+        "observed": "Refresh generated V1 status inventory before gate. Run 34815270299 job 103884530304 baseline passed, acquisition failed.",
+        "impact": "Actual acquisition failure, raw cache upload and commit skipped.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4203faba15e8fe18378fdb0cb2be8916b96b6180",
+        "utc": "2026-09-14T07:07:45Z",
+        "parents": "130002d1fd5fd44a8f5007630fe7d2272a1f993e",
+        "title": "ci: harden SEC Form-4 bootstrap materializer",
+        "refs": "project",
+        "status": "CI_CONFIG",
+        "observed": "Harden materializer workflow and removal/commit behavior.",
+        "impact": "Preparation, not completed census.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b735190fc9c34c3f3f4e2dc9e29de9e7db49a707",
+        "utc": "2026-09-14T07:09:29Z",
+        "parents": "4203faba15e8fe18378fdb0cb2be8916b96b6180",
+        "title": "build: stage hardened SEC Form-4 payload",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened .bootstrap/sec_payload.part00.",
+        "impact": "Transport; no economic outcome.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "381e9f4929bcef671fae06d27f05835d12adee87",
+        "utc": "2026-09-14T07:09:33Z",
+        "parents": "b735190fc9c34c3f3f4e2dc9e29de9e7db49a707",
+        "title": "build: bootstrap materialize SEC Form-4 V2-A",
+        "refs": "project",
+        "status": "CI_MATERIALIZATION_FAILURE",
+        "observed": "Trigger only; run 34816545103 job 103888291509 materialize failed.",
+        "impact": "Test/commit skipped.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "cb284e0bf313ca7045c34fb3ea5dbccb5898886d",
+        "utc": "2026-09-14T07:10:19Z",
+        "parents": "381e9f4929bcef671fae06d27f05835d12adee87",
+        "title": "build: replace corrupted SEC payload staging",
+        "refs": "project",
+        "status": "TRANSPORT_REPAIR",
+        "observed": "Replace corrupted payload part00.",
+        "impact": "No successful acquisition proven.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "6449c1b9c6caf2fe7196518afc3f8b41a4f6701a",
+        "utc": "2026-09-14T07:10:52Z",
+        "parents": "cb284e0bf313ca7045c34fb3ea5dbccb5898886d",
+        "title": "build: stage hardened SEC payload part 00",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part00.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "74b7a7dae914e1c0b7d1241deed2fb75e36c726b",
+        "utc": "2026-09-14T07:11:28Z",
+        "parents": "6449c1b9c6caf2fe7196518afc3f8b41a4f6701a",
+        "title": "build: stage hardened SEC payload part 01",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part01.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "726fed6d7aa1852516e535467cf5c0c189219279",
+        "utc": "2026-09-14T07:12:01Z",
+        "parents": "74b7a7dae914e1c0b7d1241deed2fb75e36c726b",
+        "title": "build: stage hardened SEC payload part 02",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part02.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "3726e3b72f3dc13f35bd26007974fd3a5c550667",
+        "utc": "2026-09-14T07:12:40Z",
+        "parents": "726fed6d7aa1852516e535467cf5c0c189219279",
+        "title": "build: stage hardened SEC payload part 03",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part03.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "111736a35eb1b7e89729fc87b2233e3e14bbb950",
+        "utc": "2026-09-14T07:13:14Z",
+        "parents": "3726e3b72f3dc13f35bd26007974fd3a5c550667",
+        "title": "build: stage hardened SEC payload part 04",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part04.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "bc8b66e1d20b23116ea4235a60475fa8d6c02009",
+        "utc": "2026-09-14T07:13:49Z",
+        "parents": "111736a35eb1b7e89729fc87b2233e3e14bbb950",
+        "title": "build: stage hardened SEC payload part 05",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part05.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "21ed0bcc7f58b62b82bb39c9f842b9f3d83e932b",
+        "utc": "2026-09-14T07:14:10Z",
+        "parents": "bc8b66e1d20b23116ea4235a60475fa8d6c02009",
+        "title": "build: stage hardened SEC payload part 06",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage hardened part06.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1cb469b2c2d9cdbdc08bbb4aac82ab8e0328835d",
+        "utc": "2026-09-14T07:14:21Z",
+        "parents": "21ed0bcc7f58b62b82bb39c9f842b9f3d83e932b",
+        "title": "build: bootstrap materialize SEC Form-4 V2-A",
+        "refs": "project",
+        "status": "CI_MATERIALIZATION_FAILURE",
+        "observed": "Update trigger; run 34816928545 job 103889456062 materialization failed.",
+        "impact": "Validation/commit skipped.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "730373f9c9b684ccc0d7b7a8c37383bc4bd46a5c",
+        "utc": "2026-09-14T07:15:16Z",
+        "parents": "1cb469b2c2d9cdbdc08bbb4aac82ab8e0328835d",
+        "title": "build: split SEC payload first chunk for exact transport",
+        "refs": "project",
+        "status": "TRANSPORT_REPAIR",
+        "observed": "Split first staged chunk; removes old part00.",
+        "impact": "Exact transport repair.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "177fdd165746c3542c5ca13a14fcc4ece8b724a2",
+        "utc": "2026-09-14T07:15:31Z",
+        "parents": "730373f9c9b684ccc0d7b7a8c37383bc4bd46a5c",
+        "title": "build: stage exact SEC payload part 00a",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage part00a.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "111fe1a011c7f4659ef2c8bf1aab64c14e11749a",
+        "utc": "2026-09-14T07:16:49Z",
+        "parents": "177fdd165746c3542c5ca13a14fcc4ece8b724a2",
+        "title": "build: stage exact SEC payload part 00b",
+        "refs": "project",
+        "status": "TRANSPORT_STAGE",
+        "observed": "Stage part00b.",
+        "impact": "Same payload transport.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ebdc03b2779b538d74bf979bc7eec09930467248",
+        "utc": "2026-09-14T07:34:11Z",
+        "parents": "111fe1a011c7f4659ef2c8bf1aab64c14e11749a",
+        "title": "ci: switch SEC bootstrap to exact Git payload transport",
+        "refs": "project",
+        "status": "CI_CONFIG",
+        "observed": "Switch bootstrap to exact.part* stream, pinned calendar.",
+        "impact": "No successful execution inferred from workflow file.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "292682c6a0ad4be0b2bb31966d633e9396417138",
+        "utc": "2026-09-14T07:34:18Z",
+        "parents": "ebdc03b2779b538d74bf979bc7eec09930467248",
+        "title": "ci: suspend SEC proof only during exact payload staging",
+        "refs": "project",
+        "status": "CI_STAGING_GUARD",
+        "observed": "Temporarily replaces SEC proof with explicit staging guard.",
+        "impact": "A green guard cannot establish census qualification.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "05f9ebd12aa17407d8b36012c6df374b8f5aba7f",
+        "utc": "2026-09-14T07:39:00Z",
+        "parents": "292682c6a0ad4be0b2bb31966d633e9396417138",
+        "title": "build: bootstrap materialize SEC Form-4 V2-A",
+        "refs": "project",
+        "status": "TRANSPORT_MATERIALIZATION_PARTIAL",
+        "observed": "Stages 15 exact parts; run 34818851680 job 103895500279 materialization/calendar/validation passed, commit failed.",
+        "impact": "Title says materialize but actual diff only transport parts.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "5b62b3c98a838cb06548186dd4008f075cd603ac",
+        "utc": "2026-09-14T07:40:16Z",
+        "parents": "05f9ebd12aa17407d8b36012c6df374b8f5aba7f",
+        "title": "build: harden deterministic SEC Form-4 census semantics",
+        "refs": "project",
+        "status": "CODE_REPAIR_ACQUISITION_FAILURE",
+        "observed": "Removes staging files; hardened SEC source/scripts/schema/tests and restores proof. Run 34818942946 job 103895785445 V1 baseline passed, SEC acquisition failed.",
+        "impact": "Technical implementation not full census; clean exact-head proof skipped.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "178f9a61c657d23b12288c098c2667de305dcfe0",
+        "utc": "2026-09-14T07:50:55Z",
+        "parents": "5b62b3c98a838cb06548186dd4008f075cd603ac",
+        "title": "ci: pin pandas-3-compatible XNYS calendar engine",
+        "refs": "project",
+        "status": "DEPENDENCY_REPAIR",
+        "observed": "Pin exchange-calendars 4.13.1 (pandas 3 compatible).",
+        "impact": "Dependency compatibility change; no census proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a00822a5b17476424c787f9b5e277e7e77ff11db",
+        "utc": "2026-09-14T08:02:37Z",
+        "parents": "178f9a61c657d23b12288c098c2667de305dcfe0",
+        "title": "fix: use declared SEC identity for all official fetches",
+        "refs": "project",
+        "status": "SOURCE_FETCH_REPAIR",
+        "observed": "sec_fetch now uses declared SEC identity for official fetches.",
+        "impact": "Identity consistency, access not guaranteed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d8245fd877bd52a1d4a04399d147db364a66c0f2",
+        "utc": "2026-09-14T08:03:02Z",
+        "parents": "a00822a5b17476424c787f9b5e277e7e77ff11db",
+        "title": "fix: declare SEC fair-access identity in proof runner",
+        "refs": "project",
+        "status": "CI_CONFIG",
+        "observed": "Proof runner declares SEC fair-access identity.",
+        "impact": "Configuration, no successful fetch inferred.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8ecd2b3b54ecab31712c60dbaeaa617511011a05",
+        "utc": "2026-09-14T08:12:15Z",
+        "parents": "d8245fd877bd52a1d4a04399d147db364a66c0f2",
+        "title": "ci: route official SEC acquisition through clean macOS runner",
+        "refs": "project",
+        "status": "CI_TRANSPORT_PROBE",
+        "observed": "Clean macOS runner preflight verifies official ZIP.",
+        "impact": "Probe setup, no evidence of outcome here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "6e155e85cd27ce518019a1d2364d48d3b19e8e40",
+        "utc": "2026-09-14T08:15:07Z",
+        "parents": "8ecd2b3b54ecab31712c60dbaeaa617511011a05",
+        "title": "ci: test canonical SEC bytes with standard curl transport",
+        "refs": "project",
+        "status": "CI_TRANSPORT_PROBE",
+        "observed": "Standard curl preflight, validates ZIP bytes.",
+        "impact": "Different transport does not establish Python acquisition.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9fa13470bd1d51d4cbd23cd08676880bee844c66",
+        "utc": "2026-09-14T08:16:41Z",
+        "parents": "6e155e85cd27ce518019a1d2364d48d3b19e8e40",
+        "title": "ci: test SEC acquisition on Intel macOS runner",
+        "refs": "project",
+        "status": "CI_TRANSPORT_PROBE",
+        "observed": "Intel macOS runner variant.",
+        "impact": "Environment variant, no economic test.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4935079fb1f70d8a5680e82d24a772856fdbcfb4",
+        "utc": "2026-09-14T09:28:43Z",
+        "parents": "9fa13470bd1d51d4cbd23cd08676880bee844c66",
+        "title": "fix: one SEC HTTP identity for preflight and acquisition",
+        "refs": "project",
+        "status": "CODE_REPAIR_PREFLIGHT_FAILURE",
+        "observed": "Unifies HTTP identity of preflight/acquisition; adds identity validation and tests. Run 34828179297 job 103925041600 preflight failed, acquisition skipped.",
+        "impact": "Fix present; source availability still not established on this SHA.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "5528957bff16cafab5e5041304af6bccf9c3ce72",
+        "utc": "2026-09-14T13:31:21Z",
+        "parents": "4935079fb1f70d8a5680e82d24a772856fdbcfb4",
+        "title": "ci: make the census gate resumable across runs",
+        "refs": "project",
+        "status": "RESUME_INFRASTRUCTURE_PARTIAL",
+        "observed": "Restore/save SEC raw bytes cache even on failed/cancelled runs; run 34849766042 job 103994440806 preflight and baseline passed, acquisition cancelled, cache saved.",
+        "impact": "Access preflight passed, full census incomplete; durable cache progress not countable from run alone.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "67f4026427b667b9f4d9c74cae34049c1bee4a6b",
+        "utc": "2026-09-14T15:22:53Z",
+        "parents": "5528957bff16cafab5e5041304af6bccf9c3ce72",
+        "title": "feat: durable, checkpointable EDGAR acceptance resolution",
+        "refs": "project",
+        "status": "CODE_REPAIR_RESUME_PARTIAL",
+        "observed": "Durable acceptance resolution, disjoint work, shared rate budget, atomic bytes, SHA validation, batch checkpoint; run 34861778682 job 104035569681 acquisition cancelled, cache saved.",
+        "impact": "Restart capability built and partial progress preserved; exact full census not proven.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "170e42c9bb9a3e3abc5d2d2c45f7d4b882efb308",
+        "utc": "2026-09-14T17:50:43Z",
+        "parents": "67f4026427b667b9f4d9c74cae34049c1bee4a6b",
+        "title": "ci: enter single-writer SEC takeover mode",
+        "refs": "project",
+        "status": "CI_CONFIG_SINGLE_WRITER",
+        "observed": "Single-writer takeover mode, suppress inherited parallel writers; proof explicit dispatch after closure.",
+        "impact": "No acquisition result claimed at this SHA.",
+        "financial_impact": "UNKNOWN"
+      }
+    ],
+    "next_sha": "a7aa1d9e53ce8362598f807e7076267e7d8c6b01",
+    "next_index_line": 165
+  },
+  "evidence": [
+    {
+      "sha": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+      "path": "V1_RED_TEAM_REPORT.md",
+      "blob": "0fab18b3cc97125548c867c557de464a97d95039",
+      "run": 34789100308,
+      "job": 103809885457,
+      "exact_gate": "success",
+      "report_defects": 14,
+      "reported_previous_checkpoint_tests": 104,
+      "reported_demo_assertions": 35,
+      "limit": "Exact final run steps verified, counts for previous checkpoint reported in source; merge/runtime/economic authority separate."
+    },
+    {
+      "sha": "7c0bda7277951eb8be3c2041ac093d1afe1296f1",
+      "path": "SEC_FORM4_CENSUS_MISSION.md",
+      "blob": "a9826b1ac7e51bce483b3dbae27c769aa9981299",
+      "frozen_rule": "2020-01-01 to 2026-06-30, original Form 4, two distinct qualified insiders within 10 US regular sessions, EDGAR public observability, no returns",
+      "authority": "data census only"
+    }
+  ],
+  "run_evidence": [
+    {
+      "run": 34788806926,
+      "result": "success"
+    },
+    {
+      "run": 34789100308,
+      "job": 103809885457,
+      "result": "success",
+      "all_proof_steps": "success"
+    },
+    {
+      "run": 34814659631,
+      "result": "failure"
+    },
+    {
+      "run": 34814693907,
+      "job": 103882838753,
+      "materialize": "failure",
+      "validation": "skipped",
+      "commit": "skipped"
+    },
+    {
+      "run": 34814786608,
+      "job": 103883098620,
+      "materialize": "success",
+      "validation": "success",
+      "commit": "failure"
+    },
+    {
+      "run": 34814829221,
+      "job": 103883218890,
+      "materialize": "success",
+      "validation": "success",
+      "commit": "success"
+    },
+    {
+      "run": 34815012627,
+      "job": 103883769061,
+      "baseline": "failure",
+      "acquisition": "skipped"
+    },
+    {
+      "run": 34815270299,
+      "job": 103884530304,
+      "baseline": "success",
+      "acquisition": "failure"
+    },
+    {
+      "run": 34816545103,
+      "job": 103888291509,
+      "materialize": "failure"
+    },
+    {
+      "run": 34816928545,
+      "job": 103889456062,
+      "materialize": "failure"
+    },
+    {
+      "run": 34818851680,
+      "job": 103895500279,
+      "materialize": "success",
+      "validation": "success",
+      "commit": "failure"
+    },
+    {
+      "run": 34818942946,
+      "job": 103895785445,
+      "baseline": "success",
+      "acquisition": "failure",
+      "exact_head": "skipped"
+    },
+    {
+      "run": 34828179297,
+      "job": 103925041600,
+      "preflight": "failure",
+      "acquisition": "skipped"
+    },
+    {
+      "run": 34849766042,
+      "job": 103994440806,
+      "preflight": "success",
+      "baseline": "success",
+      "acquisition": "cancelled",
+      "cache_save": "success"
+    },
+    {
+      "run": 34861778682,
+      "job": 104035569681,
+      "preflight": "success",
+      "baseline": "success",
+      "acquisition": "cancelled",
+      "cache_save": "success"
+    }
+  ],
+  "process_correction": "Titles are not proof: 05f9ebd only staged transport parts despite its materialize title; distinguish payload transfer, tests, durable commit, source acquisition, exact-head gate, census and returns. Preserve cancellations and skipped checks; don't count repeated transport attempts as experiments. No raw SEC payload decoded or external source newly fetched in this audit.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
