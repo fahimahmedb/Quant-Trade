@@ -1,0 +1,722 @@
+{
+  "schema_version": 1,
+  "scope": "Chronological diff-based first adjudication, documentation only; not exhaustive semantic verification.",
+  "source_head": "3808cdfd362474bfaf6a432fb7c46dfd16b47d5f",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "80c2d5c99a2215be05dbddb8604b9d56ce66c8ca",
+  "commit_review": {
+    "count": 56,
+    "cumulative_count": 219,
+    "rows": [
+      {
+        "sha": "a7aa1d9e53ce8362598f807e7076267e7d8c6b01",
+        "utc": "2026-09-14T17:57:48Z",
+        "parents": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+        "title": "feat: add outcome-blind experiment registry",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Experiment registry: immutable protocol/hash, dataset roles, allowed state transitions, deterministic identity/version.",
+        "impact": "Outcome-blind contract; not executed experiment.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a427342750195cde86c68401a2f475e92da07364",
+        "utc": "2026-09-14T17:58:14Z",
+        "parents": "a7aa1d9e53ce8362598f807e7076267e7d8c6b01",
+        "title": "feat: add fail-closed outcome firewall",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Outcome firewall uses manifests, declared roles, lineage, suspicious names and known hashes, explicit Blue gate.",
+        "impact": "Application-level gate, not OS-level security or universal prevention.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a840ff38072d36a221c39d4a677c545cfa9249ea",
+        "utc": "2026-09-14T17:58:35Z",
+        "parents": "170e42c9bb9a3e3abc5d2d2c45f7d4b882efb308",
+        "title": "fix: close SEC primary-key and EDGAR integrity gaps",
+        "refs": "project",
+        "status": "CODE_REPAIR",
+        "observed": "SEC primary key/table schema/EDGAR header identity and acceptance validation strengthened.",
+        "impact": "Census integrity correction, no return test.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1601e0a7fa5cbb8815e68919d38d8498f97a2202",
+        "utc": "2026-09-14T17:58:36Z",
+        "parents": "a427342750195cde86c68401a2f475e92da07364",
+        "title": "feat: add event geometry engine",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Geometry engine calculates unique events, overlaps and issuer clusters from session ordinals.",
+        "impact": "Outcome-free sample structure.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4484eea790736fee969a687f730ec5d9cef4d25d",
+        "utc": "2026-09-14T17:58:48Z",
+        "parents": "1601e0a7fa5cbb8815e68919d38d8498f97a2202",
+        "title": "feat: add synthetic power simulation engine",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Monte Carlo power engine for synthetic standardized effects, issuer ICC and MC error.",
+        "impact": "Power assumption sensitivity, not observed alpha.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "2a3758584028f397f630b2894bdd423e3d9169d2",
+        "utc": "2026-09-14T17:58:52Z",
+        "parents": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+        "title": "feat(dataplane): add point-in-time identity contracts",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "PIT issuer/security/ticker/listing contracts use time intervals and evidence hashes.",
+        "impact": "Ticker not stable identity, no actual full mapping established.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "5b82d93ef75b0be889580daff4a6ee7793039fe9",
+        "utc": "2026-09-14T17:58:57Z",
+        "parents": "4484eea790736fee969a687f730ec5d9cef4d25d",
+        "title": "docs: document stable experiment factory API",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "Experiment API documents freeze, outcome firewall and synthetic geometry/power.",
+        "impact": "API contract, not universal enforcement.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "0c458f07f3c8ca1c49c5c87e2087f9511c694471",
+        "utc": "2026-09-14T17:59:03Z",
+        "parents": "5b82d93ef75b0be889580daff4a6ee7793039fe9",
+        "title": "feat: add preregistration schema",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Preregistration schema required signal/entry/horizon/benchmark/inference/immutable fields.",
+        "impact": "Data shape not scientific validity.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "880bc6f72b85b85b1016cd26cbba89a361a669d5",
+        "utc": "2026-09-14T17:59:09Z",
+        "parents": "0c458f07f3c8ca1c49c5c87e2087f9511c694471",
+        "title": "feat: add experiment registry schema",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Experiment registry schema state enum and dataset refs roles.",
+        "impact": "No state transition execution.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8bd3b83ef1ab33753b905076f5e5dbb75a8efaae",
+        "utc": "2026-09-14T17:59:21Z",
+        "parents": "2a3758584028f397f630b2894bdd423e3d9169d2",
+        "title": "feat(dataplane): add PIT corporate action contracts",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "PIT corporate-action contracts with cash/stock legs and knowledge/effective times.",
+        "impact": "Contracts, no vendor data or full historical replay.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "6612f0d1858a67cf441581b57740124c6c86f5e1",
+        "utc": "2026-09-14T17:59:46Z",
+        "parents": "880bc6f72b85b85b1016cd26cbba89a361a669d5",
+        "title": "test: add experiment registry coverage",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Registry tests for identity/version, freeze, outcome role and immutable fields.",
+        "impact": "Execution not yet evidenced.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "e17b3e99a43b08042eeeee5c6723e49348adc2e1",
+        "utc": "2026-09-14T17:59:57Z",
+        "parents": "6612f0d1858a67cf441581b57740124c6c86f5e1",
+        "title": "test: add adversarial outcome firewall proof",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Firewall direct/alias/derived/fingerprint and unknown lineage cases.",
+        "impact": "Coverage source, not pass yet.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ce849f92fed460447e6626b5a884c926d59af78a",
+        "utc": "2026-09-14T18:00:08Z",
+        "parents": "e17b3e99a43b08042eeeee5c6723e49348adc2e1",
+        "title": "test: add geometry and synthetic power proof",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Synthetic geometry/power null/large effect and issuer-dependence tests.",
+        "impact": "No observed economic outcomes.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "00f7a5a252ce2cd020b246511007a997f0f71f2d",
+        "utc": "2026-09-14T18:00:12Z",
+        "parents": "8bd3b83ef1ab33753b905076f5e5dbb75a8efaae",
+        "title": "feat(dataplane): add immutable evidence store and replay lineage",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Content-addressed evidence store, validation assertions replayable from raw hash, derivation lineage.",
+        "impact": "Provenance infrastructure, not data certification.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b40f7fe8e65856238565e322823613da7c7e270a",
+        "utc": "2026-09-14T18:00:19Z",
+        "parents": "ce849f92fed460447e6626b5a884c926d59af78a",
+        "title": "test: add research factory proof gate",
+        "refs": "project",
+        "status": "PROOF_SCRIPT",
+        "observed": "Factory proof script checks schema and runs three focused unittest patterns.",
+        "impact": "Proof script exists, no exact-head success from this commit alone.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "32f6b98ce73dd73a730bbac45d60bc3b1000eee2",
+        "utc": "2026-09-14T18:01:11Z",
+        "parents": "a840ff38072d36a221c39d4a677c545cfa9249ea",
+        "title": "feat: add shared SEC rate budget and Q3 H1 tail audit",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Shared SEC rate budget, Q3 H1 tail audit, deterministic ZIP/gzip and source hashes.",
+        "impact": "Maintains transaction cutoff while considering later filings.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "62120da2edc3e775e6fffaa4f4c294efbeec5e73",
+        "utc": "2026-09-14T18:01:16Z",
+        "parents": "00f7a5a252ce2cd020b246511007a997f0f71f2d",
+        "title": "test(dataplane): prove evidence recovery and PIT identity contracts",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Evidence-store and PIT identity tests, same bytes dedup/receipt.",
+        "impact": "Test implementation only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9097eab6e8bde2fd5307a55416e0fb0f0e9dd807",
+        "utc": "2026-09-14T18:01:31Z",
+        "parents": "b40f7fe8e65856238565e322823613da7c7e270a",
+        "title": "docs: submit Builder B for red team",
+        "refs": "project",
+        "status": "REPORT_SUBMISSION",
+        "observed": "Builder B submits registry/firewall/geometry/power to red team; no outcomes and no MERGEABLE claim.",
+        "impact": "Submitted, not qualified.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4d7951cc55ab9c9c8096d06dc1a00f7af14fae73",
+        "utc": "2026-09-14T18:02:05Z",
+        "parents": "62120da2edc3e775e6fffaa4f4c294efbeec5e73",
+        "title": "feat(dataplane): add evidence and identity JSON schemas",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Ten evidence/identity/action dataclass-bound schemas.",
+        "impact": "Later duplicate compact forms to reconcile.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1e4ee5ad76f81c9e8fe3cfe06b9e3a49f7ad1159",
+        "utc": "2026-09-14T18:03:17Z",
+        "parents": "4d7951cc55ab9c9c8096d06dc1a00f7af14fae73",
+        "title": "schema(dataplane): add raw evidence object contract",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Compact raw evidence object schema.",
+        "impact": "Duplicate contract later removed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "f9f27bfbfaa7c65cab1dc6eac4801124eec1674a",
+        "utc": "2026-09-14T18:03:24Z",
+        "parents": "1e4ee5ad76f81c9e8fe3cfe06b9e3a49f7ad1159",
+        "title": "schema(dataplane): add validated evidence contract",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Compact validated object schema replay-bound to raw hash.",
+        "impact": "Duplicate later removed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "29b9451c3a2ad346612b562c5421b597b70c904d",
+        "utc": "2026-09-14T18:03:32Z",
+        "parents": "f9f27bfbfaa7c65cab1dc6eac4801124eec1674a",
+        "title": "schema(dataplane): add derived artifact lineage contract",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Compact derived artifact lineage schema.",
+        "impact": "Duplicate later removed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ab7ca3639596c7297f7787cda35db10a642d7569",
+        "utc": "2026-09-14T18:03:59Z",
+        "parents": "29b9451c3a2ad346612b562c5421b597b70c904d",
+        "title": "schema(dataplane): add PIT identity contracts",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Aggregate security identity contracts schema.",
+        "impact": "Duplicate later removed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "94cb1a04f748c002b3bc6d878892f4d19fdc4a2f",
+        "utc": "2026-09-14T18:04:11Z",
+        "parents": "32f6b98ce73dd73a730bbac45d60bc3b1000eee2",
+        "title": "test: lock SEC census adversarial invariants",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "SEC adversarial census fixtures: original Form4, unique CIK, joint owner, 10-vs-11 session boundary.",
+        "impact": "No proof gate claimed here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1d4a48d24be422f5fca0693803f502f3051f7c47",
+        "utc": "2026-09-14T18:04:15Z",
+        "parents": "9097eab6e8bde2fd5307a55416e0fb0f0e9dd807",
+        "title": "test: harden outcome firewall adversarial coverage",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Firewall lying role and empty manifest adversarial coverage.",
+        "impact": "Identifies contract gaps.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d2099a4260d87ff21166f69f090f2d3319794e74",
+        "utc": "2026-09-14T18:04:37Z",
+        "parents": "ab7ca3639596c7297f7787cda35db10a642d7569",
+        "title": "schema(dataplane): add action event contract",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Compact corporate-action event contract.",
+        "impact": "Duplicate later removed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "6458b56fa6ea56daa61c5f7bc719afe21d6d1196",
+        "utc": "2026-09-14T18:04:50Z",
+        "parents": "d2099a4260d87ff21166f69f090f2d3319794e74",
+        "title": "schema(dataplane): complete action event fields",
+        "refs": "project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Extends compact corporate-action fields.",
+        "impact": "Contract completion only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d6dacc0fd9ec49c59ae7acf6a3f1aec7dd3001e3",
+        "utc": "2026-09-14T18:04:51Z",
+        "parents": "94cb1a04f748c002b3bc6d878892f4d19fdc4a2f",
+        "title": "test: prove EDGAR resume integrity across real kill boundaries",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "EDGAR resolver tests validate cached bytes and metadata, subprocess kill/resume cases.",
+        "impact": "Test code not live network census.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "f4928f112d5a80ff6dcb54ddae1bfcf32f1aca31",
+        "utc": "2026-09-14T18:05:10Z",
+        "parents": "6458b56fa6ea56daa61c5f7bc719afe21d6d1196",
+        "title": "test(dataplane): pin Builder C schema contracts",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Schema drift tests for evidence and PIT dataclasses.",
+        "impact": "No execution proven here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "166aef52de677ddba736efd272d3c5aa1aa1e318",
+        "utc": "2026-09-14T18:05:25Z",
+        "parents": "d6dacc0fd9ec49c59ae7acf6a3f1aec7dd3001e3",
+        "title": "test: prove Q3 tail completeness semantics without moving cutoff",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Q3 tail tests enforce June30 transaction cutoff, SGML/XML identity, original filings.",
+        "impact": "Fixture proof boundary, not actual tail completeness.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "28f91acb9a28b2b0d749940571d20f55329a60b5",
+        "utc": "2026-09-14T18:05:31Z",
+        "parents": "f4928f112d5a80ff6dcb54ddae1bfcf32f1aca31",
+        "title": "ci: add exact-head Builder C proof gate",
+        "refs": "project",
+        "status": "CI_GATE_EXECUTED_FAILURE",
+        "observed": "Builder C exact-head proof gate; run 34878687134 job 104092201861 scope check failed; tests and remaining checks skipped.",
+        "impact": "Ownership mismatch, no runtime regression verdict.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ea20b564c9bdb0910a38d12b8a003de87674e08a",
+        "utc": "2026-09-14T18:06:09Z",
+        "parents": "166aef52de677ddba736efd272d3c5aa1aa1e318",
+        "title": "proof: reconcile raw rows Q3 tail and causal acceptance lineage",
+        "refs": "project",
+        "status": "PROOF_SCRIPT",
+        "observed": "SEC proof checks required artifacts, hashes, event/annual/issuer counts, Q3 tail and cutoff lineage.",
+        "impact": "Proof defined; no completed census asserted.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c7d8a35d90c0a5b5870c597b48e92191edde50a9",
+        "utc": "2026-09-14T18:06:45Z",
+        "parents": "ea20b564c9bdb0910a38d12b8a003de87674e08a",
+        "title": "ci: add takeover unit proof before SEC reacquisition",
+        "refs": "project",
+        "status": "CI_UNIT_SUCCESS_FULL_SKIPPED",
+        "observed": "SEC takeover unit baseline run 34878811352 job 104092621093 success; census/exact-head job 104095310136 skipped.",
+        "impact": "Unit proof only, no source acquisition.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "91d14b5a386b83309f87bb437c512d626cb4e0a6",
+        "utc": "2026-09-14T18:06:57Z",
+        "parents": "28f91acb9a28b2b0d749940571d20f55329a60b5",
+        "title": "ci: fix Builder C proof scope for all owned schemas",
+        "refs": "project",
+        "status": "CI_GATE_EXECUTED_SUCCESS",
+        "observed": "Builder C scope allowlist includes all owned schema files; run 34878833189 job 104092692653 all checks success.",
+        "impact": "Exact checkpoint passed; no downstream activation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "70bdfad6fa82e9d2e466cceb8ad9d8bcc6788ed6",
+        "utc": "2026-09-14T18:08:01Z",
+        "parents": "91d14b5a386b83309f87bb437c512d626cb4e0a6",
+        "title": "test(dataplane): pin canonical Builder C schemas",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Schema tests aligned to individual canonical dataclass schemas.",
+        "impact": "Moves away from duplicate aggregate contracts.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "3409338710174989b082999f1bfd600b0b499ab9",
+        "utc": "2026-09-14T18:08:20Z",
+        "parents": "70bdfad6fa82e9d2e466cceb8ad9d8bcc6788ed6",
+        "title": "chore(dataplane): remove duplicate compact evidence schema",
+        "refs": "project",
+        "status": "SCHEMA_DEDUP",
+        "observed": "Remove compact evidence_raw_object.schema.json.",
+        "impact": "Canonical raw_object schema retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b30d28c6294eda6c4d699e804f3d1e6ad3021527",
+        "utc": "2026-09-14T18:08:20Z",
+        "parents": "1d4a48d24be422f5fca0693803f502f3051f7c47",
+        "title": "fix(factory): close outcome firewall and proof-gate gaps",
+        "refs": "project",
+        "status": "CODE_REPAIR",
+        "observed": "Builder B registry/firewall stricter validation and exact-head base/owned-path/clean-tree proof; tests changed.",
+        "impact": "Tightens gate, no exact-head run attested here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "0230caa9b9f609b72b286ecdcf8bca73e5baff1a",
+        "utc": "2026-09-14T18:08:25Z",
+        "parents": "3409338710174989b082999f1bfd600b0b499ab9",
+        "title": "chore(dataplane): remove duplicate compact validation schema",
+        "refs": "project",
+        "status": "SCHEMA_DEDUP",
+        "observed": "Remove evidence_validated_object.schema.json.",
+        "impact": "Canonical validated_object retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a59e108c217a84b628334e5f6ad670103fef8fce",
+        "utc": "2026-09-14T18:08:28Z",
+        "parents": "0230caa9b9f609b72b286ecdcf8bca73e5baff1a",
+        "title": "chore(dataplane): remove duplicate compact lineage schema",
+        "refs": "project",
+        "status": "SCHEMA_DEDUP",
+        "observed": "Remove evidence_derived_artifact.schema.json.",
+        "impact": "Canonical derived_artifact retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "99d84044f007e9ef028abdba8dbbadb5dd2de543",
+        "utc": "2026-09-14T18:08:34Z",
+        "parents": "a59e108c217a84b628334e5f6ad670103fef8fce",
+        "title": "chore(dataplane): remove duplicate aggregate identity schema",
+        "refs": "project",
+        "status": "SCHEMA_DEDUP",
+        "observed": "Remove aggregate security_identity_contracts schema.",
+        "impact": "Individual identity schemas retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "0e5eabcdff00ce4f00c57d8caf846bad6e1cdcc5",
+        "utc": "2026-09-14T18:08:38Z",
+        "parents": "99d84044f007e9ef028abdba8dbbadb5dd2de543",
+        "title": "chore(dataplane): remove duplicate aggregate action schema",
+        "refs": "project",
+        "status": "SCHEMA_DEDUP",
+        "observed": "Remove compact dataplane_corporate_actions schema.",
+        "impact": "Individual action schemas retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b2a62244b732011ca25646ca23ba09c041cef650",
+        "utc": "2026-09-14T18:08:50Z",
+        "parents": "0e5eabcdff00ce4f00c57d8caf846bad6e1cdcc5",
+        "title": "ci: prove Builder C on red-team pull requests",
+        "refs": "project",
+        "status": "CI_GATE_EXECUTED_SUCCESS",
+        "observed": "Builder C proof scope canonicalized and pull-request trigger; run 34879025040 job 104093343339 all checks success; PR run 34879046291 success.",
+        "impact": "Narrow technical gate on exact checkpoints.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "2b2ce5ff53f3db42e643c74c836833f7adb6308f",
+        "utc": "2026-09-14T18:09:31Z",
+        "parents": "c7d8a35d90c0a5b5870c597b48e92191edde50a9",
+        "title": "ci: apply owner-unresolved takeover hotfix on branch",
+        "refs": "project",
+        "status": "CI_PATCH_FAILURE",
+        "observed": "SEC unresolved-owner hotfix staged in workflow; run 34879095904 job 104093578700 apply step failure, unit job skipped.",
+        "impact": "No repaired source from this run.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b8f7dffbe040753cb1e47b7f38f3ab4485e1e7ba",
+        "utc": "2026-09-14T18:09:39Z",
+        "parents": "b2a62244b732011ca25646ca23ba09c041cef650",
+        "title": "chore(dataplane): remove duplicate Builder C schema tests",
+        "refs": "project",
+        "status": "TEST_DEDUP",
+        "observed": "Remove duplicate Builder C schema tests.",
+        "impact": "Do not count removed duplicate as lost distinct proof without selector review.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ca8ffe439953b063fb9d049773ce0b6245958c7d",
+        "utc": "2026-09-14T18:10:12Z",
+        "parents": "b30d28c6294eda6c4d699e804f3d1e6ad3021527",
+        "title": "test(factory): require exact gate for opaque post-freeze access",
+        "refs": "project",
+        "status": "CODE_REPAIR",
+        "observed": "Opaque field after BLUE_FROZEN still requires exact matching gate; regression added.",
+        "impact": "State enum alone does not grant outcome access.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8924b8d873c9245a35604d63f6696c6bbac7f8bc",
+        "utc": "2026-09-14T18:27:50Z",
+        "parents": "2b2ce5ff53f3db42e643c74c836833f7adb6308f",
+        "title": "ci: repair unresolved-owner takeover hotfix",
+        "refs": "project",
+        "status": "CI_PATCH_SUCCESS",
+        "observed": "Repairs takeover hotfix workflow; run 34880954696 job 104099829191 apply success, unit job skipped.",
+        "impact": "Patch application success not full census proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "bd951632a1b959e8cada5b74f838c818f0168093",
+        "utc": "2026-09-14T18:27:59Z",
+        "parents": "8924b8d873c9245a35604d63f6696c6bbac7f8bc",
+        "title": "fix: poison filings with unresolved reporting-owner identity",
+        "refs": "project",
+        "status": "CODE_REPAIR",
+        "observed": "Missing CIK among joint owners poisons filing, regression valid+missing owner.",
+        "impact": "Avoids false certified insider observations; impact on final counts unknown.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "86f17cb97620faf45472e13d4abe80e16e01b11f",
+        "utc": "2026-09-14T18:28:40Z",
+        "parents": "bd951632a1b959e8cada5b74f838c818f0168093",
+        "title": "ci: restore full SEC V2-A1 exact-head proof gate",
+        "refs": "project",
+        "status": "CI_UNIT_SUCCESS_ACQUISITION_CANCELLED",
+        "observed": "Restore full SEC V2-A1 proof; run 34881039756 unit passed, acquisition cancelled, cache saved, commit/proof/push skipped.",
+        "impact": "Full census not proven at this checkpoint.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "35ecce0a74e9a5482de52463d964f3a9dfacdeca",
+        "utc": "2026-09-14T18:30:07Z",
+        "parents": "67f4026427b667b9f4d9c74cae34049c1bee4a6b",
+        "title": "recovery: preserve local uncommitted SEC corrective work",
+        "refs": "project",
+        "status": "RECOVERY_CODE",
+        "observed": "Preserve local corrective work: required schema columns, duplicate headers, conservation, raw row checks, EDGAR tests.",
+        "impact": "Separate sibling from takeover branch. Recovery not integration.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ac37339ed31b59f2c16caed6a5e914e647006671",
+        "utc": "2026-09-14T18:30:08Z",
+        "parents": "35ecce0a74e9a5482de52463d964f3a9dfacdeca",
+        "title": "recovery: preserve local baseline census artifacts",
+        "refs": "project",
+        "status": "RECOVERY_HISTORICAL_DATA",
+        "observed": "Preserve baseline census artifacts. Summary 12155 formations, 3595 event issuers, 8485 mappable, 3670 unmappable, 30662 ambiguous owner rows.",
+        "impact": "Actual artifact exists but baseline pre-V2-A1 repairs, no certification or economic outcome; counts not final.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "46c00c01f859e13e726da88438fa6ad17ca11464",
+        "utc": "2026-09-14T18:37:35Z",
+        "parents": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+        "title": "feat(recorders): add passive forward market recorder",
+        "refs": "project",
+        "status": "CODE_BUILD",
+        "observed": "Passive forward market recorder raw hashes, metadata, gap ledger, atomic cursor; public data only, no Book/Desk imports.",
+        "impact": "Recorder implementation, not actual forward observation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "356c5b246ddb5cfdbbd7720f036db9aa6745fa24",
+        "utc": "2026-09-14T18:41:18Z",
+        "parents": "46c00c01f859e13e726da88438fa6ad17ca11464",
+        "title": "fix(recorders): harden restart recovery and clock gap ledger",
+        "refs": "project",
+        "status": "CODE_REPAIR",
+        "observed": "Recorder reconciles sequence/state from committed metadata after interrupted write, clock gap ledger.",
+        "impact": "Restart recovery construction, no live data evidence.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "cb2fe012d39b6b5091a0e1bd225e5ecc1314c510",
+        "utc": "2026-09-14T21:34:13Z",
+        "parents": "86f17cb97620faf45472e13d4abe80e16e01b11f",
+        "title": "ci: quiesce SEC writer before resumable cache snapshot",
+        "refs": "project",
+        "status": "CI_CONFIG",
+        "observed": "Quiesce SEC writer before cache snapshot.",
+        "impact": "Operational safety intent, not census outcome.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "18075ed3d537500fde71426436632fa9b1aa10c8",
+        "utc": "2026-09-14T21:39:51Z",
+        "parents": "cb2fe012d39b6b5091a0e1bd225e5ecc1314c510",
+        "title": "ci: accelerate SEC V2-A1 bounded acquisition",
+        "refs": "project",
+        "status": "CI_PATCH_STAGED",
+        "observed": "Stop stale runs and apply bounded acquisition throughput patch.",
+        "impact": "Workflow staging not source or realized throughput.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "fbf9042a3253b0d1131f2c037c9f3039ca68d934",
+        "utc": "2026-09-14T21:40:03Z",
+        "parents": "18075ed3d537500fde71426436632fa9b1aa10c8",
+        "title": "perf: bound and accelerate SEC Form-4 acquisition",
+        "refs": "project",
+        "status": "CODE_REPAIR",
+        "observed": "Bounded acquisition and archive candidate order issuer first, tests updated.",
+        "impact": "Potential speed gain; measured throughput unknown.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "148e927177ed76716a4d6a028a2984c38c12da74",
+        "utc": "2026-09-14T22:01:08Z",
+        "parents": "fbf9042a3253b0d1131f2c037c9f3039ca68d934",
+        "title": "ci: expose live SEC acquisition progress",
+        "refs": "project",
+        "status": "CI_TELEMETRY_FAILURE",
+        "observed": "Workflow adds acceptance/Q3 progress instrumentation via asserted source patch. Run 34901935242 failure; jobs list empty.",
+        "impact": "No claim of telemetry execution, cause unknown.",
+        "financial_impact": "UNKNOWN"
+      }
+    ],
+    "next_sha": "9f7ae95149fd99ea0db033a783aef29f3bb5939a",
+    "next_index_line": 221
+  },
+  "primary_evidence": [
+    {
+      "sha": "ac37339ed31b59f2c16caed6a5e914e647006671",
+      "path": "artifacts/sec_form4_census/census_summary.json",
+      "blob": "ae4962e903d79e4e468235c3174814c36b5223db",
+      "formations": 12155,
+      "annual_sum_recomputed": 12155,
+      "issuer_distribution_sum_recomputed": 12155,
+      "issuer_count_recomputed": 3595,
+      "mappable": 8485,
+      "unmappable": 3670,
+      "mappable_pct": 69.80666392431098,
+      "unmappable_pct": 30.193336075689015,
+      "design_n_rho_05": 5548.85,
+      "qualification": "Recovered baseline artifact, NOT final hardened V2-A1 proof; no outcome access."
+    },
+    {
+      "sha": "ac37339ed31b59f2c16caed6a5e914e647006671",
+      "path": "artifacts/sec_form4_census/CENSUS_REPORT.md",
+      "blob": "275198a83e0da43544034d2412a7bf5d4fdf79d9",
+      "original_form4": 1192982,
+      "source_quarters": 26,
+      "ambiguous_owner_rows": 30662,
+      "scope": "Recovered report, not independent source-byte replay."
+    },
+    {
+      "sha": "ac37339ed31b59f2c16caed6a5e914e647006671",
+      "path": "artifacts/sec_form4_census/run_metadata.json",
+      "blob": "4aedd80d745d92209df5c6c8429066ea91cd6ab5",
+      "generated_at": "2026-09-14T17:20:08.465289+00:00",
+      "scope": "Precedes later corrective commits; preserve as baseline."
+    }
+  ],
+  "run_evidence": [
+    {
+      "run": 34878687134,
+      "job": 104092201861,
+      "scope": "failure",
+      "tests": "skipped"
+    },
+    {
+      "run": 34878833189,
+      "job": 104092692653,
+      "all_steps": "success"
+    },
+    {
+      "run": 34879025040,
+      "job": 104093343339,
+      "all_steps": "success"
+    },
+    {
+      "run": 34879046291,
+      "result": "success",
+      "type": "pull_request"
+    },
+    {
+      "run": 34878811352,
+      "unit_job": 104092621093,
+      "unit": "success",
+      "full_job": 104095310136,
+      "full": "skipped"
+    },
+    {
+      "run": 34879095904,
+      "job": 104093578700,
+      "patch": "failure"
+    },
+    {
+      "run": 34880954696,
+      "job": 104099829191,
+      "patch": "success",
+      "unit": "skipped"
+    },
+    {
+      "run": 34881039756,
+      "unit_job": 104100114428,
+      "unit": "success",
+      "census_job": 104103160786,
+      "acquisition": "cancelled",
+      "cache": "success",
+      "commit_proof_push": "skipped"
+    },
+    {
+      "run": 34901935242,
+      "result": "failure",
+      "job_list_count": 0
+    }
+  ],
+  "process_correction": "Preserve separate parents for Builder A/B/C/Recorder rails. Distinguish baseline artifacts from final qualified census, technical proof from integration, and outcome-blind synthetic power from historical P&L. Verify arithmetic conservation of recovered population without rerunning the outcome experiment.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
