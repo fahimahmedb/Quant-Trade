@@ -1,0 +1,511 @@
+{
+  "schema_version": 1,
+  "scope": "Continuation of existing frozen index, documentary audit only; no trading/runtime/code mutation. July docs only historical context outside requested period.",
+  "source_head": "4be3665351a3d8e29af24c0c17fb2f84fbb3f1f6",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "frozen_manifest_blob": "f02f68941295ca6d334fc1ed1e4086468d6a7c51",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "commit_review": {
+    "status": "FIRST_ADJUDICATION_DIFF_EXCERPTS_NOT_EXHAUSTIVE",
+    "count": 24,
+    "range": "2026-09-10 to 2026-09-13 02:19:38 UTC",
+    "rows": [
+      {
+        "sha": "b3026656b820a5d62280cd92cf01d383e59083ff",
+        "utc": "2026-09-10T06:01:35Z",
+        "parents": "e161060deacea28ba8f8e287e728b43921d92076",
+        "title": "Lot IA-2 : relecture de cohérence finale du bilan et du backlog",
+        "refs": "project",
+        "status": "OTHER_PROJECT",
+        "observed": "Clôture documentaire restaurant-stock; renvois §5 corrigés.",
+        "impact": "Exclure de l'attribution trading; conserver dans DAG.",
+        "financial_impact": "NO_TRADING_ATTRIBUTION"
+      },
+      {
+        "sha": "ed42d03bbe7c9a3292a8c7db81a33914ccb04b74",
+        "utc": "2026-09-10T19:03:20Z",
+        "parents": "b3026656b820a5d62280cd92cf01d383e59083ff",
+        "title": "F24 : comparaison de prix multi-fournisseurs (débloqué a posteriori)",
+        "refs": "project",
+        "status": "OTHER_PROJECT",
+        "observed": "F24 réutilise PriceHistory.supplier; agrégation lecture, prix récent, flag OFF; pas de table fournisseur supplémentaire. F26 POS et météo payante restent bloqués.",
+        "impact": "Économie potentielle restaurant, non réalisée; aucune preuve trading.",
+        "financial_impact": "NO_TRADING_ATTRIBUTION"
+      },
+      {
+        "sha": "8f29f565b7ced11f15dad671c8414464606d3f84",
+        "utc": "2026-09-10T19:26:20Z",
+        "parents": "ed42d03bbe7c9a3292a8c7db81a33914ccb04b74",
+        "title": "F27 : apprentissage statistique réel (Holt-Winters, paramètres appris)",
+        "refs": "project",
+        "status": "OTHER_PROJECT",
+        "observed": "F27 Holt-Winters additif; grille apprise sur dernière semaine, refit complet, flag OFF; comparaison F6/v1.",
+        "impact": "Modèle de consommation alimentaire; pas d'alpha.",
+        "financial_impact": "NO_TRADING_ATTRIBUTION"
+      },
+      {
+        "sha": "e083cc70e3f4c2ce31ea04f4fc43be35e9549ab0",
+        "utc": "2026-09-11T20:36:02Z",
+        "parents": "8f29f565b7ced11f15dad671c8414464606d3f84",
+        "title": "F27 : jeux synthétiques élargis (SYN-W, SYN-X) + robustesse réelle (ROB-06)",
+        "refs": "project",
+        "status": "OTHER_PROJECT",
+        "observed": "SYN-W MAPE 5.5/5.8/8.5%; SYN-X 17.6/35.0/5.6%; ROB-06 vérifie sorties non aberrantes, pas précision; test peut skip.",
+        "impact": "Contre-exemple utile au modèle complexe, hors trading.",
+        "financial_impact": "NO_TRADING_ATTRIBUTION"
+      },
+      {
+        "sha": "a8e3c2de604567915ef0b455d48adf45d8b5cf7e",
+        "utc": "2026-09-12T16:53:19Z",
+        "parents": "35cf6d626e979e24b2784d9e2e8cc5ba94bb7f4e",
+        "title": "docs: add terminal objective constitution",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "OBJECTIVE.md constitution: richesse future nette, risque instrumental, indépendance.",
+        "impact": "Critère terminal fixé; aucune exécution démontrée.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b66d6cb2a65242df8969ecdae042af7b08f54e4b",
+        "utc": "2026-09-12T16:53:44Z",
+        "parents": "a8e3c2de604567915ef0b455d48adf45d8b5cf7e",
+        "title": "docs: add autonomous quant agent operating contract",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "AGENTS.md: séparation chercheur/juge, coûts, holdout, limitation capital.",
+        "impact": "Gouvernance écrite, pas garantie d'application.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "56691e6ada118bf0134fd34055ece3172be0e327",
+        "utc": "2026-09-12T16:54:22Z",
+        "parents": "b66d6cb2a65242df8969ecdae042af7b08f54e4b",
+        "title": "docs: add Codex bootstrap mission prompt",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "CODEX_BOOTSTRAP.md: audit forensic, plus petit test, réduction incertitude.",
+        "impact": "Mandat de recherche, pas preuve d'autonomie.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1fc4a54ba24f930bc050542e85c6df5855c93343",
+        "utc": "2026-09-12T16:54:39Z",
+        "parents": "56691e6ada118bf0134fd34055ece3172be0e327",
+        "title": "research: add experiment protocol",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "EXPERIMENT_PROTOCOL.md: pré-déclaration, métrique économique, multiplicité, disposition.",
+        "impact": "Standardisation; pas test exécuté par ce commit.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "f81b749ce0699a9c2bf2ab69b4859148f86bb99e",
+        "utc": "2026-09-12T16:54:45Z",
+        "parents": "1fc4a54ba24f930bc050542e85c6df5855c93343",
+        "title": "research: initialize immutable experiment ledger",
+        "refs": "project",
+        "status": "LEDGER_INIT",
+        "observed": "research/ledger.jsonl initialisé; anciennes recherches non preregistrées.",
+        "impact": "Support durable; immutabilité effective non démontrée par init.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "db698e27accda0eb3f573ff7ae2c80e5df2d5357",
+        "utc": "2026-09-12T16:54:57Z",
+        "parents": "f81b749ce0699a9c2bf2ab69b4859148f86bb99e",
+        "title": "evaluation: add independent candidate acceptance gate",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "ACCEPTANCE.md: information PIT, coûts, benchmark, revue et progression capital.",
+        "impact": "Critères de promotion; pas de promotion.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ecda61f44cc0c18fb171cefb1112e7cda444f0bc",
+        "utc": "2026-09-12T16:55:13Z",
+        "parents": "db698e27accda0eb3f573ff7ae2c80e5df2d5357",
+        "title": "evaluation: add adversarial Judge prompt",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "JUDGE_PROMPT.md: juge attaque, ne tune pas; REJECT admissible.",
+        "impact": "Séparation logique de rôles, indépendance réelle UNKNOWN.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "723a778e302b6bc96e72030ded91440f75769aba",
+        "utc": "2026-09-12T20:39:50Z",
+        "parents": "35cf6d626e979e24b2784d9e2e8cc5ba94bb7f4e",
+        "title": "Complete Phase 0 economic value audit",
+        "refs": "project",
+        "status": "HISTORICAL_RESULT",
+        "observed": "P0-E1 net 2bp: richesse 1.281010565291402 vs 1.4091068128979727; verdict KILL, juge REJECT. MDD -20.376% vs -24.318%; CAGR 13.294% vs 18.869%.",
+        "impact": "Moins de drawdown mais richesse inférieure; échantillon consommé, indice non tradable et frictions incomplètes.",
+        "financial_impact": "-0.1280962476065707 par unité initiale, simulé relatif; PNL réel UNKNOWN"
+      },
+      {
+        "sha": "73e30782aab39fe19261c1edead9c86ea916e69c",
+        "utc": "2026-09-13T00:55:54Z",
+        "parents": "ecda61f44cc0c18fb171cefb1112e7cda444f0bc",
+        "title": "Delete nasdaq_composite_daily.txt",
+        "refs": "project",
+        "status": "DATA_DELETION",
+        "observed": "Supprime data/nasdaq_composite_daily.txt, diff 1252 lignes supprimées.",
+        "impact": "Risque reproductibilité; raison et existence route de remplacement à vérifier; ne pas assimiler à perte de données définitive.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b74beb6a7f4e6cd683b5a3caea3131f455187143",
+        "utc": "2026-09-13T02:01:11Z",
+        "parents": "73e30782aab39fe19261c1edead9c86ea916e69c",
+        "title": "docs: extract continuous strategy discovery principles",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "SOURCE_ANALYSIS_ROAN.md: boucle découverte, multi-rails et anti-beta.",
+        "impact": "Principe documenté; causalité du changement à P0-E1 non explicitement établie.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "0059b38c2e7d4cd6c7ed664e952a192a0435d575",
+        "utc": "2026-09-13T02:01:33Z",
+        "parents": "b74beb6a7f4e6cd683b5a3caea3131f455187143",
+        "title": "docs: define market selection and anti-beta doctrine",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "MARKET_SELECTION_DOCTRINE.md: benchmark adapté, neutralisation beta, coûts/liquidité.",
+        "impact": "Évite faux alpha conceptuellement.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4e5d8065cd737b78f988eb91dcf2ebf7d6f3d8aa",
+        "utc": "2026-09-13T02:03:26Z",
+        "parents": "0059b38c2e7d4cd6c7ed664e952a192a0435d575",
+        "title": "docs: add Alpha Factory v1 architecture and roadmap",
+        "refs": "project",
+        "status": "DESIGN_ONLY",
+        "observed": "ALPHA_FACTORY_V1_PLAN.md: pipeline, budget recherche, scan et revue.",
+        "impact": "Roadmap; pas implémentation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "48a22d5ec8f70e5486d8bee1e58a2d1cb6e9e769",
+        "utc": "2026-09-13T02:12:57Z",
+        "parents": "4e5d8065cd737b78f988eb91dcf2ebf7d6f3d8aa",
+        "title": "docs: sharpen objective toward autonomous continuous alpha discovery",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "OBJECTIVE.md: autonomie recherche, retirement, distinction capital.",
+        "impact": "Mandat élargi, capital toujours distinct.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ebd72d087c4a8fef2c09ba9c23f30c2c021053b5",
+        "utc": "2026-09-13T02:13:33Z",
+        "parents": "48a22d5ec8f70e5486d8bee1e58a2d1cb6e9e769",
+        "title": "docs: expand autonomous quant agent operating contract",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "AGENTS.md: OBSERVE→CONTINUE, autonomie de choix et frontière.",
+        "impact": "Règle écrite, pas d'exécution end-to-end.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "255a2343931c01b86a0c3ad4fe3ade5b94adb1b8",
+        "utc": "2026-09-13T02:14:10Z",
+        "parents": "ebd72d087c4a8fef2c09ba9c23f30c2c021053b5",
+        "title": "docs: define autonomous quant research mandate",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "AUTONOMOUS_QUANT_MANDATE.md: propriétaire fixe objectif/capital, système choisit recherche.",
+        "impact": "Délégation déclarée.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "698252b27f33b7ca1574181b81e1a02057b07ec3",
+        "utc": "2026-09-13T02:14:53Z",
+        "parents": "255a2343931c01b86a0c3ad4fe3ade5b94adb1b8",
+        "title": "docs: replace Codex bootstrap with autonomous Alpha Factory launch",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "CODEX_BOOTSTRAP.md remplacé: lancement Alpha Factory et poursuite autonome.",
+        "impact": "Pas preuve runtime.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ae07bd63455f7be50aa2adc6e565f21f313c5a1b",
+        "utc": "2026-09-13T02:15:12Z",
+        "parents": "698252b27f33b7ca1574181b81e1a02057b07ec3",
+        "title": "docs: add autonomous Codex launch checklist",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "LAUNCH_CHECKLIST.md: choisir vertical slice, laisser next action.",
+        "impact": "Préparation de lancement; aucun lancement attesté ici.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "65d9fb7ccc3d3180e90f45956049f60fa2605d6e",
+        "utc": "2026-09-13T02:17:10Z",
+        "parents": "ae07bd63455f7be50aa2adc6e565f21f313c5a1b",
+        "title": "docs: add decision gate and no-trade doctrine",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "DECISION_GATE_AND_ABSTENTION.md: NO_TRADE, coût d'opportunité, risque et contraintes.",
+        "impact": "Abstention légitime; pertes évitées inconnues.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "7b7e5ae6b63ef2c50728af62e9a63b556f46f666",
+        "utc": "2026-09-13T02:17:28Z",
+        "parents": "65d9fb7ccc3d3180e90f45956049f60fa2605d6e",
+        "title": "docs: add abstention gate to Codex launch checklist",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "LAUNCH_CHECKLIST.md ajoute gate abstention.",
+        "impact": "Consistance documentaire, pas routeur implémenté.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "e5fc52a80666bf7d0d556ca9b3d1dc0cadaa2d43",
+        "utc": "2026-09-13T02:19:38Z",
+        "parents": "7b7e5ae6b63ef2c50728af62e9a63b556f46f666",
+        "title": "docs: make abstention and capital selectivity part of terminal objective",
+        "refs": "project",
+        "status": "RULE_WRITTEN",
+        "observed": "OBJECTIVE.md ajoute NO_TRADE, faux accept/rejet et coût opportunité.",
+        "impact": "Objectif devient capital sélectif; mesure de marginal value non exécutée ici.",
+        "financial_impact": "UNKNOWN"
+      }
+    ],
+    "next": {
+      "sha": "2da2d1b6786e9a7b1d34f94f5066dca79abf8e07",
+      "utc": "2026-09-13T02:20:27Z",
+      "parents": "e5fc52a80666bf7d0d556ca9b3d1dc0cadaa2d43",
+      "title": "docs: add single Codex launch entry point with decision gate",
+      "refs": "project"
+    },
+    "causal_edges": [
+      {
+        "from": "a8e3c2de604567915ef0b455d48adf45d8b5cf7e",
+        "to": "b66d6cb2a65242df8969ecdae042af7b08f54e4b",
+        "type": "DIRECT_DOCUMENT_REFERENCE"
+      },
+      {
+        "from": "b66d6cb2a65242df8969ecdae042af7b08f54e4b",
+        "to": "1fc4a54ba24f930bc050542e85c6df5855c93343",
+        "type": "DIRECT_DOCUMENT_REFERENCE"
+      },
+      {
+        "from": "1fc4a54ba24f930bc050542e85c6df5855c93343",
+        "to": "f81b749ce0699a9c2bf2ab69b4859148f86bb99e",
+        "type": "DIRECT_DOCUMENT_REFERENCE"
+      },
+      {
+        "from": "db698e27accda0eb3f573ff7ae2c80e5df2d5357",
+        "to": "ecda61f44cc0c18fb171cefb1112e7cda444f0bc",
+        "type": "DIRECT_DOCUMENT_REFERENCE"
+      },
+      {
+        "from": "723a778e302b6bc96e72030ded91440f75769aba",
+        "to": "b74beb6a7f4e6cd683b5a3caea3131f455187143",
+        "type": "CHRONOLOGICAL_HYPOTHESIS_NOT_PROVEN_CAUSAL"
+      },
+      {
+        "from": "65d9fb7ccc3d3180e90f45956049f60fa2605d6e",
+        "to": "7b7e5ae6b63ef2c50728af62e9a63b556f46f666",
+        "type": "DIRECT_DOCUMENT_REFERENCE"
+      },
+      {
+        "from": "65d9fb7ccc3d3180e90f45956049f60fa2605d6e",
+        "to": "e5fc52a80666bf7d0d556ca9b3d1dc0cadaa2d43",
+        "type": "DIRECT_DOCUMENT_REFERENCE"
+      }
+    ]
+  },
+  "document_review": {
+    "bundle": "DOC_BUNDLE_0006",
+    "bundle_blob": "12fe318f1a7f7c5331e936b417cef13b1400558d",
+    "count": 20,
+    "prior_disposed": 152,
+    "after_disposed": 172,
+    "denominator": 6465,
+    "method": "Exact blob fetched and read; expected SHA256 from original manifest, not independently recomputed in this session. Documentary claims marked as such. Old paused cursor remains historical, explicit user continuation authorizes this batch only, not product authority.",
+    "objects": [
+      {
+        "blob": "f4546d6f5522355f3c6a35a9ff364892e4c0c624",
+        "path": "FAST_RAIL_STATE.md",
+        "expected_sha256": "e6041b1d7bf0b7572a6bb44144c069473ab7d2b482f77134025d32a780b43db4",
+        "status": "READ",
+        "summary": "27/09 unification: H002 50 essais dataset brûlé; H003 p binomial .71 malgré t7.15; H005/H006 insuffisance puissance/concentration; pristine_after corrigé. Collecteur annoncé en place mais secret également annoncé absent: vérifier état opérationnel daté."
+      },
+      {
+        "blob": "f58f2cfdb197ca28dc7e8083c8126feda269d0c7",
+        "path": "FAST_RAIL_STATE.md",
+        "expected_sha256": "51c9aa29ea5bc58a519947a931ecae9412e2ccdc309fab1866c87f4faa80dbf0",
+        "status": "READ",
+        "summary": "29/09: H001 red team trois HIGH corrigés; sigma floor après fausse acceptation 12% contre alpha 2.5% déclarés; H010 index WIP sauvegardé; H009 sans entrée faute de puissance; forward nécessaire."
+      },
+      {
+        "blob": "f594dfd474ebc16bfbfe6d937439c3b17db7a6d8",
+        "path": "FAST_RAIL_STATE.md",
+        "expected_sha256": "3aeab3cb4c41d064e64fe01e86923adc915abb18053f24d9c0f59ce68fa87d46",
+        "status": "READ",
+        "summary": "27/09: quatre agents Opus interrompus le 25/09 avant commit, aucun travail récupérable selon état; relance 2 agents, WIP et watchdog. Pas de coût monétaire mesuré."
+      },
+      {
+        "blob": "f75b9c526ba1233aa1685f08a4d61d3262f723bb",
+        "path": "FAST_RAIL_STATE.md",
+        "expected_sha256": "f78d8fc5a1b5bcda4c86612d5c17026c46569b2587949d9d1085a864993c29d9",
+        "status": "READ",
+        "summary": "STOP_OWNER unifié: 14 essais, H002 t -.03 contre 3.29 sur 50 essais, H004 et H006 rejetés; identités H diffèrent selon branche; 470 tests avant fusion H004, 485 découverts après, suite non relancée."
+      },
+      {
+        "blob": "1cd73a4b7fb44b1c1f9586160f9dd7b3c824dfc3",
+        "path": "FINAL_DEPLOYMENT_STATUS.md",
+        "expected_sha256": "be7ca38bdd85e0918e6e68ac6efdca8ef49ae5853d1c9ed863bb7d96ab09557c",
+        "status": "READ_BASELINE_OUTSIDE_WINDOW",
+        "summary": "24/07: revendication Phase C/D paper-ready, PBO=.109 présenté comme confiance 89.1% (interprétation non justifiée); OOS .68 vs IS .78 mais qualifié inverse. Ne pas traiter conclusion comme validation actuelle."
+      },
+      {
+        "blob": "a37974c50b29c1e72d6ef64a751364d9ecdddfaa",
+        "path": "FINAL_RESEARCH_REPORT.md",
+        "expected_sha256": "06f8698a7f3e859a23f82e23b9ba0d7268f2743c81291980178256cd2b6a4530",
+        "status": "READ_BASELINE_OUTSIDE_WINDOW",
+        "summary": "25/07: après correctifs, R5 Sharpe -.243 contre .534; H12 -.419 contre 1.036; buy-hold .529. Contradiction matérielle avec breakthrough; chiffres documentaires, résultats bruts non relus pour ce lot."
+      },
+      {
+        "blob": "5e06ed57cefafc3c5b1338989c8fcb14012c13b8",
+        "path": "FIXES_APPLIED.md",
+        "expected_sha256": "c0d892d5fda7c3c549da2c28fdee29a2746dcfc0dcab858afc44fa2d7533644d",
+        "status": "READ_BASELINE_OUTSIDE_WINDOW",
+        "summary": "25/07: MDD normalisé par peak equity et fracdiff convolution; attentes post-fix ne sont pas résultats. Anciennes recommandations de suppression de résultats ne sont pas autorité actuelle."
+      },
+      {
+        "blob": "a22735fb5a0b595052b49b85c5c48f68a78a5e69",
+        "path": "GIGA_F_ARCHITECTURE.md",
+        "expected_sha256": "37b39d1914494b7e6483c8c5cd07dbbd1ea4aa15c9f66a6679c73dff53b99290",
+        "status": "READ",
+        "summary": "GIGA F architecture: reuse Oracle/RI/Discovery, ledger append-only, disabled default; no live model. Architecture et claims non assimilés à tests."
+      },
+      {
+        "blob": "3b47dc0be5ad7d3a6a7620fc037ee26d2d97b880",
+        "path": "GIGA_F_AUTONOMOUS_FEEDER_SPEC.md",
+        "expected_sha256": "55b4ccafed4f5e2187183c86d8435d9b6e0f139ee8bc037f0a498e71a4e8f256",
+        "status": "READ",
+        "summary": "GIGA F feeder: source task puis policy intake, backpressure, budget déclaratif et CAS. Pas second scheduler; fixture uniquement."
+      },
+      {
+        "blob": "fbb85b41198aea00438fceee77852257ea004b94",
+        "path": "GIGA_F_DENOMINATOR_SPEC.md",
+        "expected_sha256": "245a87c570b2a3d6f7c915892b7ae2d4576d2b215dc0fa8c6d7a37eccd343415",
+        "status": "READ",
+        "summary": "GIGA F denominator: root/variant identity, attribution de cohorte, contamination; blocked != negative; outcome counters zero/UNKNOWN, pas false-positive rate."
+      },
+      {
+        "blob": "25adb04c5f080cd57874549ab24b7cec717374af",
+        "path": "GIGA_F_FINAL_MANIFEST.md",
+        "expected_sha256": "2a8a951807b9b097009a15be0a30355d5ddc691d6cf9b1a04523118b28bb1e86",
+        "status": "READ",
+        "summary": "GIGA F final manifest: 13 seeds, 7 roots, 5 variants, 0 tested; qualification exacte externe nécessaire; all authority false. Pas de preuve économique."
+      },
+      {
+        "blob": "e9a22f4a0f1cad65142153306f19862d03d42ea6",
+        "path": "GIGA_F_RESEARCH_EXPOSURE_SPEC.md",
+        "expected_sha256": "f9cbf1539ebed65a97d3d3b2f8dc9cb18a572a087330ce2f136bd6ccfd42ab4d",
+        "status": "READ",
+        "summary": "GIGA F exposure: known result et PIT distincts; contamination sticky; modèle training/expositions inconnues, indépendance non prouvable par ledger seul."
+      },
+      {
+        "blob": "a734707293787a309883e13f746b2cad380453ac",
+        "path": "GIGA_F_SOURCE_FEDERATION_MATRIX.md",
+        "expected_sha256": "818a14b461044972d8cf26547200c4418c1aa6d847bc8b0b658179f409b5f55e",
+        "status": "READ",
+        "summary": "GIGA F federation: sept origines, questions et fixtures; règle/spread/premium pas alpha, aucune couverture unrestricted."
+      },
+      {
+        "blob": "ae5c46a765f9443ed4f6130e28ceacfc2fac034d",
+        "path": "GIGA_F_TEST_MATRIX.md",
+        "expected_sha256": "f865eb1c9eea00f063e2f4b8d110b2e951adb30d5a8318ec8e3dd69a8b8ec789",
+        "status": "READ",
+        "summary": "GIGA F matrix: 18 tests déclarés + suites réutilisées; local fixture/demo, commandes prévues != exécutions établies. Receipt exact-head non relu ici."
+      },
+      {
+        "blob": "2ffbb785149550712ffab1ec0bbcebe2db25a46e",
+        "path": "HORIZONTAL_CONVERGENCE1_FINAL_20261021.md",
+        "expected_sha256": "f1291d96f836f714a7813cecc90effe49f273d6461cb4bea50c8416cb3737127",
+        "status": "READ",
+        "summary": "Convergence1: 43 modules, 92 familles, 57 narrow, 2 queue repairs; L001 handoff frozen identity ouvert; local 799/427/94/57/35 déclarés, suites overlap; pas hosted/live."
+      },
+      {
+        "blob": "0b1e4738e16395cec17d40e30c0965c6470b8fb7",
+        "path": "HORIZONTAL_PREWAVE2_FINAL_20261021.md",
+        "expected_sha256": "b20591fddf3362893ede235cec031855f5926a59d3effb63c21c852cc9cae2cc",
+        "status": "READ",
+        "summary": "Phase A: 35 modules, 73 familles, 40 narrow; FAILED terminal, unknown status blocks refill; 435 selectors déclarés; phase B exige exact integrated SHA; pas merge aveugle."
+      },
+      {
+        "blob": "6c2a2c39ca5612ec2c6a05a10378adfbffb11a52",
+        "path": "HYPOTHESIS_TESTING_RESULTS.md",
+        "expected_sha256": "996a7855bd7ed72946757e7f77709cff7c545ad139ae17f1c20ccbe70a2589e7",
+        "status": "READ_BASELINE_OUTSIDE_WINDOW",
+        "summary": "25/07 breakthrough R5R6 .676 vs BH .529; MDD -176.6% impossible pour equity non négative; plateau ne prouve rien si bug; contradiction avec FINAL_RESEARCH_REPORT, retrait de la promotion."
+      },
+      {
+        "blob": "306fbdc65c53c0763fee00475d4b13ee52570d8a",
+        "path": "ITERATION_STATUS.md",
+        "expected_sha256": "8ec78070f20e48c4466c68acca2d2aedeca2d11031de14c48b7a17643968c0dd",
+        "status": "READ_BASELINE_OUTSIDE_WINDOW",
+        "summary": "26/07: 50 essais ML parallèles tous échec shape 6118 vs 6117; 10 séquentiels en cours; coût 20–30k tokens estimé seulement. Tests d'audit heuristiques non suffisants pour prouver absence lookahead."
+      },
+      {
+        "blob": "d7a7ab4748fa0c0c8ca316640606d194f4ce2b55",
+        "path": "LEGACY_DUPLICATION_MAP.md",
+        "expected_sha256": "3a2db12ac4ac997ddf3ea9c070aed4a41a7abb2ae4521366bc522a9b4866c6c9",
+        "status": "READ",
+        "summary": "15/10 duplication map: B2/sector shock reversal apparentés, CFE v1/v2 même hypothèse reader repair, Form4 census même lignée, calendar/funding et weather distinctions. Pas causalité de parenté Git inférée."
+      },
+      {
+        "blob": "e5e8c8604eff03f67495fb842e37bb7d2e97f6aa",
+        "path": "LEGACY_EVIDENCE_GAPS.md",
+        "expected_sha256": "b32dfdd1414537ac13d542e2c3a916a3e15c6e0a95dba1d35cbd9c287cc688e1",
+        "status": "READ",
+        "summary": "15/10 evidence gaps: MLB/soccer/weather et Box Office UNKNOWN primaire; 36 B2, 40 B4, 65 equity, ~140/~60 campagnes non additifs; global effective trials UNKNOWN, prospective validated=0 dans périmètre récupéré, droits/data/holdout gaps."
+      }
+    ],
+    "next": "GENERATE_DOC_BUNDLE_0007 using same original document index, exclude baseline 52 and previously disposed 120; avoid restarting or relabeling historical cursor."
+  },
+  "primary_economic_result": {
+    "experiment": "P0-E1",
+    "commit": "723a778e302b6bc96e72030ded91440f75769aba",
+    "result": "results/phase0_e1.json",
+    "judge": "evaluation/phase0_e1_judgment.md",
+    "decision": "KILL",
+    "initial_unit": 1,
+    "strategy_wealth": 1.281010565291402,
+    "benchmark_wealth": 1.4091068128979727,
+    "delta": -0.1280962476065708,
+    "limitations": "Already consumed historical window; index not tradable, missing dividends/financing/spreads/tracking. No live PNL."
+  },
+  "delta_after_frozen_cut": {
+    "cut": "1008e2faafd46cfdebe78638dad5226ef8711a3a",
+    "observed_head": "4be3665351a3d8e29af24c0c17fb2f84fbb3f1f6",
+    "commits": [
+      {
+        "sha": "3bb6dc67940057a4c7e8c868863a75e324c2860c",
+        "summary": "V5 raw-rate FOMC: ED4<0 20 trades -256.35 EUR base/-354.54 stress; risk clock windows, actual issuer terms UNKNOWN."
+      },
+      {
+        "sha": "b2c94f6b31e5a01358251626f0f929315e9ad4b3",
+        "summary": "USMPD TIPS-negative 25 trades +55.48 base/-67.64 stress; retrospective, not PIT, no edge qualified."
+      },
+      {
+        "sha": "cc836d095f99da0086cbe7a58b383639d15a9bc4",
+        "summary": "GVZ multivariate: 4.0625% hit probabilities underpredict 3.866/19.586/27.161% vs observed 6.207/32.624/52.941%; all directional models worse than zero, no deployment."
+      },
+      {
+        "sha": "4be3665351a3d8e29af24c0c17fb2f84fbb3f1f6",
+        "summary": "Documentation audit preserves 6804 frozen SHA and 7416 internal edges; no trading effect."
+      }
+    ],
+    "source": "research/edge_lab/research_seeds/gold_xauusd_fomc_session_transmission_l0.md at observed_head; results reported in repository, not independently replayed in this session."
+  },
+  "process_correction": "Keep Git ancestry, explicit references, and hypothesized causal edges separate. Use exact SHA and source file/diff; never turn a fixture, title, no-op, documented result or other project's feature into realized PNL. Preserve frozen denominator; review delta separately. One commit can be an unrelated project, a document, or a code change, not necessarily a decision. No full coverage claim."
+}
