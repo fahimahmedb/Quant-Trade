@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "scope": "Documentary audit only; first contiguous review, diff excerpts and selected primary files, not exhaustive blob review.",
+  "previous_receipt_blob": "57480f49e7b2f9d09940144801bd618a1713b963",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "commit_review": {
+    "status": "FIRST_ADJUDICATION_DIFF_EXCERPTS_NOT_EXHAUSTIVE",
+    "count": 30,
+    "rows": [
+      {
+        "sha": "2da2d1b6786e9a7b1d34f94f5066dca79abf8e07",
+        "utc": "2026-09-13T02:20:27Z",
+        "parents": "e5fc52a80666bf7d0d556ca9b3d1dc0cadaa2d43",
+        "title": "docs: add single Codex launch entry point with decision gate",
+        "refs": "project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "CODEX_LAUNCH.md: entrée unique, NO_TRADE, contraintes de coût.",
+        "impact": "Formalisation du mandat; pas d'exécution.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "91510e300fd9a281cd0e7d5b4687130056441b07",
+        "utc": "2026-09-13T02:27:56Z",
+        "parents": "35cf6d626e979e24b2784d9e2e8cc5ba94bb7f4e",
+        "title": "rebuild: redefine repository around autonomous alpha discovery",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "README: découverte autonome, SCAN/VET/SIZE/RISK/FILLS/BOOK.",
+        "impact": "Nouvelle branche issue de 35cf6d6, pas descendante du commit chronologiquement précédent.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "266fdb736a3a0a4d9ffdc2c2828eda89c0f580fc",
+        "utc": "2026-09-13T02:28:09Z",
+        "parents": "91510e300fd9a281cd0e7d5b4687130056441b07",
+        "title": "rebuild: add concise mission and autonomy contract",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "MISSION.md: objectif de richesse, capital stateful.",
+        "impact": "Objectif et règles; pas de rendement observé.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9774f61ae36c1250e0a402b336ee65bc93fc9c9f",
+        "utc": "2026-09-13T02:29:23Z",
+        "parents": "266fdb736a3a0a4d9ffdc2c2828eda89c0f580fc",
+        "title": "rebuild: document source-derived architecture and inferences",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "SOURCE_BASIS.md: screenshots non probants économiquement.",
+        "impact": "Sépare inspiration et preuve.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d3e043eb6d53d6f18120f8055cb96980b3b7576f",
+        "utc": "2026-09-13T02:29:38Z",
+        "parents": "9774f61ae36c1250e0a402b336ee65bc93fc9c9f",
+        "title": "rebuild: add autonomous research agent contract",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "AGENTS.md: contrat chercheur et mémoire.",
+        "impact": "Responsabilités déclarées.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "24a2848e0a4610a08397b644c0aaba0332d9d998",
+        "utc": "2026-09-13T02:29:55Z",
+        "parents": "d3e043eb6d53d6f18120f8055cb96980b3b7576f",
+        "title": "rebuild: add single Codex launch mandate",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "CODEX.md: mandat vertical slice OpportunityTicket.",
+        "impact": "Limite le périmètre de construction.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ce633fbc3e84d4dc760824856213fe6627433dca",
+        "utc": "2026-09-13T02:30:07Z",
+        "parents": "24a2848e0a4610a08397b644c0aaba0332d9d998",
+        "title": "rebuild: define minimal autonomous research pipeline",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "PIPELINE.md: étapes de test, contrefactuels et mémoire.",
+        "impact": "Processus déclaré.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c36f6bfcd5257f6961a4c1979043f249f4a1e043",
+        "utc": "2026-09-13T02:30:25Z",
+        "parents": "ce633fbc3e84d4dc760824856213fe6627433dca",
+        "title": "rebuild: add common research ticket schema",
+        "refs": "code project",
+        "status": "SCHEMA_BUILT",
+        "observed": "research_ticket.schema.json: enum DETECTED/FILTERED/RESEARCHING/REJECTED/REVISE/VALIDATED/LEARNED.",
+        "impact": "Contrat construit, pas runtime attesté.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b79fc28f7518ca54427855ee3456b2bdfc8fb26e",
+        "utc": "2026-09-13T02:30:45Z",
+        "parents": "c36f6bfcd5257f6961a4c1979043f249f4a1e043",
+        "title": "rebuild: align Codex mandate with clean research ticket pipeline",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "CODEX.md aligné au schéma ResearchTicket existant.",
+        "impact": "Cohérence documentaire.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c16b7e953279a7f745cbb012fb77f51f7e2d9860",
+        "utc": "2026-09-13T02:30:55Z",
+        "parents": "b79fc28f7518ca54427855ee3456b2bdfc8fb26e",
+        "title": "rebuild: simplify README around clean autonomous research core",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "README recentré sur recherche, sans capital réel.",
+        "impact": "Réduction du périmètre explicite.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "f6bb99394cb2a5204fc7d2a884e975939036148e",
+        "utc": "2026-09-13T02:31:00Z",
+        "parents": "c16b7e953279a7f745cbb012fb77f51f7e2d9860",
+        "title": "rebuild: initialize autonomous research memory",
+        "refs": "code project",
+        "status": "ARTIFACT_BUILT",
+        "observed": "research/memory.jsonl initialisé.",
+        "impact": "Persistance fichier, efficacité de mémoire non démontrée.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4af5b1dea0e1785acdf697d411153bfbf3113ad6",
+        "utc": "2026-09-13T02:31:06Z",
+        "parents": "f6bb99394cb2a5204fc7d2a884e975939036148e",
+        "title": "rebuild: add compact autonomous research state file",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "STATE.md: état stratégique et prochaine vertical slice.",
+        "impact": "Point de reprise documenté.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "5d80132da2de3d3a3525c49d09234700017dc994",
+        "utc": "2026-09-13T02:39:05Z",
+        "parents": "4af5b1dea0e1785acdf697d411153bfbf3113ad6",
+        "title": "Build first autonomous research vertical slice",
+        "refs": "code project",
+        "status": "HISTORICAL_RESULT_REJECTED",
+        "observed": "Implémentation première vertical slice et ticket TSR-NDX-001; 750 discovery, 500 test, 125 actifs, +2.02501% à 5 bps, -3.27499% à 10 bps; REJECT_RESEARCH / NO_TRADE.",
+        "impact": "Sensibilité coût +5 bps ×106 turnover = 5.3 points; index close-to-close non exécutable comme trade; beta .2475; deux moitiés de signe opposé. Prochaine piste ETF cross-section.",
+        "financial_impact": "MODELED_ARITHMETIC_NET_NOT_REALIZED"
+      },
+      {
+        "sha": "4c1178d457eb025d3ab50adc59f680161c095ee1",
+        "utc": "2026-09-13T03:03:23Z",
+        "parents": "5d80132da2de3d3a3525c49d09234700017dc994",
+        "title": "runtime: define persistent campaign architecture",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "RUNTIME.md: campagne persistante; une expérience achevée n'arrête pas tout.",
+        "impact": "Répond au besoin de continuité, pas preuve de service actif.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "878cd42353b6af7a112efc4878d27230104f232e",
+        "utc": "2026-09-13T03:03:30Z",
+        "parents": "4c1178d457eb025d3ab50adc59f680161c095ee1",
+        "title": "runtime: add persistent campaign state schema",
+        "refs": "code project",
+        "status": "SCHEMA_BUILT",
+        "observed": "Schéma état campagne persistante.",
+        "impact": "Contrat construit.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "22adc0802d6302109d6f82ea66deb81ef7fb33fd",
+        "utc": "2026-09-13T03:03:53Z",
+        "parents": "878cd42353b6af7a112efc4878d27230104f232e",
+        "title": "runtime: make persistent campaign the next Codex mission",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "CODEX.md: mission runtime persistant.",
+        "impact": "Mandat explicite.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "7e56057b04e074c596451c110764d06cb0723a4f",
+        "utc": "2026-09-13T03:04:08Z",
+        "parents": "22adc0802d6302109d6f82ea66deb81ef7fb33fd",
+        "title": "runtime: record persistent-autonomy gap and next system target",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "STATE: première boucle ne suffit pas à autonomie; lacunes données.",
+        "impact": "Identifie vraie limite opérationnelle.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8bc25a9ce576617a68ccd1131ed914461acccb61",
+        "utc": "2026-09-13T03:04:21Z",
+        "parents": "7e56057b04e074c596451c110764d06cb0723a4f",
+        "title": "runtime: add operator contract for persistent research",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "RUNBOOK: start/idle/resume et opérateur.",
+        "impact": "Instructions, non preuve de lancement.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "dc65d4918b5253949122dead09e02a4c4f60833d",
+        "utc": "2026-09-13T14:57:53Z",
+        "parents": "8bc25a9ce576617a68ccd1131ed914461acccb61",
+        "title": "runtime: add persistent research campaign orchestrator",
+        "refs": "code project",
+        "status": "BUILT_WITH_HISTORICAL_STATE",
+        "observed": "Orchestrateur, queue, watchdog, CLI tick. Etat IDLE, TSR-NDX-001 importé COMPLETED, 0 nouveau cycle, 4 BLOCKED données.",
+        "impact": "Reprise durable et déduplication construites; état historique enregistré, aucun daemon vivant attesté. Tests non relancés ici.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "50fd342c8027342cfd60d14e7aa18525b47625a7",
+        "utc": "2026-09-13T15:35:37Z",
+        "parents": "dc65d4918b5253949122dead09e02a4c4f60833d",
+        "title": "architecture: establish Quant North Star",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "QUANT_NORTH_STAR.md: périmètre système entier et richesse terminale.",
+        "impact": "Élargissement architectural, sans gain mesuré.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "021412393a687b42017d75d02b7bfecf8c982d69",
+        "utc": "2026-09-13T15:36:47Z",
+        "parents": "50fd342c8027342cfd60d14e7aa18525b47625a7",
+        "title": "architecture: map Quant whole-system planes",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "SYSTEM_ARCHITECTURE.md: Control Plane / Factory / Capital Desk, Book, UI.",
+        "impact": "Runtime recherche devient sous-système.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "decb4615c29618c94a20250ad74d3925071fdc87",
+        "utc": "2026-09-13T15:37:10Z",
+        "parents": "021412393a687b42017d75d02b7bfecf8c982d69",
+        "title": "architecture: define Quant operating model",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "OPERATING_MODEL.md: rôles et état.",
+        "impact": "Contrat fonctionnel.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "210b77e2853b4efbf1389f3577e60f87b4f1d152",
+        "utc": "2026-09-13T15:38:06Z",
+        "parents": "decb4615c29618c94a20250ad74d3925071fdc87",
+        "title": "architecture: redefine README around whole Quant system",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "README: système entier.",
+        "impact": "Référentiel documentaire réorienté.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "a0e27b4b2721b106f092c0efbca9a2ae5d47e695",
+        "utc": "2026-09-13T15:38:22Z",
+        "parents": "210b77e2853b4efbf1389f3577e60f87b4f1d152",
+        "title": "architecture: realign agent roles with North Star",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "AGENTS.md: alignement rôles North Star.",
+        "impact": "Séparation des responsabilités.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "935de1f15889156a41e2678c753be935b69a37e5",
+        "utc": "2026-09-13T15:38:49Z",
+        "parents": "a0e27b4b2721b106f092c0efbca9a2ae5d47e695",
+        "title": "architecture: scope pipeline to Research Factory only",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "PIPELINE.md réservé Research Factory.",
+        "impact": "Correction frontière de périmètre.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "af463f2d28da5cf5fcad16be981b3b30f198a1b0",
+        "utc": "2026-09-13T15:39:05Z",
+        "parents": "935de1f15889156a41e2678c753be935b69a37e5",
+        "title": "architecture: make Codex a stable Builder role",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "CODEX.md: Builder stable, distinct du runtime.",
+        "impact": "Construction distincte de l'exécution.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ffa9064a1795cb1bd6fa58850a2211c8134de122",
+        "utc": "2026-09-13T15:39:19Z",
+        "parents": "af463f2d28da5cf5fcad16be981b3b30f198a1b0",
+        "title": "architecture: restore source material as whole-system reference",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "SOURCE_BASIS.md: référence système entier; screenshots non probants.",
+        "impact": "Maintient distinction inspiration/preuve.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "3a77e5dacdd94b6fba0f4200da81955dccc35e05",
+        "utc": "2026-09-13T15:39:37Z",
+        "parents": "ffa9064a1795cb1bd6fa58850a2211c8134de122",
+        "title": "architecture: update STATE to whole-system frontier",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "STATE.md: frontière système entier et runtime bootstrap.",
+        "impact": "Point de reprise.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8eb1078f1484b087d9ad56d3c046e0a2d1370ed0",
+        "utc": "2026-09-13T15:39:59Z",
+        "parents": "3a77e5dacdd94b6fba0f4200da81955dccc35e05",
+        "title": "architecture: reposition runtime as Control Plane subsystem",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "RUNTIME.md repositionné Control Plane.",
+        "impact": "Clarification de propriété.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8fea558143d0c46bc6eeb9f2aa57527b4e6c1fce",
+        "utc": "2026-09-13T15:40:47Z",
+        "parents": "8eb1078f1484b087d9ad56d3c046e0a2d1370ed0",
+        "title": "architecture: define next whole-system build mission",
+        "refs": "code project",
+        "status": "RULE_DOCUMENTED",
+        "observed": "NEXT_BUILD_MISSION.md: réutiliser primitives PR7/9, étendre vertical slice.",
+        "impact": "REUSE documenté; build suivant pas encore qualifié.",
+        "financial_impact": "UNKNOWN"
+      }
+    ],
+    "cumulative_count": 54,
+    "next_sha": "eb69d66f93081a8252bfcbfd0bc779923e9d6467",
+    "next_index_line": 56
+  },
+  "primary_evidence": [
+    {
+      "sha": "5d80132da2de3d3a3525c49d09234700017dc994",
+      "path": "research/tickets/TSR-NDX-001.json",
+      "blob": "7d1fc18b22c3a214e13d371a36962c22af5fac8e",
+      "decision": "REJECT_RESEARCH/NO_TRADE",
+      "net_5bps": 0.0202501,
+      "net_10bps": -0.0327499,
+      "turnover": 106,
+      "limitations": "Arithmetic sum, historical data, no actual P&L, test not independently rerun."
+    },
+    {
+      "sha": "dc65d4918b5253949122dead09e02a4c4f60833d",
+      "path": "runtime/campaign_state.json",
+      "blob": "eacb7e026422b691d47e7939ccdb102c5f403ead",
+      "status": "IDLE",
+      "new_cycles": 0
+    },
+    {
+      "sha": "dc65d4918b5253949122dead09e02a4c4f60833d",
+      "path": "runtime/research_queue.json",
+      "blob": "b3cb071ff4fdbf7268e56504ee4e01c866c33f52",
+      "completed_imported": 1,
+      "blocked": 4
+    },
+    {
+      "sha": "dc65d4918b5253949122dead09e02a4c4f60833d",
+      "path": "RUNTIME_RUNBOOK.md",
+      "blob": "3b5d99eab99538fbe6da02f7b4f4865573b1b023",
+      "limit": "cron/systemd tick required; current runtime not demonstrated"
+    }
+  ],
+  "causal_edges": [
+    {
+      "from": "35cf6d626e979e24b2784d9e2e8cc5ba94bb7f4e",
+      "to": "91510e300fd9a281cd0e7d5b4687130056441b07",
+      "type": "GIT_PARENT"
+    },
+    {
+      "from": "5d80132da2de3d3a3525c49d09234700017dc994",
+      "to": "4c1178d457eb025d3ab50adc59f680161c095ee1",
+      "type": "GIT_PARENT_NOT_CAUSAL_PROOF"
+    },
+    {
+      "from": "5d80132da2de3d3a3525c49d09234700017dc994",
+      "to": "dc65d4918b5253949122dead09e02a4c4f60833d",
+      "type": "EXPLICIT_ARTIFACT_REUSE",
+      "evidence": "TSR-NDX-001 imported as COMPLETED; fingerprint retained"
+    },
+    {
+      "from": "dc65d4918b5253949122dead09e02a4c4f60833d",
+      "to": "50fd342c8027342cfd60d14e7aa18525b47625a7",
+      "type": "GIT_PARENT_NOT_CAUSAL_PROOF"
+    }
+  ],
+  "process_correction": "Do not infer ancestry from chronology; distinguish imported completions from new cycles, and cost-model arithmetic from realized economic gains. Preserve fixed denominator 6804 and document review 172/6465; selected evidence outside contiguous pass not counted."
+}
