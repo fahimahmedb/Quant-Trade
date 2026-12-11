@@ -1,0 +1,984 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 614,
+      "ordinal": 1331,
+      "sha": "27aa53ac30dbf3e88c967ce6c73b1ec51a06ca40",
+      "title": "\"research(box-office): CP3 partial — adjudicated part2\"",
+      "files": [
+        {
+          "path": "research/box_office/data/adjudicated_part2.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-02-27,Scream 7,OPEN,C,60,60,60,,D,1236738417,SATURDAY AM,LABEL,\"Scream 7 (Par) 3,540 theaters, Fri $28.8M, 3-day $60M/Wk 1\",\"chart line taken from GOAT/Wuthering block same section; prose \"\"$60M weekend ... maybe more\"\" agrees\"\r",
+            "+2026-03-06,Scream 7,NTH,D,17.3,17.3,17.3,,D,1236745894,SUNDAY AM WRITETHRU,LABEL,\"Scream 7 (Par) 3,540 theaters, Fri $5M (-83%), Sat $7.66M Sun $4.64M 3-day $17.3M (-73%)\",chart line in Hoppers block same section; Variety gives only totals/overseas\r",
+            "+2026-03-06,The Bride!,OPEN,D,7.3,7.3,7.3,,V,1236681863,\"Box Office: 'Hoppers' Powers to $88 Million Globally, 'The Bride!' Flatlines\",STRICT,as well as $7.3 million in North America,\"Deadline SUNDAY AM WRITETHRU chart truncated at \"\"The Bride!\"\" (no figure); V:7.3 REVISABLE (1236681832, 1236681873)\"\r",
+            "+2026-03-20,Project Hail Mary,OPEN,D,80.5,80.5,80.5,,V,1236696247,Box Office: Ryan Gosling's 'Project Hail Mary' Scores Biggest Debut of Year,STRICT,collecting a stellar $80.5 million in its box office launch,\"no Deadline block; pre-weekend \"\"$65 million or more\"\" ignored\"\r"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 615,
+      "ordinal": 1332,
+      "sha": "2f66b6d94c86637774a8be347319e5584d427926",
+      "title": "\"research(box-office): CP3 partial — adjudicated parts\"",
+      "files": [
+        {
+          "path": "research/box_office/data/adjudicated_part5.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-08-07,Spider-Man: Brand New Day,NTH,B,137.5,135,140,RANGE;PLUS,D,1237028481,FRIDAY AFTERNOON,LABEL,sophomore session of Spider-Man: Brand New Day ... is looking at $135M-$140M +,\r",
+            "+2026-08-14,\"\"\"The End of Oak Street\"\" Opening Weekend Box Office\",OPEN,A,,,,,,,,,,\"NO_RELEASE (film block empty; Variety previews post title $2.5M previews, projection sentence not in digest)\"\r",
+            "+2026-08-14,\"\"\"The End of Oak Street\"\" Opening Weekend Box Office\",OPEN,D,20,20,,PLUS,V,1236834084,\"Box Office: ‘Spider-Man: Brand New Day’ Remains No. 1 With $70 Million, ‘End of Oak Street\",REVISABLE,\"\"\"The End of Oak Street\"\" ... and \"\"PAW Patrol: The Dino Movie,\"\" each debuted above $20 million.\",\"AMBIGUOUS: from PAW Patrol block prose (film block empty); lower bound only, exact figure not in digest; Variety REVISABLE\"\r",
+            "+2026-08-21,The Odyssey,NTH,C,18,,,,V,1236840803,Box Office: ‘Insidious: Out of the Further’ Takes First Place on Friday With $10.6 Million,REVISABLE,it looks to add $18 million through the end of its sixth weekend,Variety REVISABLE only\r"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 616,
+      "ordinal": 1333,
+      "sha": "1801dfde4e59f0212f64f462c4c133a2062af954",
+      "title": "\"research(box-office): CP3 partial — adjudicated part5 final\"",
+      "files": [
+        {
+          "path": "research/box_office/data/adjudicated_part1.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2025-12-19,The Spongebob Movie: Search for SquarePants,OPEN,D,16,,,,D,1236653423,SUNDAY AM UPDATE WITH CHART,LABEL,\"S pongeBob Movie. .(Par) 3,557 theaters, Fri $6M, Sat $5.3M Sun $4.7M 3-day $16M\",chart line from same Deadline SUNDAY AM section shown in Avatar/David/Housemaid blocks (name split 'S pongeBob'); own block only V comparables\r",
+            "+2026-01-23,Avatar: Fire and Ash,NTH,D,7,,,,V,1236639941,Box Office: ‘Mercy’ Ends ‘Avatar: Fire and Ash’ Five-Weekend Reign With $10.8 Million Debu,REVISABLE,slid to second place with $7 million over the weekend,no Deadline lane D block\r",
+            "+2026-01-23,Mercy,OPEN,A,13.5,12,15,RANGE,D,1236694631,FRIDAY AM,LABEL,is looking at $12M-$15M domestic for a No. 1 win,line sits in Avatar block of same Deadline FRIDAY AM section; subject is the Bekmambetov/Rebecca Ferguson film = Mercy; Mercy block itself only previews $1.5M\r",
+            "+2026-01-23,Mercy,OPEN,D,10.8,,,,V,1236639941,Box Office: ‘Mercy’ Ends ‘Avatar: Fire and Ash’ Five-Weekend Reign With $10.8 Million Debu,REVISABLE,collected $10.8 million in its North American debut,no Deadline lane D block; V post marked UPDATED\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/adjudicated_part4.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-06-26,Obsession,NTH,B,8.5,8.5,8.5,,D,1236968254,FRIDAY PM,LABEL,\"seventh weekend of Obsession at 2,965 sites is looking at $8.5M , -37%\",\r",
+            "+2026-06-26,Supergirl,OPEN,C,40,40,40,,D,1236968254,SATURDAY AM,LABEL,\"Supergirl (WB) 3,602 theaters, Fri $18M, 3-day $40M/Wk 1\",chart line appears in other films' blocks of same SATURDAY AM section; own-block prose 'filing $40M domestic' agrees; V STRICT Friday $18M only\r",
+            "+2026-06-26,Supergirl,OPEN,D,38,38,38,,D,1236968254,SUNDAY AM,LABEL,\"Supergirl (WB) 3,602 theaters, Fri $18M, Sat $10.7M Sun $9.1M 3-day $38M\",chart line from other films' blocks of same SUNDAY AM section; own-block prose 'turning into a $38M domestic opening' agrees; V:37.1 REVISABLE (1236797821)\r",
+            "+2026-07-03,Young Washington,OPEN,A,,,,,,,,,,NO_RELEASE: no lane A block\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/adjudicated_part5.csv",
+          "patch_present": true,
+          "excerpt": [
+            "-2026-08-07,Spider-Man: Brand New Day,NTH,B,137.5,135,140,RANGE;PLUS,D,1237028481,FRIDAY AFTERNOON,LABEL,sophomore session of Spider-Man: Brand New Day ... is looking at $135M-$140M +,\r",
+            "+2026-08-07,Spider-Man: Brand New Day,NTH,B,137.5,135,140,RANGE;PLUS,D,1237028481,FRIDAY AFTERNOON,LABEL,\"armed with PLF and now Imax screens, is looking at $135M-$140M +\",\r",
+            "-2026-08-14,\"\"\"The End of Oak Street\"\" Opening Weekend Box Office\",OPEN,D,20,20,,PLUS,V,1236834084,\"Box Office: ‘Spider-Man: Brand New Day’ Remains No. 1 With $70 Million, ‘End of Oak Street\",REVISABLE,\"\"\"The End of Oak Street\"\" ... and \"\"PAW Patrol: The Dino Movie,\"\" each debuted above $20 million.\",\"AMBIGUOUS: from PAW Patrol block prose (film block empty); lower bound only, exact figure not in digest; Variety REVISABLE\"\r",
+            "+2026-08-14,\"\"\"The End of Oak Street\"\" Opening Weekend Box Office\",OPEN,D,20,20,,PLUS,V,1236834084,\"Box Office: ‘Spider-Man: Brand New Day’ Remains No. 1 With $70 Million, ‘End of Oak Street\",REVISABLE,\"\"\"PAW Patrol: The Dino Movie,\"\" each debuted above $20 million.\",\"AMBIGUOUS: from PAW Patrol block prose (film block empty); lower bound only, exact figure not in digest; Variety REVISABLE\"\r"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 617,
+      "ordinal": 1334,
+      "sha": "3e1e609253c1d8e70d7a1c3cb9161f5d075e3f55",
+      "title": "\"research(box-office): CP3 DONE — merged PIT releases (612 rows), QA, addendum 2 (pre-P&L)\"",
+      "files": [
+        {
+          "path": "research/box_office/PREREGISTRATION_BOX_OFFICE_REPLAY_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+",
+            "+## Addendum 2: frozen after adjudication, before any P&L (2026-09-30 ~00:30 UTC)",
+            "+",
+            "+  - Automated check: 340/342 values equal a number, or the midpoint of two numbers, in the quoted source span. The 2 exceptions were checked by hand and are valid (a shared range; \"$25 . 6 million\" tokenization)."
+          ]
+        },
+        {
+          "path": "research/box_office/data/adjudicated_part3.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-05-01,The Devil Wears Prada 2,OPEN,A,77.5,75,80,RANGE,V,1236734300,Box Office: ‘The Devil Wears Prada 2’ Makes $10 Million in Previews,STRICT,It's projected to earn between $75 million and $80 million in its opening weekend,Deadline FRIDAY AM previews only ($10M); sentence listed in Michael block of same Variety post (refers to DWP2); same post adds 'some estimates' $90M-$100M\r",
+            "+2026-05-15,In the Grey,OPEN,D,3,3,3,,V,1236751550,\"Box Office: ‘Michael’ Returns to No. 1 in Fourth Weekend, ‘Obsession’ Starts Strong With $\",STRICT,\"opened at No. 9 with a muted $3 million from 2,018 locations\",\"Deadline SUNDAY AM chart truncated; Deadline prose \"\"around $1.2M Friday and $3M for the weekend\"\" (D:3 APPROX) looks like earlier Friday write-thru text\"\r",
+            "+2026-05-15,Mortal Kombat II,NTH,D,13.4,13.4,13.4,,V,1236751550,\"Box Office: ‘Michael’ Returns to No. 1 in Fourth Weekend, ‘Obsession’ Starts Strong With $\",STRICT,\"\"\"Mortal Kombat II\"\" tumbled to fourth place with $13.4 million from 3,534 theaters\",\"Deadline chart truncated before MK2; Deadline prose \"\"$3.5M Friday and an estimated $12.7M - $13M 3-day\"\" (D:12.85) is Friday-style earlier write-thru text\"\r",
+            "+2026-05-22,Michael,NTH,D,20,20,20,,V,1236757827,\"Box Office: ‘Mandalorian and Grogu’ Lifts Off With $102 Million Over Memorial Day Holiday,\",REVISABLE,Lionsgate's Michael Jackson biopic brought in $20 million over the weekend,no Deadline lane-D section; STRICT Variety post has overseas only\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/pit_releases.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2025-10-24,Regretting You,OPEN,B,11.4,10.8,12,RANGE,D,1236596417,FRIDAY PM,LABEL,\"the second weekend of Universal/Blumhouse's Black Phone 2 (3,460 theaters) each looking at $10.8M-$12M\",\"shared range stated for three films (Springsteen, Regretting You, Black Phone 2 wk2)\",0\r",
+            "+2025-10-31,Black to the Future,OPEN,A,,,,,,,,,,NO_RELEASE; no source blocks in digest,0\r",
+            "+2025-10-31,Black to the Future,OPEN,B,,,,,,,,,,NO_RELEASE; no source blocks in digest,0\r",
+            "+2025-10-31,Black to the Future,OPEN,C,,,,,,,,,,NO_RELEASE; no source blocks in digest,0\r"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/replay.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    if r['strictness']=='REVISABLE' and not INCLUDE_REV: continue",
+            "+    if (r['strictness']=='REVISABLE' or 'AMBIG' in r['note'].upper()) and not INCLUDE_REV: continue"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 618,
+      "ordinal": 1335,
+      "sha": "4433a2469a3a2ffcfff3330295a929a61d084c1a",
+      "title": "\"research(settlement-liquidity): CKPT-1 predeclared protocol frozen before economics; MLB/ESPN verifiers\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/PROTOCOL_PREDECLARED_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# S2 settlement-liquidity falsification — PREDECLARED PROTOCOL (frozen before economics)",
+            "+Frozen at commit time of this file (git timestamp = pre-registration). At freeze time **no fill, payout,",
+            "+After mechanically proving (public, timestamped, authoritative source) that the economic event is",
+            "+false determination, queue position, fill probability, opportunity cost, fees and capital lock?"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| S3 | freeze protocol (before any economics) | `PROTOCOL_PREDECLARED_2026-09-29.md` | TODO (CKPT-1) |",
+            "+| S3 | freeze protocol (before any economics) | `PROTOCOL_PREDECLARED_2026-09-29.md` | DONE (CKPT-1) |"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/espn_events_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/mlb_games.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/pm_espn_map_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/common.py",
+          "patch_present": true,
+          "excerpt": [
+            "+UA_PLAIN = {\"User-Agent\": \"Python-urllib/3.12\"}  # ESPN rejects browser-like UAs from this host (403)"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s02_classify.py",
+          "patch_present": true,
+          "excerpt": [
+            "+No outcome, price or trade information is used here (outcomePrices is read only to flag E3 structure",
+            "+import collections",
+            "+import csv",
+            "+import gzip"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04a_mlb.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import concurrent.futures as cf",
+            "+import csv",
+            "+import datetime as dt",
+            "+import gzip"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04b_espn.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import collections",
+            "+import concurrent.futures as cf",
+            "+import csv",
+            "+import datetime as dt"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 619,
+      "ordinal": 1336,
+      "sha": "6c3b44382850790cd27a06d6b1aa85796dfd49eb",
+      "title": "\"research(box-office): CP4 — replay run (primary + sensitivities); malformed duplicate-listing event excluded\"",
+      "files": [
+        {
+          "path": "research/box_office/BOX_OFFICE_REPLAY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+PHASE: CP4 done (verdict NEGATIVE per pre-reg) — writing report (CP5)"
+          ]
+        },
+        {
+          "path": "research/box_office/data/replay_summary.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/replay_summary_feeall.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/replay_summary_off15.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/replay_summary_off180.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/replay_summary_rev.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/replay_trades.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-01-23,Return to Silent Hill,U1,B,174762,\"\"\"Return to Silent Hill\"\" Opening Weekend Box Office\",3.2,>2.5m,2.5,inf,>2.5m,0,1,0,NONE,,,,,,,,,,,,,,\r",
+            "+2026-03-20,Ready or Not 2: Here I Come,U1,D,277360,\"\"\"Ready or Not 2: Here I Come\"\" Opening Weekend Box Office\",9.0,8.5-10m,8.5,10.0,8.5-10m,0,1,0,W60,0.9831,0.983,0.0,0.0,1.0,0.01718,0.01718,0.01729,0.00694,0,24.59,4955.42,,4\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/replay_trades_feeall.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-01-23,Return to Silent Hill,U1,B,174762,\"\"\"Return to Silent Hill\"\" Opening Weekend Box Office\",3.2,>2.5m,2.5,inf,>2.5m,0,1,0,NONE,,,,,,,,,,,,,,\r",
+            "+2026-03-20,Ready or Not 2: Here I Come,U1,D,277360,\"\"\"Ready or Not 2: Here I Come\"\" Opening Weekend Box Office\",9.0,8.5-10m,8.5,10.0,8.5-10m,0,1,0,W60,0.9831,0.983,0.05,0.00083,1.0,0.01718,0.01632,0.01643,0.00659,0,24.59,4955.42,,4\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/replay_trades_off15.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-01-23,Return to Silent Hill,U1,B,174762,\"\"\"Return to Silent Hill\"\" Opening Weekend Box Office\",3.2,>2.5m,2.5,inf,>2.5m,0,1,0,EXT180,0.9234,0.9234,0.0,0.0,1.0,0.0829,0.0829,0.0829,0.0713,1,0,788.9,0.8571,1\r",
+            "+2026-03-20,Ready or Not 2: Here I Come,U1,D,277360,\"\"\"Ready or Not 2: Here I Come\"\" Opening Weekend Box Office\",9.0,8.5-10m,8.5,10.0,8.5-10m,0,1,0,W60,0.9831,0.983,0.0,0.0,1.0,0.01718,0.01718,0.01729,0.00694,0,24.59,4955.42,,4\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/replay_trades_off180.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-01-23,Return to Silent Hill,U1,B,174762,\"\"\"Return to Silent Hill\"\" Opening Weekend Box Office\",3.2,>2.5m,2.5,inf,>2.5m,0,1,0,W60,0.9314,0.9234,0.0,0.0,1.0,0.07369,0.07369,0.0829,0.06229,1,277.77,788.9,0.8571,6\r",
+            "+2026-03-20,Ready or Not 2: Here I Come,U1,D,277360,\"\"\"Ready or Not 2: Here I Come\"\" Opening Weekend Box Office\",9.0,8.5-10m,8.5,10.0,8.5-10m,0,1,0,W60,0.976,0.976,0.0,0.0,1.0,0.02459,0.02459,0.02459,0.0142,0,100.85,4814.96,,1\r"
+          ]
+        },
+        {
+          "path": "research/box_office/data/replay_trades_rev.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-01-23,Return to Silent Hill,U1,B,174762,\"\"\"Return to Silent Hill\"\" Opening Weekend Box Office\",3.2,>2.5m,2.5,inf,>2.5m,0,1,0,NONE,,,,,,,,,,,,,,\r",
+            "+2026-01-23,Return to Silent Hill,U1,D,174762,\"\"\"Return to Silent Hill\"\" Opening Weekend Box Office\",3.2,>2.5m,2.5,inf,>2.5m,0,1,0,EXT180,0.9911,0.989,0.0,0.0,1.0,0.00894,0.00894,0.01112,0.001,0,0,4068.94,,9\r",
+            "+2026-03-20,Ready or Not 2: Here I Come,U1,D,277360,\"\"\"Ready or Not 2: Here I Come\"\" Opening Weekend Box Office\",9.0,8.5-10m,8.5,10.0,8.5-10m,0,1,0,W60,0.9831,0.983,0.0,0.0,1.0,0.01718,0.01718,0.01729,0.00694,0,24.59,4955.42,,4\r"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/replay.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    evs=[U[e] for e in fw['events'] if U[e]['closed'] and U[e]['n_winners']==1 and U[e]['unparsed_brackets']==0]",
+            "+    evs=[U[e] for e in fw['events'] if U[e]['closed'] and U[e]['n_winners']==1 and U[e]['unparsed_brackets']==0",
+            "+         and len({b['label'] for b in U[e]['brackets']})==len(U[e]['brackets'])]  # malformed duplicate-listing events excluded"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 620,
+      "ordinal": 1337,
+      "sha": "af5dcff5aade75d4cc4a3056b3f6217983f2a8cf",
+      "title": "\"research(box-office): CP5 — strict-timestamp replay report + final state (BOX_OFFICE_REPLAY = NEGATIVE)\"",
+      "files": [
+        {
+          "path": "research/box_office/BOX_OFFICE_REPLAY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-PHASE: CP4 done (verdict NEGATIVE per pre-reg) — writing report (CP5)",
+            "+BOX_OFFICE_REPRODUCIBLE_EDGE   = NOT_REPRODUCED (strict public-information taker rule negative in every U1 lane)",
+            "+| Quarterly decay (U1 R1-E1) | A −58/−58/−75/+4% · B −22/+5/−50/−53% · C −34/−31/+6/−12% · D −73/−34/−7/+6% (Q4'25→Q3'26). No significant trend (\\|z\\| ≤ 1.74). Absorption was already fast at regime start |",
+            "+| Largest uncertainty | the strict observer is hours behind the first public print (label-window-end availability; Wayback blocked). A sub-hour \"first print\" speed variant is untested and unverifiable historically |"
+          ]
+        },
+        {
+          "path": "research/box_office/BOX_OFFICE_STRICT_TIMESTAMP_REPLAY_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Question.** Could a *new observer* using only information verifiably public at the time have earned positive net executable returns in Polymarket box-office brackets? The period is the templated regime, weekends of 2025-10-17 → 2026-09-25.",
+            "+**Answer.** No. The pre-registered primary rule is to buy the bracket implied by the latest public figure and hold it to resolution. It has a **negative mean net return in all four opening-weekend lanes (A–D)**. The sign is the same under every pre-registered sensitivity: E2 first-fill price, E3 +1¢, +15 min and +180 min entry, Variety REVISABLE rows admitted, the 0.05 fee on all markets, no price cap, and the R2 boundary margin.",
+            "+When the figure is safely inside a bracket, the bracket already trades ≥ 0.95 by the anchor. There is nothing left to buy.",
+            "+## 2. Point-in-time information timeline"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 621,
+      "ordinal": 1338,
+      "sha": "cd8a4a98de2d7f297a5b9f6b3f5135b506bb9e52",
+      "title": "\"research(settlement-liquidity): CKPT-2 cohort (115,574 markets), independent T_DET for 36,991 markets\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| S1 | `s01_enumerate_markets.py 2026-08-30 2026-09-29 markets_primary` (resumable: cursor + partial file) | `data/raw/markets_primary.jsonl.gz` → compact cohort in S2 | RUNNING (first run lost at interruption; restarted resumable) |",
+            "-| S2 | metadata survey + exclusion/category classifier (outcome-blind) | `data/cohort_primary.csv.gz` | TODO |",
+            "+| S1 | `s01_enumerate_markets.py 2026-08-30 2026-09-29 markets_primary` (resumable) | `data/raw/markets_primary.jsonl.gz` (41 MB, not committed) | DONE: 115,574 markets |",
+            "+| S2 | `s02_classify.py markets_primary` (outcome-blind) | `data/cohort_primary.csv.gz` (all markets + payout/fee/tick fields; self-sufficient for S6) | DONE: 79,589 kept; E1 31,466; E2 4,519 |"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/cohort_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/determination_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/espn_events_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/pm_espn_map_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/weather_determination_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s02_classify.py",
+          "patch_present": true,
+          "excerpt": [
+            "-                     \"evslug\": ev.get(\"slug\") or \"\", \"question\": (m.get(\"question\") or \"\")[:140]})",
+            "+                     \"evslug\": ev.get(\"slug\") or \"\", \"question\": (m.get(\"question\") or \"\")[:140],",
+            "+                     \"outcomes\": m.get(\"outcomes\"), \"outcomePrices\": m.get(\"outcomePrices\"),",
+            "+                     \"fee_rate\": (m.get(\"feeSchedule\") or {}).get(\"rate\"), \"fee_exp\": (m.get(\"feeSchedule\") or {}).get(\"exponent\"),"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04b_espn.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    out = {\"t_final\": None, \"t_half\": None, \"t_q1\": None, \"t_last\": None, \"method\": \"\"}",
+            "+    out = {\"t_final\": None, \"t_half\": None, \"t_q1\": None, \"t_last\": None, \"t_end_all\": None, \"method\": \"\"}",
+            "+        term = [w for t, _, w in evs if (t.lower().startswith(\"end-\") and t.lower() != \"end-delay\") or \"shootout\" in t.lower()]",
+            "+        out[\"t_end_all\"] = max(term) if term else None"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04c_weather.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import csv",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import io"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04d_assemble.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import collections",
+            "+import csv",
+            "+import gzip",
+            "+import json"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s05_fetch_trades.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import collections",
+            "+import concurrent.futures as cf",
+            "+import csv",
+            "+import gzip"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s06_accounting.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Step 6: fill accounting (rejection rule 1) + per-market newcomer inputs for S7.",
+            "+import collections",
+            "+import csv",
+            "+import gzip"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08_live_queue_monitor.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import datetime as dt",
+            "+import json",
+            "+import os",
+            "+import re"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 622,
+      "ordinal": 1339,
+      "sha": "14727709c963da17295a4dd5293729c21ce002fd",
+      "title": "\"research(settlement-liquidity): CKPT-3a classifier QA, deviations D1/D2, S6/S7/S8b code\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| S5 | `s05_fetch_trades.py primary 14 7200` (resumable per market) | `data/raw/trades/<cid>.json.gz` (not committed; compact extracts in S6) | RUNNING |",
+            "+| S5 | `s05_fetch_trades.py primary 14 7200` (resumable per market) | `data/raw/trades/<cid>.json.gz` (not committed; compact extracts in S6) | RUNNING (started on as-frozen T_DET; after D1/D2 run `s05b_refresh.py` then re-run S5 to fetch changed/new markets) |",
+            "+",
+            "+## Protocol deviations (disclosed; generic rules, no per-market overrides)"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/determination_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/determination_primary_asfrozen.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04d_assemble.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"\"\"Map a team name to outcome index via similarity; returns dict name->idx.\"\"\"",
+            "-    return res",
+            "+        return {}",
+            "+        return {}"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s07_newcomer.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Step 7: newcomer access (partial identification) + capital economics + weekly decay.",
+            "+import collections",
+            "+import csv",
+            "+import datetime as dt"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08_live_queue_monitor.py",
+          "patch_present": true,
+          "excerpt": [
+            "-                    g = get(\"https://gamma-api.polymarket.com/markets?limit=100&\" + \"&\".join(f\"condition_ids={c}\" for c in chunk))",
+            "+                    g = get(\"https://gamma-api.polymarket.com/markets?closed=true&limit=100&\" + \"&\".join(f\"condition_ids={c}\" for c in chunk))"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08b_live_summary.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        first snapshot for games already final when the monitor started (\"late\" sample);",
+            "+import collections",
+            "+import csv",
+            "+import gzip"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 623,
+      "ordinal": 1340,
+      "sha": "2417147fe0e25b12c5fe03d2ccd00c2ce3e782d8",
+      "title": "\"research(settlement-liquidity): S5 refetches markets whose T_DET changed; state notes\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| S5 | `s05_fetch_trades.py primary 14 7200` (resumable per market) | `data/raw/trades/<cid>.json.gz` (not committed; compact extracts in S6) | RUNNING (started on as-frozen T_DET; after D1/D2 run `s05b_refresh.py` then re-run S5 to fetch changed/new markets) |",
+            "+| S5 | `s05_fetch_trades.py primary 14 7200` (resumable per market) | `data/raw/trades/<cid>.json.gz` (not committed; compact extracts in S6) | RUNNING (started on as-frozen T_DET; after D1/D2 simply re-run S5: it refetches cached markets whose T_DET changed and fetches new ones) |"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s05_fetch_trades.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        return \"cached\"",
+            "+                return \"cached\"",
+            "+            pass"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 624,
+      "ordinal": 1341,
+      "sha": "67988ffcb75d0d34594d7cfda8e07e54adb7d530",
+      "title": "\"research(settlement-liquidity): CKPT-4 fill accounting and newcomer model results\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-None economic yet (protocol not frozen; no fills evaluated).",
+            "+  every model (23 losing markets: 15 weather METAR-proxy vs NOAA, 3 contested NHL preseason, 5 stale-consensus).",
+            "+  conservative on >= 20 timed markets < 5% (→ REJECTED_FILL_ACCESS)."
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/accounting_summary_primary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"L_seconds\": 60.0,",
+            "+ \"coverage\": {},",
+            "+ \"primary_all_ge_0998\": {"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/fills_contrast_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/fills_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/newcomer_inputs_primary.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/newcomer_results_primary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+     \"pnl_usd\": -1982.2749598983721,",
+            "+     \"pnl_usd\": -1365.487713399023,",
+            "+     \"pnl_usd\": -1245.9023017551501,",
+            "+     \"pnl_usd\": -18078.922728212685,",
+            "+     \"pnl_usd\": -15237.093133424105,",
+            "+     \"pnl_usd\": -13840.365030556964,",
+            "+     \"return_on_capital_30d\": -0.9858147857824426,",
+            "+     \"return_on_capital_30d\": -1.0000000000000064,",
+            "+     \"return_on_capital_30d\": -1.0000000000000069,",
+            "+     \"return_on_capital_30d\": -0.9853617795154972,",
+            "+     \"return_on_capital_30d\": -0.9999999999999969,",
+            "+     \"return_on_capital_30d\": -0.9999999999999959,"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s06_accounting.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        X = int(d[\"det_side\"]) if d[\"det_side\"] != \"\" else None",
+            "-        xm = \"source\" if X is not None else \"\"",
+            "+        xs = int(d[\"det_side\"]) if d[\"det_side\"] != \"\" else None",
+            "+        xc, cons_age = None, None"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s07_newcomer.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                              round(v[\"reference_S100\"][m][\"pnl_usd\"], 2), v[\"reference_S100\"][m][\"losing_markets\"]) for m in MODELS})"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08_live_queue_monitor.py",
+          "patch_present": true,
+          "excerpt": [
+            "-                    f\"&start_date_min={smin}&start_date_max={smax}\")",
+            "+                    f\"&start_time_min={smin}&start_time_max={smax}\")  # game start (start_date_* is event creation)"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08b_live_summary.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        timed = not m.get(\"first_poll\")",
+            "-        t_p = (m[\"t_seen_final\"] + 60) if timed else s_all[0][\"ts\"]",
+            "+        timed = (not m.get(\"first_poll\")) and s_all[0][\"ts\"] <= m[\"t_seen_final\"] + 180",
+            "+        t_p = (m[\"t_seen_final\"] + 60) if timed else s_all[0][\"ts\"]  # untimed -> \"late\" placement at first snapshot"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 625,
+      "ordinal": 1342,
+      "sha": "c9fb10bf4dc56c64e24e45e49982be7a7dadadc3",
+      "title": "\"research(settlement-liquidity): CKPT-5 report draft (live section pending), competition diagnostics\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_30D_FALSIFICATION_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  timestamped whistles, politics, culture, mentions, tweets, economics → DETERMINATION_UNVERIFIABLE, excluded",
+            "+  before economics.",
+            "+  range about −9 min to +1 min. The venue feed was never used as authority.",
+            "+Unverifiable (excluded before economics): no independent source 26,361 (esports, tennis, UFC, F1, cricket, lower"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/competition_primary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"markets_with_floor_maker_fills\": 11912,",
+            "+ \"floor_maker_notional_usd\": 53965196.92754995,",
+            "+ \"distinct_floor_makers\": 3591,"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04a_mlb.py",
+          "patch_present": true,
+          "excerpt": [
+            "-Usage: python3 s04a_mlb.py 2026-08-29 2026-09-28",
+            "+Usage: python3 s04a_mlb.py 2026-08-29 2026-09-28 [tag]",
+            "-    out = os.path.join(DATA, \"mlb_games.csv.gz\")",
+            "+    tag = sys.argv[3] if len(sys.argv) > 3 else \"primary\""
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04d_assemble.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    mlb = rcsv(os.path.join(DATA, \"mlb_games.csv.gz\"))",
+            "+    mlb = rcsv(os.path.join(DATA, \"mlb_games.csv.gz\" if tag == \"primary\" else f\"mlb_games_{tag}.csv.gz\"))"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s09_competition.py",
+          "patch_present": true,
+          "excerpt": [
+            "+  - whether the filled makers already had floor fills on this market before T_DET (bids resting through the game);",
+            "+import collections",
+            "+import gzip",
+            "+import json"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 626,
+      "ordinal": 1343,
+      "sha": "1df592f0a431b363837835665b8e0448d73d6ec2",
+      "title": "\"data: feeds 2026-09-30T00:47Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 170, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-30T00:47:01+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/pinnacle_h2h/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-30T00:47:01+00:00|b0998b3474fea9dee080784b8da01048\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"Western Kentucky Hilltoppers\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-02T00:00:00Z\", \"event_id\": \"b0998b3474fea9dee080784b8da01048\", \"home\": \"New Mexico State Aggies\", \"prices\": {\"New Mexico State Aggies\": 1.74, \"Western Kentucky Hilltoppers\": 2.16}, \"quote_time\": \"2026-09-30T00:46:46Z\", \"snapshot_to_kickoff_min\": 2833.0, \"sourc",
+            "+{\"key\": \"2026-09-30T00:47:01+00:00|3c64f3dd8efd756a90f09303e5517006\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"North Texas Mean Green\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-02T01:00:00Z\", \"event_id\": \"3c64f3dd8efd756a90f09303e5517006\", \"home\": \"Tulsa Golden Hurricane\", \"prices\": {\"North Texas Mean Green\": 2.0, \"Tulsa Golden Hurricane\": 1.85}, \"quote_time\": \"2026-09-30T00:46:46Z\", \"snapshot_to_kickoff_min\": 2893.0, \"source_url\": \"https:",
+            "+{\"key\": \"2026-09-30T00:47:01+00:00|a39f3695781e9b2f76011e921d63b124\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"Liberty Flames\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-02T23:00:00Z\", \"event_id\": \"a39f3695781e9b2f76011e921d63b124\", \"home\": \"Delaware Blue Hens\", \"prices\": {\"Delaware Blue Hens\": 3.28, \"Liberty Flames\": 1.35}, \"quote_time\": \"2026-09-30T00:46:46Z\", \"snapshot_to_kickoff_min\": 4213.0, \"source_url\": \"https://api.the-odds-api.com/",
+            "+{\"key\": \"2026-09-30T00:47:01+00:00|e61c74f0e28b46ad83270a6234b425f4\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"Pittsburgh Panthers\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-02T23:00:00Z\", \"event_id\": \"e61c74f0e28b46ad83270a6234b425f4\", \"home\": \"Virginia Tech Hokies\", \"prices\": {\"Pittsburgh Panthers\": 2.44, \"Virginia Tech Hokies\": 1.59}, \"quote_time\": \"2026-09-30T00:46:46Z\", \"snapshot_to_kickoff_min\": 4213.0, \"source_url\": \"https://api.the"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-30T00:47:01+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"last_remaining\": 491, \"plan\": [[\"americanfootball_ncaaf\", \"anchor\"]], \"used_month\": 9, \"used_today\": 0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/requests/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-30T00:47:01+00:00|americanfootball_ncaaf\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"charged\": true, \"events\": 56, \"fetched_at\": \"2026-09-30T00:47:01+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 490, \"sport\": \"americanfootball_ncaaf\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 10}}"
+          ]
+        },
+        {
+          "path": "data/feeds/sports_quotes/matches/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"b0998b3474fea9dee080784b8da01048|POLYMARKET\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"Western Kentucky Hilltoppers\", \"commence_time\": \"2026-10-02T00:00:00Z\", \"home\": \"New Mexico State Aggies\", \"odds_event_id\": \"b0998b3474fea9dee080784b8da01048\", \"outcomes\": {}, \"reason\": \"sport not wired to a Polymarket tag\", \"sport\": \"americanfootball_ncaaf\", \"status\": \"unreachable\", \"venue\": \"POLYMARKET\"}}",
+            "+{\"key\": \"b0998b3474fea9dee080784b8da01048|KALSHI\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"Western Kentucky Hilltoppers\", \"commence_time\": \"2026-10-02T00:00:00Z\", \"home\": \"New Mexico State Aggies\", \"odds_event_id\": \"b0998b3474fea9dee080784b8da01048\", \"outcomes\": {}, \"reason\": \"sport not wired to a Kalshi series\", \"sport\": \"americanfootball_ncaaf\", \"status\": \"unreachable\", \"venue\": \"KALSHI\"}}",
+            "+{\"key\": \"3c64f3dd8efd756a90f09303e5517006|POLYMARKET\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"North Texas Mean Green\", \"commence_time\": \"2026-10-02T01:00:00Z\", \"home\": \"Tulsa Golden Hurricane\", \"odds_event_id\": \"3c64f3dd8efd756a90f09303e5517006\", \"outcomes\": {}, \"reason\": \"sport not wired to a Polymarket tag\", \"sport\": \"americanfootball_ncaaf\", \"status\": \"unreachable\", \"venue\": \"POLYMARKET\"}}",
+            "+{\"key\": \"3c64f3dd8efd756a90f09303e5517006|KALSHI\", \"kind\": \"observation\", \"observed_at\": \"2026-09-30T00:47:01+00:00\", \"record\": {\"away\": \"North Texas Mean Green\", \"commence_time\": \"2026-10-02T01:00:00Z\", \"home\": \"Tulsa Golden Hurricane\", \"odds_event_id\": \"3c64f3dd8efd756a90f09303e5517006\", \"outcomes\": {}, \"reason\": \"sport not wired to a Kalshi series\", \"sport\": \"americanfootball_ncaaf\", \"status\": \"unreachable\", \"venue\": \"KALSHI\"}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 627,
+      "ordinal": 1344,
+      "sha": "54d983bed4eab990a681a2ea165492671fe9e4f4",
+      "title": "\"research(settlement-liquidity): live monitor v2 tracks main markets from game start\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/scripts/s08_live_queue_monitor.py",
+          "patch_present": true,
+          "excerpt": [
+            "+MAIN = {\"moneyline\", \"spreads\", \"totals\", \"team_totals\", \"both_teams_to_score\", \"soccer_halftime_result\",",
+            "+        \"first_half_totals\", \"first_half_spreads\", \"first_half_moneyline\", \"nrfi\", \"child_moneyline\"}",
+            "-        if now - t_fin > 60:",
+            "+            # v2: track main markets from game start so the queue is observed before and at determination"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08b_live_summary.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        elif r.get(\"upd\"):",
+            "+            if r[\"conditionId\"] in meta and meta[r[\"conditionId\"]].get(\"t_seen_final\") is None:",
+            "+                meta[r[\"conditionId\"]][\"t_seen_final\"] = r[\"t_seen_final\"]",
+            "+                meta[r[\"conditionId\"]][\"final_key\"] = r[\"final_key\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 628,
+      "ordinal": 1345,
+      "sha": "0a80b90ef4282b66f1cfce1ed1dd33c6cd3fea1e",
+      "title": "\"research(settlement-liquidity): live summary fixes (unified book depth, game clusters), patient enumerator\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/scripts/s01_enumerate_markets.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import time",
+            "+            for attempt in range(30):  # gamma keyset returns transient HTTP 500s; wait and retry",
+            "+                raise RuntimeError(\"keyset page failed 30 times\")"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08b_live_summary.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        # /books already shows the unified (mirrored) book: X bids @0.999 == notX asks @0.001 in every snapshot,",
+            "-        return {\"n\": len(rs), \"fill_share_conservative\": sum(r[\"fill_cons\"] for r in rs) / posted,",
+            "+        return {\"n\": len(rs), \"n_games\": len({r[\"game\"] for r in rs}),"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 629,
+      "ordinal": 1346,
+      "sha": "7cdfe2ff8899a4a7788f4997db2bc2100a7d39bf",
+      "title": "\"research(settlement-liquidity): S2 = REJECTED_FILL_ACCESS — final report, live queue check, August replication\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_30D_FALSIFICATION_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+SETTLEMENT_LIQUIDITY_S2 = REJECTED_FILL_ACCESS",
+            "+Rule 1 (net) passes; rule 2 (newcomer fill access) fails on both the historical strict bound (3.23 %) and the live",
+            "+The post-determination 0.999 trade is real and clean in aggregate. Once an independent public source has",
+            "+1. **Queue.** The floor is already occupied. In the median market one incumbent maker absorbs 100 % of the floor"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-SETTLEMENT_LIQUIDITY_S2 = PENDING   (one of: SURVIVES_FALSIFICATION | REJECTED_NET | REJECTED_FILL_ACCESS |",
+            "-                                     REJECTED_BOTH | INDETERMINATE_DETERMINATION | INDETERMINATE_QUEUE)",
+            "+SETTLEMENT_LIQUIDITY_S2 = REJECTED_FILL_ACCESS"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/accounting_summary_primary.json",
+          "patch_present": true,
+          "excerpt": [
+            "-  \"n_fills\": 48520,",
+            "-  \"n_markets\": 7590,",
+            "-  \"notional\": 31699110.50829743,",
+            "-  \"gross_win\": 34116.497011380336,"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/accounting_summary_secondary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"L_seconds\": 60.0,",
+            "+ \"coverage\": {},",
+            "+ \"primary_all_ge_0998\": {"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/cohort_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/determination_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/determination_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/espn_events_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/espn_events_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/fills_contrast_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/fills_contrast_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/fills_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/fills_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/live_queue_markets.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/live_queue_summary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"timed\": {",
+            "+  \"n\": 273,",
+            "+  \"n_games\": 7,"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/mlb_games_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/newcomer_inputs_primary.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/newcomer_inputs_secondary.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/newcomer_results_primary.json",
+          "patch_present": true,
+          "excerpt": [
+            "-     \"pnl_usd\": -1365.487713399023,",
+            "+     \"pnl_usd\": -1930.0563452904628,",
+            "-     \"pnl_usd\": -15237.093133424105,",
+            "+     \"pnl_usd\": -17999.76144780063,",
+            "-     \"return_on_capital_30d\": -1.0000000000000064,",
+            "+     \"return_on_capital_30d\": -0.9747990995137271,",
+            "-     \"return_on_capital_30d\": -0.9999999999999969,",
+            "+     \"return_on_capital_30d\": -0.9798227382980573,",
+            "-     \"return_on_capital_30d\": -0.9999999999999959,",
+            "+     \"return_on_capital_30d\": -0.9999999999999966,",
+            "-     \"return_on_capital_30d\": -0.9999999999999908,",
+            "+     \"return_on_capital_30d\": -0.9999999999999926,"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/newcomer_results_secondary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+     \"pnl_usd\": -3854.9119050655427,",
+            "+     \"pnl_usd\": -3816.468725085998,",
+            "+     \"pnl_usd\": -3230.157968442379,",
+            "+     \"pnl_usd\": -24704.853123208803,",
+            "+     \"pnl_usd\": -24646.886261239568,",
+            "+     \"pnl_usd\": -21274.337385925697,",
+            "+     \"return_on_capital_30d\": -0.23374117143158318,",
+            "+     \"return_on_capital_30d\": -0.2150385805996989,",
+            "+     \"return_on_capital_30d\": -0.19358909668612373,",
+            "+     \"return_on_capital_30d\": 0.023451769223961205,",
+            "+     \"return_on_capital_30d\": 0.037769756599771546,",
+            "+     \"return_on_capital_30d\": 0.1339707855156651,"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/data/pm_espn_map_primary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/pm_espn_map_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/data/weather_determination_secondary.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s01b_enumerate_events.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Not a census of all categories (the primary window is the census); used only to replicate S2 economics.",
+            "+import datetime as dt",
+            "+import os",
+            "+import sys"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s04b_espn.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        # DEVIATION D3: same-sport candidates only, and no city-only / abbreviation name variants",
+            "+        fam = pe[\"family\"]",
+            "+        want = fam.split(\":\", 1)[1] if fam.startswith(\"espn:\") else \"soccer\"",
+            "+        want_path = \"soccer\" if want.startswith(\"soccer\") else want"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s08b_live_summary.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    # DEVIATION D3 (live): drop cross-sport pairings (e.g. MLB BOS@NYY event matched to NHL NYR@BOS final)",
+            "+    pfile = os.path.join(LIVE, \"espn_paths.json\")",
+            "+    paths = json.load(open(pfile)) if os.path.exists(pfile) else {}",
+            "+    for cid, m in list(meta.items()):"
+          ]
+        }
+      ]
+    }
+  ]
+}
