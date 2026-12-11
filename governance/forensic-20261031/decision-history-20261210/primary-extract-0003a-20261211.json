@@ -1,0 +1,259 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or human-reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 282,
+      "ordinal": 999,
+      "sha": "11d0ba0880b18bf25af060652d7ef34a84c27bed",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## CURRENT TWO-RAIL OVERRIDE — F11 CLOSED / S11 ONLY — 2026-09-21",
+            "+ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+proceed through the already-prepared Gate-B activation/convergence authority.",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_S11_DEPENDENCE_INTERVAL",
+            "+VERTICAL_LOOP_BUILD_SPEC = NOT_FROZEN / ONLY_S11_OPEN",
+            "+S11 independent methods challenge is already dispatched:",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21`",
+            "+Economic question map received:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 283,
+      "ordinal": 1000,
+      "sha": "cd9c0e8ec5d4d944970a04faf36a1fc8d1713647",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## CURRENT TWO-RAIL OVERRIDE — F11 CLOSED / S11 ONLY — 2026-09-21",
+            "+ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+proceed through the already-prepared Gate-B activation/convergence authority.",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_S11_DEPENDENCE_INTERVAL",
+            "+VERTICAL_LOOP_BUILD_SPEC = NOT_FROZEN / ONLY_S11_OPEN",
+            "+S11 independent methods challenge is already dispatched:",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21`",
+            "+Economic question map received:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 284,
+      "ordinal": 1001,
+      "sha": "7080288b5c88cf70b9b908837f5fc859255d571a",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_S11_DEPENDENCE_INTERVAL_CHALLENGE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# CLAUDE — S11 DEPENDENCE / INTERVAL INDEPENDENT METHODS CHALLENGE — DELIVERY — 2026-09-21",
+            "+S11 author, not Astra F11). ONE bounded delivery.",
+            "+## 0. Launch gate (satisfied)",
+            "+origin/blue/master-v2-2026-09-20 = cd9c0e8ec5d4d944970a04faf36a1fc8d1713647 (no newer S11 disposition found there)",
+            "+competing S11 delivery      = none found (only the mission file exists under handoff/)",
+            "+## 1. Authority read",
+            "+§§9–12 (decision table S01–S17, §10.4 O4/interval procedure, §11 unresolved",
+            "+§13 confirms S11 is the sole open blocker and adds no new interval constraint."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 285,
+      "ordinal": 1002,
+      "sha": "4de999e1788ccbf1417baf82e2d34576564fe7e4",
+      "files": [
+        {
+          "path": "handoff/BLUE_S11_METHODS_CHALLENGE_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — S11 METHODS CHALLENGE RECEPTION / COHORT-DESIGN BLOCKER — 2026-09-21",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21`",
+            "+`handoff/CLAUDE_S11_DEPENDENCE_INTERVAL_CHALLENGE_2026-09-21.md`",
+            "+`S11_BLOCKED_MAX_4_INDEPENDENT_COMPONENTS_INSUFFICIENT_FOR_ANY_ESTABLISHED_INTERVAL_METHOD`",
+            "+Blue accepts the reviewer result as the bounded S11 methods conclusion for the",
+            "+currently frozen 252-entry-session cohort.",
+            "+S11_METHODS_CHALLENGE = COMPLETE",
+            "+S11_METHODS_VERDICT = BLOCKED_MAX_4_INDEPENDENT_COMPONENTS"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 286,
+      "ordinal": 1003,
+      "sha": "917417ef61bb6f13a15e7c6d8745d161e48af338",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## S11 FINAL METHODS VERDICT — COHORT INFORMATION GEOMETRY BLOCKER — 2026-09-21",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21@7080288b5c88cf70b9b908837f5fc859255d571a`",
+            "+`S11_BLOCKED_MAX_4_INDEPENDENT_COMPONENTS_INSUFFICIENT_FOR_ANY_ESTABLISHED_INTERVAL_METHOD`",
+            "+`handoff/BLUE_S11_METHODS_CHALLENGE_RECEPTION_2026-09-21.md`",
+            "+S11_METHODS_CHALLENGE = COMPLETE",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY",
+            "+Do not dispatch another interval-method review on the same 252-entry-session geometry.",
+            "+`FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 287,
+      "ordinal": 1004,
+      "sha": "b13fa8b4f676d28ecad417136e62e84a1993ed69",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## S11 FINAL METHODS VERDICT — COHORT INFORMATION GEOMETRY BLOCKER — 2026-09-21",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21@7080288b5c88cf70b9b908837f5fc859255d571a`",
+            "+`S11_BLOCKED_MAX_4_INDEPENDENT_COMPONENTS_INSUFFICIENT_FOR_ANY_ESTABLISHED_INTERVAL_METHOD`",
+            "+`handoff/BLUE_S11_METHODS_CHALLENGE_RECEPTION_2026-09-21.md`",
+            "+S11_METHODS_CHALLENGE = COMPLETE",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY",
+            "+Do not dispatch another interval-method review on the same 252-entry-session geometry.",
+            "+`FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 288,
+      "ordinal": 1005,
+      "sha": "a06bcefcaa8c3ddf3e879dff39f6583c2d89f400",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_POST_ASTRA_CONVERGENCE_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B POST-ASTRA CONVERGENCE MISSION — 2026-09-21",
+            "+BLUE / MISSION CONTROL / POST-ASTRA GATE-B CONVERGENCE",
+            "+blue/gate-b-post-astra-convergence-2026-09-21",
+            "+REPOSITORY-SIDE CONVERGENCE + READ-ONLY AUTHORITY REBIND PREPARATION",
+            "+NO GATE-B RUN RESERVATION YET.",
+            "+ECONOMIC_PROGRESS =",
+            "+REMAINING_BLOCKER =",
+            "+ECONOMIC_PROGRESS = close the repository/governance boundary so P0 can proceed to the already-prepared Gate-B execution path without reopening F11."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 289,
+      "ordinal": 1006,
+      "sha": "58ce1f570131448e639cace47ee4f5d8e890458d",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_FIRST_SLICE_COHORT_GEOMETRY_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# CLAUDE — FIRST-SLICE COHORT GEOMETRY / TIME-TO-EVIDENCE MISSION — 2026-09-21",
+            "+SCIENTIFIC DESIGN REVIEWER / COHORT GEOMETRY ARCHITECT",
+            "+parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "+ECONOMIC_PROGRESS =",
+            "+REMAINING_BLOCKER =",
+            "+ECONOMIC_PROGRESS = choose the smallest prospective evidence design that can lawfully answer Q1/Q2 while preserving economic usefulness.",
+            "+REMAINING_BLOCKER = current 252-session geometry yields at most about four independent temporal evidence units.",
+            "+EXIT_CONDITION = one exact implementable cohort geometry is selected for spec freeze, or one irreducible blocker is stated."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 290,
+      "ordinal": 1007,
+      "sha": "7000ec340f124b81c67bdb8760977cb8b2a65c0e",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "+> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 291,
+      "ordinal": 1008,
+      "sha": "a3ea9dd7b65b9536114884aba17d4273626155ad",
+      "files": [
+        {
+          "path": "handoff/BLUE_NEW_CONVERSATION_RESUME_PROMPT_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "+> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 292,
+      "ordinal": 1009,
+      "sha": "d4004758358e6dfea0c8f951b34ffde3f439a842",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "+> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 293,
+      "ordinal": 1010,
+      "sha": "bcee49636cbedefb6f13226ec73fb0c392725b04",
+      "files": [
+        {
+          "path": "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "+> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ]
+        }
+      ]
+    }
+  ]
+}
