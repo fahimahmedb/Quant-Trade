@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only measurement of exact old/new blob+mode+status+path equivalence; no semantic equivalence of decisions or runtime conclusions.",
+  "source_raw_sha256_previously_verified": "59761c38a635bf2aae641d4e67dc671811b7d12f55a6316ffc585c4112d88a63",
+  "raw_prefix_part_blobs": [
+    "f0c185d8995fb2d9bd6db274fce88c34f9d1ede1",
+    "e40b3d084223460ddcdc31db8cddf6bf050e815a",
+    "b1b47bd192ab8b3c5e7282f31169c35942cb378c",
+    "c572c36904061ed7855c42b96364db464cd7ff8a",
+    "5b4e18db535ae3f5fe287a7f10851c52e52bf461",
+    "0bbdf6b0f66afff6e34493f7cccc5ad818dfa241",
+    "869fe70879f5309e4b131c33dc3834a9165f7224",
+    "41d845150258545e474f31e378700dbdd718a5ae"
+  ],
+  "frozen_overlay_blob": "8c3d677b32801509158ffd912d5d11a7a0b372c6",
+  "archive_raw_entries": 51934,
+  "archive_unique_transitions": 42228,
+  "frozen_archive_entries": 49604,
+  "frozen_unique_exact_path_transitions": 39898,
+  "redundant_transition_occurrences": 9706,
+  "redundant_pct": 19.566970405612448,
+  "duplicate_transition_classes": 5326,
+  "cross_commit_duplicate_classes": 5322,
+  "cross_commit_duplicate_occurrences": 9701,
+  "nonzero_blob_occurrences": 55011,
+  "unique_nonzero_blobs": 15230,
+  "blob_content_cache_upper_bound_reduction_pct": 72.31462798349422,
+  "top_examples": [
+    {
+      "path": "data/feeds/fomc/scheduled.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "c3c425cbb1b90204192430defa10adf397a06c9c",
+      "occurrences": 10,
+      "distinct_commits": 10,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43390
+      ],
+      "last": [
+        "fdc6c4ccfb32b502618832a0996ec5ba45107212",
+        56663
+      ]
+    },
+    {
+      "path": "data/feeds/fred/series.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "1edbbf333d2c7224792475f475a5950397eed0bb",
+      "occurrences": 10,
+      "distinct_commits": 10,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43391
+      ],
+      "last": [
+        "fdc6c4ccfb32b502618832a0996ec5ba45107212",
+        56664
+      ]
+    },
+    {
+      "path": "data/feeds/yahoo/daily_bars.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "914057fa4a1a13a8b40a3627d5a20a4104de65b9",
+      "occurrences": 9,
+      "distinct_commits": 9,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43408
+      ],
+      "last": [
+        "5848588fec18ba11d8b2269b2060a0198c05dc1d",
+        56622
+      ]
+    },
+    {
+      "path": "data/feeds/funding/rates.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "767d8bd225d6b8ba38a2ee7f863bd417a9fb44b2",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43393
+      ],
+      "last": [
+        "afdf2ae06877766fbfd67c098a411bb899aa4816",
+        56548
+      ]
+    },
+    {
+      "path": "data/feeds/hyperliquid/universe.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "30c3ffc5e8ef4678927c3537a2848fbed9c3e492",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43395
+      ],
+      "last": [
+        "afdf2ae06877766fbfd67c098a411bb899aa4816",
+        56549
+      ]
+    },
+    {
+      "path": "data/feeds/kalshi/markets.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "862013ceeed1e7257c2c5e325a0a711307e445c5",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43397
+      ],
+      "last": [
+        "afdf2ae06877766fbfd67c098a411bb899aa4816",
+        56550
+      ]
+    },
+    {
+      "path": "data/feeds/polymarket/books.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "f2e074efeadb56a1321ab6a2321db7f183317c53",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43403
+      ],
+      "last": [
+        "afdf2ae06877766fbfd67c098a411bb899aa4816",
+        56551
+      ]
+    },
+    {
+      "path": "data/feeds/polymarket/markets.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "35b38d410c719571e562afb2b6c1c34b4611bc84",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43405
+      ],
+      "last": [
+        "afdf2ae06877766fbfd67c098a411bb899aa4816",
+        56552
+      ]
+    },
+    {
+      "path": "data/feeds/polymarket/rules/2026-09.jsonl",
+      "old": "0000000000000000000000000000000000000000",
+      "new": "3482ed608261ce19e176abb4f62183ab7ec32419",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+        43407
+      ],
+      "last": [
+        "674c92ee6d10655fe5057e35f7357f721b157a49",
+        56517
+      ]
+    },
+    {
+      "path": "data/datasets/us_sector_etf_daily.csv",
+      "old": "9fe148438ea0ef657cbe14fe352bd51491a8bd50",
+      "new": "442150a6bb241cb2638c7f97f90d216a107a65ae",
+      "occurrences": 8,
+      "distinct_commits": 8,
+      "first": [
+        "5fee0b6f4ba62864e871fbfaef017ca590edd091",
+        43799
+      ],
+      "last": [
+        "3d9b0f5cd74f9916471d36df3bc64779e3ed8637",
+        56207
+      ]
+    }
+  ],
+  "method": "Exact raw Git tuple oldmode,newmode,oldblob,newblob,status,path. Repeated merge-parent occurrences and distinct commit contexts retained. No raw file rehash this run; eight previously verified prefix blob IDs plus raw length and counts rechecked.",
+  "decision": "Use exact blob content caching and exact transition-equivalence for repeated content inspection only; do not skip decision attribution. No duplicate canonical inventory; raw section index already permits source retrieval. Do not equate blob count or transition occurrence reduction to end-to-end speed."
+}
