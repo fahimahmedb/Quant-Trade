@@ -1,0 +1,2040 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 454,
+      "ordinal": 1171,
+      "sha": "81f297dd3931632cf1db6b4fef33f594337410cb",
+      "title": "\"fast-rail: H-009 Treasury auction cycle UNDERPOWERED (expected_t 0.99 < 1.96, 0 trials)\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-   - (c) Cycle des adjudications du Trésor (Lou, Yan, Zhang 2013), H-009. Une seule expression, avec N tiré de l'article. Validation 2014 → aujourd'hui. Calcul de puissance d'abord. Funding HL contre Binance/Bybit : H-008, UNDERPOWERED, forward seulement.",
+            "+   - (c) H-009, adjudications du Trésor : **UNDERPOWERED**, 0 essai. Avec N=5 (article) et un effet réduit de moitié à 7,5 bp sur ≈153 adjudications à 10 ans, expected_t = 0,99 contre 1,96, et 1,39 au mieux en ajoutant les 2 et 5 ans. Candidat SHADOW_DIRECT si Blue l'adopte. Funding HL contre Binance/Bybit : H-008, UNDERPOWERED, forward seulement."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 455,
+      "ordinal": 1172,
+      "sha": "9cedaeefc5533ae7b86812eb78beb1fb16ec9fe9",
+      "title": "\"Merge branch 'worktree-agent-a72db9f8b4cec28c6' into claude/new-session-0ydmkg\"",
+      "files": [
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-009\", \"at\": \"2026-09-27T06:00:00Z\", \"event\": \"declared\", \"title\": \"Treasury auction cycle: long IEF from 10y-note auction-day close to close of day +5\", \"mechanism\": \"Primary dealers' limited risk-bearing capacity: on-the-run Treasury yields rise into auctions and fall after (Lou, Yan & Zhang 2013); a post-auction long collects the recovery.\", \"data\": [\"TreasuryDirect auction calendar (10-year note auctions, announced in advance)\", \"IEF daily adjusted closes\"], \"grid\": {\"N\": 5}, \"tria",
+            "+{\"id\": \"H-009\", \"at\": \"2026-09-27T06:00:00Z\", \"event\": \"verdict\", \"level\": \"UNDERPOWERED\", \"net\": null, \"trials_consumed\": 0, \"reason\": \"Declared power before any price data: expected_t 0.99 (paper-sigma 0.81; generous pooled 2/5/10y bound 1.39) < required_t 1.96. 50%-shrunk effect 7.5bp vs ~94bp 5-day IEF sd over ~153 post-2014 10y auctions. No dataset fetched, no trial consumed.\", \"commit\": null}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 456,
+      "ordinal": 1173,
+      "sha": "191a913ce28e546c11ebac8745644a755f1f90cf",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "files": [
+        {
+          "path": "research/fast_rail/wip/agent-a72db9f8b4cec28c6.patch",
+          "patch_present": true,
+          "excerpt": [
+            "- {\"id\": \"H-008\", \"at\": \"2026-09-27T05:00:00Z\", \"event\": \"idea\", \"title\": \"HL vs Binance/Bybit funding spread\", \"level\": \"UNDERPOWERED\", \"reason\": \"owner correction: HL history starts 2023; 2023->2025-05 explored by the structural-edges lab (~60 variants); only post-2025-05 is pristine -> underpowered (rule 1). Forward-only via collector; no historical run; 0 trials\", \"commit\": null}",
+            "- {\"id\": \"H-007\", \"at\": \"2026-09-27T05:00:00Z\", \"event\": \"note\", \"reason\": \"Kalshi weather: no further trials (external negative evidence: arXiv 2609.23969 market beats NBM; pre-registered anaborne test rejected)\", \"commit\": null}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 457,
+      "ordinal": 1174,
+      "sha": "a3e76734c65415769e5766b3af6d71d1b40ac3a3",
+      "title": "\"fast-rail H-001 collector: budgeted Pinnacle relay + same-run Polymarket/Kalshi quotes\"",
+      "files": [
+        {
+          "path": ".github/workflows/data-feeds.yml",
+          "patch_present": true,
+          "excerpt": [
+            "+    # H-001 closing-line run: hourly, odds_api lane only. It spends Odds API",
+            "+    # requests only when an event kicks off within 75 min (or a sport's last",
+            "+    # Pinnacle snapshot is > 12h old), capped at 2/run, 14/UTC day, 430/month.",
+            "+    - cron: '47 * * * *'"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from quant.dataplane import h001_relay  # noqa: E402",
+            "-def _collect(out: Path, now: datetime) -> dict:",
+            "+def _collect(out: Path, now: datetime, only: set[str] | None = None) -> dict:"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* one request = one sport (``regions=eu&markets=h2h&bookmakers=pinnacle`` costs 1);",
+            "+The API key is read from ``ODDS_API_KEY`` and never written: stored URLs pass through",
+            "+from __future__ import annotations",
+            "+import json"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 458,
+      "ordinal": 1175,
+      "sha": "1ae114f3e42214be7f10f138d7520834639fcba3",
+      "title": "\"fast-rail H-001 collector: per-bet CLV/net P&L + offline tests (invented fixtures)\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h001/__init__.py",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/clv.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* Signal: at a run's ``observed_at``, a venue ask whose fee-inclusive cost is below",
+            "+  Pinnacle's power-devigged probability *from the same run* (identical",
+            "+* CLV: ``clv_prob = p_close - cost`` and ``clv_return = (p_close - cost) / cost`` per $1",
+            "+* Net P&L per contract: ``1{won} - cost`` once ``results`` names the winner."
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    for row in ledger:                      # a fetch that returned no events still counts"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for the fast-rail H-001 collector and CLV.",
+            "+from __future__ import annotations",
+            "+import json",
+            "+import sys"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 459,
+      "ordinal": 1176,
+      "sha": "502e95b28a227a4a43868b724af765ede05f4085",
+      "title": "\"prompts: deep practitioner research brief (60+ sources, evidence grades, power filter)\"",
+      "files": [
+        {
+          "path": "prompts/7_RECHERCHE_PRATICIENS.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Découvrir **comment les petits opérateurs (1 à 10 personnes, capital de 10 k$ à 5 M$) qui gagnent durablement de l'argent sur les marchés y parviennent vraiment**, en 2024-2026, sur des niches accessibles à un système papier/shadow qui dispose de données publiques gratuites. Tu dois en tirer des **hypothèses testables**, chacune avec son mécanisme économique, ses données et une estimation de puissance statistique.",
+            "+Déjà testées et rejetées sur nos données :",
+            "+6. **Industrie** : rapports Keyrock, Kaiko, Galaxy, Paradigm, Wintermute ; interviews de fondateurs de petits fonds ; podcasts (Flirting with Models, Top Traders Unplugged, Chat With Traders), avec les passages retranscrits.",
+            "+2. **Tableau des pistes classées** (au moins 10 évaluées, au plus 6 recommandées) : mécanisme | qui perd | preuve (A/B/C, nombre de sources) | décroissance | expected_t historique | faisable en forward (délai) | données | capacité | verdict (TESTER / FORWARD SEULEMENT / REJETER)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 460,
+      "ordinal": 1177,
+      "sha": "b37e98356ab478e96857eea9f2bbf1f7c7914751",
+      "title": "\"fast-rail H-001 collector: gamma end_date_min paging, 7-day quote horizon, EPL 3-way match test\"",
+      "files": [
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "-QUOTE_HORIZON_H = 72        # prediction-market quotes only for events kicking off soon",
+            "+QUOTE_HORIZON_H = 168       # prediction-market quotes for events kicking off within a week",
+            "-             \"&limit=500&start_date_min={start}\")",
+            "+             \"&limit=500&offset={offset}&end_date_min={start}\")"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 461,
+      "ordinal": 1178,
+      "sha": "4c822ccab8255e4a6bfaf3608f1f989e8b779a03",
+      "title": "\"Merge branch 'worktree-agent-a041a54537e8336ed' into claude/new-session-0ydmkg\"",
+      "files": [
+        {
+          "path": ".github/workflows/data-feeds.yml",
+          "patch_present": true,
+          "excerpt": [
+            "+    # H-001 closing-line run: hourly, odds_api lane only. It spends Odds API",
+            "+    # requests only when an event kicks off within 75 min (or a sport's last",
+            "+    # Pinnacle snapshot is > 12h old), capped at 2/run, 14/UTC day, 430/month.",
+            "+    - cron: '47 * * * *'"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h001/__init__.py",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/clv.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* Signal: at a run's ``observed_at``, a venue ask whose fee-inclusive cost is below",
+            "+  Pinnacle's power-devigged probability *from the same run* (identical",
+            "+* CLV: ``clv_prob = p_close - cost`` and ``clv_return = (p_close - cost) / cost`` per $1",
+            "+* Net P&L per contract: ``1{won} - cost`` once ``results`` names the winner."
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from quant.dataplane import h001_relay  # noqa: E402",
+            "-def _collect(out: Path, now: datetime) -> dict:",
+            "+def _collect(out: Path, now: datetime, only: set[str] | None = None) -> dict:"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* one request = one sport (``regions=eu&markets=h2h&bookmakers=pinnacle`` costs 1);",
+            "+The API key is read from ``ODDS_API_KEY`` and never written: stored URLs pass through",
+            "+from __future__ import annotations",
+            "+import json"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for the fast-rail H-001 collector and CLV.",
+            "+from __future__ import annotations",
+            "+import json",
+            "+import sys"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 462,
+      "ordinal": 1179,
+      "sha": "f5012f5fecb7fff2bdefc9023d2cb410c0c53ca7",
+      "title": "\"fast-rail: merge H-001 CLV collector (Pinnacle + PM/Kalshi same-run, budget guard) + fix Kalshi *_dollars quotes in shared connector\"",
+      "files": [
+        {
+          "path": "CHIEF_BRIEF.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - caveat: prices are per price_scale tokens (data/fast_rail/h002/coins.json) and Hyperliquid k-coins are converted to per-token; returns are unaffected"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "src/quant/dataplane/connectors.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        cents = {key: _float(item.get(key)) for key in (\"yes_bid\", \"yes_ask\", \"no_bid\", \"no_ask\")}",
+            "+        # The API now publishes quotes as ``*_dollars`` strings; the legacy",
+            "+        # integer-cent fields are read only when the dollar field is absent.",
+            "+        price = {key: (_float(item.get(key + \"_dollars\")) if item.get(key + \"_dollars\") is not None"
+          ]
+        },
+        {
+          "path": "tests/test_connectors.py",
+          "patch_present": true,
+          "excerpt": [
+            "+class KalshiDollarQuoteTests(__import__(\"unittest\").TestCase):",
+            "+    def test_dollar_fields_are_read_and_legacy_cents_still_work(self):",
+            "+        from quant.dataplane.connectors import parse_kalshi_markets",
+            "+        self.assertEqual((rows[0][\"yes_bid\"], rows[0][\"yes_ask\"]), (0.42, 0.45))"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 463,
+      "ordinal": 1180,
+      "sha": "b4b80a7e6716e98742be32b3c1e1ee3bab271c83",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": ".claude/settings.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  },",
+            "+  \"hooks\": {",
+            "+    \"Stop\": [",
+            "+      {"
+          ]
+        },
+        {
+          "path": ".github/workflows/data-feeds.yml",
+          "patch_present": true,
+          "excerpt": [
+            "+    # H-001 closing-line run: hourly, odds_api lane only. It spends Odds API",
+            "+    # requests only when an event kicks off within 75 min (or a sport's last",
+            "+    # Pinnacle snapshot is > 12h old), capped at 2/run, 14/UTC day, 430/month.",
+            "+    - cron: '47 * * * *'"
+          ]
+        },
+        {
+          "path": ".gitignore",
+          "patch_present": true,
+          "excerpt": [
+            "+.claude/worktrees/",
+            "+data/fast_rail/*/raw/"
+          ]
+        },
+        {
+          "path": "CHIEF_BRIEF.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - caveat: prices are per price_scale tokens (data/fast_rail/h002/coins.json) and Hyperliquid k-coins are converted to per-token; returns are unaffected",
+            "-Latest lesson: xs_momentum_l21_z0.5_h5_b0.05 was rejected out of sample (-6.08% net). The signal was gross-negative (-1.37%), so the hypothesis itself is wrong here, not merely too expensive to trade. Its t-statistic of -0.39 is far below the 3.20 required after 36 expressions were tried on this dataset, so the result is indistinguishable from search luck. Market beta was -0.062 against a benchmark that returned +38.34%, so -2.37% of the result is passive exposure rather than skill.",
+            "+Latest lesson: xs_momentum_l21_z0.5_h5_b0.05 was rejected out of sample (-5.56% net). The signal was gross-negative (-0.78%), so the hypothesis itself is wrong here, not merely too expensive to trade. Its t-statistic of -0.35 is far below the 3.20 required after 36 expressions were tried on this dataset, so the result is indistinguishable from search luck. Market beta was -0.058 against a benchmark that returned +36.80%, so -2.13% of the result is passive exposure rather than skill."
+          ]
+        },
+        {
+          "path": "CLAUDE_CURRENT_MISSION.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+1. Calcul de puissance AVANT toute déclaration : `expected_t` contre `required_t`. Si c'est insuffisant : UNDERPOWERED, sans consommer d'essai. Grille : 1 expression par défaut, 3 au plus.",
+            "+   - (b) H-006, foot Pinnacle (football-data) contre Polymarket : pré-enregistré, 4 essais. À ramener à 1 expression (power, 0,02) selon la règle 2 avant exécution, ou à marquer UNDERPOWERED.",
+            "+   - (c) H-009, adjudications du Trésor : **UNDERPOWERED**, 0 essai. Avec N=5 (article) et un effet réduit de moitié à 7,5 bp sur ≈153 adjudications à 10 ans, expected_t = 0,99 contre 1,96, et 1,39 au mieux en ajoutant les 2 et 5 ans. Candidat SHADOW_DIRECT si Blue l'adopte. Funding HL contre Binance/Bybit : H-008, UNDERPOWERED, forward seulement.",
+            "+## Verdicts (cause)"
+          ]
+        },
+        {
+          "path": "PLUG_IN_DATA.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Lane | Données | Validation | Verdict | Commentaire |",
+            "+| Veille de FOMC (`SPY_ON`) | SPY 2016-2026 + calendrier Fed | Sharpe 1,05, t 1,81, **24 événements** | REJECT | Il faut environ 100 événements ou plus : un verdict ne viendra qu'avec des années de données forward. Évaluée en shadow : premier trade réel le 2026-09-16 |",
+            "+| Fin de mois (rééquilibrage des fonds de pension) | SPY/TLT | Sharpe en discovery : **−0,08** | FILTRÉE | Le « Sharpe 0,73 » précédent venait d'un bug qui sautait 45 % des mois (trouvé par la red team, corrigé, test de régression 4 → 11 mois sur 11) |",
+            "+| Écart de funding HL vs BY, paires à prix réels | 36 coins 2023-2025 | Sharpe −1,96 (coûts > gross) | REJECT | Écart comprimé en 2024-25, rotation élevée. Hypothèse à tester en forward : sortie à mi-seuil, ordres maker, paire HL-vs-OKX |"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/calendars/fomc_scheduled.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2027-01-27",
+            "+2027-03-17",
+            "+2027-04-28",
+            "+2027-06-09"
+          ]
+        },
+        {
+          "path": "data/datasets/perp_funding_hl_dydx_daily.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/perp_funding_hl_dydx_daily.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"prices are per price_scale tokens (data/fast_rail/h002/coins.json) and Hyperliquid k-coins are converted to per-token; returns are unaffected\",",
+            "+    \"information_available_at\": \"00:00 UTC after the dated day\",",
+            "+    \"passed\": true,"
+          ]
+        },
+        {
+          "path": "data/datasets/us_calendar_legs_daily.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/us_calendar_legs_daily.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "-  \"fingerprint\": \"sha256:29bc4d1820540d4bd5ef3b2d16d9fe5406a44db2830390493c066e2d8668ab3b\",",
+            "+  \"fingerprint\": \"sha256:36928a7b313ca8993b171f6ef56e939332cc0ddc76ad009115018f9eab9041da\",",
+            "-  \"ingested_at\": \"2026-09-25T10:54:53.093186+00:00\",",
+            "+  \"ingested_at\": \"2026-09-25T13:55:01.095278+00:00\","
+          ]
+        },
+        {
+          "path": "data/datasets/us_sector_etf_daily.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-09-14,GLD,391.890015,395.899994,390.959991,392.839996,392.839996,7435100\r",
+            "+2026-09-14,SPY,759.000000,763.520020,757.929993,760.880005,760.879981,43992400\r",
+            "+2026-09-14,TLT,80.820000,81.360001,80.459999,80.930000,80.930001,33740100\r",
+            "+2026-09-14,XLB,50.680000,50.810001,50.340000,50.490002,50.490004,11410300\r"
+          ]
+        },
+        {
+          "path": "data/datasets/us_sector_etf_daily.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"prices are consolidated daily bars, not the venue-level quotes an execution model would eventually need\"",
+            "+    \"prices are consolidated daily bars, not the venue-level quotes an execution model would eventually need\",",
+            "+    \"sessions after the original snapshot were appended from data/feeds (Yahoo chart API via the data-feeds workflow), adj_close rebased at the seam\"",
+            "-  \"fingerprint\": \"sha256:f108a6f41552afdb42100d3188d7194006de1aae6a27bd7722330818e6dcb6d1\","
+          ]
+        },
+        {
+          "path": "data/fast_rail/h002/coins.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"2Z\": {",
+            "+  \"days\": 224,",
+            "+  \"dydx\": \"2Z-USD\","
+          ]
+        },
+        {
+          "path": "data/fast_rail/h002/provenance.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h003/MANIFEST.json",
+          "patch_present": true,
+          "excerpt": [
+            "+ \"candle_lookback_h\": 49,"
+          ]
+        },
+        {
+          "path": "data/fast_rail/h003/events.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h003/markets.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/manifest.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"hypothesis\": \"H-004\",",
+            "+ \"dataset_key\": \"kalshi_trades_daily_series\",",
+            "+ \"base_url\": \"https://api.elections.kalshi.com/trade-api/v2\","
+          ]
+        },
+        {
+          "path": "data/fast_rail/h004/markets.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXEURUSD.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHAUS.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHCHI.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHDEN.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHLAX.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHMIA.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHNY.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHPHIL.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXINX.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXNASDAQ100.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXUSDJPY.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXWTI.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/manifest.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_0G.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_2Z.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AAVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ACE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ADA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AERO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AI16Z.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AIXBT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ALGO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ALT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ANIME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APEX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ARB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ARK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ASTER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ATOM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AVAX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AVNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AXS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AZTEC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BABY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BADGER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BANANA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BCH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BERA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BIGTIME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BIO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLAST.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLUR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLZ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BNB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BOME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BRETT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BSV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CAKE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CANTO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CASHCAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CATI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CELO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CFX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CHILLGUY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CHIP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_COMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CRV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CYBER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DASH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOGE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOOD.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DYDX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DYM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_EIGEN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ENA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ENS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETHFI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FARTCOIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FET.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FIL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FOGO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FRIEND.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FTM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FTT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FXS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GALA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GAS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GMT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GMX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GOAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRAM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRASS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRIFFAIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HBAR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HEMI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HMSTR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HPOS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HYPE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HYPER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ICP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ILV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IMX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_INIT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_INJ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IOTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JELLY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JTO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JUP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_KAITO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_KAS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LAUNCHCOIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LAYER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LDO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LINEA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LINK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LISTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LIT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LOOM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MANTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MATIC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MAV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MAVIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEGA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MELANIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MERL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MET.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEW.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MINA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MKR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MON.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MOODENG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MORPHO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MOVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MYRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEAR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEIROETH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NFTI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NIL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NTRN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NXPC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OGN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OMNI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ONDO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ORBS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ORDI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PANDORA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PAXG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PENDLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PENGU.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PEOPLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PIXEL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PNUT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POLYX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PONS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POPCAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PROMPT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PROVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PUMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PURR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PYTH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RDNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RENDER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_REQ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RESOLV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_REZ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RLB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RNDR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RSR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RUNE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_S.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SAGA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SAND.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SCR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SEI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SHIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SKR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SKY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SNX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SOL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SOPH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SPX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STABLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STBL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STRAX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STRK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUPER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUSHI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SYRUP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TAO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TNSR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TON.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRUMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TST.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TURBO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UMA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UNI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UNIBOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USELESS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USUAL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VINE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VIRTUAL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VVV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_W.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WCT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WIF.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WLD.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WLFI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XAI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XLM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XMR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XPL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XRP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_YGG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_YZY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEREBRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZETA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZORA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kBONK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kDOGS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kFLOKI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kLUNC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kNEIRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kPEPE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kSHIB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AAVE_1689638400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AAVE_1689638400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ACE_1702944000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ACE_1702944000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ADA_1698019200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ADA_1698019200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI16Z_1735776000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI16Z_1735776000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AIXBT_1735776000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AIXBT_1735776000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI_1708387200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI_1708387200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALGO_1733356800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALGO_1733356800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALT_1706227200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALT_1706227200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ANIME_1737504000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ANIME_1737504000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APE_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APT_1688169600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APT_1688169600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARB_1679616000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARK_1696636800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARK_1696636800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AR_1709164800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AR_1709164800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AVAX_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BABY_1744502400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BABY_1744502400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BADGER_1699574400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BADGER_1699574400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 464,
+      "ordinal": 1181,
+      "sha": "cc014244edcf93537366d7b4987fd1273931dcfd",
+      "title": "\"fast-rail: state — H-001 collector live on data branch\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-   - (a) Collecteur H-001 (KPI : CLV contre la juste valeur Pinnacle de clôture, marge retirée ; le P&L confirme) : cotes Pinnacle via la variable d'environnement `ODDS_API_KEY` (500 req/mois) et quotes PM/Kalshi, relevées dans le même run.",
+            "+   - (a) Collecteur H-001 **EN PLACE** : mergé dans `claude/data-feeds-6vr22g` (b4b80a7). Budget d'environ 250 req/mois (plafonds : 14 par jour, 430 par mois). Premier relevé réel : 20 matchs EPL, 9 appariés sur Kalshi, 0 sur Polymarket (pas encore listés). KPI : CLV contre la clôture Pinnacle (`research/fast_rail/h001/clv.py`). Le planning horaire ne se déclenche que depuis la branche par défaut (action propriétaire) ; sinon, un push sur la branche de données déclenche une collecte."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 465,
+      "ordinal": 1182,
+      "sha": "becdffda6c68f0a10a835100801a0118875f4e94",
+      "title": "\"data: feeds 2026-09-27T04:18Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"seconds\": 0.7,",
+            "+    \"seconds\": 0.66,",
+            "-    \"seconds\": 0.12,",
+            "+    \"seconds\": 0.05,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 5740, \"observation\": 4411, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 87, \"observation\": 3, \"restatement\": 0, \"status\": \"OK\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 400, \"restatement\": 0, \"status\": \"OK\"}, \"odds_api\": {\"duplicate\": 0, \"error\": \"ODDS_API_KEY is not configured\", \"observation\": 0, \"restatement\": 0, \"status\": \"UNREACHABLE\"}, \"polymarke"
+          ]
+        },
+        {
+          "path": "data/feeds/fred/series/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-24|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"date\": \"2026-09-24\", \"series\": \"DGS3MO\", \"value\": 4.24}}",
+            "+{\"key\": \"2026-09-24|DGS2\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"date\": \"2026-09-24\", \"series\": \"DGS2\", \"value\": 4.87}}",
+            "+{\"key\": \"2026-09-24|DGS10\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"date\": \"2026-09-24\", \"series\": \"DGS10\", \"value\": 5.18}}"
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates/2026-09.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-27T03|BTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 844588640.6555904, \"funding_now\": 1.25e-05, \"mark\": 84386.0, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-27T03|ZEC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 338612641.14999986, \"funding_now\": 1.25e-05, \"mark\": 1639.9, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-27T03|ETH\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 286398769.74007046, \"funding_now\": 1.25e-05, \"mark\": 2697.7, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-27T03|NEAR\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"coin\": \"NEAR\", \"day_notional_volume\": 206537080.93513995, \"funding_now\": 2.61649e-05, \"mark\": 5.04878, \"venue\": \"HYPERLIQUID\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-27T03|KXMVECROSSCATEGORY0-S2026D7EB5044E3F-E6B5F687212\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY0-S2026D7EB5044E3F-E6B5F687212\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-27T03|KXMVECROSSCATEGORY-S2026C8A661A6FCF-6743327324F\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026C8A661A6FCF-6743327324F\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-27T03|KXMVECROSSCATEGORY-S2026482B62274DC-E2173F98A30\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026482B62274DC-E2173F98A30\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-27T03|KXMVECROSSCATEGORY-S2026ECA93A18208-B6661233DFC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026ECA93A18208-B6661233DFC\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/rules/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"KXMVECROSSCATEGORY0-S2026D7EB5044E3F-E6B5F687212\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"close_time\": \"2026-09-30T00:20:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY0-S2026D7EB5044E3F\", \"rules_primary\": \"\", \"title\": \"yes SF 49ers over 20.5 points scored,yes DAL Cowboys over 17.5 points scored,yes CAR Panthers over 14.5 points scored,yes CIN Bengals over 17.5 points scored,yes IND Colts over 10.5 points scored,yes KC Chiefs over 20.5 points scored,ye",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026C8A661A6FCF-6743327324F\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"close_time\": \"2026-10-06T00:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026C8A661A6FCF\", \"rules_primary\": \"\", \"title\": \"yes Mississippi St.,yes Tennessee,yes Florida,yes Indiana,yes Louisville,yes Miami (FL),yes Notre Dame,yes Ohio St.,yes Georgia\"}}",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026482B62274DC-E2173F98A30\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"close_time\": \"2026-09-29T22:30:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026482B62274DC\", \"rules_primary\": \"\", \"title\": \"yes Paraguay,yes New Zealand,yes Jordan,yes Malta,yes Santos Laguna,yes Tigres,yes Los Angeles G,yes Vancouver,yes Kansas City,yes Buffalo,yes Detroit\"}}",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026ECA93A18208-B6661233DFC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"close_time\": \"2026-10-02T00:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026ECA93A18208\", \"rules_primary\": \"\", \"title\": \"yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes "
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/books/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-27T03:58:34+00:00|77660944053451874285291959901958937238149180369572698706675030657716494119346\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"ask_depth\": 6212113.16, \"asks\": [[0.005, 38723.34], [0.006, 10275.01], [0.007, 12043.18], [0.008, 9186.97], [0.009, 11577.0], [0.01, 37563.85], [0.011, 27443.58], [0.012, 369813.21], [0.013, 19659.0], [0.014, 500.0]], \"best_ask\": 0.005, \"best_bid\": 0.004, \"bid_depth\": 2045568.85, \"bids\": [[0.004, 19566.6",
+            "+{\"key\": \"2026-09-27T03:58:34+00:00|350977769852917329387037893294763093471844346281449484439085576212613048126\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"ask_depth\": 945906.76, \"asks\": [[0.041, 2195.0], [0.042, 530.23], [0.043, 2400.0], [0.044, 6037.47], [0.045, 17040.79], [0.046, 8200.0], [0.047, 2000.0], [0.048, 18661.56], [0.049, 36553.0], [0.05, 91095.02]], \"best_ask\": 0.041, \"best_bid\": 0.04, \"bid_depth\": 12912471.02, \"bids\": [[0.04, 7488.61], [0.039, ",
+            "+{\"key\": \"2026-09-27T03:58:34+00:00|32338220190071351435772801779725302244575775216413325951443816017994629993401\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"ask_depth\": 4055609.46, \"asks\": [[0.037, 2946.99], [0.038, 4436.27], [0.039, 900.0], [0.04, 8612.6], [0.041, 7201.98], [0.042, 18430.62], [0.043, 27768.61], [0.044, 12550.27], [0.045, 5919.68], [0.046, 36140.91]], \"best_ask\": 0.037, \"best_bid\": 0.036, \"bid_depth\": 15276024.09, \"bids\": [[0.036, 52867.23],",
+            "+{\"key\": \"2026-09-27T03:58:34+00:00|110102705199530588976777616718115948005824665233400132417374621750887344831757\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"ask_depth\": 15522584.41, \"asks\": [[0.116, 24393.33], [0.117, 699.42], [0.118, 761.06], [0.119, 5430.57], [0.12, 16362.93], [0.122, 220.0], [0.123, 220.0], [0.124, 16000.0], [0.125, 1640.0], [0.126, 520.0]], \"best_ask\": 0.116, \"best_bid\": 0.115, \"bid_depth\": 2929298.25, \"bids\": [[0.115, 2104.42], [0.114,"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-27T03|0x23481b811978194fa175143ed7cd8d0000878ca59c408fd552e33535f7aa771e\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"liquidity\": 998837.98085, \"market_id\": \"0x23481b811978194fa175143ed7cd8d0000878ca59c408fd552e33535f7aa771e\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0045, \"token_id\": \"77660944053451874285291959901958937238149180369572698706675030657716494119346\"}, {\"outcome\": \"No\", \"price\": 0.9955, \"token_id\": \"527616306514523103192950643657",
+            "+{\"key\": \"2026-09-27T03|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"liquidity\": 706554.67449, \"market_id\": \"0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0405, \"token_id\": \"350977769852917329387037893294763093471844346281449484439085576212613048126\"}, {\"outcome\": \"No\", \"price\": 0.9595, \"token_id\": \"87073899845581463485186346288398",
+            "+{\"key\": \"2026-09-27T03|0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"liquidity\": 493277.0432, \"market_id\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0365, \"token_id\": \"32338220190071351435772801779725302244575775216413325951443816017994629993401\"}, {\"outcome\": \"No\", \"price\": 0.9635, \"token_id\": \"2565931067499367556234575966511",
+            "+{\"key\": \"2026-09-27T03|0x61600d487069f99e775307a0655c1a79f26e4fc6d8d1ba66790c64d78d0beba2\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"liquidity\": 365087.66005, \"market_id\": \"0x61600d487069f99e775307a0655c1a79f26e4fc6d8d1ba66790c64d78d0beba2\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.1155, \"token_id\": \"110102705199530588976777616718115948005824665233400132417374621750887344831757\"}, {\"outcome\": \"No\", \"price\": 0.8845, \"token_id\": \"98394838816403247684221016468"
+          ]
+        },
+        {
+          "path": "data/feeds/yahoo/daily_bars/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-24|SPY#restated@2026-09-27T03:58:34+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"adj_close\": 767.1799926757812, \"close\": 767.1799926757812, \"date\": \"2026-09-24\", \"high\": 768.9500122070312, \"low\": 763.25, \"open\": 764.0700073242188, \"symbol\": \"SPY\", \"volume\": 43983700.0, \"volume_reported\": true}}",
+            "+{\"key\": \"2026-09-25|SPY\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"adj_close\": 771.3499755859375, \"close\": 771.3499755859375, \"date\": \"2026-09-25\", \"high\": 772.280029296875, \"low\": 766.2899780273438, \"open\": 768.780029296875, \"symbol\": \"SPY\", \"volume\": 36629600.0, \"volume_reported\": true}}",
+            "+{\"key\": \"2026-09-24|TLT#restated@2026-09-27T03:58:34+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"adj_close\": 79.41999816894531, \"close\": 79.41999816894531, \"date\": \"2026-09-24\", \"high\": 80.55000305175781, \"low\": 79.41999816894531, \"open\": 80.3499984741211, \"symbol\": \"TLT\", \"volume\": 59160600.0, \"volume_reported\": true}}",
+            "+{\"key\": \"2026-09-25|TLT\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T03:58:34+00:00\", \"record\": {\"adj_close\": 79.31999969482422, \"close\": 79.31999969482422, \"date\": \"2026-09-25\", \"high\": 79.45999908447266, \"low\": 78.83000183105469, \"open\": 79.37000274658203, \"symbol\": \"TLT\", \"volume\": 62513500.0, \"volume_reported\": true}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 466,
+      "ordinal": 1183,
+      "sha": "5140a4f9f7be883dad5f2f6513177137de93dff3",
+      "title": "\"research: WIP checkpoint of independent practitioner study (in progress, not reviewed)\"",
+      "files": [
+        {
+          "path": "research/practitioners_2026-09-27/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## 4. Ne pas tester (à compléter)"
+          ]
+        },
+        {
+          "path": "research/practitioners_2026-09-27/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| S03 | https://github.com/hummingbot/hummingbot/issues?q=is%3Aissue+loss+OR+losing+OR+profit | 2 | B | #8457 ordres acceptés perdus pendant une coupure réseau → position non suivie ; #8462 ordre de clôture Kalshi qui ouvre une position ; #8413 funding HL affiché 1,79e+11 % |",
+            "+| S04 | https://github.com/hummingbot/hummingbot/issues?q=is%3Aissue+funding+rate+arb | 2 | B | #7295 « Double fill on hyperliquid_perpetual after stopping strategy » ; #7591 PnL net non mis à jour ; #8162 « Funding rate Arb v2 strategy not working » (fermé 2026-08-03) ; #7301 calcul incorrect |",
+            "+| S05 | https://github.com/freqtrade/freqtrade/issues?q=is%3Aissue+dry-run+live+difference | 2 | B | #12675 comportement incohérent backtest vs dry-run ; #11815 incohérence quand le calcul est long ; #12440 données dry-run ≠ bourse |",
+            "+| S07 | https://github.com/Lisandro79/BeatTheBookie | 2 | B | 658 étoiles ; « We would definitely bet on these games if the bookies did not block our accounts » ; 880 494 matchs 2000-2015 |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 467,
+      "ordinal": 1184,
+      "sha": "4096fc60286cf57a3ebf9b15f4bebafc8d2e7e0f",
+      "title": "\"research: WIP checkpoint of practitioner study (agent still running)\"",
+      "files": [
+        {
+          "path": "research/practitioners_2026-09-27/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+3. Le profit le plus gros et le plus récent : market making de combos/parlays Kalshi (S66-S68).",
+            "-## 4. Ne pas tester (à compléter)"
+          ]
+        },
+        {
+          "path": "research/practitioners_2026-09-27/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| S65 | https://arxiv.org/html/2608.04373 | 4 | A | Venue = Hyperliquid, juillet 2026, 17,1 Md de messages L4 ; classement des wallets par markout 10 s, Spearman 0,52 d'une fenêtre de 10 jours à l'autre ; les auteurs disent qu'il faut un modèle d'exécution (latence, file, frais) pour en faire un profit |",
+            "+| S66 | https://www.oddpool.com/research/kalshi-rfq-market-makers | 5 | A (expérience reproductible) | 270 RFQ test (mai 2026) : 13 quoteurs sport, 0 sur 96 RFQ non-sport ; 2 bots ≈ la moitié des réponses ; quasi toutes < 200 ms ; un seul maker prix la corrélation (1,4-4,4 s) |",
+            "+52. « merger arbitrage small deals higher returns » → S70."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 468,
+      "ordinal": 1185,
+      "sha": "609b16797f51bf7934425b1e032a9c5b89ae99fa",
+      "title": "\"prompts: deep practitioner research brief (60+ sources, evidence grades, power filter)\"",
+      "files": [
+        {
+          "path": "prompts/7_RECHERCHE_PRATICIENS.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Découvrir **comment les petits opérateurs (1 à 10 personnes, capital de 10 k$ à 5 M$) qui gagnent durablement de l'argent sur les marchés y parviennent vraiment**, en 2024-2026, sur des niches accessibles à un système papier/shadow qui dispose de données publiques gratuites. Tu dois en tirer des **hypothèses testables**, chacune avec son mécanisme économique, ses données et une estimation de puissance statistique.",
+            "+Déjà testées et rejetées sur nos données :",
+            "+6. **Industrie** : rapports Keyrock, Kaiko, Galaxy, Paradigm, Wintermute ; interviews de fondateurs de petits fonds ; podcasts (Flirting with Models, Top Traders Unplugged, Chat With Traders), avec les passages retranscrits.",
+            "+2. **Tableau des pistes classées** (au moins 10 évaluées, au plus 6 recommandées) : mécanisme | qui perd | preuve (A/B/C, nombre de sources) | décroissance | expected_t historique | faisable en forward (délai) | données | capacité | verdict (TESTER / FORWARD SEULEMENT / REJETER)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 469,
+      "ordinal": 1186,
+      "sha": "720613607d82d5edde37653f7adc1bd697230153",
+      "title": "\"research: WIP checkpoint of practitioner study (agent still running)\"",
+      "files": [
+        {
+          "path": "research/practitioners_2026-09-27/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+60. « token unlock short strategy backtest priced in » → S75 (medium Tigro Blanc listé, non ouvert).",
+            "+61. « Polymarket liquidity rewards farming not profitable adverse selection » → S78."
+          ]
+        }
+      ]
+    }
+  ]
+}
