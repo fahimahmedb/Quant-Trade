@@ -1,0 +1,1180 @@
+{
+  "schema": "quant.history.patch-extract/v1",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "source_ref": "aec526510cd6d2908f54f9aac00d49150e488916",
+  "start": 296,
+  "end": 313,
+  "metrics": {
+    "rows": 18,
+    "patch": 18,
+    "metadata": 0,
+    "failed": 0,
+    "paths": 47
+  },
+  "records": [
+    {
+      "line": 296,
+      "ordinal": 1013,
+      "sha": "cd30271938946ec947e26c06d5f43c3de64ca04b",
+      "index_record": "\"cd30271938946ec947e26c06d5f43c3de64ca04b\",\"2026-09-21T16:43:11Z\",\"eb30e53f624958f1e950afbdbcb126c78be6377a\",\"governance: refresh branch registry live-count context\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 261,
+          "visible_additions": 2,
+          "visible_deletions": 0,
+          "added_excerpt": [],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> LIVE_BRANCHES_AT_ALIGNMENT = 78",
+            "+> HISTORICAL_FULL_INVENTORY_BELOW = STALE / DO_NOT_USE_FOR_LIVE_HEADS"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 297,
+      "ordinal": 1014,
+      "sha": "f0726eaf4b6438f978ee790412aa06da65b00d0d",
+      "index_record": "\"f0726eaf4b6438f978ee790412aa06da65b00d0d\",\"2026-09-21T16:43:16Z\",\"cd30271938946ec947e26c06d5f43c3de64ca04b\",\"governance: mark Gate-B pack post-Astra prerequisite satisfied\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1168,
+          "visible_additions": 26,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK =",
+            "+> GATE_B = NOT_STARTED",
+            "+> exact live refs/digests and may only return",
+            "+> `READY_FOR_TARGET_HOST_READ_ONLY_REBIND` or one precise blocker."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT POST-ASTRA OVERRIDE — 2026-09-21**",
+            "+> Historical sections below describe the preparation state before final F11 closure."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 298,
+      "ordinal": 1015,
+      "sha": "c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3",
+      "index_record": "\"c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3\",\"2026-09-21T16:44:17Z\",\"a06bcefcaa8c3ddf3e879dff39f6583c2d89f400\",\"governance: record post-Astra Gate-B repository convergence\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_POST_ASTRA_CONVERGENCE_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6451,
+          "visible_additions": 136,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+ECONOMIC_PROGRESS = repository/governance boundary closed so P0 can proceed to the",
+            "+already-prepared Gate-B execution path without reopening F11.",
+            "+REMAINING_BLOCKER (at start) = exact post-Astra convergence and any real authority drift.",
+            "+EXIT_CONDITION = POST_ASTRA_GATE_B_CONVERGENCE decided as READY or BLOCKED.",
+            "+## 2. Post-Astra F11 authority chain — verified live",
+            "+ASTRA_VERDICT = ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE (read from"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE B POST-ASTRA CONVERGENCE — 2026-09-21",
+            "+ECONOMIC_PROGRESS = repository/governance boundary closed so P0 can proceed to the"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 299,
+      "ordinal": 1016,
+      "sha": "6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0",
+      "index_record": "\"6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0\",\"2026-09-21T16:46:15Z\",\"58ce1f570131448e639cace47ee4f5d8e890458d\",\"Add first-slice cohort geometry design: repeated-cohort accumulation (B) preferred\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_FIRST_SLICE_COHORT_GEOMETRY_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 21644,
+          "visible_additions": 324,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+# CLAUDE — FIRST-SLICE COHORT GEOMETRY / TIME-TO-EVIDENCE DESIGN — 2026-09-21",
+            "+ROLE: Scientific Design Reviewer / Cohort Geometry Architect. READ_ONLY SCIENTIFIC",
+            "+target-host work, no new generic interval-method review.",
+            "+ECONOMIC_PROGRESS (start) = S11 isolated the blocker as cohort information geometry",
+            "+  (G_max<=4 disjoint components in the frozen 252-session cohort), not estimator choice.",
+            "+REMAINING_BLOCKER (start) = No prospective cohort/dependence geometry yet selected that"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# CLAUDE — FIRST-SLICE COHORT GEOMETRY / TIME-TO-EVIDENCE DESIGN — 2026-09-21",
+            "+ROLE: Scientific Design Reviewer / Cohort Geometry Architect. READ_ONLY SCIENTIFIC"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 300,
+      "ordinal": 1017,
+      "sha": "c0bb94cf4072e863ee6791201ca5d6812cceb3f3",
+      "index_record": "\"c0bb94cf4072e863ee6791201ca5d6812cceb3f3\",\"2026-09-21T16:48:45Z\",\"f0726eaf4b6438f978ee790412aa06da65b00d0d\",\"governance: prepare one-big-build prestage pending cohort geometry\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BLUE_ONE_BIG_BUILD_PRESTAGE_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 19882,
+          "visible_additions": 562,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+## 0. Status / authority boundary",
+            "+It is NOT implementation authority.",
+            "+ONE_BIG_BUILD_PRESTAGE = READY_PENDING_COHORT_GEOMETRY",
+            "+ECONOMIC_PROGRESS = Product implementation scope, authority ordering, milestones,",
+            "+  provenance chain, failure semantics and acceptance matrix are prepared in advance.",
+            "+REMAINING_BLOCKER = exact prospective cohort/inference geometry from the active"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — ONE BIG BUILD PRESTAGE — FIRST TRACEABLE ECONOMIC LOOP — 2026-09-21",
+            "+## 0. Status / authority boundary"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 301,
+      "ordinal": 1018,
+      "sha": "e7bd933006eed92e26890b09aa6fe356b2ff179c",
+      "index_record": "\"e7bd933006eed92e26890b09aa6fe356b2ff179c\",\"2026-09-21T16:48:58Z\",\"c0bb94cf4072e863ee6791201ca5d6812cceb3f3\",\"governance: route future build through one-big-build prestage\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 447,
+          "visible_additions": 2,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> ONE_BIG_BUILD_PRESTAGE = READY_PENDING_COHORT_GEOMETRY",
+            "+> ONE_BIG_BUILD_PRESTAGE_AUTHORITY = governance/BLUE_ONE_BIG_BUILD_PRESTAGE_2026-09-21.md"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> ONE_BIG_BUILD_PRESTAGE = READY_PENDING_COHORT_GEOMETRY",
+            "+> ONE_BIG_BUILD_PRESTAGE_AUTHORITY = governance/BLUE_ONE_BIG_BUILD_PRESTAGE_2026-09-21.md"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 302,
+      "ordinal": 1019,
+      "sha": "7a22081179f3923c2094b6c083dfad2a0cf9d05c",
+      "index_record": "\"7a22081179f3923c2094b6c083dfad2a0cf9d05c\",\"2026-09-21T16:53:06Z\",\"e7bd933006eed92e26890b09aa6fe356b2ff179c\",\"governance: receive cohort geometry with one-look correction\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4936,
+          "visible_additions": 139,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+# BLUE — COHORT GEOMETRY RECEPTION / SPEC-FREEZE DECISION — 2026-09-21",
+            "+`parallel/claude-first-slice-cohort-geometry-2026-09-21`",
+            "+`handoff/CLAUDE_FIRST_SLICE_COHORT_GEOMETRY_2026-09-21.md`",
+            "+Reviewer verdict:",
+            "+`COHORT_GEOMETRY_READY_FOR_SPEC_FREEZE`",
+            "+DESIGN = repeated frozen 252-entry-session cohorts"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — COHORT GEOMETRY RECEPTION / SPEC-FREEZE DECISION — 2026-09-21",
+            "+## 0. Received object"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 303,
+      "ordinal": 1020,
+      "sha": "b20f6919386d8347acad37b333f83df4d2c6e092",
+      "index_record": "\"b20f6919386d8347acad37b333f83df4d2c6e092\",\"2026-09-21T16:54:10Z\",\"7a22081179f3923c2094b6c083dfad2a0cf9d05c\",\"governance: freeze selective import manifest for one big build\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4482,
+          "visible_additions": 121,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+## 0. Authority",
+            "+This manifest is the exact pre-build composition authority for the first vertical",
+            "+Current Blue/Product spine already descends from:",
+            "+## 1. Already present byte-identically on Blue — do not recopy",
+            "+closed and internally consistent:",
+            "+in the Builder handoff before edit; do not silently modify a copied authority."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — ONE BIG BUILD SELECTIVE IMPORT MANIFEST — 2026-09-21",
+            "+## 0. Authority"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 304,
+      "ordinal": 1021,
+      "sha": "aa6a5c17467d0da17482b88ab1dfcc362ec24d46",
+      "index_record": "\"aa6a5c17467d0da17482b88ab1dfcc362ec24d46\",\"2026-09-21T16:54:53Z\",\"b20f6919386d8347acad37b333f83df4d2c6e092\",\"governance: freeze first vertical one-big-build specification\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BLUE_FIRST_VERTICAL_ONE_BIG_BUILD_FROZEN_SPEC_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 9188,
+          "visible_additions": 277,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+- `handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md`",
+            "+SCIENCE_SPEC_STATE = CLOSED_FOR_IMPLEMENTATION",
+            "+COHORT_GEOMETRY = FROZEN",
+            "+protocol_id = FORM4_FIRST_VERTICAL_MULTI_COHORT_V1",
+            "+entry_session_horizon = 252 per cohort",
+            "+inter_cohort_gap = >=80 regular sessions"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — FIRST VERTICAL ONE BIG BUILD FROZEN SPEC — 2026-09-21",
+            "+## 0. Freeze"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 305,
+      "ordinal": 1022,
+      "sha": "1c8fc582d889d7921038fde5ef8355726105457b",
+      "index_record": "\"1c8fc582d889d7921038fde5ef8355726105457b\",\"2026-09-21T16:55:47Z\",\"aa6a5c17467d0da17482b88ab1dfcc362ec24d46\",\"governance: record Rail-B vertical spec freeze in NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1470,
+          "visible_additions": 41,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+Cohort geometry delivery:",
+            "+`parallel/claude-first-slice-cohort-geometry-2026-09-21@6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0`",
+            "+`handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md`",
+            "+Current state:",
+            "+COHORT_GEOMETRY = FROZEN",
+            "+SCIENCE_SPEC_STATE = CLOSED_FOR_IMPLEMENTATION"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## RAIL B SPEC FREEZE OVERRIDE — 2026-09-21",
+            "+Cohort geometry delivery:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 306,
+      "ordinal": 1023,
+      "sha": "8488054aa1ae14c079ed6c57c8c0445151605bba",
+      "index_record": "\"8488054aa1ae14c079ed6c57c8c0445151605bba\",\"2026-09-21T16:55:52Z\",\"1c8fc582d889d7921038fde5ef8355726105457b\",\"governance: record Rail-B vertical spec freeze in BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1470,
+          "visible_additions": 41,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+Cohort geometry delivery:",
+            "+`parallel/claude-first-slice-cohort-geometry-2026-09-21@6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0`",
+            "+`handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md`",
+            "+Current state:",
+            "+COHORT_GEOMETRY = FROZEN",
+            "+SCIENCE_SPEC_STATE = CLOSED_FOR_IMPLEMENTATION"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## RAIL B SPEC FREEZE OVERRIDE — 2026-09-21",
+            "+Cohort geometry delivery:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 307,
+      "ordinal": 1024,
+      "sha": "4f6dc0a6e549198264e9fd8445cb1a21967f3ea3",
+      "index_record": "\"4f6dc0a6e549198264e9fd8445cb1a21967f3ea3\",\"2026-09-21T17:13:18Z\",\"8488054aa1ae14c079ed6c57c8c0445151605bba\",\"governance: authorize one big Product Builder\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_ONE_BIG_BUILD_DISPATCH_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2546,
+          "visible_additions": 104,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+# BLUE — ONE BIG BUILD DISPATCH AUTHORITY — 2026-09-21",
+            "+`builder/post-p0-first-vertical-shadow-loop-2026-09-21`",
+            "+Cohort geometry:",
+            "+`COHORT_GEOMETRY = FROZEN`",
+            "+`SCIENCE_SPEC_STATE = CLOSED_FOR_IMPLEMENTATION`",
+            "+  builder/post-p0-first-vertical-shadow-loop-2026-09-21"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — ONE BIG BUILD DISPATCH AUTHORITY — 2026-09-21",
+            "+## 0. Preconditions verified"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 308,
+      "ordinal": 1025,
+      "sha": "cf3e924ddc4113b21d1d36581b48ac5d3c9f0026",
+      "index_record": "\"cf3e924ddc4113b21d1d36581b48ac5d3c9f0026\",\"2026-09-21T17:13:30Z\",\"4f6dc0a6e549198264e9fd8445cb1a21967f3ea3\",\"governance: record one-big-build dispatch in NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 861,
+          "visible_additions": 27,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`builder/post-p0-first-vertical-shadow-loop-2026-09-21`",
+            "+Current state:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## ONE BIG BUILD DISPATCH OVERRIDE — 2026-09-21",
+            "+Frozen base:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 309,
+      "ordinal": 1026,
+      "sha": "d5cab58675f46e64265c165a0eb204d48aa8f255",
+      "index_record": "\"d5cab58675f46e64265c165a0eb204d48aa8f255\",\"2026-09-21T17:13:39Z\",\"cf3e924ddc4113b21d1d36581b48ac5d3c9f0026\",\"governance: record one-big-build dispatch in BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 861,
+          "visible_additions": 27,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`builder/post-p0-first-vertical-shadow-loop-2026-09-21`",
+            "+Current state:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## ONE BIG BUILD DISPATCH OVERRIDE — 2026-09-21",
+            "+Frozen base:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 310,
+      "ordinal": 1027,
+      "sha": "b5301bb53dc9e77b534050679eb7a3a8dd12bfdc",
+      "index_record": "\"b5301bb53dc9e77b534050679eb7a3a8dd12bfdc\",\"2026-09-21T17:14:44Z\",\"d5cab58675f46e64265c165a0eb204d48aa8f255\",\"mission: dispatch target-host read-only Gate-B rebind\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 7268,
+          "visible_additions": 268,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+TARGET-HOST OPERATOR / READ-ONLY BINDING AUTHORITY",
+            "+NO ACTIVATION SEAL.",
+            "+NO ACTIVATION CONSUME.",
+            "+## 0. Current repository authority",
+            "+`POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+3. `governance/BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md`"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21",
+            "+ROLE:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 311,
+      "ordinal": 1028,
+      "sha": "2bc80e461d1862595cd111b379fdf46574dbe6d4",
+      "index_record": "\"2bc80e461d1862595cd111b379fdf46574dbe6d4\",\"2026-09-21T17:14:45Z\",\"aa6a5c17467d0da17482b88ab1dfcc362ec24d46\",\"builder: vendor pinned Forward/Economic REUSE_AS_IS imports\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "src/quant/dataplane/admissibility.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6718,
+          "visible_additions": 170,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+enforces it across runs.  A dataset version that has already been fitted cannot",
+            "+re-validate on data already fitted.",
+            "+def _instant(value: str) -> datetime:",
+            "+        return parsed.replace(tzinfo=timezone.utc)",
+            "+    return parsed.astimezone(timezone.utc)",
+            "+class EvidenceUse:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Which dataset version may be used for which kind of claim.",
+            "+The mission separates four uses of data — dataset discovery, exploratory fit,"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/form4_parse.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 14021,
+          "visible_additions": 333,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+facts, or into an explicit failure state.  It is deliberately unable to read the",
+            "+* **``periodOfReport`` is not when the market could know.** The document states",
+            "+def _text(node: ElementTree.Element | None) -> str | None:",
+            "+        return None",
+            "+    return value or None",
+            "+def _value_of(parent: ElementTree.Element | None, tag: str) -> tuple[str | None, bool]:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Downstream Form 4 structure extraction — a pure function over bytes.",
+            "+This module has no filesystem access, no network access and no knowledge of where"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/forward_admissibility.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5175,
+          "visible_additions": 93,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+``admissibility.py`` already enforces every rule this mission needs for",
+            "+is required, and a version already used for ``EXPLORATORY_FIT`` cannot also",
+            "+``ForwardRecorder`` that ``evaluate_admissibility`` already knows how to",
+            "+                            USE_FORWARD_CONFIRMATION, AdmissibilityVerdict, EvidenceUse,",
+            "+from .forward_recorder import TIME_AUTHORITY_UNATTESTED_LOCAL_CLOCK, ForwardRecorder",
+            "+#: version, so a version already spent on EXPLORATORY_FIT or VALIDATION could"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Bridges the forward ledger into Wave 1's admissibility / UseLedger machinery.",
+            "+``admissibility.py`` already enforces every rule this mission needs for"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/forward_recorder.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 22667,
+          "visible_additions": 455,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"Passive forward market recorder.",
+            "+was already there when the hypothesis was written.  The only way to obtain",
+            "+   the latest one already stored is refused. Back-dating a record after the",
+            "+3. **Point-in-time readable.** :meth:`ForwardRecorder.as_of` returns only what",
+            "+source and a source fingerprint, and it reports ``COVERAGE_UNKNOWN`` unless an",
+            "+COVERAGE_UNKNOWN = \"COVERAGE_UNKNOWN\""
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Passive forward market recorder.",
+            "+Every historical result this system can produce is development evidence: the data"
+          ]
+        },
+        {
+          "path": "src/quant/economics/__init__.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5680,
+          "visible_additions": 87,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    delta coordinate gate -> parameter inventory -> K_forward expected cost",
+            "+    -> capacity and portfolio interaction -> CONTINUE / NO_TRADE / KILL",
+            "+Nothing in this package reads the P0 Form-4 reservoir, asserts a numerical",
+            "+Form-4 cost coefficient, or authorises real capital.",
+            "+from .consistency import (ExecutionCostModel, ResearchExecutionConsistency,",
+            "+                          implied_participation_ceiling, verify_research_cost_consistency)"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Quant's economic engine.",
+            "+Turns a scientific effect into an economic decision under the frozen Route-B"
+          ]
+        },
+        {
+          "path": "src/quant/economics/capacity.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 8812,
+          "visible_additions": 215,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+class CapacityLimit:",
+            "+    def violations(self) -> list[str]:",
+            "+        return problems",
+            "+    def ceiling(self) -> float:",
+            "+        return self.adv_notional * self.max_participation",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Capacity as a first-order economic object, not a footnote.",
+            "+Two distinct things happen when a policy is too large for the liquidity it"
+          ]
+        },
+        {
+          "path": "src/quant/economics/consistency.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6525,
+          "visible_additions": 144,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+evidence to describe the executable paper/shadow strategy rather than a more",
+            "+favourable backtest object.  The Research Factory charges a flat one-way cost per",
+            "+This module computes that boundary instead of asserting the relationship holds:",
+            "+        = research_one_way_cost",
+            "+Above ``p*``, a lane validated on the research cost assumption is not evidence",
+            "+about the executable path, and :func:`verify_research_cost_consistency` says so."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Research evidence must describe the executable strategy, not a cheaper one.",
+            "+``QUANT_NORTH_STAR.md`` and the project's integrity invariants require research"
+          ]
+        },
+        {
+          "path": "src/quant/economics/coordinate.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6892,
+          "visible_additions": 157,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+EC1 closed what ``delta`` *means*: the deployment-weighted expected gross",
+            "+SPY-relative return per unit of Form 4 capital actually deployed.  It did not",
+            "+returns a mismatch rather than quietly bending the coordinate to fit whatever",
+            "+The gate deliberately knows nothing about realised returns. It compares",
+            "+REJECTED_AGGREGATIONS = {",
+            "+    \"REALISED_PORTFOLIO_RETURN\": \"DELTA_IS_NOT_REALISED_PORTFOLIO_RETURN\","
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"``DELTA_COORDINATE_COMPATIBILITY_GATE`` — remainder contract object A.",
+            "+EC1 closed what ``delta`` *means*: the deployment-weighted expected gross"
+          ]
+        },
+        {
+          "path": "src/quant/economics/decision.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 16467,
+          "visible_additions": 327,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"The economic gate: scientific effect in, ``CONTINUE`` / ``NO_TRADE`` / ``KILL`` out.",
+            "+    -> net expected value -> continue / no-trade / kill",
+            "+``NO_TRADE`` is a first-class result, not a failure of the gate. And a lane can",
+            "+economic threshold, the verdict is ``KILL`` regardless of how small the p-value",
+            "+edge, and the gate says so rather than passing the decision upward with a",
+            "+Nothing here authorises real capital. Every verdict carries"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The economic gate: scientific effect in, ``CONTINUE`` / ``NO_TRADE`` / ``KILL`` out.",
+            "+The chain this implements, in order, with nothing skipped:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/fingerprint.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2342,
+          "visible_additions": 56,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+that was frozen before any candidate value was inspected.",
+            "+class RecipeNotOutcomeBlind(ValueError):",
+            "+def _walk(document: Any, path: str = \"\") -> None:",
+            "+def canonical_json(document: Any) -> str:",
+            "+    return json.dumps(document, sort_keys=True, separators=(\",\", \":\"), default=str)",
+            "+def recipe_hash(document: Any) -> str:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Canonical hashing for economic recipe objects.",
+            "+``RULE_BEFORE_VALUES`` is only enforceable if the rule is addressable.  Every"
+          ]
+        },
+        {
+          "path": "src/quant/economics/frictions.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 22025,
+          "visible_additions": 437,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"``K_forward`` — the expected forward deployment cost, as a recipe.",
+            "+:class:`CostComponent`, and :meth:`KForwardRecipe.violations` fails a recipe that",
+            "+* ``OMITTED_COST_IS_NOT_IMPLICIT_ZERO`` — every class F1..F7 must be either",
+            "+  modelled or explicitly authorised to be zero. A class nobody mentioned is a",
+            "+from .parameters import COST_CLASSES, Dependence, ParameterInventory",
+            "+from .theta import ThetaState"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"``K_forward`` — the expected forward deployment cost, as a recipe.",
+            "+Frictions are a first-order object here, not a haircut applied to a research"
+          ]
+        },
+        {
+          "path": "src/quant/economics/journal.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 9534,
+          "visible_additions": 202,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+conflict-aware economic-assessment registry ... kill the process after",
+            "+* same ``assessment_id`` + same ``input_fingerprint`` -> idempotent replay.",
+            "+  exact assessment was already durably decided.",
+            "+  fails closed. Two different sets of inputs cannot share one assessment",
+            "+  overwrite the decision an interrupted Desk session might already be acting",
+            "+CausalEventLedger`` already do: durable fsync'd append, and a torn final"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The durable economic assessment journal.",
+            "+Wave 1 and Codex independently named the same top gap (Wave 1 WS31: \"not yet"
+          ]
+        },
+        {
+          "path": "src/quant/economics/margin.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 7405,
+          "visible_additions": 157,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+cost/scenario contract section 9 names the candidate functional:",
+            "+    M_economic(theta) = max_{s in S_cost_adverse} [ BEEE_s(theta) - BEEE_0(theta) ]_+",
+            "+and is explicit that this is a **freeze candidate, not yet numerical authority**.",
+            "+This module therefore computes it and labels every result with that status, so a",
+            "+affine ``adverse_cost / Q`` shortcut.",
+            "+from .theta import ThetaState"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"``M_economic`` — the conservative economic margin, derived not chosen.",
+            "+The frozen structure (``D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md``)"
+          ]
+        },
+        {
+          "path": "src/quant/economics/opening.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6515,
+          "visible_additions": 141,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"Opening-regime execution, with the market move kept out of the cost.",
+            "+* ``ENTRY_AT_OPEN_REQUIRES_OPENING_REGIME_COST_MODEL``",
+            "+* ``OPEN_EXECUTION_COST_MUST_NOT_DOUBLE_COUNT_MARKET_RETURN``",
+            "+The third is the one that quietly ruins event studies. If execution loss is",
+            "+return, and part of ``T_j`` — is charged as a trading cost. The gap is reported",
+            "+here, separately and labelled, and the only admissible cost reference is the"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Opening-regime execution, with the market move kept out of the cost.",
+            "+The Form 4 entry rule targets the first authorized regular-session open after"
+          ]
+        },
+        {
+          "path": "src/quant/economics/parameters.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 20591,
+          "visible_additions": 444,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+every economic parameter to exist in a registry *before* any candidate numerical",
+            "+``D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md``",
+            "+  is frozen, so a missing cost cannot be inserted because a threshold turned out",
+            "+* a parameter whose central value has no calibration authority (for example a",
+            "+  ``EXISTING_EXECUTION_PARAMETER_IS_NOT_AUTOMATIC_CALIBRATION_AUTHORITY`` stops",
+            "+  being a sentence in a document and starts failing a check."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The frozen economic-parameter inventory.",
+            "+``D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md`` section 7 requires"
+          ]
+        },
+        {
+          "path": "src/quant/economics/partition.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3949,
+          "visible_additions": 91,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+class has exactly one primary home. Charging the same risk as an expected cost",
+            "+and nobody — it simply rejects viable deployment on double protection — and the",
+            "+#: (``PROGRAM_COST_DOES_NOT_ENTER_MARKET_DEPLOYMENT_MEUE``).",
+            "+    \"PROGRAM_TCO\": \"PROGRAM_COST_DOES_NOT_ENTER_MARKET_DEPLOYMENT_MEUE\",",
+            "+    \"BUILDER_COST\": \"PROGRAM_COST_DOES_NOT_ENTER_MARKET_DEPLOYMENT_MEUE\",",
+            "+    \"RESEARCH_SUNK_COST\": \"PROGRAM_COST_DOES_NOT_ENTER_MARKET_DEPLOYMENT_MEUE\","
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The anti-double-counting map between ``K_forward`` and ``M_economic``.",
+            "+``ONE_RISK_CLASS_ONE_PRIMARY_ECONOMIC_HOME``: every named uncertainty or risk"
+          ]
+        },
+        {
+          "path": "src/quant/economics/recipe.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 10719,
+          "visible_additions": 216,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+with its per-parameter source contracts, the ``K_forward`` expected-cost recipe,",
+            "+coordinate, a complete cost-class cover, calibration authority on every consumed",
+            "+parameter, a frozen (not candidate) margin functional and a resolved ``theta``.",
+            "+A state enum is not a capability: this module never reports consumable authority",
+            "+from .margin import (FUNCTIONAL_FREEZE_CANDIDATE, FUNCTIONAL_FROZEN, MarginComponent,",
+            "+from .theta import EvaluationSession, ThetaSelectionRule, ThetaState"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The assembled MEUE recipe: ``MEUE(theta) = BEEE(theta) + M_economic(theta)``.",
+            "+This is the object the remainder contract section 8 asks to be hash-addressable"
+          ]
+        },
+        {
+          "path": "src/quant/economics/scenarios.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 13574,
+          "visible_additions": 278,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"Joint cost-model scenarios ``S_cost``.",
+            "+``D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md``",
+            "+from .states import JOINT_COST_SCENARIO_UNRESOLVED, M_ECONOMIC_ENVELOPE_UNRESOLVED",
+            "+#: a claim of scientific authority over their numerical values or even over",
+            "+#: modelled-or-authorised-zero discipline ``frictions.py`` already applies to",
+            "+#: the F1..F7 cost classes. An absent authority stays absent: the recipe is"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Joint cost-model scenarios ``S_cost``.",
+            "+``D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md``"
+          ]
+        },
+        {
+          "path": "src/quant/economics/sizing.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 8732,
+          "visible_additions": 207,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+size looked right would be the same threshold shopping the cost contract forbids,",
+            "+class MarginSizingRule:",
+            "+    def violations(self) -> list[str]:",
+            "+        return problems",
+            "+    def fraction(self, margin_of_safety: float) -> float:",
+            "+            return 0.0"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Sizing and portfolio construction from the economic margin of safety.",
+            "+Two rules shape this module."
+          ]
+        },
+        {
+          "path": "src/quant/economics/states.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 9274,
+          "visible_additions": 192,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+governance artifacts name these states; code that returns a string not listed",
+            "+here is returning something no decision authority recognises.",
+            "+* ``governance/D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md``",
+            "+# --- expected-cost and margin failure states ---------------------------------",
+            "+JOINT_COST_SCENARIO_UNRESOLVED = \"JOINT_COST_SCENARIO_UNRESOLVED\"",
+            "+#: authority. Only this state may produce a consumable numerical MEUE."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Every state string the economic engine is allowed to emit.",
+            "+One module holds them so that a state cannot be invented at a call site.  The"
+          ]
+        },
+        {
+          "path": "src/quant/economics/theta.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 7656,
+          "visible_additions": 182,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+``D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md``",
+            "+session on a different capital point unless a multi-scenario authority was",
+            "+class ThetaState:",
+            "+    #: account currency over the authority-bearing evaluation regime.",
+            "+    def violations(self) -> list[str]:",
+            "+        return problems"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The deployment scenario ``theta`` and the one-way causal order around it.",
+            "+``D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md``"
+          ]
+        },
+        {
+          "path": "src/quant/economics/timeline.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 13297,
+          "visible_additions": 320,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+The V1 desk already runs one causal session timeline (decision after close(t),",
+            "+* a net-of-friction return fed into a coordinate that is defined gross and then",
+            "+def instant(value: str) -> datetime:",
+            "+        return parsed.replace(tzinfo=timezone.utc)",
+            "+    return parsed.astimezone(timezone.utc)",
+            "+class InformationInput:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The event-level causal timeline: signal -> order -> fill -> net P&L.",
+            "+The V1 desk already runs one causal session timeline (decision after close(t),"
+          ]
+        },
+        {
+          "path": "src/quant/economics/value.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 9504,
+          "visible_additions": 231,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+affine case, guarded here by ``BEEE_QUOTIENT_REQUIRES_AFFINE_COST_INDEPENDENCE``.",
+            "+of the recipe, so two runs of the same frozen recipe return the same state and",
+            "+from .frictions import CostInputUnavailable, KForwardRecipe",
+            "+from .theta import ThetaState",
+            "+class EffectDomain:",
+            "+    #: Absolute tolerance on ``Phi`` at the returned root."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"``Phi``, and the break-even effect ``BEEE`` as the root of ``Phi``.",
+            "+EC1 section 7-8 fixes the shape:"
+          ]
+        },
+        {
+          "path": "src/quant/science/__init__.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2038,
+          "visible_additions": 32,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+This package implements decisions that are already closed in ``governance/`` and",
+            "+                        O3Convention, SessionCalendar, ExposureInterval, FormationEngine,",
+            "+from .inference import (MultiplicityBudget, RatioEstimate, StatisticalEconomicVerdict,",
+            "+                        statistical_economic_verdict)",
+            "+from .nulls import (NullDraws, cluster_sign_flip_null, empirical_p_value, placebo_null,",
+            "+    \"ExposureInterval\", \"FORMATION_UNRESOLVED\", \"FormationEngine\", \"FormationEvent\","
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Scientific protocol objects: what is frozen, made executable.",
+            "+This package implements decisions that are already closed in ``governance/`` and"
+          ]
+        },
+        {
+          "path": "src/quant/science/eligibility.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4188,
+          "visible_additions": 102,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"The closed Form 4 population, as a predicate.",
+            "+* 10% ownership alone is insufficient; a 10% owner who is also an officer or",
+            "+#: Closed by D07 section 2.1.",
+            "+def qualifying_owner(owner: ReportingOwner) -> bool:",
+            "+    \"\"\"Director and/or officer. Ten-percent status alone does not qualify.\"\"\"",
+            "+    return bool(owner.is_director) or bool(owner.is_officer)"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The closed Form 4 population, as a predicate.",
+            "+``governance/D07_OPEN_SPACE_BOUNDARY.md`` section 2.1 closes the population and"
+          ]
+        },
+        {
+          "path": "src/quant/science/formation.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 17813,
+          "visible_additions": 401,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+\"\"\"The closed signal geometry, with D07's open dimensions left open.",
+            "+* **O3** — interval identification/indexing for the closed 20-session hold. The",
+            "+#: Closed constants. Not parameters.",
+            "+EXPOSURE_INTERVAL_INCOMPLETE = \"EXPOSURE_INTERVAL_INCOMPLETE\"",
+            "+class SessionCalendar:",
+            "+    def __init__(self, sessions: Sequence[str]) -> None:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The closed signal geometry, with D07's open dimensions left open.",
+            "+``governance/D07_OPEN_SPACE_BOUNDARY.md`` closes a great deal and this module"
+          ]
+        },
+        {
+          "path": "src/quant/science/inference.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 12636,
+          "visible_additions": 281,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+(``PRIMITIVE_RETURN_VARIANCE_IS_NOT_AGGREGATE_ESTIMATOR_VARIANCE``).",
+            "+a t-statistic doubles for free.",
+            "+from ..factory.evaluate import required_t_statistic",
+            "+class RatioEstimate:",
+            "+    def resolved(self) -> bool:",
+            "+        return self.state == ESTIMATE_RESOLVED and self.point is not None"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Inference on the allocation-weighted effect coordinate.",
+            "+EC1 section 6 is explicit about the trap: the natural estimator"
+          ]
+        },
+        {
+          "path": "src/quant/science/invariance.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5785,
+          "visible_additions": 126,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+``AMBIGUOUS -> EMBARGO``. That is not terminal, but it is also not a pass: this",
+            "+The O1 candidate set is supplied by the frozen exhaustive admissible set. The O2,",
+            "+O3 and O4 candidate sets have to be supplied by the caller, because D07 leaves",
+            "+returned with the verdict.",
+            "+def admissible_geometries(o2_orderings: Sequence[str],",
+            "+    \"\"\"Every combination of the supplied candidate sets.\"\"\""
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The D05-A design-invariance test, executable.",
+            "+``governance/D07_OPEN_SPACE_BOUNDARY.md`` section 5 states the rule plainly: a"
+          ]
+        },
+        {
+          "path": "src/quant/science/nulls.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6467,
+          "visible_additions": 153,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+because a placebo overlapping the real holding period shares its returns and",
+            "+Empirical p-values use the ``(1 + hits) / (1 + draws)`` convention, so they are",
+            "+class NullDraws:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+        return asdict(self)",
+            "+def empirical_p_value(observed: float, draws: Sequence[float],"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Null models that preserve the structure they are supposed to test against.",
+            "+A null distribution built by shuffling everything answers the wrong question. The"
+          ]
+        },
+        {
+          "path": "src/quant/science/regimes.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6078,
+          "visible_additions": 141,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    \"TARGET_OUTCOMES\", \"REALISED_RETURNS\", \"STRATEGY_PNL\", \"EFFECT_ESTIMATE\",",
+            "+def _instant(value: str) -> datetime:",
+            "+        return parsed.replace(tzinfo=timezone.utc)",
+            "+    return parsed.astimezone(timezone.utc)",
+            "+class RegimePartition:",
+            "+    def violations(self, outcome_observed_at: str | None = None) -> list[str]:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Regime analysis that cannot be chosen after the fact.",
+            "+Splitting a sample into regimes is legitimate and informative. Choosing the split"
+          ]
+        }
+      ],
+      "file_count": 30,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 312,
+      "ordinal": 1029,
+      "sha": "ef3e09222f9f1383d9b95fe6a078dfdcf350c47d",
+      "index_record": "\"ef3e09222f9f1383d9b95fe6a078dfdcf350c47d\",\"2026-09-21T17:15:20Z\",\"d5cab58675f46e64265c165a0eb204d48aa8f255\",\"governance: prestage independent review for one big build\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BLUE_FIRST_VERTICAL_INDEPENDENT_REVIEW_PRESTAGE_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6112,
+          "visible_additions": 188,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+INDEPENDENT_REVIEW_PRESTAGE = READY",
+            "+   `BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`;",
+            "+5. changed paths are within frozen authority or any deviation is explicitly justified;",
+            "+authority bypass or provenance break.",
+            "+### B. Cohort / one-look authority",
+            "+- 252-entry-session cohort identity;"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — FIRST VERTICAL INDEPENDENT REVIEW PRESTAGE — 2026-09-21",
+            "+## 0. Purpose"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 313,
+      "ordinal": 1030,
+      "sha": "6b382c12dc906431dada2fac25f2a896649c9e08",
+      "index_record": "\"6b382c12dc906431dada2fac25f2a896649c9e08\",\"2026-09-21T17:15:39Z\",\"ef3e09222f9f1383d9b95fe6a078dfdcf350c47d\",\"governance: record parallel acceleration route in NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1444,
+          "visible_additions": 56,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+ONE BIG BUILD dispatch authority:",
+            "+`builder/post-p0-first-vertical-shadow-loop-2026-09-21`",
+            "+No extra Product Builder and no extra S11/cohort/economic-question agent is authorized."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## ACCELERATION OVERRIDE — PARALLEL WORK WITHOUT DUPLICATION — 2026-09-21",
+            "+### Rail A"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    }
+  ],
+  "limits": "Automated extraction of each individual commit response, not exhaustive diff or human semantic certification. Historical claims in excerpts not fresh execution. No current authority or code change."
+}
