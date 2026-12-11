@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "scope": "First chronological adjudication from exact commit diff excerpts, selected full source documents and historical job metadata. No exhaustive per-file certification. No economic or runtime authority.",
+  "source_head": "775661167370159b8da186e32faca670f137b131",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "0e1afbea21fbc7c861e7b91867998e4b8de2c582",
+  "commit_review": {
+    "count": 68,
+    "cumulative_count": 388,
+    "rows": [
+      {
+        "sha": "de6bfa82b60fbb681a0e472be194ca623b7b0850",
+        "utc": "2026-09-18T01:08:11Z",
+        "parents": "7d061e7768d44f92a3a7a0d5a1b2d44e0a7c55cc",
+        "title": "p0: add policy-compliant SEC Form-4 collector",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Monolithic collector: explicit declared identity, disabled default, policy and polling.",
+        "impact": "Implementation only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "48f2c9e8d224155175f6814a57f551b194582cea",
+        "utc": "2026-09-18T01:08:28Z",
+        "parents": "de6bfa82b60fbb681a0e472be194ca623b7b0850",
+        "title": "p0: integrate SEC capture state contracts",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Add raw/sha256, pending, attempt and state paths.",
+        "impact": "Storage layout, not durable execution.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "78774fa51ae6006b07a5d7f0f9d0051ba44eac24",
+        "utc": "2026-09-18T01:08:31Z",
+        "parents": "48f2c9e8d224155175f6814a57f551b194582cea",
+        "title": "p0: integrate SEC capture state contracts",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Add SEC_CAPTURE component to control state.",
+        "impact": "Observability contract.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "973d91e3f1c3eb817e4765c3bdc2268b504d4a2b",
+        "utc": "2026-09-18T01:08:34Z",
+        "parents": "78774fa51ae6006b07a5d7f0f9d0051ba44eac24",
+        "title": "p0: integrate SEC capture state contracts",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Export collector and raw record contracts.",
+        "impact": "Module integration, no runtime.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d0e4316544a2da3c77996566890b24a3b462ac7d",
+        "utc": "2026-09-18T01:08:36Z",
+        "parents": "973d91e3f1c3eb817e4765c3bdc2268b504d4a2b",
+        "title": "p0: integrate SEC capture state contracts",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Register four data contracts with schema generator.",
+        "impact": "Schema generation support.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "10039f4ac47107a4852a51b2be3ed7d82cb3a70b",
+        "utc": "2026-09-18T01:08:56Z",
+        "parents": "d0e4316544a2da3c77996566890b24a3b462ac7d",
+        "title": "p0: route SEC raw capture through the Quant clock",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Route collector via Quant clock and SEC component.",
+        "impact": "Scheduling construction, no deployment.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "2c4afbae2f3b7e9b5d7638ee04afea1991c3563f",
+        "utc": "2026-09-18T01:09:39Z",
+        "parents": "10039f4ac47107a4852a51b2be3ed7d82cb3a70b",
+        "title": "p0: expose opaque SEC capture telemetry",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Render operational capture telemetry in status.",
+        "impact": "Visibility rule not universal proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9fcb7336d04e51252bc9c41eadca5edad92e6312",
+        "utc": "2026-09-18T01:09:41Z",
+        "parents": "2c4afbae2f3b7e9b5d7638ee04afea1991c3563f",
+        "title": "p0: expose opaque SEC capture telemetry",
+        "refs": "project",
+        "status": "BUILD",
+        "observed": "Render opaque operational state in brief.",
+        "impact": "Status not proof of actual service.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d278c731f84517973fab920e658b2c09497a3d03",
+        "utc": "2026-09-18T01:11:04Z",
+        "parents": "9fcb7336d04e51252bc9c41eadca5edad92e6312",
+        "title": "test: prove SEC raw capture failure boundaries",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Adversarial synthetic raw-capture tests.",
+        "impact": "Test source, not pass yet.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1b9b1633ebfe186c00e15ddd1350f301d40446ad",
+        "utc": "2026-09-18T01:11:36Z",
+        "parents": "d278c731f84517973fab920e658b2c09497a3d03",
+        "title": "p0: add SEC raw capture schemas",
+        "refs": "project",
+        "status": "SCHEMA",
+        "observed": "Attempt record schema.",
+        "impact": "Data shape.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "237f5b46ac7c582f41a0e8be616ca9b2a5ca3b10",
+        "utc": "2026-09-18T01:11:38Z",
+        "parents": "1b9b1633ebfe186c00e15ddd1350f301d40446ad",
+        "title": "p0: add SEC raw capture schemas",
+        "refs": "project",
+        "status": "SCHEMA",
+        "observed": "Raw object record schema.",
+        "impact": "Data shape.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "e13d8d5295c0b9f6d1825d65c88664618ac7ef6d",
+        "utc": "2026-09-18T01:11:40Z",
+        "parents": "237f5b46ac7c582f41a0e8be616ca9b2a5ca3b10",
+        "title": "p0: add SEC raw capture schemas",
+        "refs": "project",
+        "status": "SCHEMA",
+        "observed": "Source-version record schema.",
+        "impact": "Data shape.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d270811fac3fcc53ad3981d3dc4f43ab5595f614",
+        "utc": "2026-09-18T01:11:42Z",
+        "parents": "e13d8d5295c0b9f6d1825d65c88664618ac7ef6d",
+        "title": "p0: add SEC raw capture schemas",
+        "refs": "project",
+        "status": "SCHEMA",
+        "observed": "Collector persistent state schema.",
+        "impact": "Data shape.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "83b14fd60f274f1adb756b9f94e2af266ab5bbb9",
+        "utc": "2026-09-18T01:12:21Z",
+        "parents": "d270811fac3fcc53ad3981d3dc4f43ab5595f614",
+        "title": "p0: add raw capture live and restart demo",
+        "refs": "project",
+        "status": "DEMO_CODE",
+        "observed": "Synthetic transport plus restart demonstration.",
+        "impact": "No live SEC call claimed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "792f0b20ce21f82de26c1a2b261fd6fe3b4eaf00",
+        "utc": "2026-09-18T01:12:40Z",
+        "parents": "83b14fd60f274f1adb756b9f94e2af266ab5bbb9",
+        "title": "docs: define SEC raw capture policy and firewall",
+        "refs": "project",
+        "status": "RULE",
+        "observed": "Document raw capture policy, declared identity, visibility.",
+        "impact": "Written control.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "de763ee730828f5797d61983e69ad9aced58e7f8",
+        "utc": "2026-09-18T01:13:07Z",
+        "parents": "792f0b20ce21f82de26c1a2b261fd6fe3b4eaf00",
+        "title": "ci: prove SEC Form-4 P0 raw capture",
+        "refs": "project",
+        "status": "CI_FAILURE",
+        "observed": "Proof workflow; focused P0 passes, full unit regression fails, live skipped.",
+        "impact": "Run 35294421867.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ac5f463088f1aac937ebe22cfd19c8114af9c654",
+        "utc": "2026-09-18T01:15:20Z",
+        "parents": "de763ee730828f5797d61983e69ad9aced58e7f8",
+        "title": "fix: preserve bytes on SEC length mismatch",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Preserve received bytes on Content-Length mismatch and classify failure.",
+        "impact": "Prevents loss of malformed evidence.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b3c961d1c475ac5794e60dfad7cac296fd48188b",
+        "utc": "2026-09-18T01:15:34Z",
+        "parents": "ac5f463088f1aac937ebe22cfd19c8114af9c654",
+        "title": "test: retain malformed SEC response bytes",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Regression verifies bytes retained and BLOCKED disposition.",
+        "impact": "Full unit still failed at run 35294590034.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "3245df4c298ddc14a6335eb59c43a72d1204d7d5",
+        "utc": "2026-09-18T01:15:42Z",
+        "parents": "b3c961d1c475ac5794e60dfad7cac296fd48188b",
+        "title": "ci: align P0 proof with V1 regression commands",
+        "refs": "project",
+        "status": "CI_REPAIR_FAILURE",
+        "observed": "Align V1 regression commands; full unit now succeeds, synthetic demo fails.",
+        "impact": "Run 35294599076.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "348c4e42bf4efb29d6e4135cc39b2e5ae31bf5ef",
+        "utc": "2026-09-18T01:16:53Z",
+        "parents": "3245df4c298ddc14a6335eb59c43a72d1204d7d5",
+        "title": "fix: write P0 proof surfaces through existing renderers",
+        "refs": "project",
+        "status": "CI_REPAIR_SUCCESS",
+        "observed": "Use existing renderer to write demo proof surfaces. Run 35294681224 proof all steps pass, live job skipped.",
+        "impact": "Technical gate for monolithic sibling only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "825f0ff3a2e677c5d4f637738768e16afa0e7ef7",
+        "utc": "2026-09-18T01:22:33Z",
+        "parents": "d203c92a658bd18bc821e0a25bb68f57cf100a5c",
+        "title": "p0: immutable SEC raw store, acquisition journals and global traffic budget",
+        "refs": "code project",
+        "status": "PARALLEL_BUILD",
+        "observed": "Modular SEC store, journals, global file-backed traffic budget, request policy and transport.",
+        "impact": "Separate branch from d203c92a; no live request yet.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "736abbae45578825f9b85e793d79a2798f92e6e6",
+        "utc": "2026-09-18T01:32:57Z",
+        "parents": "825f0ff3a2e677c5d4f637738768e16afa0e7ef7",
+        "title": "p0: prove SEC discovery semantics and make coverage honest",
+        "refs": "code project",
+        "status": "BUILD",
+        "observed": "Discovery parser refuses invalid response and establishes coverage using cursor/index; fixtures and tests.",
+        "impact": "HTTP 200 alone not proof of quiet interval.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "aa34939cd1d1995cc8a26cfc07d7c1aa7b95640c",
+        "utc": "2026-09-18T01:42:20Z",
+        "parents": "736abbae45578825f9b85e793d79a2798f92e6e6",
+        "title": "p0: first real SEC probe, with the two bugs it exposed fixed",
+        "refs": "code project",
+        "status": "HISTORICAL_LIVE_RECEIPT",
+        "observed": "Probe reports real immutable capture, cursor continuity/restart; decode wire gzip separately; duplicate accession corrected.",
+        "impact": "Repository receipt not independently replayed; historical exposure retained, no scientific authorization.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "859ffafd2f31aa16e26c120def79aa8726517ed0",
+        "utc": "2026-09-18T10:14:00Z",
+        "parents": "aa34939cd1d1995cc8a26cfc07d7c1aa7b95640c",
+        "title": "p0: crash-boundary, request-control and firewall hardening, and state checkpoint",
+        "refs": "code project",
+        "status": "REPAIR",
+        "observed": "Four crash boundaries and request controls; schema and state regeneration; fixes deduplicated ack cursor advance.",
+        "impact": "177 tests reported by builder, not independently rerun here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "52dfe380c753cad44f2876fd5a04d68c46ead8db",
+        "utc": "2026-09-18T10:47:18Z",
+        "parents": "d203c92a658bd18bc821e0a25bb68f57cf100a5c 859ffafd2f31aa16e26c120def79aa8726517ed0",
+        "title": "Merge PR #16: durable SEC/Form-4 P0 raw capture",
+        "refs": "code project",
+        "status": "MERGE",
+        "observed": "PR16 merges modular implementation into Blue historical base; first-parent diff inspected.",
+        "impact": "Do not double count constituent commits or conflate monolithic sibling with integrated version.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "feaac8e63452f0d3c2b06c7a1a3957ce15f7a4c1",
+        "utc": "2026-09-18T10:48:44Z",
+        "parents": "52dfe380c753cad44f2876fd5a04d68c46ead8db",
+        "title": "governance: keep P0 state evidence firewall-safe",
+        "refs": "code project",
+        "status": "DOC_REPAIR",
+        "observed": "State removes count from visible capture evidence; retains hash and restart claim.",
+        "impact": "Does not erase prior exposure.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "6bf4516e580add438b69197137a7b2a7fb1c4a05",
+        "utc": "2026-09-18T10:48:57Z",
+        "parents": "feaac8e63452f0d3c2b06c7a1a3957ce15f7a4c1",
+        "title": "governance: sanitize visible P0 probe counters",
+        "refs": "code project",
+        "status": "DOC_REPAIR",
+        "observed": "Sanitize probe JSON.",
+        "impact": "Visibility reduction, not restored blindness.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ef20d29ee24301af53d853a50fd1af819e4d3569",
+        "utc": "2026-09-18T10:49:12Z",
+        "parents": "6bf4516e580add438b69197137a7b2a7fb1c4a05",
+        "title": "governance: record P0 operational after PR #16",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Blue records raw capture operational after PR16; continuous service open.",
+        "impact": "Acquisition distinct from scientific admissibility.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "af96b452f94660f4a43ada92f7f38dca2cd7829e",
+        "utc": "2026-09-18T10:49:55Z",
+        "parents": "ef20d29ee24301af53d853a50fd1af819e4d3569",
+        "title": "build: advance mission to continuous SEC capture service",
+        "refs": "code project",
+        "status": "MANDATE",
+        "observed": "Next mission continuous service.",
+        "impact": "Not service deployed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9d850750780c88a9c80908fe254145eed8a9b39d",
+        "utc": "2026-09-18T10:51:41Z",
+        "parents": "af96b452f94660f4a43ada92f7f38dca2cd7829e",
+        "title": "state: move insider lane blocker from acquisition to science",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Insider lane blocked by downstream scientific protocol, not lack of raw acquisition.",
+        "impact": "Research unblocked only in acquisition sense.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1d0eb272fc4834c70619856271987eb9399fc97b",
+        "utc": "2026-09-18T10:51:54Z",
+        "parents": "9d850750780c88a9c80908fe254145eed8a9b39d",
+        "title": "state: distinguish insider science blocker from acquisition gap",
+        "refs": "code project",
+        "status": "CODE_REPAIR",
+        "observed": "Clock uses authorized downstream path as build acceptance for insider task.",
+        "impact": "Removes obsolete acquisition blocker; not authorization.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "3e1bb129a22a9c88b9123f55085c20fff6660ea7",
+        "utc": "2026-09-18T10:52:12Z",
+        "parents": "1d0eb272fc4834c70619856271987eb9399fc97b",
+        "title": "status: align insider blocker with operational P0 capture",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Brief reflects same research blocker.",
+        "impact": "No new proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "ef4e1fe30b8f96f6dd70fa26add67d224b5edc8d",
+        "utc": "2026-09-18T10:53:01Z",
+        "parents": "3e1bb129a22a9c88b9123f55085c20fff6660ea7",
+        "title": "governance: record historical P0 count exposure",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Record irreversible count exposure; prohibit tuning later protocol from it.",
+        "impact": "Scientific contamination retained.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "14c5025cdd3ab961af72a609948d8d819de77090",
+        "utc": "2026-09-18T11:14:57Z",
+        "parents": "ef4e1fe30b8f96f6dd70fa26add67d224b5edc8d",
+        "title": "governance: freeze P0 continuous-service observation rule",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Freeze 14-day qualifying observation, weekend, predeclared normal silence, lifecycle/scheduler provenance and critical fingerprint.",
+        "impact": "Temporal proof not a point-in-time probe.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "6ac5e5367c76771d98a84ddac7afa4c84804d3e0",
+        "utc": "2026-09-18T11:15:07Z",
+        "parents": "14c5025cdd3ab961af72a609948d8d819de77090",
+        "title": "build: instrument P0 continuity proof before t0",
+        "refs": "code project",
+        "status": "MANDATE",
+        "observed": "Instrument and materialize prerequisites before t0.",
+        "impact": "No t0 established.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "36febf41bec20c1ac83ff1070b2813b29717b431",
+        "utc": "2026-09-18T11:15:27Z",
+        "parents": "6ac5e5367c76771d98a84ddac7afa4c84804d3e0",
+        "title": "handoff: persist Blue P0 continuity decisions",
+        "refs": "code project",
+        "status": "HANDOFF",
+        "observed": "Persist continuity checkpoint.",
+        "impact": "Same decision, not additional outcome.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "17bb07fb337efd59f3862d47a7e8695e3dd9a2ff",
+        "utc": "2026-09-18T11:18:37Z",
+        "parents": "36febf41bec20c1ac83ff1070b2813b29717b431",
+        "title": "governance: freeze acquisition-critical fingerprint V1 membership",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Freeze mandatory fingerprint membership and effective policy fields.",
+        "impact": "Protects against changes inside observation period.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "83d5f4d9440bfd0ad056fdb306d17c01b20c5007",
+        "utc": "2026-09-18T11:18:58Z",
+        "parents": "17bb07fb337efd59f3862d47a7e8695e3dd9a2ff",
+        "title": "governance: bind P0 continuity to fingerprint V1",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Bind continuity to fingerprint contract; no unaccounted HTTP request before t0.",
+        "impact": "Governance not implementation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d09dbb0fe37a85f6caf0286c46673627c07aa354",
+        "utc": "2026-09-18T11:19:05Z",
+        "parents": "83d5f4d9440bfd0ad056fdb306d17c01b20c5007",
+        "title": "build: make fingerprint V1 blockers explicit before t0",
+        "refs": "code project",
+        "status": "MANDATE",
+        "observed": "Explicitly require complete serialization and request-accounting closure.",
+        "impact": "No closure inferred.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "fab2318a5323c7ea55c35e245973e4fe5924f6e9",
+        "utc": "2026-09-18T11:19:14Z",
+        "parents": "d09dbb0fe37a85f6caf0286c46673627c07aa354",
+        "title": "handoff: record fingerprint V1 pre-t0 findings",
+        "refs": "code project",
+        "status": "HANDOFF",
+        "observed": "Identify missing policy fields and unaccounted retry.",
+        "impact": "Two blockers to t0.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "81463168371069f8c31750f13a105f78d90d9214",
+        "utc": "2026-09-18T11:20:57Z",
+        "parents": "fab2318a5323c7ea55c35e245973e4fe5924f6e9",
+        "title": "governance: classify fingerprint gaps as capture-integrity blockers",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Classify hidden retry and incomplete serialization as capture-integrity blockers.",
+        "impact": "Existing raw capture operational remains separate.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "54d22a612e66dcfa152b184310852f604b45ca11",
+        "utc": "2026-09-18T11:21:05Z",
+        "parents": "81463168371069f8c31750f13a105f78d90d9214",
+        "title": "governance: record capture-integrity blockers before t0",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Add active blockers to addendum.",
+        "impact": "No observation authorized.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "58acbcd78ef0e29a382b5e5818aa90f66955f031",
+        "utc": "2026-09-18T11:21:17Z",
+        "parents": "54d22a612e66dcfa152b184310852f604b45ca11",
+        "title": "build: close capture-integrity blockers before continuity t0",
+        "refs": "code project",
+        "status": "MANDATE",
+        "observed": "Close both blockers, prospective scheduler transitions and one-to-one accounting.",
+        "impact": "Implementation requested.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c1a955316055aaf6c1b28853e21ed07e36e55f6a",
+        "utc": "2026-09-18T11:21:30Z",
+        "parents": "58acbcd78ef0e29a382b5e5818aa90f66955f031",
+        "title": "handoff: persist pre-t0 capture-integrity blockers",
+        "refs": "code project",
+        "status": "HANDOFF",
+        "observed": "Record blockers; no retroactive revocation of raw probe.",
+        "impact": "Preserve boundaries.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "b89743d4d59f8baa7e382c8e6e9d54d8f7f1ed4e",
+        "utc": "2026-09-18T11:35:25Z",
+        "parents": "c1a955316055aaf6c1b28853e21ed07e36e55f6a",
+        "title": "p0: close both pre-t0 capture-integrity blockers and materialize fingerprint V1",
+        "refs": "code project",
+        "status": "REPAIR",
+        "observed": "Remove nested retry; single-use request permit; canonical policy classification complete by construction; fingerprint includes code/launcher.",
+        "impact": "Builder reports closures; independent follow-up finds more defects.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d1b164fe304b1f28e1d574f09deafd5b1d177683",
+        "utc": "2026-09-18T11:52:08Z",
+        "parents": "b89743d4d59f8baa7e382c8e6e9d54d8f7f1ed4e",
+        "title": "p0: pre-t0 rodage, and the two defects it found",
+        "refs": "code project",
+        "status": "REPAIR_LIVE_RECEIPT",
+        "observed": "Rodage reveals EDGAR filter prefix match and clean-root boot TypeError; local form classification and explicit build-field filter.",
+        "impact": "231 offline tests had missed these according to commit; short rodage not continuous proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "43364b4c9b35020be70cded6731572084dadfa13",
+        "utc": "2026-09-18T19:30:53Z",
+        "parents": "d1b164fe304b1f28e1d574f09deafd5b1d177683",
+        "title": "p0: close RETROSPECTIVE_AUDIT_CAN_FALSE_PASS with an obligation ledger",
+        "refs": "code project",
+        "status": "REPAIR",
+        "observed": "Named durable obligations; forward-only matching, consume attempts once, supersession before due time with permitted cause.",
+        "impact": "Prevents three false retrospective PASS cases; no temporal proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9ad8c14ea7e72c954045b032f8f107deda33d26e",
+        "utc": "2026-09-18T19:32:03Z",
+        "parents": "43364b4c9b35020be70cded6731572084dadfa13",
+        "title": "p0: regenerate sec_collector_state schema for open_obligation_id",
+        "refs": "code project",
+        "status": "SCHEMA",
+        "observed": "Expose open_obligation_id in collector state schema.",
+        "impact": "Contract alignment.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "d23ab945d33da6893223998fa2994989c51d080b",
+        "utc": "2026-09-18T19:36:32Z",
+        "parents": "9ad8c14ea7e72c954045b032f8f107deda33d26e",
+        "title": "p0: close LIFECYCLE_PROVENANCE_NOT_AUTHORITATIVE",
+        "refs": "code project",
+        "status": "REPAIR",
+        "observed": "Missing service-manager provenance defaults manual; supervisor death marker; effective overrides bound to fingerprint.",
+        "impact": "Environment identity alone still insufficient; later operator restart challenge.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1450af4a7352ccbe938030a49f774c33b7d61a80",
+        "utc": "2026-09-18T20:04:35Z",
+        "parents": "d23ab945d33da6893223998fa2994989c51d080b",
+        "title": "p0: close VISIBILITY_FIREWALL_REGRESSION, add verification provenance, second rodage",
+        "refs": "code project",
+        "status": "REPAIR_CI_SUCCESS",
+        "observed": "Remove exposed scientific volume proxies; preserve irreversible exposure; verify tree digest; second rodage.",
+        "impact": "Two archived green gates, no t0. Tests not rerun here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8d5dbb41559c4716e94d5290b6ae979a8b96143c",
+        "utc": "2026-09-19T01:08:05Z",
+        "parents": "1450af4a7352ccbe938030a49f774c33b7d61a80",
+        "title": "p0: make the systemd start cause unambiguous and verify the materialized fingerprint",
+        "refs": "code project",
+        "status": "REPAIR_CI_SUCCESS",
+        "observed": "Operator restart distinguished; compare active/materialized fingerprint; final pre-t0 rodage reports ready but t0 not declared.",
+        "impact": "PR17 closed unmerged; two green historical gates cannot transfer to successors.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "08dcfc39b4b22e0b25e54edde7b6accbb2bc4502",
+        "utc": "2026-09-19T02:39:53Z",
+        "parents": "9b78f22c55e9dad77c0c22290965f6a5af64f515",
+        "title": "ci: include generated status in exact-head proof",
+        "refs": "project",
+        "status": "CI_FAILURE",
+        "observed": "Separate census sibling stages generated status in exact-head proof.",
+        "impact": "Run 35416321420 failure, not P0 continuity evidence.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "70515df7d6d516ebd81a1ae055c319a26589bb7e",
+        "utc": "2026-09-19T02:52:35Z",
+        "parents": "8d5dbb41559c4716e94d5290b6ae979a8b96143c",
+        "title": "p0: make lifecycle provenance conservative and widen fingerprint closure",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Require positive evidence of automatic cause; supervisor attested restart and exclusive fsync state.",
+        "impact": "Reject inferred starts; service deployment not shown.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "be5bf5b5837a1684343e9c5748922fb20bfbea61",
+        "utc": "2026-09-19T02:55:46Z",
+        "parents": "70515df7d6d516ebd81a1ae055c319a26589bb7e",
+        "title": "p0: make evidence reconstruction and budget reservations fail closed",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Append-only reservations, pre-send intent and state commits; reject invalid raw identities.",
+        "impact": "Run 35417097309 fails fail-closed check, subsequent tests skipped.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "8785f7ce7f6fecbf98374939807aa93362c6919e",
+        "utc": "2026-09-19T02:56:07Z",
+        "parents": "be5bf5b5837a1684343e9c5748922fb20bfbea61",
+        "title": "p0: preserve standalone limiter tests while binding production reservations",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Standalone limiter allows unbound test reservation; production binds attempt id.",
+        "impact": "No production execution verified.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "bfb620d9e62d60c185278a0556c845604e460ea7",
+        "utc": "2026-09-19T02:57:18Z",
+        "parents": "8785f7ce7f6fecbf98374939807aa93362c6919e",
+        "title": "p0: bind requests to obligations and make readiness fail closed",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "State cross-check with scheduler and durable identities; readiness fails closed.",
+        "impact": "Historical CI failure.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1a8800adc6e55b9a788dc92267bbffd0b6ac8093",
+        "utc": "2026-09-19T02:58:29Z",
+        "parents": "bfb620d9e62d60c185278a0556c845604e460ea7",
+        "title": "p0: reconcile obligations and network attempts by durable identity",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Reconcile exact obligation, budget reservation, intent and attempt; report only.",
+        "impact": "No t0 authority.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "baf9c4418cb97a8c698fb3ef4100a34b5860b51f",
+        "utc": "2026-09-19T02:59:18Z",
+        "parents": "1a8800adc6e55b9a788dc92267bbffd0b6ac8093",
+        "title": "p0: enforce real request deadlines and prevent discovery starvation",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Discovery priority over drain, finite positive policy values and real total deadline.",
+        "impact": "Historical CI failure.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "55828d5a7dabb2158421640d26d68f96c9bb78be",
+        "utc": "2026-09-19T03:01:41Z",
+        "parents": "baf9c4418cb97a8c698fb3ef4100a34b5860b51f",
+        "title": "p0: close protocol-visible acquisition proxies and bind effective service",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Effective systemd configuration validation, single-writer lock, suppress operational count proxies.",
+        "impact": "No actual deployment proven.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c5bd051961bcd625814cac3c330330ed94ac4652",
+        "utc": "2026-09-19T03:02:02Z",
+        "parents": "55828d5a7dabb2158421640d26d68f96c9bb78be",
+        "title": "p0: suppress shared control-plane activity proxies from public snapshots",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Suppress shared Control Plane/SEC activity proxies.",
+        "impact": "Visibility correction, not restored blindness.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "c1b8c250026a6535d3e581347b923ad7ecab7e66",
+        "utc": "2026-09-19T03:02:51Z",
+        "parents": "c5bd051961bcd625814cac3c330330ed94ac4652",
+        "title": "p0: fix supervisor constant generation and invalidate legacy inferred starts",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Mark legacy inferred scheduled starts and supervisor-failure restart invalidating.",
+        "impact": "Small exact diff; no retroactive certification.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "706d6a489bcb08f398505e25d2731c4dfea61c98",
+        "utc": "2026-09-19T03:03:33Z",
+        "parents": "c1b8c250026a6535d3e581347b923ad7ecab7e66",
+        "title": "p0: bind CI verification to the exact checked head and full verified tree",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Exact Git tree, head and CI attempt provenance for verification artifact.",
+        "impact": "Run 35417468396 fails identity check, rest skipped.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "4e1b6e3d97cc36e995216bed833ec0f30aca02dc",
+        "utc": "2026-09-19T03:04:27Z",
+        "parents": "706d6a489bcb08f398505e25d2731c4dfea61c98",
+        "title": "p0: remove literal escape from supervisor constants",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Replace literal escaped newline with two valid supervisor constant lines.",
+        "impact": "Syntax correction; CI still failed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "9a07b529795b5cfe0c65953ce62771e853263e12",
+        "utc": "2026-09-19T03:05:06Z",
+        "parents": "4e1b6e3d97cc36e995216bed833ec0f30aca02dc",
+        "title": "p0: import durable-state locking and staging dependencies",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Import fcntl and tempfile for locking/staging.",
+        "impact": "Dependencies only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "1c0307ab3a147a5f967d5c87b7bcba498bf42132",
+        "utc": "2026-09-19T03:06:10Z",
+        "parents": "9a07b529795b5cfe0c65953ce62771e853263e12",
+        "title": "test: add production-path adversarial regressions for pre-t0 P0",
+        "refs": "project",
+        "status": "TEST_CODE",
+        "observed": "Adversarial production-path regressions including tampered fingerprint body.",
+        "impact": "Run failure, test execution not inferred.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "33e181625baffae3afe83e8e1a2363c9a7d57b8e",
+        "utc": "2026-09-19T03:06:43Z",
+        "parents": "1c0307ab3a147a5f967d5c87b7bcba498bf42132",
+        "title": "schema: bind SEC attempts to scheduler obligations",
+        "refs": "project",
+        "status": "SCHEMA",
+        "observed": "Attempt schema includes obligation_id.",
+        "impact": "Contract alignment.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "497b707a7c8bcf3a0b2bd60068c0a4ead804243b",
+        "utc": "2026-09-19T03:12:00Z",
+        "parents": "33e181625baffae3afe83e8e1a2363c9a7d57b8e",
+        "title": "p0: close orphan-child runtime binding and state-rollback gaps",
+        "refs": "project",
+        "status": "REPAIR",
+        "observed": "Parent-death signal, acquisition priority, state commit digest rollback guard, runtime binding and bounded decoded body.",
+        "impact": "Historical CI failure; no deployment.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "sha": "816b999832d3ebf8d5d535981f232147a2a257f9",
+        "utc": "2026-09-19T03:13:06Z",
+        "parents": "497b707a7c8bcf3a0b2bd60068c0a4ead804243b",
+        "title": "p0: make budget rollback visible and scope audit to active fingerprint",
+        "refs": "project",
+        "status": "REPAIR_CI_FAILURE",
+        "observed": "Budget rollback commitments, active fingerprint audit scope and unaccounted send detection.",
+        "impact": "Run 35417924166 identity/schema pass, status freshness fails, rest skipped.",
+        "financial_impact": "UNKNOWN"
+      }
+    ],
+    "next_sha": "3f65350caa37bf7bf76d3630d3b1a60fc9f44f58",
+    "next_index_line": 390
+  },
+  "coverage": {
+    "prior_first_adjudication": 219,
+    "prior_diff_triage_only": 101,
+    "new_first_adjudication": 68,
+    "first_adjudicated_total": 287,
+    "contiguous_individual_diff_prefix": 388
+  },
+  "primary_documents": [
+    {
+      "sha": "54d22a612e66dcfa152b184310852f604b45ca11",
+      "path": "governance/BLUE_P0_RAW_CAPTURE_CHECKPOINT_ADDENDUM_2026-09-18.md",
+      "blob": "4dbac6ed04f9b2420abccc3b589913cbe2e1bf0e",
+      "decision": "14-day minimum; qualifying calendar and externally attested lifecycle; t0 blocked by hidden retry and incomplete fingerprint"
+    },
+    {
+      "sha": "81463168371069f8c31750f13a105f78d90d9214",
+      "path": "governance/P0_ACQUISITION_CRITICAL_FINGERPRINT_V1.md",
+      "blob": "4f8b6eda87507e170f8d9f0840926d79e318e140",
+      "decision": "Complete policy serialization, one reservation per request per attempt, no narrowing after t0"
+    },
+    {
+      "sha": "8d5dbb41559c4716e94d5290b6ae979a8b96143c",
+      "path": "handoff/SEC_FORM4_P0_PRE_T0_RODAGE_FINAL_2026-09-19.json",
+      "blob": "90d38a9e2df49b97d7a64fb72f5a07950ebbaa1f",
+      "reported": "instrumentation ready, fingerprint match, t0 false, continuous service OPEN"
+    }
+  ],
+  "historical_job_checks": [
+    {
+      "runs": [
+        35294421867,
+        35294573490,
+        35294590034
+      ],
+      "focused": "success",
+      "unit": "failure",
+      "live": "skipped"
+    },
+    {
+      "run": 35294599076,
+      "unit": "success",
+      "demo": "failure",
+      "live": "skipped"
+    },
+    {
+      "run": 35294681224,
+      "job": 105444672370,
+      "proof": "success",
+      "live": "skipped"
+    },
+    {
+      "runs": [
+        35389460179,
+        35389468415,
+        35411679187,
+        35411680979
+      ],
+      "gate": "success",
+      "scope": "technical pre-t0 checks"
+    },
+    {
+      "runs": [
+        35417097309,
+        35417468396
+      ],
+      "identity": "failure",
+      "later_steps": "skipped"
+    },
+    {
+      "run": 35417924166,
+      "job": 105830036848,
+      "identity": "success",
+      "schema": "success",
+      "status_freshness": "failure",
+      "later_steps": "skipped"
+    }
+  ],
+  "process_correction": "Preserve distinct branch identities and compare exact workflow step rather than aggregate CI. No repeated retrieval of existing archive or wake payloads. Treat first-parent merge as integration evidence, not additional economic experiment. Historic service proof versus continuous-service observation separate.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
