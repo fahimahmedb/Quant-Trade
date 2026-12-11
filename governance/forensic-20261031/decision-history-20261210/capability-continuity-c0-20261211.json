@@ -1,0 +1,132 @@
+{
+  "schema": "historical-capability-continuity-v1",
+  "date": "2026-12-11",
+  "project_parent": "b3687dd2cc60ca58beb11a924222e45390c5f02e",
+  "code_subject": "303ab341826135550ad8dfab05f70bb71bd5b968",
+  "scope": "Static source and historical qualification proof; no code mutation or current runtime test.",
+  "concurrent_head_reconciliation": {
+    "previous": "33a2509cec320b7d2f996b468d91e18d60376e46",
+    "head": "b3687dd2cc60ca58beb11a924222e45390c5f02e",
+    "changed_paths": [
+      "research/edge_lab/research_seeds/gold_xauusd_fomc_session_transmission_l0.md",
+      "research/edge_lab/research_seeds/gold_xauusd_inventaire_ressources.md"
+    ],
+    "decision": "No overlap with forensic inventory or router; append only."
+  },
+  "findings": [
+    {
+      "id": "C0-MEMBRANE-NON-CARRY",
+      "decision": "BLOCK_CLAIM_OF_EQUIVALENCE; REOPEN_SCOPED_NR",
+      "path": "research/research_os/expansion/scientific_adjudication.py",
+      "historical_repair_commit": "5dba2d8113df33cc77dd6e6ed0e8e38b9bebf879",
+      "qualified_subject": "c028bc866d8dbca56028b4b859b00d34bfb7dbe1",
+      "qualified_blob": "7ead9784fecf56b66a5a0552815fc376b90c0939",
+      "current_blob": "7ca2c4ae464421196844a4c43a78cb38f725deb0",
+      "same_current_blob_at": [
+        "ebc72b9fd14f91420c37e0b7607f9fb584a289a",
+        "fd3f8ce77d3a2f20cc5954c184c4487b44dac1d3",
+        "b4a04897d8943386022a4c7ce6f26af094abb5da"
+      ],
+      "kernel_path": "research/research_os/expansion/_scientific_adjudication_c0.py",
+      "kernel_blob_equal": "3f0e1b7bae53e9513f0061cabcfae2505a6795f3",
+      "executed_static_comparison": {
+        "functions": [
+          "validate_factory_ref",
+          "validate_cross_examination_ref",
+          "validate_validator_ref",
+          "validate_red_team_ref",
+          "validate_independence_ref",
+          "validate_qualified_negative_ref",
+          "validate_adjudication"
+        ],
+        "historical_full_ref_guards": 7,
+        "current_adapter_full_ref_guards": 0,
+        "current_kernel_partial_guard": "CrossExaminationRef.axes only",
+        "result": "7/7 named historical full-reference calls absent; same underlying kernel."
+      },
+      "historical_test": {
+        "path": "tests/test_c0_ref_outcome_membrane.py",
+        "blob": "c461564699d8421e2ed6823365a5ebd97dce2334",
+        "current_path": "404 at exact code SHA",
+        "candidate_run": 40437576402,
+        "candidate_job": 121969838333,
+        "candidate_conclusion": "success",
+        "attestation_subject": "13721384fe5b94b0136fb4548192e05d5e34e605",
+        "attestation_run": 40437918834,
+        "attestation_job": 121970986243,
+        "attestation_conclusion": "success",
+        "focused_log_blob": "97b414bb26d160dcec9f829ce790115a0c391d09",
+        "focused_result": "38 tests OK",
+        "attack_log_blob": "a60bc78d003f739c90095ae66d6025ac9b17d92b",
+        "synthetic_alias": "$.audit.nested[0].return_series",
+        "historical_result": "REJECTED in all four public/inner validation/composition entrypoints"
+      },
+      "current_workflow": {
+        "blob": "e91f8f7b86ce2244b157ef17b2905ebf5134edb4",
+        "invokes": "tests.test_wave2_c2_scientific_adjudication",
+        "fixture_blob_equal": "4dc43efa149de2b3fce6294c0010b885e7f0f457",
+        "new_membrane_test_path_invoked": false
+      },
+      "current_execution_test": "NOT_RUN",
+      "actual_runtime_usage": "UNKNOWN"
+    },
+    {
+      "id": "C0-SEMANTIC-INDEPENDENCE-NON-CARRY",
+      "decision": "BLOCK_CLAIM_OF_EQUIVALENCE; REOPEN_SCOPED_NR",
+      "repair": "a8339a02f070a9697172dfa3cbe1d4d9bacf96ba",
+      "static_result": "Historical _confirmation_count present; current absent; bind_independence_ref delegates directly to same kernel.",
+      "kernel_condition": "independent_confirmation = structural_proven and support_relation == \"PRIMARY_SOURCE_RECONSTRUCTION\"",
+      "kernel_review_default": "NOT_PROVEN",
+      "historical_required_review": "PROVEN_INDEPENDENT_SEMANTIC_REVIEW",
+      "current_execution_test": "NOT_RUN",
+      "actual_runtime_usage": "UNKNOWN"
+    },
+    {
+      "id": "PRESERVED-ANCHORS",
+      "decision": "NO_CHANGE_REQUIRED_FOR_EXACT_BLOB_IDENTITIES",
+      "anchors": [
+        {
+          "path": "src/autonomous_research/codex_adapter.py",
+          "historical_subject": "e2d8f0c5679bc52c5d22a993dab2d0f50d14681a",
+          "blob_equal": "b1ff5dc1bce5e1e47580f60c11be048d34dfd990"
+        },
+        {
+          "path": "scripts/demo_quant_system.py",
+          "historical_subject": "c787113ca55b2b2b1f9ab1ef5860eccc168a3e5f",
+          "blob_equal": "02845b9de4e39ad03c165cacd92efcd57e205dce"
+        }
+      ],
+      "changed_tests": [
+        {
+          "path": "tests/test_quant_system.py",
+          "historical_blob": "edb60ac4e38f4e889fc14bb725928c2938c26c71",
+          "current_blob": "5005609af3c2a6032a1df86266527df9edf359a4",
+          "observation": "Old named replay tests remain; no new execution."
+        },
+        {
+          "path": "tests/test_f4_f5_terminal_continuation.py",
+          "historical_blob": "8b875851baa15fffff882454b2e7f3933f049731",
+          "current_blob": "7bc2ec0f87e451bb55e72a02774e3dae33964184",
+          "observation": "Named F5 test remains; no new execution."
+        }
+      ],
+      "wp2": {
+        "historical_subject": "d40053bd112164826273a866199e2941259919b0",
+        "path": "continuity/wp2_binding/synthetic_binding.py",
+        "historical_blob": "736194414aa7d6fb5e80cfead12b4e2bdad72979",
+        "current_path": "404",
+        "decision": "PARK contested historical claim; not proven runtime capability loss."
+      }
+    }
+  ],
+  "challenge": "Same kernel plus absent adapter checks disproves source equivalence of examined pair. Other external callers may protect inputs; actual exposure remains UNKNOWN. Non-carry from a separate rail, not proven post-deployment deletion.",
+  "next_action": "Isolated exact-current synthetic membrane and semantic-count repro. If reproduced, port only two guard repairs and tests and qualify scoped NR; do not activate or alter unrelated code. History-only task leaves implementation unchanged.",
+  "router_blob": "45984e9a8de5480a5baab8d4b6c64d27ebedb06c",
+  "limits": {
+    "new_python_runtime_test": false,
+    "real_protected_outcome_access": false,
+    "production_state_mutation": false,
+    "capital_action": false,
+    "inventory_counts_unchanged": true
+  }
+}
