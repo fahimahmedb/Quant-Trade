@@ -287,3 +287,89 @@ Chemins source : `3650326613-png/dukascopy_xauusd_1m_data/xauusd/{bid,ask}/m1/xa
 ### F. Blocages et décision
 
 Historique [marges CME GC](https://www.cmegroup.com/clearing/risk-management/files/GC-2020-to-present.pdf) trouvé, mais extraction texte et rendu PDF renvoient des dates et montants différents (GC-01 30 juin 2026 20115 vs 31 mars 2026 32534). BLOCK : obtenir une version stable, distinguer annonce et date d'effet avant étude événementielle ; endogénéité de la marge à la volatilité. BLOCK pour transactions/carnet COMEX authentiques et options courtes historiques : droits et accès non établis. UNKNOWN pour référence de KO du produit réel, prix exécutables et rentabilité. Aucun achat de données ni ordre passé. Prochaine action utile : acquisition d'une série stable d'annonces de marges, ou d'un flux COMEX horodaté autorisé ; protocole fixé avant résultats pour tester l'incrément par rapport au prix et à l'abstention. Pas de retuning sur les mêmes échantillons, pas de promotion.
+
+## 2026-12-11 — Exploitation Astra: transmission intermarchés, contrôle des prix et pilote marges COMEX
+
+Status L0 / NON_AUTHORITATIVE_RESULT / DESIGN_ONLY. Fresh project HEAD 5584550d628e974619960c48841f27f69bb9f8e9; code HEAD 303ab341826135550ad8dfab05f70bb71bd5b968; parent journal blob 1dd3240ea0913cf02685bc8421cbb19ef675caa8; Astra inventory blob 2da486debd91606d06035ca2e647a17216df009d. Reuse earlier executed COT, spread and opening-range experiments; no rerun absent material contradiction. Push permission checked; public repository, no personal account data. Research simulations only, no trading, admission, promotion or changes to code.
+
+### A. FX transmission — H4
+
+Sources tohaitrieu/market-history: data/commodities/GOLD/GOLD-H4.csv bfd77285a7527f817a01df32e992e2e6f63b3673; data/forex/EURUSD/EURUSD-H4.csv c58e2c782fcc744fdf85bab2ca8b80ea74f59c58; data/forex/USDJPY/USDJPY-H4.csv 4ad2bde15da2294106b3f4f538b6efc001d4933f. 2014–25: 18502/18682/18682 OHLC-valid chronological rows, 18501 common timestamps; actual provider time zone not certified. Require six prior consecutive H4 returns for all assets and two future H4 gold bars (second for delay). Features log close returns over 1/3/6 bars, training-only standardized ridge lambda=1 unnormalized SSE, intercept unpenalized. Target next H4 close/current close log return. Training 2014–16 n3299, fixed evaluation 2017–20 n4332 and 2021–25 n5585, not pristine holdout. Contemporary one-bar gold regression on EURUSD/USDJPY, residual or gold shock below train mean−2SD; SD residual .0031139159, gold .00366277235. Long if model prediction >0 or corresponding shock trigger. Fixed synthetic EUR200, relative barrier 4.0625%, underlying +1% target or next close; adverse ordering KO-first, 1 EUR/order, 2 round-trip, 5bp each leg additional stress. No issuer quote, funding, FX conversion or execution assurance.
+
+Contemporaneous EURUSD correlation +.40054/+.39665, USDJPY -.46663/-.37931, next H4 +.01391/+.01638 and -.02793/-.01829 respectively. Residual vs next return .003786/.003617. Combined out-of-sample R2 vs zero .00362348/-.00783001, price-only -.00028615/-.00077290. Monthly block bootstrap 3000 draws LCG seed 20261211, percentile 95% interval MSE(price)-MSE(combined) early [-4.76979e-8,1.73818e-7], late [-1.79945e-7,-3.37428e-8]. Exploratory, no multiplicity correction.
+
+| Rule | 2017–20 n | Net/stress EUR | 2021–25 n | Net/stress EUR |
+| --- | ---: | ---: | ---: | ---: |
+| ALL | 4332 | -5783.56/-27227.76 | 5585 | -7850.84/-35271.18 |
+| PRICE | 1351 | -2232.96/-8953.53 | 1766 | -2616.47/-11280.69 |
+| FX | 1997 | -2042.26/-11920.45 | 2521 | -3585.93/-15947.02 |
+| ALL_MODEL | 1958 | -2249.29/-11950.78 | 2505 | -3137.80/-15428.46 |
+| PRICE_SHOCK | 80 | -16.12/-399.86 | 163 | -612.21/-1386.66 |
+| FX_RESIDUAL_SHOCK | 85 | -415.56/-823.51 | 192 | -545.07/-1482.01 |
+
+NO_TRADE=0; ALL one proxy KO early, none late; no KO in filtered rules, not safety. All filtered x10 stress and one-H4 delayed stress negative. PARK these specific rules; FX remains explanatory context, no causality claimed.
+
+### B. Silver/gold — 15m signal, 1h payoff and minute bid/ask check
+
+getdata-finance/xauusd-15m-ohlcv-metals-historical-data/XAUUSD_15m.csv blob 1a30da07131271a3198452014b87452700d0b8e0 (11989 rows); getdata-finance/xagusd-15m-ohlcv-metals-historical-data/XAGUSD_15m.csv blob 7670f9312e609129c0e3055c4c746b8efd46dcc8 (12009 rows). Mar26–Sep25 2026. Origins :45 bar start, six prior contiguous returns for both metals, five future gold bars (last for delay); train Apr–May n837, test Jun–Jul n896 and Aug–Sep n800. Same ridge/2SD shock rules and synthetic payoff except 1h target horizon, 15m delay. Residual against contemporary silver one-bar return. Simultaneous gold/silver r .835125/.858098/.846442 (train/test1/test2), silver vs future gold hour -.02377/-.03340/-.04056; residual .00378/-.05538/-.01501. Price/silver/combined R2 against zero on evaluation -.00325065/-.00774271/-.00446882 then -.00432387/-.00968567/-.00960805. Net/stress EUR on test1/test2:
+| Rule | n1 | net/stress1 | n2 | net/stress2 |
+| --- | ---: | ---: | ---: | ---: |
+| ALL | 896 | -2501.97/-6900.08 | 800 | -1423.85/-5348.08 |
+| PRICE | 249 | -647.81/-1862.96 | 189 | -396.61/-1324.10 |
+| SILVER | 342 | -915.20/-2587.88 | 248 | -591.26/-1806.50 |
+| COMBINED | 373 | -937.09/-2756.83 | 257 | -643.68/-1903.18 |
+| PRICE_SHOCK | 24 | +.30/-114.81 | 14 | -10.82/-79.73 |
+| RESIDUAL_SHOCK | 24 | -41.66/-157.28 | 14 | +51.50/-17.46 |
+All stress/delayed stress negative, no KO, no trade zero. Silver independent price validation unavailable.
+
+Minute source 3650326613-png/dukascopy_xauusd_1m_data/xauusd/{bid,ask}/m1/xauusd_{bid,ask}_m1_YYYY_MM.csv. May calibration of offset -60..60min step15: zero best, 1921 matching 15m returns, MAE .00006550 vs runner-up .00146207. June/Aug confirmation zero, 2004/1289 returns, MAE .00005596/.00005126. Entry ask open one minute after hourly signal, next 60 bid bars, 1% target relative to ask and barrier on bid low, 2 EUR fees, no hypothetical added spread. All minutes paired, no all-flat windows, bid<=ask open/close; no issuer-specific execution. June 435 and August (partial through Aug20) 280 windows, mean open spread 1.4772/1.4503bp. Net EUR June/Aug: ALL -1874.96/-295.90; PRICE n133/56 -645.31/-158.45; SILVER n175/87 -708.17/-205.71; COMBINED n188/92 -687.03/-193.50; PRICE_SHOCK n14/5 -52.88/+46.64; RESIDUAL_SHOCK n11/5 -94.60/+22.31. No proxy KO. PARK fixed entries; silver remains context candidate, price source caveat below.
+
+### C. Material data integrity issue and event cross-check
+
+H1 reference sepaulresearch/market-datasets/data/xauusd/xauusd_raw_spread_h1.csv blob 6e8529e95d54d68acb5c70107e76f0f9e554db6a vs matched Dukascopy minute midpoint at hourly close and GetData 15m price. Absolute relative mean errors:
+| Month | n hourly matches | H1 vs Dukascopy | H1 vs GetData |
+| --- | ---: | ---: | ---: |
+| May | 476 | .0000347059 | .0096136901 |
+| June | 498 | .0000398156 | .0041423401 |
+| August partial | 317 | .0000401719 | .0036890853 |
+GetData/Dukascopy price ratio median 1.012346/1.002980/1.004026; ranges .999848–1.015137, .991431–1.004198, 1.001856–1.004654. Cause UNKNOWN; not proof of manipulation. H1 and minute archive upstream independence not established. Clock agreement is not price-level agreement. QUARANTINE GetData 2026 absolute prices for barrier/contract/execution claims; preserve past relative results as provisional, not automatically invalidated.
+
+Actual 2026 event replay versus getdata-finance/xauusd-1m-ohlcv-metals-historical-data/XAUUSD_1m.csv blob 6391a49f9cb12d6ef82ac930ba15334fb9749609. Eight of ten complete 60 pre +180 post minute windows, OHLC and bid<=ask open/close checks; Sep11 CPI and Sep16 FOMC absent (both Sept bid/ask files return 404). UTC 12:30 CPI /18:00 FOMC. Signals use old OHLC or averaged bid/ask OHLC (extrema only proxy); fixed pre entry announcement-minute open not certified prior to release; drop1/5/15/30 if corresponding close <=-0.25% vs pre-close; rebound first15 decline>=.25%, close retraces >=1/3 and remains below pre-close; unconditional post1 open following first completed minute. Buy ask, sell bid, same capital, barrier, fees and target; deadline 180min; conservative KO ordering; +1min delay. All seven rule trigger decisions agree on 8/8 events across sources; initial return signs agree 8/8; no proxy KO.
+
+| Date/type | old first minute | bid/ask midpoint first minute | old pre/net EUR | bid/ask pre/net | old post1 | bid/ask post1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 04-10 CPI | +.00285351 | +.00285461 | 12.3357 | 10.7356 | -1.71308 | -2.96878 |
+| 04-29 FOMC | -.000900844 | -.000779246 | -5.49563 | -7.28965 | -1.05987 | -2.78004 |
+| 05-12 CPI | -.000783481 | -.000862858 | -44.25254 | -46.35229 | -40.42552 | -41.94858 |
+| 06-10 CPI | +.00706204 | +.00671843 | 47.23057 | 47.23057 | -51.97902 | -51.94114 |
+| 06-17 FOMC | -.00735936 | -.00729033 | -139.49682 | -141.27822 | -104.01707 | -105.29386 |
+| 07-14 CPI | +.01468765 | +.01427549 | 47.23057 | 47.23057 | -6.81659 | -9.31666 |
+| 07-29 FOMC | +.00799752 | +.00801845 | 47.23057 | 47.23057 | -11.95172 | -15.13631 |
+| 08-12 CPI | -.00731036 | -.00754715 | -7.61433 | -10.47054 | 47.23057 | 47.23057 |
+Totals pre -42.83/-52.96, post1 -170.73/-182.15. Prior window mean level error across events .00016220 to .01444066. June17 drop15 new +47.23 becomes -48.27 at +16min; drop30 -43.64 becomes +47.23 at +31min. June10 initial entry +47.23 becomes -51.94 after first minute. No selection using unverified consensus; post1 is unconditional, not reproduction of V4 macro selector. Relative replay broadly preserved; latency fragility demonstrated. Python local receipt arithmetic and sign check passed, transcribed CSV SHA256 2232748386465b08c4d8d6870fb85af8a493c76f7d876a2c35acd36bbb9cc1d6. Raw calculations executed in connector JS; not a full local raw Python rerun.
+
+Minute source blobs bid/ask:
+| Month | bid | ask |
+| --- | --- | --- |
+| 2026_04 | ffe75abc4fda834b9368c7b25687e4e0f2e1baec | 27cc91ab3944eb320a926503889d85b4317d997f |
+| 2026_05 | 7adc7eb29dff4fef02784d16c670a7ca5ddfb52f | a674e93c59967a5e9a8a83a24a7affb89600da4a |
+| 2026_06 | 3ffcf63c7fe50aa0eb20830f70316231d71b8c8a | c75fbc087c1fcccd9e5e59db7d98ff41b7e8ea49 |
+| 2026_07 | 0c992d59888d6ba032793570b7ccb2ded0d0407d | 4eeec64cf4f74ead2e912f5326d0135b69d89408 |
+| 2026_08 | eac2cab31176755f93109dff6127c5aa92090319 | 0d2a7493bf3a5f44e69bd1443fbf71319b01091a |
+
+### D. CME margins — new primary-document route and exploratory pilot
+
+Aggregate PDF conflict in previous section bypassed with individual CME clearing notices 24-334,25-108,25-129,25-329. Original GC Non-HRP first-month table entries checked by screenshots, effective date after close verified from covers/text; April cover screenshot unavailable, date corroborated by regulatory notification. Excluded 24-100 and 24-112a because original table image unavailable. Not exhaustive. D1 price archive tohaitrieu/market-history/data/commodities/GOLD/GOLD-D1.csv blob e60b297a4c1daf54aaee2855d232c19ccc5d2d76; label +1 calendar day per earlier alignment, no exact notice-time identification. Pilot start at effective-day open after notice date, before effective close, target label = next three observed sessions. No trade strategy test, only path observation. 
+| CME notice | Notice/effective day | USD margin old/new | Notice day close return | Effective day open-close | Three-session return | Adverse excursion |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 24-334 | 2024-10-31/11-01 | 11000/11500 | -1.55958% | -.28461% | -.010932% | .709517% |
+| 25-108 | 2025-03-20/03-21 | 12500/13500 | -.090906% | -.69411% | -.796602% | 1.472318% |
+| 25-129 | 2025-04-03/04-04 | 14000/15000 | -.573089% | -2.43613% | -4.248385% | 5.078411% |
+| 25-329 | 2025-10-23/10-24 | 19000/20000 | +.669273% | -.336807% | -4.221963% | 5.829672% |
+4/4 negative effective-day return and 2/4 synthetic 4.06% adverse threshold touched in three sessions; selected increases only, convenience sample, no population inference, margins respond to volatility, macro confounding (including April tariff shock), no causal attribution. CME DataMine catalog offers historical margin CSV but no authorized dataset acquired; 2026 percentage-based methodology change requires normalization. Next: collect complete notices with notice timestamps/effective dates, both increases and decreases, deduplicate contracts, compare matched volatility/calendar controls before interpreting. Candidate only.
+
+### E. ETF source inspection and remaining blockers
+
+SPDR official historical archive XLSX endpoint identified (https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld), binary not accessible in this runtime; older CSV link returned bar-list PDF, not flows. Third-party bertfourie/gold-cot-dashboard/gld_data.json blob 381f91525bc1effcbcac25a5662cdf4a2a4046d6, 154 weekly rows; scripts/etf.py blob 56df08642fcfcc419a4fd082ae68f4ff20f29a58 computes estimated tonnes = total_net_assets/gold_spot/32150.7466 and groups dates by last previous Friday (possible backdating). REJECT as actual historical holdings/PIT flow data. Do not equate holding changes with flows. No ETF predictive replay. COMEX authenticated trades/order book, short-dated options, true issuer quotes, precise historical release vintages and Sep minute archive remain BLOCK/UNKNOWN. Mac unavailable, no purchase or credentialed access. Large batch of 22 calls failed; split into smaller batches and executed. No automatic task, no continuous execution claim. 
+
+Decision: keep FX/silver as context, PARK tested entries; flag GetData absolute level issue for all downstream use, use matched bid/ask and independent references for relative replay; preserve prior evidence not overwrite. CME pilot justifies systematic acquisition, not an edge. Next useful work: complete margin-notice set with matched controls or authorized point-in-time COMEX/option data; stop if data missing and continue independent tasks. No further tuning on exposed samples. No economic gain demonstrated, no scientific admission or production change.
