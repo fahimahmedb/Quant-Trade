@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned patch scanned programmatically, excerpts retained; not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "94c3a9891dd7390d26061144631ba3c5047ae055",
+  "commit_review": {
+    "count": 13,
+    "cumulative_count": 281,
+    "rows": [
+      {
+        "sha": "68cbc3728a6bcf7d78986e1a80862d97ac6320e1",
+        "utc": "2026-09-17T13:34:22Z",
+        "parents": "b278d9382ead4d10a7baf0c592cb1e06fe4ccad9",
+        "title": "governance: mark D08 power-floor boundary superseded for Route B lineage",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md",
+              "patch_chars": 2348,
+              "added_lines": 14,
+              "removed_lines": 4,
+              "added_excerpt": [
+                "+**Status:** SUPERSEDED_FOR_THIS_LINEAGE — HISTORICAL ROUTE-A ARTIFACT — ASTRA-CORRECTED  ",
+                "+**Purpose:** historical/candidate contract for a one-sided pre-D07 raw-observation power floor. It is not an active dependency of the current Route-B lineage.",
+                "+`BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md` selected `ROUTE_B_FINAL_PROTOCOL_ONLY` and retired pre-D07 global power-floor authority for the current Form 4 lineage after `RD2_UNIFORM_FLOOR_TRIVIAL`.",
+                "+- `T_SPY_SIMPLE_EXCESS_20` remains useful as the primitive gross scientific outcome concept through D09 EC1.",
+                "+- The floor-transform admission, floor instantiation, source-coverage and carry-forward-impossibility clauses below are not current-lineage obligations.",
+                "+- No numerical floor-source work is authorized from this artifact.",
+                "+- A future new lineage may reactivate these rules only through a new Blue decision with independently justified assumptions and an exposure-safe pre-freeze.",
+                "+`STATUS_CURRENT_LINEAGE = SUPERSEDED_FOR_THIS_LINEAGE`.",
+                "+The historical text below is preserved because it remains correct for the Route-A problem it was written to govern.",
+                "+## 11. Historical status gate",
+                "+Under a Route-A lineage this artifact would remain a `FREEZE_CANDIDATE` until D09 resolved:",
+                "+For the current Route-B lineage this gate is not active."
+              ],
+              "removed_excerpt": [
+                "-**Status:** FREEZE CANDIDATE — ASTRA-CORRECTED — `DELTA_COORDINATE_COMPATIBILITY_GATE` OPEN  ",
+                "-**Purpose:** bound the outcome transform space used only to construct a one-sided lower bound on required **raw observation count** before final D08 inference is frozen.",
+                "-## 11. Status gate",
+                "-This artifact remains `FREEZE_CANDIDATE`, not authority-bearing for the power floor, until D09 resolves:"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "1a443b35caa4d2af47ac020167ec8f76e63132f8",
+        "utc": "2026-09-17T13:34:48Z",
+        "parents": "68cbc3728a6bcf7d78986e1a80862d97ac6320e1",
+        "title": "governance: mark D08 external transport superseded for Route B lineage",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D08_EXTERNAL_LOWER_BOUND_TRANSPORT_CONTRACT.md",
+              "patch_chars": 2768,
+              "added_lines": 17,
+              "removed_lines": 7,
+              "added_excerpt": [
+                "+**Status:** SUPERSEDED_FOR_THIS_LINEAGE — HISTORICAL ROUTE-A CONTRACT — ASTRA-CORRECTED  ",
+                "+**Purpose:** historical contract governing external evidence used to build a pre-D07 lower bound on raw observations required. It is not an active dependency of the current Route-B lineage.",
+                "+`BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md` selected `ROUTE_B_FINAL_PROTOCOL_ONLY` and retired current-lineage pre-D07 power-floor authority after `RD2_UNIFORM_FLOOR_TRIVIAL`.",
+                "+- this contract remains scientifically valid for the Route-A problem it was written to govern;",
+                "+- external numerical floor-source search remains **NOT AUTHORIZED**, now because the route itself is retired rather than because prerequisite gates are merely incomplete;",
+                "+- its one-sided source-minimum, lower-bound transport and anti-false-kill rules must not be imported into final Route-B inference unless a separate Route-B contract independently justifies them;",
+                "+- a future new lineage may reactivate this contract only through a new Blue decision with independently justified assumptions and proper exposure-safe pre-freeze.",
+                "+`STATUS_CURRENT_LINEAGE = SUPERSEDED_FOR_THIS_LINEAGE`.",
+                "+The historical Route-A contract follows unchanged in substance.",
+                "+## 16. Historical D05 interface",
+                "+Under an active Route-A lineage D05 would consume only:",
+                "+D05 would not source-shop, inspect transform/source argmins, or construct an effective-sample proxy.",
+                "+**Historical Route-A invariants**",
+                "+For the current Route-B lineage these invariants have no active consumer and are `N/A_CURRENT_LINEAGE`."
+              ],
+              "removed_excerpt": [
+                "-**Purpose:** define ex ante when external evidence may supply authority-bearing ingredients for `N_RAW_REQUIRED_FLOOR`.",
+                "-Source search remains blocked until the D08 delta gate, D09 MEUE mapping dependency, raw-count power formulation, source-search rule and uncertainty treatment are resolved.",
+                "-## 16. D05 interface",
+                "-D05 consumes only:",
+                "-D05 does not source-shop, inspect transform/source argmins, or construct an effective-sample proxy."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "f1b9f6dabdb1c3ac6edfd3389850c31342c80aab",
+        "utc": "2026-09-17T13:35:16Z",
+        "parents": "1a443b35caa4d2af47ac020167ec8f76e63132f8",
+        "title": "governance: retire D09 power-floor dependency for Route B lineage",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_MEUE_POWER_FLOOR_DERIVATION_DEPENDENCY.md",
+              "patch_chars": 17578,
+              "added_lines": 82,
+              "removed_lines": 102,
+              "added_excerpt": [
+                "+**Status:** SUPERSEDED_FOR_THIS_LINEAGE — HISTORICAL ROUTE-A DEPENDENCY — ASTRA-CORRECTED  ",
+                "+**Nature:** historical specification dependency for a pre-D07 power floor. It is not the active D09 blocker list for the current Route-B lineage.",
+                "+`BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md` selected `ROUTE_B_FINAL_PROTOCOL_ONLY` and retired the global pre-D07 power-floor route after `RD2_UNIFORM_FLOOR_TRIVIAL`.",
+                "+The current common economic coordinate/root semantics are now controlled by:",
+                "+`D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`.",
+                "+The remaining Route-B D09 obligations are controlled separately by:",
+                "+`D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md`.",
+                "+- `MEUE_POWER_FLOOR_MAP` over the full deployment domain;",
+                "+- `THETA_POWER_FLOOR`;",
+                "+- joint infimum optimization across the Route-A domain;",
+                "+- external power-floor transport dependencies;",
+                "+- power-floor deployment-domain expansion/contraction authority;",
+                "+- floor-recipe contamination firewall.",
+                "+The historical clauses below remain correct for a future lineage that independently re-authorizes Route A. They must not be imported into Route B merely because they were previously frozen.",
+                "+`STATUS_CURRENT_LINEAGE = SUPERSEDED_FOR_THIS_LINEAGE`.",
+                "+Dependency-pull from D05/D08 reached D09 and found that the conceptual decision was not represented by a standalone hash-addressable derivation object.",
+                "+- `MEUE = BEEE + predetermined conservative economic margin`;",
+                "+- economic mapping is geometry/execution aware;",
+                "+- D09 power consumes MEUE rather than allowing D05 to tune it.",
+                "+Astra additionally established that a Route-A one-sided D05 theorem must use a raw-observation requirement rather than an unproven effective-sample bridge."
+              ],
+              "removed_excerpt": [
+                "-**Status:** DECIDED_NOT_SPECIFIED — ASTRA-CORRECTED — BLOCKING CONSUMABLE POWER-FLOOR AUTHORITY  ",
+                "-**Nature:** specification/execution of already-decided D09 semantics, not a reopening of D09's economic decision.",
+                "-Dependency-pull from D05/D08 reached D09 and found that the conceptual decision is not yet represented by a standalone hash-addressable derivation object.",
+                "-Astra review additionally established that the one-sided D05 theorem must use a **raw-observation requirement**, not an unproven bridge from effective sample to raw observations.",
+                "-The repository does not yet expose an authority-bearing specification for the exact `delta` coordinate, root equation, deployment domain, execution-cost decomposition and deterministic MEUE mapping needed by D08.",
+                "-## 2. Required D09 specification outputs",
+                "-The downstream consumer must resolve to a hash-addressable artifact implementing the following objects.",
+                "-### 2.1 `DELTA_COORDINATE_COMPATIBILITY_GATE`",
+                "-This is a gate, not a confirmation exercise.",
+                "-If delta is not on the coordinate assumed by `D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md`, D09 does not redefine delta to fit D08.",
+                "-Instead D08 must return to transform admission using the true D09 coordinate.",
+                "-**Invariant:** `DELTA_MISMATCH_INVALIDATES_FLOOR_TRANSFORM_ASSUMPTION`.",
+                "-Define the exact economic value function and break-even equation.",
+                "-The contract must state:",
+                "-Research/program sunk costs remain outside the market/deployment MEUE unless an already-decided upstream rule explicitly places them there.",
+                "-The power-floor economic domain is not all theoretically executable capital.",
+                "-The intended-deployment component must resolve upstream to D02/D03 authority, not be invented inside D09 after D05 ceiling values or market outcomes are observed.",
+                "-The domain must name the dimensions that materially alter `Phi` or the statistical power object, including where applicable:",
+                "-This prevents the floor from being protected by a capital scale the program never contemplated deploying.",
+                "-Each execution component must declare whether it enters:"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "b694d4c463a257853d614b7e6b76d0a151f78196",
+        "utc": "2026-09-17T13:36:00Z",
+        "parents": "f1b9f6dabdb1c3ac6edfd3389850c31342c80aab",
+        "title": "governance: define active Route B mini-D09 remainder",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md",
+              "patch_chars": 8850,
+              "added_lines": 129,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D09 ROUTE-B COMMON CORE REMAINDER — 2026-09-17",
+                "+**Status:** DECIDED_NOT_SPECIFIED — ACTIVE ROUTE-B DEPENDENCY  ",
+                "+**Parent decisions:** `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md`",
+                "+Route A is retired for the current Form 4 lineage. D09 therefore no longer needs to construct a global pre-D07 power-floor map over all admissible `theta`, optimize an infimum, freeze a discretization scheme, or support external lower-bound transport.",
+                "+Route B still requires a consumable economic threshold for final inference on the final authorized geometry and allocation-policy instance.",
+                "+This artifact lists only the remaining common/Route-B D09 obligations.",
+                "+**Invariant:** `RETIRED_ROUTE_DOES_NOT_LEAVE_PHANTOM_D09_OBLIGATIONS`.",
+                "+## 2. Already closed by EC1",
+                "+The following are closed/frozen in `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`:",
+                "+- primitive outcome coordinate starts from gross SPY simple excess under authorized geometry;",
+                "+- primary economic coordinate:",
+                "+- primitive-return variance is not aggregate-estimator variance;",
+                "+- BEEE is defined by the economically meaningful root of `Phi`;",
+                "+- program/research sunk costs remain outside market/deployment MEUE.",
+                "+EC1 closes semantics, not all executable inputs.",
+                "+## 3. Remaining active object A — `DELTA_COORDINATE_COMPATIBILITY_GATE`",
+                "+The economic meaning of `delta` is closed, but final Route-B consumption still requires proof that the final scientific outcome/accounting implementation is on the same coordinate.",
+                "+- exact return interval after final D07/public-time resolution;",
+                "+Possible states:",
+                "+A mismatch reopens the final outcome/estimand implementation. It does not redefine EC1's economic coordinate to fit available data."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "22923f4d82de41a2735fab8014b79313a7f2853f",
+        "utc": "2026-09-17T13:36:24Z",
+        "parents": "b694d4c463a257853d614b7e6b76d0a151f78196",
+        "title": "governance: mark legacy D05 power-floor invariants N/A under Route B",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_ROUTE_B_SURFACE_VISIBILITY_AMENDMENT_2026-09-17.md",
+              "patch_chars": 2431,
+              "added_lines": 16,
+              "removed_lines": 1,
+              "added_excerpt": [
+                "+- `N_RAW_REQUIRED_FLOOR` as a current-lineage D05-A input/output;",
+                "+- any legacy `N_EFF_REQUIRED_FLOOR` object as a current-lineage input/output.",
+                "+### 1.1 Legacy floor invariants are N/A, not false",
+                "+- `D05_CONSUMES_POWER_FLOOR_D05_DOES_NOT_CHOOSE_IT`;",
+                "+- `D05_CONSUMES_FLOOR_D05_DOES_NOT_SOURCE_SHOP`;",
+                "+- `RAW_CEILING_COMPARES_ONLY_TO_RAW_REQUIREMENT`;",
+                "+remain scientifically correct for a lineage that has an active pre-D07 power-floor consumer.",
+                "+For the current Route-B lineage they are:",
+                "+They must not be read as pending obligations or blockers.",
+                "+**Invariant:** `RETIRED_CONSUMER_RETIRES_ROUTE_SPECIFIC_INVARIANTS`.",
+                "+It does not contain `N_RAW_REQUIRED_FLOOR` or a legacy effective-sample floor.",
+                "+- pre-D07 power-floor inputs/invariants: **N/A CURRENT LINEAGE**",
+                "+- `RETIRED_CONSUMER_RETIRES_ROUTE_SPECIFIC_INVARIANTS`"
+              ],
+              "removed_excerpt": [
+                "-It does not contain `N_RAW_REQUIRED_FLOOR`."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "845dd2667529a17713c0ff8102dd4ef5ab9c15c6",
+        "utc": "2026-09-17T13:36:56Z",
+        "parents": "22923f4d82de41a2735fab8014b79313a7f2853f",
+        "title": "governance: clean superseded Route A dependencies and narrow mini-D09 remainder",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md",
+              "patch_chars": 10797,
+              "added_lines": 65,
+              "removed_lines": 20,
+              "added_excerpt": [
+                "+## 1. Current controlling artifacts added in the Route-B phase",
+                "+4. `governance/D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md`",
+                "+Earlier Astra-corrected D05/D07 artifacts remain controlling where not superseded.",
+                "+The Route-A-specific D08/D09 artifacts remain preserved but are explicitly `SUPERSEDED_FOR_THIS_LINEAGE`.",
+                "+- primitive outcome remains gross SPY simple excess under authorized final interval/geometry;",
+                "+No mechanism-implied or independently justified condition supplies the uniform positive anti-superprecision restriction required to keep the weighted estimator away from arbitrarily favorable precision across all admissible `G × A_claim^G × C_claim(G)`.",
+                "+D05-A no longer consumes or publishes:",
+                "+- `N_RAW_REQUIRED_FLOOR`;",
+                "+- any legacy `N_EFF_REQUIRED_FLOOR`;",
+                "+- a pre-D07 `POWER_AVAILABILITY_VERDICT`.",
+                "+Legacy floor invariants such as:",
+                "+`D05_CONSUMES_POWER_FLOOR_D05_DOES_NOT_CHOOSE_IT`",
+                "+remain scientifically correct for a lineage with an active floor consumer but are:",
+                "+- active Route-B mini-D09 recipe, including closed friction-to-MEUE and `M_economic` rules;",
+                "+## 6. D08 / historical Route-A dependency status",
+                "+### `D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md`",
+                "+**Status:** `SUPERSEDED_FOR_THIS_LINEAGE`.",
+                "+It remains scientifically preserved for a possible future Route-A lineage. `T_SPY_SIMPLE_EXCESS_20` remains useful as the primitive gross scientific outcome concept, but its floor-transform machinery has no active current-lineage consumer.",
+                "+### `D08_EXTERNAL_LOWER_BOUND_TRANSPORT_CONTRACT.md`",
+                "+**Status:** `SUPERSEDED_FOR_THIS_LINEAGE`."
+              ],
+              "removed_excerpt": [
+                "-Earlier Astra-corrected D05/D07/D08/D09 artifacts remain controlling where not superseded by these three.",
+                "-The common mini-D09 is **not yet complete** because the conservative economic-margin rule and remaining consumable final-protocol inputs still need hashable closure.",
+                "-No mechanism-implied or otherwise independently justified condition supplies the uniform positive anti-superprecision restriction required to keep weighted estimator variance/information away from the detection-favorable boundary across all admissible `G × A_claim^G × C_claim(G)`.",
+                "-D05-A no longer consumes or publishes `N_RAW_REQUIRED_FLOOR` in the current lineage.",
+                "-## 6. D08 status",
+                "-The existing D08 power-floor transform and external lower-bound transport artifacts are retained for audit/history but are **inactive for the current lineage**.",
+                "-## 7. D07 and D19 placement",
+                "-→ `manifest / D05 protocol / unit contracts / Route-B visibility prerequisites`",
+                "-The next useful closure is the remaining **common mini-D09 / Route-B firewall prerequisites**, not further Route-A work.",
+                "-1. freeze the conservative `M_economic` rule and remaining BEEE/MEUE input semantics;",
+                "-2. freeze the concrete `A_CONSTRUCTOR` interface and `C_claim(G)` homogeneity-test rule;",
+                "-3. freeze the D07 selection procedure inputs/outputs/failure states without exposing sealed O1/O2 internals;",
+                "-4. freeze the final-inference selection/error-control contract sufficiently to prevent ceiling-driven adaptation;",
+                "-5. then materialize/hash the SEC manifest and execute D05-A under the Route-B publication gate.",
+                "-## 10. No economic conclusion yet",
+                "-This checkpoint retires an unidentifiable pre-D07 power-kill route. It does not establish Form 4 profitability, power sufficiency, edge existence, capturability or capital authority."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "8cfcac114a3f647611d4941be2a4666141f2480a",
+        "utc": "2026-09-17T13:39:12Z",
+        "parents": "845dd2667529a17713c0ff8102dd4ef5ab9c15c6",
+        "title": "governance: freeze Route B friction versus economic-margin partition",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md",
+              "patch_chars": 8164,
+              "added_lines": 118,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D09 ROUTE-B FRICTION / ECONOMIC-MARGIN PARTITION — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN ROLE PARTITION — NUMERICAL CALIBRATION STILL OPEN  ",
+                "+**Parents:** `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md`",
+                "+## 1. Decision",
+                "+For the current Route-B lineage, `K_forward` is used to define the **expected forward deployment cost** entering the economic break-even equation.",
+                "+`K_forward(theta) = E[forward deployment cost | frozen execution regime and permitted inputs]`",
+                "+`MEUE(theta) = BEEE(theta) + M_economic(theta)`.",
+                "+`M_economic` carries the separately frozen protection for model risk / economic uncertainty that should make the market/deployment threshold more demanding than pure break-even.",
+                "+- `K_FORWARD_IS_EXPECTED_FORWARD_COST_NOT_CONSERVATIVE_BOUND`",
+                "+- `ECONOMIC_MODEL_RISK_LIVES_IN_M_ECONOMIC`",
+                "+- `EXPECTED_COST_AND_ECONOMIC_MARGIN_HAVE_DISTINCT_ROLES`",
+                "+BEEE answers the break-even question under the frozen expected execution-cost model.",
+                "+If a prudential upward distortion is embedded inside `K_forward` and the same uncertainty is also charged through `M_economic`, the same risk is counted twice.",
+                "+`K_forward` may not be converted into an upper confidence bound, worst-case cost, conservative quantile, or arbitrary prudential markup merely because a more demanding threshold is desired.",
+                "+Any such protection belongs to the separately governed `M_economic` rule unless a future Blue decision explicitly reallocates a named risk class and removes it from the margin.",
+                "+## 3. K_forward is a recipe, not a pre-D05 number",
+                "+Route B freezes the economic recipe before human-visible D05 ceilings, not the final numerical cost.",
+                "+The frozen recipe must state for every admitted cost component:",
+                "+- economic unit and sign convention;",
+                "+- provenance requirement;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "41c70aeacf7117114d775a1d95b59f82c5594973",
+        "utc": "2026-09-17T13:39:40Z",
+        "parents": "8cfcac114a3f647611d4941be2a4666141f2480a",
+        "title": "governance: narrow Route B friction remainder after role partition",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md",
+              "patch_chars": 8116,
+              "added_lines": 48,
+              "removed_lines": 16,
+              "added_excerpt": [
+                "+**Parent decisions:** `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md`, `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`",
+                "+## 5. Forward-friction role is closed; expected-cost calibration remains open",
+                "+The role partition is frozen in `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`.",
+                "+For Route B:",
+                "+`K_forward(theta) = E[forward deployment cost | frozen execution regime and permitted inputs]`.",
+                "+`K_forward` is an expected-cost object, not a conservative upper bound.",
+                "+Model/economic uncertainty about the expected-cost model belongs to `M_economic`, subject to the frozen anti-double-counting rule.",
+                "+Therefore the former state:",
+                "+`FRICTION_TO_MEUE_RULE = UNRESOLVED`",
+                "+is superseded by:",
+                "+`FRICTION_ROLE_PARTITION = CLOSED`.",
+                "+- exact Form 4 cost-component inventory;",
+                "+- provenance/estimation rule for every expected-cost parameter;",
+                "+- failure state when an expected-cost input lacks authority;",
+                "+- permitted dependence on capital, geometry, liquidity and allocation state.",
+                "+- `K_FORWARD_IS_EXPECTED_FORWARD_COST_NOT_CONSERVATIVE_BOUND`",
+                "+- `K_FORWARD_RECIPE_PRECEDES_D05_CEILING_VISIBILITY`",
+                "+## 6. Remaining active object C — `M_economic`",
+                "+The conservative economic-margin role is now partially closed:",
+                "+- model/economic risk protection belongs here rather than in a prudentially inflated `K_forward`;"
+              ],
+              "removed_excerpt": [
+                "-**Parent decisions:** `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md`",
+                "-## 5. Remaining active object C — forward-friction rule",
+                "-Route-A friction logic is **not inherited**.",
+                "-The historical Route-A rule bounded a domain in the direction needed to make a false early impossibility verdict harder. That one-sided purpose has disappeared.",
+                "-Route B needs a rule answering a different question:",
+                "-> Which forward deployment-friction quantity enters the economically meaningful final BEEE/MEUE used by the confirmatory protocol?",
+                "-`FRICTION_TO_MEUE_RULE = UNRESOLVED`.",
+                "-The future Blue closure must choose and justify, before ceiling visibility, a deterministic treatment of friction uncertainty. Candidate classes include, but are not limited to:",
+                "-Requirements independent of the eventual choice:",
+                "-## 6. Remaining active object D — `M_economic`",
+                "-The conservative economic-margin rule is not yet specified.",
+                "-5. permitted forward-friction inputs instantiated under the frozen friction rule;",
+                "-7. final D08 inference targeting that same economic coordinate."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "64d77e76fef405b9b810169fe37356148cc66773",
+        "utc": "2026-09-17T13:40:20Z",
+        "parents": "41c70aeacf7117114d775a1d95b59f82c5594973",
+        "title": "governance: checkpoint Route B friction and margin role partition",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md",
+              "patch_chars": 8219,
+              "added_lines": 47,
+              "removed_lines": 18,
+              "added_excerpt": [
+                "+5. `governance/D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`",
+                "+### Route-B friction / margin role partition",
+                "+Closed/frozen:",
+                "+- `K_forward` is the expected forward deployment cost under the frozen execution regime and permitted inputs;",
+                "+- model/economic risk protection belongs to `M_economic`;",
+                "+- uncertainty on an expected-cost parameter is distinct from the parameter's expected/central value;",
+                "+- asymmetric economic harm from cost-model misspecification must be respected by the future `M_economic` calibration rule;",
+                "+- the same risk may not be charged through both friction conservatism and `M_economic` without an explicit non-overlap decomposition;",
+                "+- the `K_forward` recipe is frozen before D05 ceiling visibility, while the final numerical value may be instantiated after `G*`, `A_claim^{G*}` and authorized `C` are known.",
+                "+The exact expected-cost parameter calibration and numerical/functional `M_economic` rule are still open.",
+                "+- active Route-B mini-D09 recipe;",
+                "+- frozen friction/margin role partition;",
+                "+- executable `K_forward` expected-cost recipe;",
+                "+- numerical/functional `M_economic` calibration rule;",
+                "+- `D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md`;",
+                "+- `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`.",
+                "+3. executable expected-cost `K_forward` recipe / parameter provenance rules;",
+                "+4. numerical/functional `M_economic` calibration rule.",
+                "+The historical Route-A friction-envelope direction is retired and does not transfer.",
+                "+Current friction state:"
+              ],
+              "removed_excerpt": [
+                "-`D09_ROUTE_B_COMMON_CORE_REMAINDER_2026-09-17.md`.",
+                "-3. `FRICTION_TO_MEUE_RULE`;",
+                "-4. `M_economic` rule.",
+                "-The historical Route-A friction-envelope direction is also retired. The final Route-B treatment of friction uncertainty is a fresh Blue closure and is currently:",
+                "-`FRICTION_TO_MEUE_RULE = UNRESOLVED`.",
+                "-No one-sided Route-A rule is inherited by inertia.",
+                "-## 8. D07 and D19 placement",
+                "-The next useful closure is the **Route-B mini-D09 remainder**, beginning with the treatment of forward-friction uncertainty and its separation from `M_economic`.",
+                "-2. close `M_economic` without double counting friction/model risk;",
+                "-3. freeze the concrete `A_CONSTRUCTOR` interface and `C_claim(G)` homogeneity-test rule;",
+                "-4. freeze D07 selection inputs/outputs/failure states without exposing sealed O1/O2 internals;",
+                "-5. freeze the final-inference selection/error-control contract sufficiently to prevent ceiling-driven adaptation;",
+                "-6. then materialize/hash the SEC manifest and execute D05-A under the Route-B publication gate.",
+                "-## 11. No economic conclusion yet",
+                "-This checkpoint retires an unidentifiable pre-D07 power-kill route and removes its phantom dependencies. It does not establish Form 4 profitability, power sufficiency, edge existence, capturability or capital authority."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "6c37d97a62a82694ccede954a537ed5479f71b5b",
+        "utc": "2026-09-17T13:42:10Z",
+        "parents": "64d77e76fef405b9b810169fe37356148cc66773",
+        "title": "governance: freeze Route B M_economic uncertainty-envelope structure",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md",
+              "patch_chars": 9135,
+              "added_lines": 136,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D09 ROUTE-B M_ECONOMIC UNCERTAINTY ENVELOPE — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN CALIBRATION STRUCTURE — NUMERICAL ENVELOPES STILL OPEN  ",
+                "+**Parents:** `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`",
+                "+## 1. Decision",
+                "+`M_economic` is calibrated from an ex-ante uncertainty envelope over economically relevant model parameters, not from the final MEUE value and not by applying an arbitrary percentage markup.",
+                "+For each non-calibrated or imperfectly calibrated economic parameter `p_k`, define before D05 ceiling visibility:",
+                "+- an independently justified plausible set `U_k` representing model/economic uncertainty;",
+                "+- a provenance state and failure state.",
+                "+The joint economic uncertainty object is:",
+                "+`U_economic = combine_k(U_k, frozen dependence/aggregation rule)`.",
+                "+- `UNCERTAINTY_ENVELOPE_PRECEDES_MARGIN_VALUE`",
+                "+- `M_ECONOMIC_IS_DERIVED_FROM_FROZEN_UNCERTAINTY_STRUCTURE`",
+                "+- `MEUE_RESULT_CANNOT_TUNE_ITS_OWN_MARGIN`",
+                "+## 2. Separation from expected cost",
+                "+`K_forward(theta)` continues to use expected forward deployment costs under the frozen execution regime.",
+                "+`M_economic(theta)` protects against the economically adverse consequences of model uncertainty around those expected costs and other separately admitted economic-model risks.",
+                "+`MODEL_UNCERTAINTY_PROTECTION -> M_economic`.",
+                "+**Invariant:** `ONE_RISK_CLASS_ONE_PRIMARY_ECONOMIC_HOME`.",
+                "+A numerical uncertainty envelope is admissible only if its construction is independent of:",
+                "+- D05 ceiling values;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "eb93c75c71dc1752ef1bfb4cf5ad26b28bede3e8",
+        "utc": "2026-09-17T13:43:00Z",
+        "parents": "6c37d97a62a82694ccede954a537ed5479f71b5b",
+        "title": "governance: checkpoint M_economic uncertainty-envelope structure",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md",
+              "patch_chars": 8466,
+              "added_lines": 35,
+              "removed_lines": 11,
+              "added_excerpt": [
+                "+6. `governance/D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md`",
+                "+### Route-B `M_economic` uncertainty-envelope structure",
+                "+Closed/frozen:",
+                "+- `M_economic` is derived from a pre-frozen ex-ante uncertainty envelope, not from the final MEUE result and not from an arbitrary percentage markup;",
+                "+- each uncertain parameter separates its expected/central value from its model-risk uncertainty set;",
+                "+- numerical envelope construction must be independent of D05 ceilings, Form 4 outcomes and the resulting threshold magnitude;",
+                "+- adverse/asymmetric economic consequences determine the margin direction;",
+                "+- `MEUE_RESULT_CANNOT_TUNE_ITS_OWN_MARGIN`;",
+                "+- the first-regular-open execution regime receives an explicit cost/model-risk dimension rather than silently inheriting generic intraday calibration;",
+                "+Still open are the numerical envelopes, exact source/admission protocol, exact Form 4 parameter inventory, uncertainty aggregation and the final numerical/functional mapping where non-linearity requires it.",
+                "+- frozen `M_economic` uncertainty-envelope structure plus completed numerical/evidence calibration rule;",
+                "+- `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`;",
+                "+- `D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md`.",
+                "+4. exact Form 4 cost/model-risk parameter inventory;",
+                "+5. numerical uncertainty envelopes plus their source/admission rules;",
+                "+6. uncertainty aggregation and final deterministic `M_economic` mapping.",
+                "+- external lower-bound transport/search for a pre-D07 power floor.",
+                "+Current friction/margin state:",
+                "+`M_ECONOMIC_ENVELOPE_STRUCTURE = CLOSED`",
+                "+`M_ECONOMIC_NUMERICAL_CALIBRATION = UNRESOLVED`."
+              ],
+              "removed_excerpt": [
+                "-The exact expected-cost parameter calibration and numerical/functional `M_economic` rule are still open.",
+                "-4. numerical/functional `M_economic` calibration rule.",
+                "-Current friction state:",
+                "-`M_ECONOMIC_CALIBRATION_RULE = UNRESOLVED`.",
+                "-The next useful closure is the **executable Route-B friction/model-risk recipe**:",
+                "-1. define the exact Form 4 expected-cost component inventory and provenance rule;",
+                "-2. define allowed central/expected estimators for uncalibrated parameters and failure states;",
+                "-3. define the model-risk uncertainty representation feeding `M_economic`;",
+                "-4. define the deterministic `M_economic` calibration functional, including asymmetric downside and anti-double-counting;",
+                "-5. then complete the consumable Phi/BEEE recipe around those closed inputs.",
+                "-This checkpoint retires an unidentifiable pre-D07 power-kill route, removes its phantom dependencies, and closes the semantic role split between expected friction and economic model-risk margin. It does not establish Form 4 profitability, power sufficiency, edge existence, capturability or capital authority."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "44e759437261c96aec2477562c69cb0ec52b8d9b",
+        "utc": "2026-09-17T13:45:29Z",
+        "parents": "eb93c75c71dc1752ef1bfb4cf5ad26b28bede3e8",
+        "title": "governance: freeze Route B parameter-source and joint cost-scenario structure",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md",
+              "patch_chars": 11632,
+              "added_lines": 164,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D09 ROUTE-B COST-PARAMETER SOURCE / JOINT-SCENARIO CONTRACT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURE — PARAMETER-SPECIFIC NUMERICAL SOURCE RULES STILL TO BE INSTANTIATED  ",
+                "+**Parents:** `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`, `D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md`",
+                "+This contract governs how Route B will obtain expected forward-cost parameters for `K_forward` and joint model-risk scenarios for `M_economic` without source shopping, independent-envelope composition, or threshold-driven capital selection.",
+                "+It freezes structure before any numerical source search or candidate-value inspection.",
+                "+No numerical cost coefficient, uncertainty interval, D05 ceiling or Form 4 outcome is consumed by this artifact.",
+                "+Every parameter in the frozen cost inventory must carry its own source contract.",
+                "+For each `parameter_id`, freeze/hash before numerical source inspection:",
+                "+- exact economic quantity/estimand;",
+                "+- unit and normalization;",
+                "+- failure state if no source passes.",
+                "+A source admissible for one cost parameter is not automatically admissible for another.",
+                "+## 3. Multiple-source rule is not the Route-A minimum",
+                "+Route B is estimating expected forward cost and model uncertainty. It is not constructing a one-sided lower power floor.",
+                "+Therefore the historical Route-A rule:",
+                "+is `N/A_CURRENT_LINEAGE` for cost calibration.",
+                "+For each parameter, the frozen source contract must specify what happens when multiple sources pass.",
+                "+- a jointly calibrated dataset/model route;",
+                "+No rule may select the lowest cost, highest cost, most convenient study, most favorable MEUE, or post-hoc preferred source.",
+                "+There is deliberately **no single global aggregation functional** imposed on all cost parameters. The scientific quantity and available evidence differ by parameter; the aggregation rule is part of each parameter's frozen contract."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "06b2e00a9e21f322ca4f54d4b7d96650a6d7e9de",
+        "utc": "2026-09-17T13:46:15Z",
+        "parents": "44e759437261c96aec2477562c69cb0ec52b8d9b",
+        "title": "governance: checkpoint parameter-specific sources and joint cost scenarios",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md",
+              "patch_chars": 11651,
+              "added_lines": 47,
+              "removed_lines": 19,
+              "added_excerpt": [
+                "+7. `governance/D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md`",
+                "+Where the earlier M_economic envelope artifact used generic `combine_k(...)` language or generic evidence classes, the newer cost-parameter/joint-scenario contract controls: source authority and multi-source rules are parameter-specific, and uncertainty is composed through coherent joint cost scenarios rather than independent marginal-envelope summation by default.",
+                "+### Cost-source / joint-scenario structure",
+                "+- every parameter must have its own admissible source classes, applicability rule and deterministic multiple-source rule before numerical source inspection;",
+                "+- Route-A `min(source)` logic is `N/A_CURRENT_LINEAGE` for expected-cost calibration;",
+                "+- no single global source aggregator is imposed across heterogeneous cost parameters;",
+                "+- the initial cost-class inventory includes explicit fees, opening entry crossing/spread, opening-regime slippage, impact, exit execution cost, financing/borrow when applicable, and residual-capital drag only if separately justified;",
+                "+- uncertainty across spread/impact/liquidity/participation is represented through coherent joint cost-model scenarios, not by summing marginal envelopes by default;",
+                "+- `theta` is fixed under a pre-frozen rule before cost/margin evaluation;",
+                "+  `theta -> participation/liquidity -> K_forward(theta) -> M_economic(theta) -> MEUE(theta)`;",
+                "+The exact numerical parameter-source rules, theta-selection rule, scenario construction and final M_economic functional are still open.",
+                "+- frozen uncertainty-envelope and joint-scenario structures;",
+                "+- numerical/functional `M_economic` calibration rule;",
+                "+- `D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md`;",
+                "+- `D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md`.",
+                "+7. numerical/functional `M_economic` calibration rule.",
+                "+Current friction/model-risk state:",
+                "+`PARAMETER_SOURCE_AND_JOINT_SCENARIO_STRUCTURE = CLOSED`",
+                "+`JOINT_COST_SCENARIO_NUMERICAL_CONSTRUCTION = NOT_YET_CONSUMABLE`",
+                "+`M_ECONOMIC_CALIBRATION_RULE = UNRESOLVED`."
+              ],
+              "removed_excerpt": [
+                "-### Route-B `M_economic` uncertainty-envelope structure",
+                "-Still open are the numerical envelopes, exact source/admission protocol, exact Form 4 parameter inventory, uncertainty aggregation and the final numerical/functional mapping where non-linearity requires it.",
+                "-4. exact Form 4 cost/model-risk parameter inventory;",
+                "-5. numerical uncertainty envelopes plus their source/admission rules;",
+                "-6. uncertainty aggregation and final deterministic `M_economic` mapping.",
+                "-The historical Route-A friction-envelope direction is retired and does not transfer.",
+                "-Current friction/margin state:",
+                "-`M_ECONOMIC_NUMERICAL_CALIBRATION = UNRESOLVED`.",
+                "-For Form 4 specifically, the economic entry rule targets the first authorized regular-session open. The current governance therefore requires an explicit opening-regime execution component/model-risk dimension. This checkpoint does **not** assert a numerical opening-cost premium; that remains an empirical calibration question.",
+                "-The next useful closure is the **Form 4 friction/model-risk parameter contract**, not a numerical MEUE result.",
+                "-Required next steps:",
+                "-1. freeze the exact Form 4 parameter inventory, including the opening execution regime as a distinct modeling dimension;",
+                "-2. freeze source/evidence classes and admission rules for central expected-cost estimates and uncertainty envelopes before candidate numerical values are used;",
+                "-3. freeze interval/set construction and uncertainty aggregation rules;",
+                "-4. freeze the deterministic adverse-side mapping from the resulting uncertainty object into `M_economic` / `delta` units;",
+                "-5. close failure/update/version behavior;",
+                "-This checkpoint retires an unidentifiable pre-D07 power-kill route, removes its phantom dependencies, and closes the semantic structure separating expected friction from economic model-risk margin. It does not establish Form 4 profitability, power sufficiency, edge existence, capturability or capital authority."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "5e810c61e80873e79034b96bd0f4da142a1bdb75",
+    "next_index_line": 283
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep triage separate from manually adjudicated 219-prefix. Missing patch flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
