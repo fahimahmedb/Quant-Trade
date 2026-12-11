@@ -1,0 +1,53 @@
+{
+  "source": "raw/git-changes.txt from archived raw-export.tar.gz prefix",
+  "source_sha256": "59761c38a635bf2aae641d4e67dc671811b7d12f55a6316ffc585c4112d88a63",
+  "source_bytes": 10176471,
+  "source_manifest_sha256": "5ca98410b1e78427d9d2e8a433c9f4d2c282ca8042b2703359cfd35c03257ffe",
+  "raw_prefix_part_blobs": [
+    "f0c185d8995fb2d9bd6db274fce88c34f9d1ede1",
+    "e40b3d084223460ddcdc31db8cddf6bf050e815a",
+    "b1b47bd192ab8b3c5e7282f31169c35942cb378c",
+    "c572c36904061ed7855c42b96364db464cd7ff8a",
+    "5b4e18db535ae3f5fe287a7f10851c52e52bf461",
+    "0bbdf6b0f66afff6e34493f7cccc5ad818dfa241",
+    "869fe70879f5309e4b131c33dc3834a9165f7224",
+    "41d845150258545e474f31e378700dbdd718a5ae"
+  ],
+  "raw_prefix_bytes": 2097152,
+  "decompressed_prefix_bytes": 10828325,
+  "raw_commit_sections": 6429,
+  "unique_commit_shas": 6393,
+  "change_entries": 51934,
+  "unique_paths": 35866,
+  "unique_nonzero_blobs": 17221,
+  "change_status_entries": {
+    "M": 5918,
+    "A": 45591,
+    "D": 425
+  },
+  "archived_commits": 6393,
+  "archived_overlap": 6393,
+  "archived_missing": [],
+  "raw_extras": [],
+  "run_join_blob": "bd9c29a8dc2d1290983ae1e5cd8ca0f695927807",
+  "derived_files": [
+    "archive-change-paths-20261031-01.json",
+    "archive-change-paths-20261031-02.json",
+    "archive-change-paths-20261031-03.json",
+    "archive-change-index-20261031-01.csv"
+  ],
+  "derived_commits": [
+    "3ae53162ec50579c9bd0fcbfb246776465605c4f",
+    "4f479e62e66ceab6e44165769bd3c61799365ac6",
+    "2bcaed2fb7742d82a2b04b0ecaf2f66b24d64b2b",
+    "0ba82fb62a81b0789061ad3a22cafadb56681e00"
+  ],
+  "derived_char_lengths": [
+    550137,
+    550145,
+    177904,
+    496236
+  ],
+  "method": "Parsed git log --root -m --no-renames --raw --no-abbrev output; repeated parent comparisons retained in raw_sections and change_entries. Path list is unique union per commit; not proof of semantic equivalence or attribution to a specific merge parent. Exact old/new SHA pairs retained in verified original raw file, indexed by section start line numbers. Front-coded paths and delta/base36 IDs roundtrip checked.",
+  "limits": "Verified raw file hash matched manifest during preceding extraction (which stopped before writing due to size); exact same 8 part blob IDs rechecked. Whole raw-export gzip was not reconstructed or CRC-verified, unnecessary for independently hashed file. No new diff semantic read claimed."
+}
