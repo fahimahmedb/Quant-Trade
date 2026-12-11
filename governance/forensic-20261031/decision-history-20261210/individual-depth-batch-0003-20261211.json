@@ -1,0 +1,1730 @@
+{
+  "schema": "quant.history.individual-depth/v1",
+  "date": "2026-12-11",
+  "predecessor_receipt_blob": "3186785fae32f916b82ed64cce2ef0f96a76c31a",
+  "frozen_index": "d7055642d4e720d21956899c9248186b5a692160",
+  "baseline_project": "97caaa3f646ccb6503fa7189ad1df61675e392af",
+  "code_subject": "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415",
+  "method": "Batch up to 16 individually queried commits, retain file list + selected excerpts, readback against frozen ordered index, separate primary acquisition from individual interpretation and episode evidence. Earlier attempted 75/24-call batches exceeded connector limit; no publication/count. No new architecture, code change or new economic trial.",
+  "coverage": {
+    "mixed": 6804,
+    "source_docs": 172,
+    "previous_individual_semantic": 998,
+    "new_individual_semantic": 124,
+    "individual_semantic_prefix": 1122,
+    "individual_primary_new": 348,
+    "individual_primary_prefix": 1346,
+    "primary_only_suffix": 224,
+    "files_returned": 4238,
+    "missing_patches": 2909,
+    "rows_no_patch": [
+      412,
+      480,
+      487,
+      494
+    ],
+    "rows_no_excerpt_initial": [
+      296,
+      308,
+      309,
+      376,
+      410,
+      412,
+      425,
+      428,
+      440,
+      480,
+      486,
+      487,
+      492,
+      494,
+      495,
+      550
+    ],
+    "reopened_filtered_empty_rows": [
+      296,
+      308,
+      309,
+      376
+    ],
+    "note": "Primary cursor counts successful individual commit fetches, not every modified file, complete diff or economic adjudication. File entries are API-returned entries, including repeats across commits."
+  },
+  "receipts": [
+    {
+      "file": "primary-extract-0003a-20261211.json",
+      "publication": "bd90ce183f0404e53abbe09dc1b2aeade4266d41",
+      "blob": "0f1814398ca468dec32cb33a958ed32c331360e0",
+      "count": 12,
+      "first_line": 282,
+      "last_line": 293,
+      "file_entries": 12,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003b-20261211.json",
+      "publication": "12babd20941507c9e9eedf88828bedac9ed1fe34",
+      "blob": "0c2e46e4a504df0c0fb06a39b48da90f8818447b",
+      "count": 16,
+      "first_line": 294,
+      "last_line": 309,
+      "file_entries": 16,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [
+        296,
+        308,
+        309
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003c-20261211.json",
+      "publication": "7327d43c78f677e415111971fdaa3a1c0fe21f56",
+      "blob": "ea1b7abaccae52717a99bf23f44a31957da4e64c",
+      "count": 16,
+      "first_line": 310,
+      "last_line": 325,
+      "file_entries": 49,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003d-20261211.json",
+      "publication": "5fd0156f8ea3a000d42564813077cb83f49ddf42",
+      "blob": "8cfd860703b2d76f8d274e6700456a5a7bd00ba3",
+      "count": 16,
+      "first_line": 326,
+      "last_line": 341,
+      "file_entries": 44,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003e-20261211.json",
+      "publication": "a28b01b9f746541bf7cdb5b63c622383de38ba77",
+      "blob": "dc0fb43cb9b693fdc911ac6adbeac4caecc47b43",
+      "count": 16,
+      "first_line": 342,
+      "last_line": 357,
+      "file_entries": 36,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003f-20261211.json",
+      "publication": "08cdffc4e75a1734f23fc00de2db41be25e05da6",
+      "blob": "67f1ded1d3f201c5a72400742e069f745f268a55",
+      "count": 16,
+      "first_line": 358,
+      "last_line": 373,
+      "file_entries": 140,
+      "patch_absent": 10,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003g-20261211.json",
+      "publication": "cb6a3cddfb31223df824105f6135b6f7de279754",
+      "blob": "f245c51abb3b3a992edaa24a57bea24b68ea67ba",
+      "count": 16,
+      "first_line": 374,
+      "last_line": 389,
+      "file_entries": 106,
+      "patch_absent": 7,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [
+        376
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003h-20261211.json",
+      "publication": "8bdbff123b8939561724f05cf0f285469ab82050",
+      "blob": "e7fc4a30354ec799faae9aebbf6bd322162e6342",
+      "count": 16,
+      "first_line": 390,
+      "last_line": 405,
+      "file_entries": 226,
+      "patch_absent": 95,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003i-20261211.json",
+      "publication": "a7f6749d9c6c5eac28a6091e7847395028c76e0a",
+      "blob": "e844bc167ad5c0e3c578cc29591ad182913387f8",
+      "count": 16,
+      "first_line": 406,
+      "last_line": 421,
+      "file_entries": 693,
+      "patch_absent": 631,
+      "rows_no_patch": [
+        412
+      ],
+      "rows_no_excerpt": [
+        410,
+        412
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003j-20261211.json",
+      "publication": "3ae900778a0329e2c7cbe679e0843cd0c0e7ed32",
+      "blob": "5a66466dc22f06a164128a273f3ae819c725d72d",
+      "count": 16,
+      "first_line": 422,
+      "last_line": 437,
+      "file_entries": 865,
+      "patch_absent": 748,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [
+        425,
+        428
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003k-20261211.json",
+      "publication": "3fa99d2e814afe7d789847df13b7c79bfabf0843",
+      "blob": "c1f02ea286f24b18ead09cc3d074dfe1ecd9b78e",
+      "count": 16,
+      "first_line": 438,
+      "last_line": 453,
+      "file_entries": 1101,
+      "patch_absent": 1047,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [
+        440
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003l-20261211.json",
+      "publication": "7463a3c9c6d71ee31b405935f8834c5cc20aa06e",
+      "blob": "b6c4110f2e2e81335faab4ba264effd11aef2f0d",
+      "count": 16,
+      "first_line": 454,
+      "last_line": 469,
+      "file_entries": 339,
+      "patch_absent": 287,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003m-20261211.json",
+      "publication": "21ccdcfba572df271691ba08df9b4be06ab596f8",
+      "blob": "adf0c3eed1b8bc3410a69d74e0c783535aea1227",
+      "count": 16,
+      "first_line": 470,
+      "last_line": 485,
+      "file_entries": 35,
+      "patch_absent": 4,
+      "rows_no_patch": [
+        480
+      ],
+      "rows_no_excerpt": [
+        480
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003n-20261211.json",
+      "publication": "73dfb2ec9db45bc0210c292bb98bd723cac9fbc5",
+      "blob": "b06f70a2e778e46f364fa80f815967d29cbebc94",
+      "count": 16,
+      "first_line": 486,
+      "last_line": 501,
+      "file_entries": 52,
+      "patch_absent": 8,
+      "rows_no_patch": [
+        487,
+        494
+      ],
+      "rows_no_excerpt": [
+        486,
+        487,
+        492,
+        494,
+        495
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003o-20261211.json",
+      "publication": "6d06a47a5936c858c16098ef404111bfb4e76d44",
+      "blob": "eda0d035b39bf4891a21c910f7b09f306201e4a2",
+      "count": 16,
+      "first_line": 502,
+      "last_line": 517,
+      "file_entries": 65,
+      "patch_absent": 4,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003p-20261211.json",
+      "publication": "8208a86babd47309771e094bfc7e98eb258d0fb8",
+      "blob": "b463cd5d1149db0e4e66933af6ff7ab74d5f7878",
+      "count": 16,
+      "first_line": 518,
+      "last_line": 533,
+      "file_entries": 90,
+      "patch_absent": 5,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003q-20261211.json",
+      "publication": "f479be79cdd3fc4a5f9b8fb44f105f9a549000ef",
+      "blob": "b6cc90636dbcab4a733c09e07e0c5f1be79ed884",
+      "count": 16,
+      "first_line": 534,
+      "last_line": 549,
+      "file_entries": 70,
+      "patch_absent": 4,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003r-20261211.json",
+      "publication": "a570e50574f1af93a388382ba0114ffe2c81429f",
+      "blob": "64b6cb0eb18e10c74da345fd380bf318adebd097",
+      "count": 16,
+      "first_line": 550,
+      "last_line": 565,
+      "file_entries": 21,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [
+        550
+      ],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003s-20261211.json",
+      "publication": "17a78b61d526cc5b167f073e9e4c506549e5ed91",
+      "blob": "48d176058de5d64ffec358f2e9b4674af3edeeee",
+      "count": 16,
+      "first_line": 566,
+      "last_line": 581,
+      "file_entries": 26,
+      "patch_absent": 0,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003t-20261211.json",
+      "publication": "56908bd3628bee2f8493d461e07df566ab6cfd17",
+      "blob": "f12ef7e71c88ecbeac3c39a1f2045832211b1bcf",
+      "count": 16,
+      "first_line": 582,
+      "last_line": 597,
+      "file_entries": 56,
+      "patch_absent": 5,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003u-20261211.json",
+      "publication": "12dcdc950c718dc3d45bd73136930ba6a8d909b3",
+      "blob": "74e8a1cf4f260e0aba7c208a2a36161ceabbb63b",
+      "count": 16,
+      "first_line": 598,
+      "last_line": 613,
+      "file_entries": 92,
+      "patch_absent": 20,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    },
+    {
+      "file": "primary-extract-0003v-20261211.json",
+      "publication": "aec526510cd6d2908f54f9aac00d49150e488916",
+      "blob": "53fa6a89396771134663f0cc23d27de1c94fb5fe",
+      "count": 16,
+      "first_line": 614,
+      "last_line": 629,
+      "file_entries": 104,
+      "patch_absent": 34,
+      "rows_no_patch": [],
+      "rows_no_excerpt": [],
+      "readback_index_match": true
+    }
+  ],
+  "individual_notes": [
+    {
+      "line": 282,
+      "ordinal": 999,
+      "sha": "11d0ba0880b18bf25af060652d7ef34a84c27bed",
+      "title": "\"governance: route after F11 closure and economic-map reception in NEXT_BUILD_MISSION.md\"",
+      "interpretation": "F11 historical closure and two-rail continuation; no new execution.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 283,
+      "ordinal": 1000,
+      "sha": "cd9c0e8ec5d4d944970a04faf36a1fc8d1713647",
+      "title": "\"governance: route after F11 closure and economic-map reception in BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Reacquisition aligned to closed F11 and open S11.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 284,
+      "ordinal": 1001,
+      "sha": "7080288b5c88cf70b9b908837f5fc859255d571a",
+      "title": "\"S11: dependence/interval challenge delivery — BLOCKED\"",
+      "interpretation": "Independent S11 methods challenge blocked under frozen single-cohort design.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 285,
+      "ordinal": 1002,
+      "sha": "4de999e1788ccbf1417baf82e2d34576564fe7e4",
+      "title": "\"governance: receive S11 blocker as cohort information geometry\"",
+      "interpretation": "Blue receives blockage and redirects to geometry design rather than declaring science passed.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 286,
+      "ordinal": 1003,
+      "sha": "917417ef61bb6f13a15e7c6d8745d161e48af338",
+      "title": "\"governance: route S11 blocker as cohort information geometry in NEXT_BUILD_MISSION.md\"",
+      "interpretation": "Next mission routing reflects S11 geometry work.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 287,
+      "ordinal": 1004,
+      "sha": "b13fa8b4f676d28ecad417136e62e84a1993ed69",
+      "title": "\"governance: route S11 blocker as cohort information geometry in BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Reacquisition reflects the geometry blocker.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 288,
+      "ordinal": 1005,
+      "sha": "a06bcefcaa8c3ddf3e879dff39f6583c2d89f400",
+      "title": "\"mission: dispatch post-Astra Gate-B convergence\"",
+      "interpretation": "Post-Astra repository Gate-B convergence assigned; no host mutation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 289,
+      "ordinal": 1006,
+      "sha": "58ce1f570131448e639cace47ee4f5d8e890458d",
+      "title": "\"mission: dispatch first-slice cohort geometry design\"",
+      "interpretation": "Cohort geometry design mission assigned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 290,
+      "ordinal": 1007,
+      "sha": "7000ec340f124b81c67bdb8760977cb8b2a65c0e",
+      "title": "\"governance: prepend current two-rail override to BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Live two-rail authority routing aligned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 291,
+      "ordinal": 1008,
+      "sha": "a3ea9dd7b65b9536114884aba17d4273626155ad",
+      "title": "\"governance: prepend current two-rail override to BLUE_NEW_CONVERSATION_RESUME_PROMPT_2026-09-21.md\"",
+      "interpretation": "Live two-rail authority routing aligned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 292,
+      "ordinal": 1009,
+      "sha": "d4004758358e6dfea0c8f951b34ffde3f439a842",
+      "title": "\"governance: prepend current two-rail override to CURRENT_GOVERNANCE_STATE_2026-09-20.md\"",
+      "interpretation": "Live two-rail authority routing aligned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 293,
+      "ordinal": 1010,
+      "sha": "bcee49636cbedefb6f13226ec73fb0c392725b04",
+      "title": "\"governance: prepend current two-rail override to BRANCH_AUTHORITY_REGISTRY_2026-09-21.md\"",
+      "interpretation": "Live two-rail authority routing aligned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 294,
+      "ordinal": 1011,
+      "sha": "19d708b07bed5fc06924a01a123a47902d3bc9e2",
+      "title": "\"governance: prepend current two-rail override to NEXT_BUILD_MISSION.md\"",
+      "interpretation": "Live two-rail authority routing aligned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 295,
+      "ordinal": 1012,
+      "sha": "eb30e53f624958f1e950afbdbcb126c78be6377a",
+      "title": "\"governance: prepend current two-rail override to BLUE_MASTER_V2_STATE_2026-09-20.md\"",
+      "interpretation": "Live two-rail authority routing aligned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 296,
+      "ordinal": 1013,
+      "sha": "cd30271938946ec947e26c06d5f43c3de64ca04b",
+      "title": "\"governance: refresh branch registry live-count context\"",
+      "interpretation": "78 live branches recorded; older branch inventory explicitly stale (exact patch re-read).",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 297,
+      "ordinal": 1014,
+      "sha": "f0726eaf4b6438f978ee790412aa06da65b00d0d",
+      "title": "\"governance: mark Gate-B pack post-Astra prerequisite satisfied\"",
+      "interpretation": "Gate-B pack aligned to repository closure, not host activation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 298,
+      "ordinal": 1015,
+      "sha": "c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3",
+      "title": "\"governance: record post-Astra Gate-B repository convergence\"",
+      "interpretation": "Convergence recorded with seven bound objects; ready for read-only rebind per report.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 299,
+      "ordinal": 1016,
+      "sha": "6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0",
+      "title": "\"Add first-slice cohort geometry design: repeated-cohort accumulation (B) preferred\"",
+      "interpretation": "Repeated-cohort accumulation B preferred over original geometry.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 300,
+      "ordinal": 1017,
+      "sha": "c0bb94cf4072e863ee6791201ca5d6812cceb3f3",
+      "title": "\"governance: prepare one-big-build prestage pending cohort geometry\"",
+      "interpretation": "First vertical build preparation pending design/authority.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 301,
+      "ordinal": 1018,
+      "sha": "e7bd933006eed92e26890b09aa6fe356b2ff179c",
+      "title": "\"governance: route future build through one-big-build prestage\"",
+      "interpretation": "Route preparation updated, not implementation proof.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 302,
+      "ordinal": 1019,
+      "sha": "7a22081179f3923c2094b6c083dfad2a0cf9d05c",
+      "title": "\"governance: receive cohort geometry with one-look correction\"",
+      "interpretation": "Blue accepts cohort geometry with one-look correction and applicability constraints.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 303,
+      "ordinal": 1020,
+      "sha": "b20f6919386d8347acad37b333f83df4d2c6e092",
+      "title": "\"governance: freeze selective import manifest for one big build\"",
+      "interpretation": "Selective import manifest pins thirty source files.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 304,
+      "ordinal": 1021,
+      "sha": "aa6a5c17467d0da17482b88ab1dfcc362ec24d46",
+      "title": "\"governance: freeze first vertical one-big-build specification\"",
+      "interpretation": "First vertical one-big-build specification frozen; separation of build and capital authority.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 305,
+      "ordinal": 1022,
+      "sha": "1c8fc582d889d7921038fde5ef8355726105457b",
+      "title": "\"governance: record Rail-B vertical spec freeze in NEXT_BUILD_MISSION.md\"",
+      "interpretation": "Mission routing reflects frozen design.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 306,
+      "ordinal": 1023,
+      "sha": "8488054aa1ae14c079ed6c57c8c0445151605bba",
+      "title": "\"governance: record Rail-B vertical spec freeze in BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Reacquisition reflects frozen design.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 307,
+      "ordinal": 1024,
+      "sha": "4f6dc0a6e549198264e9fd8445cb1a21967f3ea3",
+      "title": "\"governance: authorize one big Product Builder\"",
+      "interpretation": "Blue dispatches one assigned Product Builder.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 308,
+      "ordinal": 1025,
+      "sha": "cf3e924ddc4113b21d1d36581b48ac5d3c9f0026",
+      "title": "\"governance: record one-big-build dispatch in NEXT_BUILD_MISSION.md\"",
+      "interpretation": "Exact freeze run 35628638457 SUCCESS; implementation authorized only for assigned Builder; integration paused (exact patch re-read).",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 309,
+      "ordinal": 1026,
+      "sha": "d5cab58675f46e64265c165a0eb204d48aa8f255",
+      "title": "\"governance: record one-big-build dispatch in BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Reacquisition mirrors assigned Builder authority (exact patch re-read).",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 310,
+      "ordinal": 1027,
+      "sha": "b5301bb53dc9e77b534050679eb7a3a8dd12bfdc",
+      "title": "\"mission: dispatch target-host read-only Gate-B rebind\"",
+      "interpretation": "Read-only target-host rebind assigned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 311,
+      "ordinal": 1028,
+      "sha": "2bc80e461d1862595cd111b379fdf46574dbe6d4",
+      "title": "\"builder: vendor pinned Forward/Economic REUSE_AS_IS imports\"",
+      "interpretation": "Thirty pinned source files introduced in Builder; import identity later challenged.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 312,
+      "ordinal": 1029,
+      "sha": "ef3e09222f9f1383d9b95fe6a078dfdcf350c47d",
+      "title": "\"governance: prestage independent review for one big build\"",
+      "interpretation": "Independent review preparation, not review execution.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 313,
+      "ordinal": 1030,
+      "sha": "6b382c12dc906431dada2fac25f2a896649c9e08",
+      "title": "\"governance: record parallel acceleration route in NEXT_BUILD_MISSION.md\"",
+      "interpretation": "Parallel acceleration routing; avoid duplicate Product Builder.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 314,
+      "ordinal": 1031,
+      "sha": "55d2af00dddf080fe4d791bca3e07eced0819ba3",
+      "title": "\"governance: record parallel acceleration route in BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Reacquisition aligns parallel routing.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 315,
+      "ordinal": 1032,
+      "sha": "bb161c91886b6e3b9f0b3cedf50f3c67419c1080",
+      "title": "\"governance: prestage one-big-build reception\"",
+      "interpretation": "Builder reception prerequisites specified.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 316,
+      "ordinal": 1033,
+      "sha": "c0f314dc16b3de0af55416766c69d10210b3ad2c",
+      "title": "\"builder: checkpoint - vendored imports verified, API digest recorded\"",
+      "interpretation": "Import checkpoint; no final acceptance.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 317,
+      "ordinal": 1034,
+      "sha": "be5177fc8711c6aedb8e75cf61a9eb3243492362",
+      "title": "\"builder: checkpoint - durable paths for M1 + effect.py design plan\"",
+      "interpretation": "First vertical path and implementation preparation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 318,
+      "ordinal": 1035,
+      "sha": "468cd565516ea51318ae7de4d65906874176a5fa",
+      "title": "\"builder: publish Claude resume freeze checkpoint\"",
+      "interpretation": "Builder resume checkpoint.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 319,
+      "ordinal": 1036,
+      "sha": "9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e",
+      "title": "\"Gate-B target-host read-only rebind: BLOCKED_NO_TARGET_HOST_ACCESS\"",
+      "interpretation": "Target-host access blocker reported; no activation claim.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 320,
+      "ordinal": 1037,
+      "sha": "c1e96bd490561977739168b0a0d6ebd785fa146a",
+      "title": "\"governance: classify target-host rebind as session-access blocker\"",
+      "interpretation": "Access classified as session limitation rather than repository code failure.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 321,
+      "ordinal": 1038,
+      "sha": "5587c5703bf3568fa570998fd6aa0ab4dad65e70",
+      "title": "\"governance: route target-host access blocker in NEXT_BUILD_MISSION.md\"",
+      "interpretation": "Mission route preserves access blocker.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 322,
+      "ordinal": 1039,
+      "sha": "285d299be13a8bf8427af8a580c414d6e44a900d",
+      "title": "\"governance: route target-host access blocker in BLUE_PROJECT_REACQUISITION_2026-09-21.md\"",
+      "interpretation": "Reacquisition preserves access blocker.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 323,
+      "ordinal": 1040,
+      "sha": "7033819759e8cc5d0597d3c15d6a577dd6f3edc1",
+      "title": "\"builder: implement M1 scientific effect core\"",
+      "interpretation": "M1 science effect code and cohort guards built.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 324,
+      "ordinal": 1041,
+      "sha": "228d69fd9dd85b319cb4c825797726bc0b5813bb",
+      "title": "\"builder: harden M1 structural stop and refresh status proof\"",
+      "interpretation": "M1 structural-stop and scientific boundary tests added.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 325,
+      "ordinal": 1042,
+      "sha": "02553e13d23f84abe54f5aebceea63e314af6986",
+      "title": "\"builder: fix D19 reason-code literal and proof-inventory count\"",
+      "interpretation": "D19 reason literal corrected.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 326,
+      "ordinal": 1043,
+      "sha": "e470e3d2e9c85492f56b4413e00a495b88ad2518",
+      "title": "\"builder: harden M1 one-look and cohort maturation authority\"",
+      "interpretation": "Durable one-look and maturity guard added.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 327,
+      "ordinal": 1044,
+      "sha": "4a503eed81df6656d6aec856f8440b66c5c39943",
+      "title": "\"operator: complete live target-host read-only Gate-B rebind\"",
+      "interpretation": "Operator reports read-only target-host rebind complete; raw target evidence not independently inspected this session.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 328,
+      "ordinal": 1045,
+      "sha": "68e72392d8ee3db5cd099da43ef6c60a3ad8bd68",
+      "title": "\"governance: accept live target-host rebind for run reservation\"",
+      "interpretation": "Blue accepts rebind and routes reservation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 329,
+      "ordinal": 1046,
+      "sha": "590011ffb6aa79e01635a3137ce61d54705bc918",
+      "title": "\"builder: complete M2 research economic admission\"",
+      "interpretation": "M2 economic admission/journal bridge; removes automatic SHADOW; compilation correction.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 330,
+      "ordinal": 1047,
+      "sha": "5041df45da2d586c22deef4d8e5fab2487509ac9",
+      "title": "\"governance: supersede wrong-base Gate-B reservation branch\"",
+      "interpretation": "Wrong-base reservation branch lacks required runctl; superseded.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 331,
+      "ordinal": 1048,
+      "sha": "5f4efaf842410b16094f7aa65bfb11a61b681cc4",
+      "title": "\"mission: prepare Gate-B run reservation via target-host relay\"",
+      "interpretation": "Correct-base reservation relay mission.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 332,
+      "ordinal": 1049,
+      "sha": "e117ddda2b20669f98419761e09490f30885d59e",
+      "title": "\"governance: fix Gate-B reservation preseal output contract\"",
+      "interpretation": "Reservation output scope clarified.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 333,
+      "ordinal": 1050,
+      "sha": "e8b9ff266c677b43fff3c5a6a0d0e1a4229512db",
+      "title": "\"builder: complete M3 desk execution book boundary\"",
+      "interpretation": "M3 sizing, cost checks, Risk, fill and ledger controls introduced.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 334,
+      "ordinal": 1051,
+      "sha": "233758d7dceb34d6dbbeae8140d9eec3a9a11dcc",
+      "title": "\"Gate-B run-reservation host-relay preseal: prepared, CI pending\"",
+      "interpretation": "Preparation awaits exact-head CI.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 335,
+      "ordinal": 1052,
+      "sha": "26d8bb0f6e4840cd6976175888071b4623cb8f8c",
+      "title": "\"Gate-B run-reservation host-relay preseal: CI confirmed green, READY\"",
+      "interpretation": "Historical preseal CI success recorded.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 336,
+      "ordinal": 1053,
+      "sha": "5ea73f3ff3b29242c56073ca2cf4e7bde645c143",
+      "title": "\"governance: receive authoritative Gate-B run reservation\"",
+      "interpretation": "Reservation received from authoritative host report; no mutation proof.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 337,
+      "ordinal": 1054,
+      "sha": "698bfaef347477bbfac154cfd7752ea4fdfe3da4",
+      "title": "\"mission: prepare one Gate-B activation seal host relay\"",
+      "interpretation": "Seal mission follows reservation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 338,
+      "ordinal": 1055,
+      "sha": "1624b534866b798dcfa05198f348af46b7d81941",
+      "title": "\"builder: complete M4 learning replay and vertical e2e\"",
+      "interpretation": "M4 durable learning and processed identity introduced.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 339,
+      "ordinal": 1056,
+      "sha": "5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df",
+      "title": "\"builder: final M4/mission handoff (BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW)\"",
+      "interpretation": "Builder final ready checkpoint; not independent qualification.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 340,
+      "ordinal": 1057,
+      "sha": "3f063b7af053b788e66bde4bea27e0848ddf55ea",
+      "title": "\"Gate-B activation seal host-relay: preparation complete, CI pending\"",
+      "interpretation": "Activation preparation waits for CI.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 341,
+      "ordinal": 1058,
+      "sha": "be7b0ed33b79bcb2ebb9b7cbe5d86d6e8ef233c4",
+      "title": "\"Gate-B activation seal host-relay: CI confirmed green, READY\"",
+      "interpretation": "Preparation ready after CI; not execution.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 342,
+      "ordinal": 1059,
+      "sha": "ad1b4d318c9e3657326e81b94cb9710b3953ffcd",
+      "title": "\"governance: block Gate-B seal pending concrete Route-1 mutation pack\"",
+      "interpretation": "Seal BLOCK pending concrete Route-1 mutation pack.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 343,
+      "ordinal": 1060,
+      "sha": "6e4f37d77d8ddb7cab4e53133e6c8570d3e9fc25",
+      "title": "\"mission: materialize exact Gate-B Route-1 mutation pack\"",
+      "interpretation": "Concrete mutation pack assigned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 344,
+      "ordinal": 1061,
+      "sha": "ee093a1a4380db10b4a67897c69b91372030d238",
+      "title": "\"governance: compact live mission router and remove stale overrides\"",
+      "interpretation": "Mission routing records outstanding seal blocker.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 345,
+      "ordinal": 1062,
+      "sha": "3caadf6629ebc291716fd87afb1ddeb1363bbc1e",
+      "title": "\"governance: compact project reacquisition to live two-rail state\"",
+      "interpretation": "Reacquisition records outstanding blocker.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 346,
+      "ordinal": 1063,
+      "sha": "acd1db4656a3b4ca2cff0f256e633640ee4ae53f",
+      "title": "\"governance: replace stale state stack with compact live authority\"",
+      "interpretation": "State aligned to current rails.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 347,
+      "ordinal": 1064,
+      "sha": "93b2e3e45204e92b5424fc208397106828463541",
+      "title": "\"governance: add GitHub branch hygiene index\"",
+      "interpretation": "Hygiene/index update, not capability.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 348,
+      "ordinal": 1065,
+      "sha": "bd061dcd5a2a75b37119ee3eb65edafd16a58544",
+      "title": "\"governance: receive first-vertical Builder for one Astra review\"",
+      "interpretation": "Blue receives first vertical Builder.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 349,
+      "ordinal": 1066,
+      "sha": "8688226d927468d74c05db959711735c27f6e947",
+      "title": "\"mission: independent review of first vertical economic loop\"",
+      "interpretation": "Independent review assigned.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 350,
+      "ordinal": 1067,
+      "sha": "929cba23282007b39520b2c3d33ff0a5281a0b5b",
+      "title": "\"Gate-B Route-1 concrete mutation pack: nft/systemd bytes + manifest\"",
+      "interpretation": "Concrete nft/systemd mutation pack and manifest constructed; execution not shown.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 351,
+      "ordinal": 1068,
+      "sha": "05a9f57ef6fd0af0f4e085ba6c83623819287a34",
+      "title": "\"governance: challenge and prepare three-tier productization / first fast economic lane\"",
+      "interpretation": "Three-tier research acceleration and exposure ladder proposed.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 352,
+      "ordinal": 1069,
+      "sha": "264f31aebf93d03e5418cfa46cc9af4004aa28ab",
+      "title": "\"astra: independent review of first vertical economic loop (BLOCKED)\"",
+      "interpretation": "Astra review BLOCK for three import identity divergences; nine other domains clean per report.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 353,
+      "ordinal": 1070,
+      "sha": "edd13079050681fea82e5e812794dc9d43647e63",
+      "title": "\"governance: adversarial review, corrected power law, and decisions\"",
+      "interpretation": "Adversarial correction to annualized power law and decision timing.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 354,
+      "ordinal": 1071,
+      "sha": "738c4a5425e19a353302edd3e7059d0c96c27e9c",
+      "title": "\"governance: receive Route-1 mutation pack for final seal integration\"",
+      "interpretation": "Mutation pack received for seal integration, not Gate-B activation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 355,
+      "ordinal": 1072,
+      "sha": "2e8d9315fea640f91d993bfab831ef5aa6a50187",
+      "title": "\"governance: economic acceleration packet (iteration 1)\"",
+      "interpretation": "Economic acceleration metrics and sizing doctrine.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 356,
+      "ordinal": 1073,
+      "sha": "14909a991fa19780f9a1d72a4492e907222c397b",
+      "title": "\"governance: acceleration packet iteration 2 after adversarial review\"",
+      "interpretation": "Red-team corrections to variance, power, and marginal lane cost.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 357,
+      "ordinal": 1074,
+      "sha": "fcc2bf38694004701e28246c086522deea443e5d",
+      "title": "\"governance: close information-budget laundering hole (iteration 3)\"",
+      "interpretation": "Information-budget versus economic funds separation; no double counting of P&L.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 358,
+      "ordinal": 1075,
+      "sha": "8af21cf2df140361f4fc2dfdf1bd2d1a1aa9a31c",
+      "title": "\"governance: ground break-even in the repository's real parameters\"",
+      "interpretation": "Break-even grounded in model parameters; omitted fixed-cost issue surfaced.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 359,
+      "ordinal": 1076,
+      "sha": "edfbb0aa4a23c806376d5d72858bb027566d5e3b",
+      "title": "\"review: non-authoritative full project review, audit and fast-lane design\"",
+      "interpretation": "Five audit synthesis reports no established economic edge; not independently rerun.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 360,
+      "ordinal": 1077,
+      "sha": "e39694e9a1192ea0b429dd1db8ae01bf0b659f01",
+      "title": "\"decisions: owner-delegated Builder decisions and execution plan\"",
+      "interpretation": "Owner delegation and planned decisions recorded.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 361,
+      "ordinal": 1078,
+      "sha": "d59f04c56c5dc2d0f523934d58b537f0cbcd8d32",
+      "title": "\"routing: point restart surface at live router files, drop stale snapshot\"",
+      "interpretation": "Mission routing revised.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 362,
+      "ordinal": 1079,
+      "sha": "930a1028fa711e387a25e7e36c1928cc8c3ebb04",
+      "title": "\"fastlane: QUANT_FASTLANE_HPIT_V1 weeks 0-2 (firewall, SEC insider ingest, outcome-blind census)\"",
+      "interpretation": "HPIT preregistration/firewall and population census.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 363,
+      "ordinal": 1080,
+      "sha": "80b816f6706a9e8db2e664bb5234be2d8e0d9526",
+      "title": "\"fastlane: close pre-seal review findings (grant forgery, git-anchored one-look, protocol completeness)\"",
+      "interpretation": "Preseal fixes: grant forgery, Git-anchored one-look, completeness; power/census estimates revised.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 364,
+      "ordinal": 1081,
+      "sha": "7387002a4c4a495a01113b628aa000cc4f755cca",
+      "title": "\"fastlane: close second pre-seal review round (trial count, remote-anchored publication, pinned D5)\"",
+      "interpretation": "Trial grid amended and one-look rules tightened before seal.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 365,
+      "ordinal": 1082,
+      "sha": "a258d4b83e1133fa198583c391a546931dcc97a5",
+      "title": "\"research: deep research on fast-start edges with reproducible tests\"",
+      "interpretation": "Historical lab trials and results introduced; exploratory.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 366,
+      "ordinal": 1083,
+      "sha": "76d85695ba48b28aa7e44331996027af38088078",
+      "title": "\"lab: futures trend/carry breadth test and SPRT kill-rule simulation\"",
+      "interpretation": "Futures and sequential testing research extended.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 367,
+      "ordinal": 1084,
+      "sha": "0479313a647b4cdf229e9667004e1444bf7e3493",
+      "title": "\"lab: prediction-market favorite-longshot and BTC Up/Down latency tests, futures min-capital\"",
+      "interpretation": "Prediction-market research tests extended.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 368,
+      "ordinal": 1085,
+      "sha": "f2be3aa6d37af3ae84f2a662f301e42dbcdffe7e",
+      "title": "\"lab: clustered robustness check for BTC Up/Down latency test\"",
+      "interpretation": "Clustering/analysis adjustment; not independent sample.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 369,
+      "ordinal": 1086,
+      "sha": "68a95ffbfd05f4b1b6b473e9de4682c3688ed4e2",
+      "title": "\"lab: report v2 with crypto, equity-factor, prediction-market and LLM findings\"",
+      "interpretation": "Lab cumulative research inventory expanded; reported ~140 configurations.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 370,
+      "ordinal": 1087,
+      "sha": "3aaa08e1b5c59a52fddefd7601e0a4d92695fe35",
+      "title": "\"lab: apply adversarial-review fixes (month-end, causal vol target, futures costs/weekly SR, SPRT) and update report\"",
+      "interpretation": "Adversarial corrections revise futures economics and costs.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 371,
+      "ordinal": 1088,
+      "sha": "a75b084a84f21a34284de4d61e3acc09b8f77fd8",
+      "title": "\"lab: implementation map from lab findings to Quant planes\"",
+      "interpretation": "Implementation map from research to prototype.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 372,
+      "ordinal": 1089,
+      "sha": "c124c3b7d14331d07681b3950ed608866651fb43",
+      "title": "\"prototype: futures trend/carry market instance across all planes\"",
+      "interpretation": "Futures prototype built; reported performance separate from production authority.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 373,
+      "ordinal": 1090,
+      "sha": "44c793405c46e92ef91115419b89605fac0841a8",
+      "title": "\"prototype: red-team and audit fixes; broad staggered universe; honest verdicts\"",
+      "interpretation": "Roll sign/cost/limit corrections and tests.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 374,
+      "ordinal": 1091,
+      "sha": "158ce24414e1b35754355d1e5b3a2b6c9f375d53",
+      "title": "\"docs: prototype results, limits and next steps\"",
+      "interpretation": "Three futures validation configurations rejected.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 375,
+      "ordinal": 1092,
+      "sha": "3af8255ec5cd85b14dfb36243ba1d9b893f50a88",
+      "title": "\"prototype: runtime red-team fixes (retired-sleeve liquidation, sidecar fingerprint check, orphan sweep, SEC scoping, path-based shadow stats)\"",
+      "interpretation": "Runtime red-team corrections including ledger controls.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 376,
+      "ordinal": 1093,
+      "sha": "e2d8ea17062f78c7daca9eff47043b87a8b21b16",
+      "title": "\"status: regenerate proof inventory (402 tests)\"",
+      "interpretation": "Proof inventory 398→402 discovered tests; not run evidence (exact patch re-read).",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 377,
+      "ordinal": 1094,
+      "sha": "40e73eab3af9da344d4d3ed5ba28cbf86a97876d",
+      "title": "\"docs: shadow results and final audit for the futures prototype\"",
+      "interpretation": "Shadow evaluation marked contaminated by lab windows.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 378,
+      "ordinal": 1095,
+      "sha": "9c8350da70fd6dfdcd593acb040fec4a114fd360",
+      "title": "\"fastlane: seal QUANT_FASTLANE_HPIT_V1 pre-registration (sha256:78b3a501)\"",
+      "interpretation": "QUANT_FASTLANE_HPIT_V1 preregistration sealed; not outcome observation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 379,
+      "ordinal": 1096,
+      "sha": "e521a61519e3e8dbfe3adb72fd57c4b9080f06b8",
+      "title": "\"fastlane: post-seal invariant test and plan status (sealed 9c8350d)\"",
+      "interpretation": "Tests bind sealed protocol.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 380,
+      "ordinal": 1097,
+      "sha": "65697ef433535cd050db0c58d4de8cf5d232a3bf",
+      "title": "\"prototype: fix final-audit defects (evaluation-track capital leak, sidecar re-commit, liquidation crash resume, staggered sizing)\"",
+      "interpretation": "Prototype further corrections and validation REJECT results.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 381,
+      "ordinal": 1098,
+      "sha": "37dcd73eb40b53018dc4d26c368391caa097f641",
+      "title": "\"fastlane: evaluation engine for the sealed protocol (no outcome access)\"",
+      "interpretation": "Evaluation engine implementation; no outcome-access evidence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 382,
+      "ordinal": 1099,
+      "sha": "290d8c73024ae769f60aec0e36760f0ab109bed5",
+      "title": "\"fastlane: the one look recomputes the screen; DSR variance floor; access-counted N\"",
+      "interpretation": "One-look and computation checks extended.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 383,
+      "ordinal": 1100,
+      "sha": "ef0f66ecdc806867783e35d8a960c29f433714a8",
+      "title": "\"plan: evaluation engine PIN_READY; pre-screen batch recorded\"",
+      "interpretation": "Evaluation engine PIN_READY, pre-screen batch recorded; 525 tests reported, not rerun.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 384,
+      "ordinal": 1101,
+      "sha": "337c4b7c78cb769550e165be00e0b12da4c9d65d",
+      "title": "\"lab: structural legal edges research (prediction markets, crypto, equity flows, sports) with tests\"",
+      "interpretation": "Structural research lab with many variants; exploratory, not confirmation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 385,
+      "ordinal": 1102,
+      "sha": "4c7cd443785c2c74b0ec2fe9254c47c488cbeb6f",
+      "title": "\"data: external connectors (yahoo/stooq/fred/fomc/hyperliquid/bybit/binance/polymarket/kalshi/odds), append-only feed collector and GitHub Actions relay\"",
+      "interpretation": "Connectors and relay construction.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 386,
+      "ordinal": 1103,
+      "sha": "076391c013fac86a5f2d0bb0f2d571e680e8b347",
+      "title": "\"calendar-flow instance: NYSE calendar, SPY overnight-leg index, FOMC-eve and month-end rebalancing lanes with passive baselines\"",
+      "interpretation": "Economic calendar data flow.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 387,
+      "ordinal": 1104,
+      "sha": "3986d624d7a4fd3229583cd2171a05fd3639bd3e",
+      "title": "\"ci: data-feeds workflow runs on every push to the data branch\"",
+      "interpretation": "Push trigger update.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 388,
+      "ordinal": 1105,
+      "sha": "fdc6c4ccfb32b502618832a0996ec5ba45107212",
+      "title": "\"data: feeds 2026-09-25T10:59Z\"",
+      "interpretation": "Data-feed receipt, not economic verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 389,
+      "ordinal": 1106,
+      "sha": "f481a5a473863b5af35607da0d0ba62ebdb86c09",
+      "title": "\"data: feeds 2026-09-25T11:00Z\"",
+      "interpretation": "Data-feed receipt, not economic verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 390,
+      "ordinal": 1107,
+      "sha": "8b5f11dacf6c94ad99ead0a8279b9841d3f478a8",
+      "title": "\"plug-in data layer: feed sync (seam-rebased ETF appends, FOMC merge, perp funding days), OKX/dYdX connectors, perp funding-spread instance with carry accrual, sharp-fair devig/CLV library, VET compliance gate\"",
+      "interpretation": "Data and funding plug-in evidence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 391,
+      "ordinal": 1108,
+      "sha": "5848588fec18ba11d8b2269b2060a0198c05dc1d",
+      "title": "\"merge prototype (collector fixes) into data branch\"",
+      "interpretation": "Merge of existing work, not new independent trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 392,
+      "ordinal": 1109,
+      "sha": "f92b627797e5a7b7a9937fa8e4f7b569121d5160",
+      "title": "\"docs: plug-in data guide (connectors, relay, sync, owner actions)\"",
+      "interpretation": "Documentation update.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 393,
+      "ordinal": 1110,
+      "sha": "1da3e7558d25b799b9a322ada65852d60ac01174",
+      "title": "\"data: feeds 2026-09-25T11:22Z\"",
+      "interpretation": "Feed receipt; no economic claim.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 394,
+      "ordinal": 1111,
+      "sha": "61eee8b626132c8168a4721a59f34f3f0bd065be",
+      "title": "\"red-team fixes: forward sync guards (contiguity, validate-before-write, PIT-final bars, complete funding days, midnight closes, no price proxies), sharded feeds without churn, walk_forward no-op rebalance bug, active-observation count, notional ADV, proxy pairs excluded, compliance vocabulary/evidence/liquidation bypass, internal-cross detection, devig convergence, Kalshi fee rounding\"",
+      "interpretation": "Red-team corrections including monthly no-op/rebalance bug.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 395,
+      "ordinal": 1112,
+      "sha": "afdf2ae06877766fbfd67c098a411bb899aa4816",
+      "title": "\"merge prototype (red-team collector fixes) into data branch\"",
+      "interpretation": "Merge of correction, no independent rerun inferred.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 396,
+      "ordinal": 1113,
+      "sha": "afd8fe5455518000bfbf28d1939c041ad5ae5f3a",
+      "title": "\"docs: new lanes' audited results and red-team round on the data layer\"",
+      "interpretation": "Reported FOMC, month-end and funding rejects; separate from current capital.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 397,
+      "ordinal": 1114,
+      "sha": "674c92ee6d10655fe5057e35f7357f721b157a49",
+      "title": "\"data: feeds 2026-09-25T11:53Z\"",
+      "interpretation": "Feed receipt.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 398,
+      "ordinal": 1115,
+      "sha": "82148fd1708ecb6e9c8858c5478448500f4b6468",
+      "title": "\"governance: propose two-speed research rails, fast-rail builder prompt, cleanup manifest\"",
+      "interpretation": "Two-speed research proposal.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 399,
+      "ordinal": 1116,
+      "sha": "d6cc72454f7598bbc9ff798ee9f7dfc8aeeb5b24",
+      "title": "\"prompts: export the three session prompts (Blue adoption, fast-rail builder, archive cleanup)\"",
+      "interpretation": "Prompts for implementation/research.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 400,
+      "ordinal": 1117,
+      "sha": "050142af960c940b4645cd11bc2bd849db39453a",
+      "title": "\"Merge remote-tracking branch 'origin/claude/two-speed-cleanup-6vr22g' into claude/new-session-0ydmkg\"",
+      "interpretation": "Merge of prior work.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 401,
+      "ordinal": 1118,
+      "sha": "ae4f77c1be067371f68f16cf4c1e2e6b74d0179b",
+      "title": "\"governance: minimal correction to two-speed proposal (Blue adoption check)\"",
+      "interpretation": "Risk/rail correction including final portfolio accounting.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 402,
+      "ordinal": 1119,
+      "sha": "992f871994d0e454c8c838acff75a84488d2c889",
+      "title": "\"fast-rail: pre-register wave 1 (H-001 blocked, H-002..H-005 declared)\"",
+      "interpretation": "Initial fast-rail declarations.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 403,
+      "ordinal": 1120,
+      "sha": "d1eaad4fa8dcd7c5dd1bc8fe1838ca46cab090ea",
+      "title": "\"prompts: Blue re-verification and adoption prompt for two-speed research\"",
+      "interpretation": "Verification prompt, not test execution.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 404,
+      "ordinal": 1121,
+      "sha": "bd19712641cb990fc50c609c2cb65a440e80bd6a",
+      "title": "\"governance: Blue adopts two-speed research (Rail C, paper/shadow)\"",
+      "interpretation": "Blue adopts two-speed research doctrine.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    },
+    {
+      "line": 405,
+      "ordinal": 1122,
+      "sha": "b707cf4c519857d04162eb8fe7adde33becf1180",
+      "title": "\"chore(docs): archive 89 superseded governance/handoff docs\"",
+      "interpretation": "Archive consolidation; no new economic trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT",
+      "scope": "Historical bounded interpretation; no full-diff certification or new test/financial execution inferred."
+    }
+  ],
+  "episodes": [
+    {
+      "lines": [
+        284,
+        299,
+        302,
+        304
+      ],
+      "decision": "S11 blocked on max four components in 252-session geometry; repeated cohorts with one-look chosen. Planning 3*252+2*80=916; 4*252+3*80=1248 sessions. At G=10 max component share 0.1 implies equality across all 10; concentration can block, not a proof of defect or actual maturity.",
+      "objects": [
+        "7080288b5c88cf70b9b908837f5fc859255d571a",
+        "6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0",
+        "7a22081179f3923c2094b6c083dfad2a0cf9d05c",
+        "aa6a5c17467d0da17482b88ab1dfcc362ec24d46"
+      ],
+      "disposition": "Historical design freeze; no realized alpha."
+    },
+    {
+      "lines": [
+        298,
+        327,
+        330,
+        336,
+        342,
+        350
+      ],
+      "decision": "Gate-B repo convergence then read-only rebind report, wrong-base superseded, reservation received, seal blocked and concrete mutation pack built. No host mutation/activation evidence independently inspected.",
+      "objects": [
+        "c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3",
+        "4a503eed81df6656d6aec856f8440b66c5c39943",
+        "5ea73f3ff3b29242c56073ca2cf4e7bde645c143",
+        "ad1b4d318c9e3657326e81b94cb9710b3953ffcd",
+        "929cba23282007b39520b2c3d33ff0a5281a0b5b"
+      ],
+      "disposition": "UNKNOWN actual activation in this episode."
+    },
+    {
+      "lines": [
+        323,
+        326,
+        329,
+        333,
+        338,
+        339,
+        352
+      ],
+      "decision": "M1-M4 built; Astra reports 478 tests, 35/35 demo, 9/10 attack domains clean; blocked scope/manifest 27/30 exact. Three import blob differences independently re-read, not economic harm. Legacy exact paths missing in current complete 3094-entry tree; no replacement/equivalence established.",
+      "objects": [
+        "7033819759e8cc5d0597d3c15d6a577dd6f3edc1",
+        "e470e3d2e9c85492f56b4413e00a495b88ad2518",
+        "590011ffb6aa79e01635a3137ce61d54705bc918",
+        "e8b9ff266c677b43fff3c5a6a0d0e1a4229512db",
+        "1624b534866b798dcfa05198f348af46b7d81941",
+        "5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df",
+        "264f31aebf93d03e5418cfa46cc9af4004aa28ab"
+      ],
+      "audit_blob": "f9ce25df8bf82fda62b78f9d254cab2edd896317",
+      "import_comparison": [
+        [
+          "consistency.py",
+          "eb31c991b9d1041da069b5199ee598453d5793b7",
+          "13aaa5b27b4a938a228b40797495f3cfb161ed7d"
+        ],
+        [
+          "journal.py",
+          "d1584d32df4f25f35e061cc0472a7817e9860c22",
+          "43ea00a7373c0f3d6e1914fa56aea3b37aeb846f"
+        ],
+        [
+          "sizing.py",
+          "edfacc26d3c7e56bbee0028a407ffaf67be2cf74",
+          "89a2cc755e46d116118715f892148caba2d44142"
+        ]
+      ],
+      "disposition": "Historical BLOCK; present replacement/equivalence UNKNOWN, no production loss conclusion."
+    },
+    {
+      "lines": [
+        353,
+        358,
+        370,
+        380,
+        396,
+        473
+      ],
+      "decision": "Correct power scaling, include fixed cost, distinguish research optimism from prototype. Futures lab SR 1.28→1.06; prototype 31-contract SR .07 t .18/2.84, 144 broad -.52 t -1.69/3.10, speed-limited .47 t 1.52/3.13; all rejected. Roll 39k/40.8k = 95.59%; lab windows contaminated. Month-end SR .73→-.08 (45% months skipped bug). FOMC SR1.05 t1.81 24 events rejected; Sept16 observation predates lane Sept25 and removed from forward. HL-BY SR -1.96 rejected.",
+      "blobs": [
+        "b2b37dbf0f8e12ae62eab8efe41ea84a4cff0df2",
+        "e883585a9e755a386b0f7242b04254392db18083",
+        "1de250845b416b5f4db09e211c1ab341dd941d64"
+      ],
+      "disposition": "REJECT/CONTINUE as respective historical lane records; no real PNL."
+    },
+    {
+      "lines": [
+        408,
+        414,
+        434,
+        438,
+        450,
+        490,
+        491,
+        493
+      ],
+      "decision": "H004 weather market-making discovery t4.87→validation -.5541 vs2.4977, -0.09763c average, adverse selection 94.13%; positive aggregate dollars is differently weighted, no claim contradiction without formula inspection. H003 mechanical t7.15 with zero losses 48 contracts; null P(0)=(1-.0072)^48=.7069; final REJECT. H002 net -.006%, gross .078%, cost .084%, t-.03 vs3.29; 6+44 prior=50; cost_bound false while lesson blames implementation; narrative not evidence gross edge. H005 and H006 listings same mechanism cumulative 6+6 trials, t.86 and1.8185 <2.865; separate soccer H006 rejected with 3 bets of 378 matches versus forecast227; CLV positive .02152, PNL -.05514, 2x costs t .75. Distinct identities must not merge by label. H002 import zero additional trials.",
+      "objects": [
+        "d2f8284159c057a017dd428efc40a503e0f8b760",
+        "29aaa2a4b43ebc1bcca196eb0a062129f8509fe1",
+        "bc9974d36eb1d90c11ca632cba0646114ec3c9b3",
+        "1903aed7212cda271948b42f5b446a1b1bb11ac8",
+        "21c00f496c429294876c1ac76025b41426dd201e",
+        "20c54b438fa2f1327fe1834d1e7b6c34113aeb57"
+      ],
+      "blobs": [
+        "fe08d840b54efcbb1e5aead495dbcc15bdacf168",
+        "a1b5844b15d53908b4363e01a053004252771e6d",
+        "66c3a92c98d9ef1fbe05ab924722c05d5a931abe",
+        "f3faea7d75742ee7039e3f0622f607d1f6e7a2cb",
+        "78829e74c0b7f584b2353fc2d4d9043fe9995f8e",
+        "ac7dcfe0586f30f7d98dbc60fa70cc22e1f28743"
+      ],
+      "disposition": "Preserve historical REJECT; no duplicate trial count."
+    },
+    {
+      "lines": [
+        518,
+        519,
+        520,
+        533,
+        537,
+        538,
+        539,
+        545,
+        548,
+        550
+      ],
+      "decision": "Rare-loss plug-in SPRT false accepts 11.7%/12% vs2.5% alpha per prior simulation; sigma floor correction, then anytime-valid grouped test only decision rule. H001 CLV initially positive by construction, repaired to later same-venue quote minus fees before forward; price evidence separate from profit; missing engagement/settlement guard; 0/60 qualified and best -0.9c capacity diagnostic. B6 t1.47<2.24 inconclusive, H014 metadata-only UNDERPOWERED .36; historical look charged once. Do not equate reported diagnostics with current executable opportunity.",
+      "disposition": "Historical evidence boundary; current equivalence UNKNOWN."
+    },
+    {
+      "lines": [
+        590,
+        591,
+        592,
+        602,
+        604
+      ],
+      "decision": "Receipt-first pivot: public profits do not establish replicability. Agent5 cash reconstruction two accounts +122k vs attributed ~750k, +17,353 vs468,392 (reported); survivor/reward concentration. Weather V2 critical false exclusion counterexample reported true theta .0315, 8000 repetitions, false exclusion .0746, coverage .8854; D4 repair R1 built, not independently requalified at cursor.",
+      "objects": [
+        "0f8f2d1a99aa25a871a524c616b8e6beb06eaafd",
+        "fff0cca0773f542e9039be726d9b49519fe2b56e",
+        "7d95c00abccfbc805c0d8abca65a6b93268741a2",
+        "05836143a249f5571a29403727c6d90df2c8b7c8"
+      ],
+      "blobs": [
+        "e4db52507420d2bde9084a948f7ac77e3dff831b",
+        "9e16ec15a859fab872cb91c09d2e2b7872450d8e",
+        "7e6dec3e904befdd146f1e03c7c5460e2e7b7597"
+      ],
+      "disposition": "Weather qualification follow-on pending; no fresh simulation."
+    },
+    {
+      "lines": [
+        619,
+        620,
+        624,
+        629
+      ],
+      "decision": "Strict-time box-office replay all four primary lanes negative -53.3%, -31.7%, -12.0%, -22.0%; all declared sensitivities negative. Settlement liquidity: observed aggregate qualifying historical fills +55,810/55,624,499 (~.1003%), newcomer strict share 3.23%, live conservative1.23% versus5% gate; REJECTED_FILL_ACCESS, source wrong-side asymmetry material; third-party aggregate receipts not Quant PNL.",
+      "objects": [
+        "af5dcff5aade75d4cc4a3056b3f6217983f2a8cf",
+        "7cdfe2ff8899a4a7788f4997db2bc2100a7d39bf"
+      ],
+      "blobs": [
+        "4e8b557327662f3916709ea0d4cfbc5f6e0e2d0e",
+        "f2b8cbb6d43d593479132696cba26f5b7bb48aa6"
+      ],
+      "disposition": "Historical REJECT for stated methods; no blanket claim all related edges impossible."
+    }
+  ],
+  "ci_verified": [
+    {
+      "run": "35628638457",
+      "sha": "aa6a5c17467d0da17482b88ab1dfcc362ec24d46",
+      "result": "COMPLETED_SUCCESS",
+      "scope": "historical run metadata verified, not rerun"
+    },
+    {
+      "run": "35639267629",
+      "sha": "5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df",
+      "result": "COMPLETED_SUCCESS",
+      "scope": "historical run metadata verified, not rerun"
+    },
+    {
+      "run": "35658760465",
+      "sha": "bd061dcd5a2a75b37119ee3eb65edafd16a58544",
+      "result": "COMPLETED_SUCCESS",
+      "scope": "historical run metadata verified, not rerun"
+    },
+    {
+      "run": "35637245376",
+      "sha": "e117ddda2b20669f98419761e09490f30885d59e",
+      "result": "COMPLETED_SUCCESS",
+      "scope": "historical run metadata verified, not rerun"
+    },
+    {
+      "run": "35639080368",
+      "sha": "698bfaef347477bbfac154cfd7752ea4fdfe3da4",
+      "result": "COMPLETED_SUCCESS",
+      "scope": "historical run metadata verified, not rerun"
+    }
+  ],
+  "fresh_calculations": {
+    "cohort3": 916,
+    "cohort4": 1248,
+    "h003_zero_loss_probability": 0.7069112407902539,
+    "roll_cost_share": 0.9558823529411765,
+    "h006_soccer_actual_trigger_rate": 0.007936507936507936,
+    "h006_soccer_forecast_over_actual": 75.66666666666667,
+    "settlement_aggregate_return": 0.0010033348794746,
+    "settlement_strict_gap_pp": 1.77,
+    "settlement_live_gap_pp": 3.77
+  },
+  "limitations": [
+    "No historical backtest or simulation rerun; historical reported outcomes and independently recomputed arithmetic only.",
+    "Current C0 reproduction NOT_RUN; current runtime and capital PNL UNKNOWN.",
+    "Unreturned patches and incomplete filtered excerpts explicitly preserved. No claim full diff certification or additional source-document track coverage."
+  ],
+  "next": {
+    "semantic": {
+      "line": 406,
+      "ordinal": 1123,
+      "sha": "bf1be8de486df9cc7e991de1bbfd01eae84b9572"
+    },
+    "primary": {
+      "line": 630,
+      "ordinal": 1347,
+      "sha": "94e90d55e0b8b382344d0d2ff6c5422d7aa95821"
+    },
+    "priority": "Reuse already stored 406–629 excerpts for semantic interpretation before fetching again; exact primary files only for decision-changing evidence. Continue Weather D4 recheck and subsequent project history."
+  }
+}
