@@ -1,0 +1,909 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 310,
+      "ordinal": 1027,
+      "sha": "b5301bb53dc9e77b534050679eb7a3a8dd12bfdc",
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21",
+            "+TARGET-HOST OPERATOR / READ-ONLY BINDING AUTHORITY",
+            "+operator/gate-b-target-host-read-only-rebind-2026-09-21",
+            "+## 0. Current repository authority",
+            "+`blue/gate-b-post-astra-convergence-2026-09-21@c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3`",
+            "+`POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+2. `handoff/BLUE_GATE_B_POST_ASTRA_CONVERGENCE_2026-09-21.md`",
+            "+3. `governance/BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md`",
+            "+4. `governance/TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_2026-09-21.md`",
+            "+5. `governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md`",
+            "+7. `governance/BLUE_GATE_B_ACTIVATION_TEMPLATE_2026-09-21.md`",
+            "+8. `governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 311,
+      "ordinal": 1028,
+      "sha": "2bc80e461d1862595cd111b379fdf46574dbe6d4",
+      "files": [
+        {
+          "path": "src/quant/dataplane/admissibility.py",
+          "patch_present": true,
+          "excerpt": [
+            "+enforces it across runs.  A dataset version that has already been fitted cannot",
+            "+re-validate on data already fitted.",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass",
+            "+from datetime import datetime, timezone",
+            "+from pathlib import Path",
+            "+from typing import Any, Mapping",
+            "+from ..state import append_jsonl, read_jsonl, utc_now",
+            "+def _instant(value: str) -> datetime:",
+            "+    protocol_freeze_instant: str | None = None",
+            "+    def violations(self) -> list[str]:",
+            "+        if self.use_class == USE_FORWARD_CONFIRMATION and not self.protocol_freeze_instant:"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/form4_parse.py",
+          "patch_present": true,
+          "excerpt": [
+            "+  (open-market purchase) are economically different events. Research that pools",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any",
+            "+from xml.etree import ElementTree",
+            "+def _text(node: ElementTree.Element | None) -> str | None:",
+            "+def _value_of(parent: ElementTree.Element | None, tag: str) -> tuple[str | None, bool]:",
+            "+def _number(value: str | None) -> float | None:",
+            "+def _flag(parent: ElementTree.Element | None, tag: str) -> bool | None:",
+            "+    def relationship_declared(self) -> bool:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+    def is_open_market_purchase(self) -> bool:"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/forward_admissibility.py",
+          "patch_present": true,
+          "excerpt": [
+            "+``admissibility.py`` already enforces every rule this mission needs for",
+            "+is required, and a version already used for ``EXPLORATORY_FIT`` cannot also",
+            "+``ForwardRecorder`` that ``evaluate_admissibility`` already knows how to",
+            "+from __future__ import annotations",
+            "+from typing import Any",
+            "+from .admissibility import (ADMISSIBLE, CONSUMING_USES, INADMISSIBLE,",
+            "+from .forward_recorder import TIME_AUTHORITY_UNATTESTED_LOCAL_CLOCK, ForwardRecorder",
+            "+#: timing (recorded before the freeze?) and the pre-outcome seal -- it does",
+            "+#: version, so a version already spent on EXPLORATORY_FIT or VALIDATION could",
+            "+#: otherwise separately pass forward-confirmation's own timing check and be",
+            "+FORWARD_CONFIRMATION_VERSION_ALREADY_CONSUMED = (",
+            "+    \"FORWARD_CONFIRMATION_VERSION_ALREADY_CONSUMED_BY_FIT_OR_VALIDATION\")"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/forward_recorder.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Passive forward market recorder.",
+            "+was already there when the hypothesis was written.  The only way to obtain",
+            "+   the latest one already stored is refused. Back-dating a record after the",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from datetime import datetime, timezone",
+            "+from pathlib import Path",
+            "+from typing import Any, Iterable, Mapping, Sequence",
+            "+from ..state import append_jsonl, read_jsonl, utc_now",
+            "+#: A second writer's ACCEPTED row for a key another writer already claimed,",
+            "+#: The only time-authority this module can honestly claim for ``recorded_at``:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/__init__.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Quant's economic engine.",
+            "+Turns a scientific effect into an economic decision under the frozen Route-B",
+            "+    delta coordinate gate -> parameter inventory -> K_forward expected cost",
+            "+    -> Phi -> BEEE root -> joint adverse scenarios -> M_economic -> MEUE",
+            "+    -> capacity and portfolio interaction -> CONTINUE / NO_TRADE / KILL",
+            "+Nothing in this package reads the P0 Form-4 reservoir, asserts a numerical",
+            "+from .capacity import (CapacityLimit, CapacityOutcome, ExposureBudget, NEW_POLICY_VERSION,",
+            "+from .consistency import (ExecutionCostModel, ResearchExecutionConsistency,",
+            "+from .coordinate import (ALLOCATION_WEIGHTED_RATIO, DeltaCoordinateBinding,",
+            "+from .decision import (EconomicVerdict, EffectEstimate, PortfolioInteraction,",
+            "+                       economic_gate)",
+            "+from .fingerprint import RecipeNotOutcomeBlind, canonical_json, recipe_hash"
+          ]
+        },
+        {
+          "path": "src/quant/economics/capacity.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Capacity as a first-order economic object, not a footnote.",
+            "+   therefore the gross economic contribution;",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any, Mapping",
+            "+from .theta import Q_PROVENANCE_ALLOCATION_CONSTRUCTOR",
+            "+    \"PERMITTED_PRE_OUTCOME_PANEL_LOOKBACK\",",
+            "+    #: Average daily traded notional, from a permitted pre-outcome lookback.",
+            "+    #: Last date of the lookback. Must not reach past the decision date.",
+            "+    def violations(self) -> list[str]:",
+            "+    def ceiling(self) -> float:",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/consistency.py",
+          "patch_present": true,
+          "excerpt": [
+            "+This module computes that boundary instead of asserting the relationship holds:",
+            "+raising the research cost assumption have different consequences for already",
+            "+from __future__ import annotations",
+            "+import math",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any",
+            "+    separate value object so the economic engine never has to import, and",
+            "+    def from_execution_model(cls, model: Any) -> \"ExecutionCostModel\":",
+            "+    def impact_bps(self, participation: float) -> float:",
+            "+    def one_way_cost_bps(self, participation: float) -> float:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+def implied_participation_ceiling(research_one_way_cost_bps: float,"
+          ]
+        },
+        {
+          "path": "src/quant/economics/coordinate.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"``DELTA_COORDINATE_COMPATIBILITY_GATE`` — remainder contract object A.",
+            "+This gate is that proof, made executable.  It binds the five declarations the",
+            "+    redefine EC1's economic coordinate to fit available data.",
+            "+The gate deliberately knows nothing about realised returns. It compares",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any",
+            "+from .fingerprint import recipe_hash",
+            "+from .states import (DELTA_COORDINATE_COMPATIBLE, DELTA_COORDINATE_MISMATCH,",
+            "+    #: The holding interval after final D07 / public-observability resolution.",
+            "+    interval_spec: str | None = None",
+            "+    def declared(self) -> bool:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/decision.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The economic gate: scientific effect in, ``CONTINUE`` / ``NO_TRADE`` / ``KILL`` out.",
+            "+    scientific effect -> expected gross economic effect -> executable exposure",
+            "+``NO_TRADE`` is a first-class result, not a failure of the gate. And a lane can",
+            "+die on economics alone: if the whole plausible effect range sits below the",
+            "+economic threshold, the verdict is ``KILL`` regardless of how small the p-value",
+            "+edge, and the gate says so rather than passing the decision upward with a",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any",
+            "+from .capacity import CapacityOutcome, NEW_POLICY_VERSION",
+            "+from .consistency import ResearchExecutionConsistency",
+            "+from .coordinate import ALLOCATION_WEIGHTED_RATIO"
+          ]
+        },
+        {
+          "path": "src/quant/economics/fingerprint.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Canonical hashing for economic recipe objects.",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+import json",
+            "+from typing import Any",
+            "+def _walk(document: Any, path: str = \"\") -> None:",
+            "+                raise RecipeNotOutcomeBlind(",
+            "+def canonical_json(document: Any) -> str:",
+            "+def recipe_hash(document: Any) -> str:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+  protection belongs to ``M_economic`` and charging it twice invalidates the",
+            "+from __future__ import annotations",
+            "+import math",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any, Callable, Mapping, Sequence",
+            "+from .fingerprint import recipe_hash",
+            "+from .parameters import COST_CLASSES, Dependence, ParameterInventory",
+            "+from .states import (ESTIMATOR_CENTRAL_EXPECTATION, ESTIMATOR_KINDS,",
+            "+from .theta import ThetaState",
+            "+#: Sign convention: a cost is a positive number that reduces economic value.",
+            "+#: already-computed currency amount does not by itself prove *how* it depends",
+            "+#: on size. A ``functional`` here already forces the component to be"
+          ]
+        },
+        {
+          "path": "src/quant/economics/journal.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The durable economic assessment journal.",
+            "+conflict-aware economic-assessment registry ... kill the process after",
+            "+  exact assessment was already durably decided.",
+            "+  overwrite the decision an interrupted Desk session might already be acting",
+            "+``operations.registry.EvidenceRegistry`` and ``economics.timeline.",
+            "+CausalEventLedger`` already do: durable fsync'd append, and a torn final",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from pathlib import Path",
+            "+from typing import Any",
+            "+from ..state import append_jsonl, read_jsonl, utc_now"
+          ]
+        },
+        {
+          "path": "src/quant/economics/margin.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"``M_economic`` — the conservative economic margin, derived not chosen.",
+            "+The frozen structure (``D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md``)",
+            "+percentage markup and never from looking at the resulting threshold.  The",
+            "+    M_economic(theta) = max_{s in S_cost_adverse} [ BEEE_s(theta) - BEEE_0(theta) ]_+",
+            "+and is explicit that this is a **freeze candidate, not yet numerical authority**.",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any",
+            "+from .frictions import KForwardRecipe",
+            "+from .parameters import ParameterInventory",
+            "+from .scenarios import JointScenarioSet",
+            "+from .states import (M_ECONOMIC_ENVELOPE_UNRESOLVED, M_ECONOMIC_MAPPING_UNRESOLVED)"
+          ]
+        },
+        {
+          "path": "src/quant/economics/opening.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import math",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any",
+            "+    def violations(self) -> list[str]:",
+            "+    def impact_bps(self, participation: float) -> float:",
+            "+    def execution_loss_bps(self, participation: float) -> float:",
+            "+    def fill(self, authorized_open: float, quantity: float, reference_liquidity: float,",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/parameters.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The frozen economic-parameter inventory.",
+            "+``D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md`` section 7 requires",
+            "+every economic parameter to exist in a registry *before* any candidate numerical",
+            "+* a parameter whose central value has no calibration authority (for example a",
+            "+  ``EXISTING_EXECUTION_PARAMETER_IS_NOT_AUTOMATIC_CALIBRATION_AUTHORITY`` stops",
+            "+No numerical Form 4 cost value is asserted anywhere in this package. Central",
+            "+estimates are inputs supplied by whoever holds the authority to supply them.",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field, replace",
+            "+from typing import Any, Iterable, Iterator, Mapping",
+            "+from .fingerprint import recipe_hash",
+            "+from .states import (HOME_K_FORWARD, HOME_M_ECONOMIC, K_FORWARD_PARAMETER_UNRESOLVED,"
+          ]
+        },
+        {
+          "path": "src/quant/economics/partition.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The anti-double-counting map between ``K_forward`` and ``M_economic``.",
+            "+``ONE_RISK_CLASS_ONE_PRIMARY_ECONOMIC_HOME``: every named uncertainty or risk",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any, Iterable",
+            "+from .fingerprint import recipe_hash",
+            "+from .states import (ECONOMIC_HOMES, FRICTION_MARGIN_DOUBLE_COUNT, HOME_K_FORWARD,",
+            "+                     HOME_M_ECONOMIC)",
+            "+    \"\"\"One named risk class claimed by one economic object.\"\"\"",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+    def violations(self) -> list[str]:",
+            "+            if claim.home not in ECONOMIC_HOMES:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/recipe.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The assembled MEUE recipe: ``MEUE(theta) = BEEE(theta) + M_economic(theta)``.",
+            "+coordinate, a complete cost-class cover, calibration authority on every consumed",
+            "+A state enum is not a capability: this module never reports consumable authority",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any",
+            "+from .coordinate import DeltaCoordinateBinding, evaluate_delta_coordinate",
+            "+from .fingerprint import recipe_hash",
+            "+from .frictions import KForwardRecipe, verify_dependence_declarations, verify_shape_declarations",
+            "+from .margin import (FUNCTIONAL_FREEZE_CANDIDATE, FUNCTIONAL_FROZEN, MarginComponent,",
+            "+                     MarginResult, m_economic)",
+            "+from .parameters import ParameterInventory"
+          ]
+        },
+        {
+          "path": "src/quant/economics/scenarios.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any, Mapping",
+            "+from .fingerprint import recipe_hash",
+            "+from .parameters import ParameterInventory",
+            "+from .states import JOINT_COST_SCENARIO_UNRESOLVED, M_ECONOMIC_ENVELOPE_UNRESOLVED",
+            "+#: a claim of scientific authority over their numerical values or even over",
+            "+#: which of them applies to a given recipe — Blue freezes those, per the",
+            "+#: modelled-or-authorised-zero discipline ``frictions.py`` already applies to",
+            "+#: the F1..F7 cost classes. An absent authority stays absent: the recipe is",
+            "+    def violations(self) -> list[str]:",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/sizing.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Sizing and portfolio construction from the economic margin of safety.",
+            "+First, size follows the economics. The exposure a lane receives is a declared,",
+            "+economic threshold. It is not an optimum found by search: a rule tuned until the",
+            "+size looked right would be the same threshold shopping the cost contract forbids,",
+            "+the same instrument, and the aggregate view exists for portfolio limits without",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field, replace",
+            "+from typing import Any, Iterable, Mapping",
+            "+from .fingerprint import recipe_hash",
+            "+    def violations(self) -> list[str]:",
+            "+    def fraction(self, margin_of_safety: float) -> float:",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/states.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Every state string the economic engine is allowed to emit.",
+            "+here is returning something no decision authority recognises.",
+            "+* ``governance/D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`` (frozen)",
+            "+* ``governance/D09_ROUTE_B_M_ECONOMIC_UNCERTAINTY_ENVELOPE_2026-09-17.md``",
+            "+from __future__ import annotations",
+            "+# --- delta coordinate compatibility gate (remainder contract, object A) -------",
+            "+BEEE_NO_ECONOMIC_ROOT = \"BEEE_NO_ECONOMIC_ROOT\"",
+            "+BEEE_STATES = (BEEE_UNIQUE_ROOT, BEEE_NO_ECONOMIC_ROOT, BEEE_NONUNIQUE_ROOT,",
+            "+M_ECONOMIC_ENVELOPE_UNRESOLVED = \"M_ECONOMIC_ENVELOPE_UNRESOLVED\"",
+            "+M_ECONOMIC_MAPPING_UNRESOLVED = \"M_ECONOMIC_MAPPING_UNRESOLVED\"",
+            "+#: authority. Only this state may produce a consumable numerical MEUE.",
+            "+#: functional is still a freeze candidate. Numbers may be produced but are"
+          ]
+        },
+        {
+          "path": "src/quant/economics/theta.py",
+          "patch_present": true,
+          "excerpt": [
+            "+          -> participation(theta) -> K_forward -> M_economic -> MEUE",
+            "+before the economic evaluation runs and refuses a second evaluation in the same",
+            "+session on a different capital point unless a multi-scenario authority was",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any",
+            "+from .fingerprint import recipe_hash",
+            "+from .states import THETA_UNRESOLVED",
+            "+    #: account currency over the authority-bearing evaluation regime.",
+            "+    def violations(self) -> list[str]:",
+            "+    def resolved(self) -> bool:",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/timeline.py",
+          "patch_present": true,
+          "excerpt": [
+            "+The V1 desk already runs one causal session timeline (decision after close(t),",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from datetime import datetime, timezone",
+            "+from pathlib import Path",
+            "+from typing import Any, Iterable, Mapping",
+            "+from ..state import append_jsonl, read_jsonl",
+            "+def instant(value: str) -> datetime:",
+            "+    timestamp in one comparison is exactly how an off-by-one-session lookahead",
+            "+class InformationInput:",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ]
+        },
+        {
+          "path": "src/quant/economics/value.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import math",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any, Callable, Mapping",
+            "+from .fingerprint import recipe_hash",
+            "+from .frictions import CostInputUnavailable, KForwardRecipe",
+            "+from .states import (BEEE_NO_ECONOMIC_ROOT, BEEE_NONMONOTONE_MAPPING,",
+            "+from .theta import ThetaState",
+            "+    def violations(self) -> list[str]:",
+            "+    def grid(self) -> list[float]:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+    def resolved(self) -> bool:"
+          ]
+        },
+        {
+          "path": "src/quant/science/__init__.py",
+          "patch_present": true,
+          "excerpt": [
+            "+This package implements decisions that are already closed in ``governance/`` and",
+            "+from .eligibility import (QualifyingEvent, qualifying_events, qualifying_owner,",
+            "+from .formation import (FORMATION_UNRESOLVED, GeometryChoice, O1_ADMISSIBLE,",
+            "+                        O3Convention, SessionCalendar, ExposureInterval, FormationEngine,",
+            "+from .inference import (MultiplicityBudget, RatioEstimate, StatisticalEconomicVerdict,",
+            "+                        statistical_economic_verdict)",
+            "+from .invariance import (AMBIGUOUS_EMBARGO, CLAIM_DESIGN_SENSITIVE, DESIGN_INVARIANT,",
+            "+from .nulls import (NullDraws, cluster_sign_flip_null, empirical_p_value, placebo_null,",
+            "+from .regimes import RegimeBreakdown, RegimePartition, regime_breakdown",
+            "+    \"ExposureInterval\", \"FORMATION_UNRESOLVED\", \"FormationEngine\", \"FormationEvent\",",
+            "+    \"RegimePartition\", \"SessionCalendar\", \"StatisticalEconomicVerdict\",",
+            "+    \"regime_breakdown\", \"statistical_economic_verdict\""
+          ]
+        },
+        {
+          "path": "src/quant/science/eligibility.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any",
+            "+from ..dataplane.form4_parse import Form4Facts, Form4Transaction, ReportingOwner",
+            "+def qualifying_owner(owner: ReportingOwner) -> bool:",
+            "+def qualifying_transaction(transaction: Form4Transaction) -> bool:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+def qualifying_events(facts: Form4Facts) -> tuple[tuple[QualifyingEvent, ...], list[str]]:"
+          ]
+        },
+        {
+          "path": "src/quant/science/formation.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* **O3** — interval identification/indexing for the closed 20-session hold. The",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from typing import Any, Callable, Iterable, Sequence",
+            "+EXPOSURE_INTERVAL_INCOMPLETE = \"EXPOSURE_INTERVAL_INCOMPLETE\"",
+            "+    def __init__(self, sessions: Sequence[str]) -> None:",
+            "+    def __contains__(self, session: object) -> bool:",
+            "+    def __len__(self) -> int:",
+            "+    def index_of(self, session: str) -> int | None:",
+            "+    def at(self, position: int) -> str | None:",
+            "+    def previous_session(self, date: str) -> str | None:",
+            "+    def next_session(self, date: str) -> str | None:"
+          ]
+        },
+        {
+          "path": "src/quant/science/inference.py",
+          "patch_present": true,
+          "excerpt": [
+            "+(``PRIMITIVE_RETURN_VARIANCE_IS_NOT_AGGREGATE_ESTIMATOR_VARIANCE``).",
+            "+and economic sufficiency against MEUE are different questions, and neither one",
+            "+substitutes for the other (``STATISTICAL_SIGNIFICANCE_IS_NOT_ECONOMIC_SUFFICIENCY``).",
+            "+from __future__ import annotations",
+            "+import math",
+            "+import random",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from statistics import NormalDist",
+            "+from typing import Any, Sequence",
+            "+from ..factory.evaluate import required_t_statistic",
+            "+    def resolved(self) -> bool:",
+            "+    def t_statistic(self) -> float | None:"
+          ]
+        },
+        {
+          "path": "src/quant/science/invariance.py",
+          "patch_present": true,
+          "excerpt": [
+            "+``AMBIGUOUS -> EMBARGO``. That is not terminal, but it is also not a pass: this",
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any, Callable, Sequence",
+            "+from .formation import (FORMATION_UNRESOLVED, GeometryChoice, O1_ADMISSIBLE,",
+            "+def admissible_geometries(o2_orderings: Sequence[str],",
+            "+    def d05a_eligible(self) -> bool:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+def _describe(geometry: GeometryChoice) -> str:",
+            "+def _space(geometries: Sequence[GeometryChoice]) -> dict[str, Any]:",
+            "+def design_invariance(quantity: Callable[[GeometryChoice], Any],",
+            "+    A quantity that raises under some geometry is ambiguous, not sensitive: an"
+          ]
+        },
+        {
+          "path": "src/quant/science/nulls.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any, Callable, Sequence",
+            "+from .formation import HOLD_SESSIONS, SessionCalendar",
+            "+from .inference import ratio_estimate",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+def empirical_p_value(observed: float, draws: Sequence[float],",
+            "+def placebo_offsets(calendar: SessionCalendar, entry_sessions: Sequence[str],",
+            "+def placebo_null(weights: Sequence[float], entry_sessions: Sequence[str],",
+            "+def cluster_sign_flip_null(weights: Sequence[float], outcomes: Sequence[float],",
+            "+    import random"
+          ]
+        },
+        {
+          "path": "src/quant/science/regimes.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+from dataclasses import asdict, dataclass",
+            "+from datetime import datetime, timezone",
+            "+from typing import Any, Callable, Sequence",
+            "+from .inference import RatioEstimate, ratio_estimate",
+            "+def _instant(value: str) -> datetime:",
+            "+    def violations(self, outcome_observed_at: str | None = None) -> list[str]:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+    def headline(self) -> RatioEstimate:",
+            "+    def spread(self) -> float | None:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+def regime_breakdown(partition: RegimePartition, keys: Sequence[Any],"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 312,
+      "ordinal": 1029,
+      "sha": "ef3e09222f9f1383d9b95fe6a078dfdcf350c47d",
+      "files": [
+        {
+          "path": "governance/BLUE_FIRST_VERTICAL_INDEPENDENT_REVIEW_PRESTAGE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+INDEPENDENT_REVIEW_PRESTAGE = READY",
+            "+## 1. Dispatch gate",
+            "+   `BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`;",
+            "+5. changed paths are within frozen authority or any deviation is explicitly justified;",
+            "+authority bypass or provenance break.",
+            "+### A. Selective-import identity",
+            "+### B. Cohort / one-look authority",
+            "+### F. Research -> Economic -> SHADOW",
+            "+### H. Fill / Book singular authority",
+            "+### J. End-to-end economic behavior",
+            "+A finding is blocking only if it demonstrates:",
+            "+`ASTRA_FIRST_VERTICAL_REVIEW = PASS_REPOSITORY_EVIDENCE`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 313,
+      "ordinal": 1030,
+      "sha": "6b382c12dc906431dada2fac25f2a896649c9e08",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`blue/gate-b-post-astra-convergence-2026-09-21@c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3`",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21`",
+            "+ONE BIG BUILD dispatch authority:",
+            "+No extra Product Builder and no extra S11/cohort/economic-question agent is authorized."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 314,
+      "ordinal": 1031,
+      "sha": "55d2af00dddf080fe4d791bca3e07eced0819ba3",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`blue/gate-b-post-astra-convergence-2026-09-21@c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3`",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21`",
+            "+ONE BIG BUILD dispatch authority:",
+            "+No extra Product Builder and no extra S11/cohort/economic-question agent is authorized."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 315,
+      "ordinal": 1032,
+      "sha": "bb161c91886b6e3b9f0b3cedf50f3c67419c1080",
+      "files": [
+        {
+          "path": "governance/BLUE_ONE_BIG_BUILD_RECEPTION_PRESTAGE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`",
+            "+Any BLOCKED milestone prevents review dispatch until Blue classifies the exact blocker.",
+            "+## 3. Import integrity",
+            "+If all reception checks pass:",
+            "+BLUE_ONE_BIG_BUILD_RECEPTION = PASS_TO_INDEPENDENT_REVIEW",
+            "+`BLUE_ONE_BIG_BUILD_RECEPTION = BLOCKED_<EXACT_REASON>`",
+            "+Reception is a mechanical/governance gate.",
+            "+ECONOMIC_PROGRESS = zero-delay transition from final Builder delivery to independent review",
+            "+REMAINING_BLOCKER = Builder final delivery",
+            "+EXIT_CONDITION = PASS_TO_INDEPENDENT_REVIEW or one exact reception blocker"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 316,
+      "ordinal": 1033,
+      "sha": "c0f314dc16b3de0af55416766c69d10210b3ad2c",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+SHA; launch gate satisfied).",
+            "+`governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md` §2-4 from",
+            "+`parallel/claude-economic-v2-2026-09-20@35dff27b...` (full `economics/` package,",
+            "+modules import cleanly. Committed/pushed at `2bc80e4`.",
+            "+manifest §3), cohort protocol state, method qualification, `src/quant/integration/`",
+            "+back-to-back `.transition()` calls with no gate between), Desk/Risk/Fill/Book",
+            "+  interaction, capacity=None, consistency=None) -> EconomicVerdict` (CONTINUE/",
+            "+  NO_TRADE/KILL; never raises). No single \"run everything\" function exists;",
+            "+  intended chain is `MEUERecipe.evaluate(theta) -> MEUEResult -> economic_gate(...)",
+            "+  EconomicAssessmentJournal.record(...)` (journal.py; raises `AssessmentConflict`",
+            "+  `quant.economics.sizing.size_lane(...)`.",
+            "+  RESEARCH->VALIDATED->SHADOW unconditionally on `verdict[\"passed\"]`, no economic"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 317,
+      "ordinal": 1034,
+      "sha": "be5177fc8711c6aedb8e75cf61a9eb3243492362",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Reuse confirmed (do not reinvent): `quant.economics.coordinate.{DeltaCoordinateBinding,",
+            "+ReturnConvention, evaluate_delta_coordinate, ALLOCATION_WEIGHTED_RATIO}` (already",
+            "+interval_spec=\"PUBLIC_KNOWLEDGE_NEXT_OPEN_TO_20TH_CLOSE_V1\",",
+            "+Point/interval math: `quant.science.inference.ratio_estimate(weights, outcomes,",
+            "+new `sign_flip_interval()` in effect.py: recenter each component's demeaned",
+            "+passes, safe to write without re-checking): 252-session/K<=4/80-gap cohort",
+            "+do not repurpose it); union-find connected components across cohorts (issuer_cik",
+            "+per-slot cap = $500); the structural one-look stopping decision (its function",
+            "+REFUSED` (no infinite-interval refusal object exists upstream); a",
+            "+UNSUPPORTED` when unqualified; `CohortProtocolStore` at the new paths.py",
+            "+properties `science_cohort_protocol` / `science_method_qualification` (added,",
+            "+committed) — first cohort activation freezes `protocol_hash ="
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def science_cohort_protocol(self) -> Path:",
+            "+        \"\"\"Durable FORM4_FIRST_VERTICAL_MULTI_COHORT_V1 protocol state.",
+            "+        the first cohort activates; see ``quant.science.effect.CohortProtocolStore``.",
+            "+        return self.var / \"science\" / \"cohort_protocol.json\"",
+            "+    def science_method_qualification(self) -> Path:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 318,
+      "ordinal": 1035,
+      "sha": "468cd565516ea51318ae7de4d65906874176a5fa",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## Claude resume freeze checkpoint — 2026-09-21",
+            "+  `QuantPaths.science_method_qualification` are already committed;"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 319,
+      "ordinal": 1036,
+      "sha": "9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e",
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21 (RESULT)",
+            "+TARGET-HOST OPERATOR / READ-ONLY BINDING AUTHORITY",
+            "+operator/gate-b-target-host-read-only-rebind-2026-09-21",
+            "+## Repository convergence authority (as supplied by Blue, not independently re-derived)",
+            "+`blue/gate-b-post-astra-convergence-2026-09-21@c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3`",
+            "+Disposition inherited from Blue: `POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+2026-09-21 (exact time not recorded — see blocker below; no live host clock was available to",
+            "+this session to bind a snapshot timestamp to actual target-host time authority).",
+            "+## Blocker",
+            "+explicit rule (\"Mandatory unknown activation-critical identity => BLOCKER\") and the governing",
+            "+stop and report that exact blocker\"), work stops here without fabricating or inheriting stale",
+            "+GATE_B_MUTATION_AUTHORIZED = FALSE"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 320,
+      "ordinal": 1037,
+      "sha": "c1e96bd490561977739168b0a0d6ebd785fa146a",
+      "files": [
+        {
+          "path": "handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_ACCESS_BLOCKER_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — TARGET-HOST READ-ONLY REBIND ACCESS-BLOCKER RECEPTION — 2026-09-21",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21`",
+            "+Blocked delivery HEAD:",
+            "+`handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_2026-09-21.md`",
+            "+`TARGET_HOST_READ_ONLY_REBIND = BLOCKED_NO_TARGET_HOST_ACCESS_FROM_THIS_SESSION`",
+            "+It is an execution-environment/access blocker:",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = REMAINS_READY_FOR_TARGET_HOST_READ_ONLY_REBIND",
+            "+GATE_B_RUN_RESERVATION = NOT_AUTHORIZED_YET",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21`",
+            "+1. read the existing blocked handoff;",
+            "+2. preserve the blocked commit in Git history;",
+            "+The prior blocked commit remains immutable history."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 321,
+      "ordinal": 1038,
+      "sha": "5587c5703bf3568fa570998fd6aa0ab4dad65e70",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## TARGET-HOST REBIND ACCESS BLOCKER — 2026-09-21",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21@9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e`",
+            "+`handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_ACCESS_BLOCKER_RECEPTION_2026-09-21.md`",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = REMAINS_READY_FOR_TARGET_HOST_READ_ONLY_REBIND",
+            "+replace the blocked conclusion only with fresh R1-R9 evidence.",
+            "+Do not reserve a Gate-B run before that actual-host rebind succeeds."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 322,
+      "ordinal": 1039,
+      "sha": "285d299be13a8bf8427af8a580c414d6e44a900d",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## TARGET-HOST REBIND ACCESS BLOCKER — 2026-09-21",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21@9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e`",
+            "+`handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_ACCESS_BLOCKER_RECEPTION_2026-09-21.md`",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = REMAINS_READY_FOR_TARGET_HOST_READ_ONLY_REBIND",
+            "+replace the blocked conclusion only with fresh R1-R9 evidence.",
+            "+Do not reserve a Gate-B run before that actual-host rebind succeeds."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 323,
+      "ordinal": 1040,
+      "sha": "7033819759e8cc5d0597d3c15d6a577dd6f3edc1",
+      "files": [
+        {
+          "path": "src/quant/science/effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"First-vertical Form-4 scientific effect authority.",
+            "+This module implements the frozen FORM4_FIRST_VERTICAL_MULTI_COHORT_V1",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+import inspect",
+            "+import itertools",
+            "+import math",
+            "+import random",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from pathlib import Path",
+            "+from typing import Any, Iterable, Mapping, Sequence",
+            "+from ..economics.coordinate import ("
+          ]
+        },
+        {
+          "path": "tests/test_first_vertical_science_effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import inspect",
+            "+import tempfile",
+            "+import unittest",
+            "+from dataclasses import replace",
+            "+from pathlib import Path",
+            "+from typing import Mapping",
+            "+from quant.economics.coordinate import DeltaCoordinateBinding",
+            "+from quant.economics.decision import EVIDENCE_DEVELOPMENT",
+            "+from quant.science.effect import (",
+            "+    COHORT_GAP_VIOLATION,",
+            "+    FIFTH_COHORT_REFUSED,"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 324,
+      "ordinal": 1041,
+      "sha": "228d69fd9dd85b319cb4c825797726bc0b5813bb",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "src/quant/science/effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                problems.append(\"PRIOR_COHORT_NOT_FULLY_MATURED\")",
+            "+                problems.append(COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP)"
+          ]
+        },
+        {
+          "path": "tests/test_first_vertical_science_effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP,",
+            "+    def test_invalid_251_session_geometry_fails_closed(self):",
+            "+        cohort = self._cohort(1)",
+            "+        cohort = replace(",
+            "+            cohort, last_entry_session=self.calendar.at(self.starts[0] + 250)",
+            "+        decision = structural_stopping_decision((cohort,), self.calendar)",
+            "+        self.assertEqual(decision.state, STRUCTURAL_INSUFFICIENT)",
+            "+        self.assertIn(\"COHORT_ENTRY_SESSION_GEOMETRY_NOT_252\", decision.reasons)",
+            "+    def test_protocol_hash_mismatch_fails_closed(self):",
+            "+        cohort = replace(self._cohort(1), protocol_hash=\"sha256:not-the-frozen-protocol\")",
+            "+        decision = structural_stopping_decision((cohort,), self.calendar)",
+            "+        self.assertEqual(decision.state, STRUCTURAL_INSUFFICIENT)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 325,
+      "ordinal": 1042,
+      "sha": "02553e13d23f84abe54f5aebceea63e314af6986",
+      "files": [
+        {
+          "path": "src/quant/science/effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP = \"COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP\""
+          ]
+        }
+      ]
+    }
+  ]
+}
