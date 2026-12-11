@@ -1,0 +1,1836 @@
+{
+  "schema": "quant.history.individual-depth-followup/v1",
+  "date": "2026-12-11",
+  "predecessor": "cdcf2f29fc2ed75cdd30bce75490209f4541218f",
+  "index": "d7055642d4e720d21956899c9248186b5a692160",
+  "primary_receipts": "individual-depth-batch-0003-20261211.json",
+  "method": "REUSE verified lots i-v, selected text samples reviewed per row, exact re-open of 12 initially empty rows. Four remain metadata-only; no full-diff certification. No new historical run or economic trial.",
+  "rows": [
+    {
+      "line": 406,
+      "ordinal": 1123,
+      "sha": "bf1be8de486df9cc7e991de1bbfd01eae84b9572",
+      "title": "\"fast-rail H-004: freeze series lists, sampling rule and fee assumption before data\"",
+      "interpretation": "H004 design frozen before observed P&L, by historical declaration.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 407,
+      "ordinal": 1124,
+      "sha": "3d9b0f5cd74f9916471d36df3bc64779e3ed8637",
+      "title": "\"fast-rail: iteration 1 orientation — sync-feeds forward append (ETF/calendar to 2026-09-21, FOMC 2027), status refresh, ignore agent worktrees\"",
+      "interpretation": "Momentum rejection recalculated, net -6.08%→-5.56%, gross negative; correction not new alpha.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 408,
+      "ordinal": 1125,
+      "sha": "d2f8284159c057a017dd428efc40a503e0f8b760",
+      "title": "\"fast-rail H-004: Kalshi maker P&L measurement - REJECT (validation weather/settlement -0.10c, t=-0.55 vs 2.50)\"",
+      "interpretation": "H004 weather settlement validation REJECT; exact result read in receipt 0003.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 409,
+      "ordinal": 1126,
+      "sha": "50458ecf002110bc33a169488feebd82bf323aa4",
+      "title": "\"docs(governance): record branch dependencies of cited-but-absent docs\"",
+      "interpretation": "Document reachability check before branch deletion; preservation, not new runtime.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 410,
+      "ordinal": 1127,
+      "sha": "084b17f5136ae40207147cea24cc93d60475074b",
+      "title": "\"fast-rail H-005: fade new HL listings -> REJECTED (val t 0.86 < 2.64, squeeze tail)\"",
+      "interpretation": "H005 REJECT recorded in subject and later registry; exact STATE patch 446→455 discovered tests; no full raw merge inspection.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 411,
+      "ordinal": 1128,
+      "sha": "e7af92732998367622bc9d0bdbe116ae24720120",
+      "title": "\"merge H-004 (Kalshi weather maker measurement)\"",
+      "interpretation": "H004 result merged; same trial, no extra observation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 412,
+      "ordinal": 1129,
+      "sha": "d05d7df5fb593ec0fb5f7a33262746070fa449c3",
+      "title": "\"merge H-005 (HL new-listing fade)\"",
+      "interpretation": "H005 merge file list only, no patch returned; prior result is not new trial. PARK full merge diff.",
+      "tier": "INDIVIDUAL_METADATA_AND_FILE_LIST_ONLY_PARK"
+    },
+    {
+      "line": 413,
+      "ordinal": 1130,
+      "sha": "3c46d090885fc2202665669099657e43e7a018f2",
+      "title": "\"fast-rail: record H-004/H-005 REJECT verdicts, refresh status\"",
+      "interpretation": "H004 and H005 rejection appended to registry.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 414,
+      "ordinal": 1131,
+      "sha": "29aaa2a4b43ebc1bcca196eb0a062129f8509fe1",
+      "title": "\"fast-rail H-003: Kalshi favourite-longshot NO buyer — mechanical CANDIDATE, flagged degenerate\"",
+      "interpretation": "H003 mechanical CANDIDATE explicitly integrity-flagged; zero-loss problem.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 415,
+      "ordinal": 1132,
+      "sha": "18713d75695ea6b6085dc23340f85d87b3dfcc8d",
+      "title": "\"merge H-003 (Kalshi longshot bias)\"",
+      "interpretation": "Same H003 result merged; no new independent experiment.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 416,
+      "ordinal": 1133,
+      "sha": "626ac0cbe5cdcb6c28f9078b431856a16c8b04be",
+      "title": "\"fast-rail: H-003 verdict REJECT (degenerate t, binomial p=0.71), status refresh\"",
+      "interpretation": "H003 downgraded to REJECT; mechanical threshold not sufficient.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 417,
+      "ordinal": 1134,
+      "sha": "40f08435bdbc08de88af282c2312e6f6766c90b2",
+      "title": "\"prompts: fast-rail builder merges Blue-adopted branch (bd19712), not the uncorrected proposal\"",
+      "interpretation": "Fast rail builder prompt aligned to adopted constraints.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 418,
+      "ordinal": 1135,
+      "sha": "a7a5cbf75b9fb68a4f951b7501c5641b3841daea",
+      "title": "\"Merge remote-tracking branch 'origin/claude/new-session-z4pdlx' into claude/new-session-3ujgeu\"",
+      "interpretation": "Cleanup manifest and rail C governance updated; no capital authority.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 419,
+      "ordinal": 1136,
+      "sha": "9c0f3b90f1050a22648e7e179dd9f71bf2031921",
+      "title": "\"fast-rail: checkpoint — H-002 WIP patch + self-contained restart state\"",
+      "interpretation": "H002 incomplete WIP persisted, tests not asserted successful.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 420,
+      "ordinal": 1137,
+      "sha": "a72b372ce7675421ba99fe813b3d330db5db7535",
+      "title": "\"fast-rail: H-001 unblocked (forward-only, key via env, not stored)\"",
+      "interpretation": "H001 unblock reported one free-tier request; local access not proof relay configured.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 421,
+      "ordinal": 1138,
+      "sha": "3a9d0bdffed4afe75e5a7abcc72e39b069fcc99c",
+      "title": "\"fast-rail: pre-register wave 2 (H-006 soccer Pinnacle vs Polymarket; H-001 forward collector)\"",
+      "interpretation": "Soccer H006 declared independently from listings H006.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 422,
+      "ordinal": 1139,
+      "sha": "026183e18e657609fa2cb07bb8c6616286c0db93",
+      "title": "\"fast-rail: pre-register wave 1 (H-001 blocked, H-002, H-004, H-006)\"",
+      "interpretation": "Another branch H001 BLOCKED missing relay secret; zero trial consumed.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 423,
+      "ordinal": 1140,
+      "sha": "6bcd7d22e0d71b9d3612356998c5ef9861fa6f0f",
+      "title": "\"fast-rail: checkpoint it.1 — forward sync (calendar/ETF/FOMC), state file, wave-1 agents lost to session limit (0 trials)\"",
+      "interpretation": "FOMC Sept16 initially counted as pristine; later corrected at 473.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 424,
+      "ordinal": 1141,
+      "sha": "1776c5ffe5b9df077944cb0899e1e99331aa234a",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP patch checkpoints; not integration evidence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 425,
+      "ordinal": 1142,
+      "sha": "9af7ae22ce8bc80a0f8a76fe6fe675c9bb4e0511",
+      "title": "\"fast-rail: state — wave 1 relaunched (2 agents, WIP push), resume watchdog\"",
+      "interpretation": "Two agents relaunched; WIP branches and resume steps stored after previous interruptions.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 426,
+      "ordinal": 1143,
+      "sha": "324a2bcf0c816139326d4e0a144f86107a17c3e5",
+      "title": "\"fast-rail: checkpoint script + restart state after session-limit kill (H-002/H-006/H-001 collector interrupted)\"",
+      "interpretation": "WIP resume state revised; no test verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 427,
+      "ordinal": 1144,
+      "sha": "72097909836944a4201a49022b719db0b58af2ce",
+      "title": "\"docs(archive): preserve content unique to the 5 SUPERSEDED branches\"",
+      "interpretation": "Archive earlier Gate-A review/authority snapshots.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 428,
+      "ordinal": 1145,
+      "sha": "290cc6f8600a0a5fe1436d9b3061acc3c6029bcd",
+      "title": "\"fast-rail: hourly resume watchdog\"",
+      "interpretation": "Hourly watchdog recorded in historical state; no current automation claim.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 429,
+      "ordinal": 1146,
+      "sha": "1295215504a660b3503e882224bb95e9ed3603b1",
+      "title": "\"fast-rail H-006: listing_fade family, lane, builder, tests (WIP, 0 trials)\"",
+      "interpretation": "Listings H006 dataset builder with bounded coverage declared.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 430,
+      "ordinal": 1147,
+      "sha": "9c0bf64024fcd4dfbb785374bb13125d65f76913",
+      "title": "\"docs(governance): branch cleanup inventory and preserve branch-only docs\"",
+      "interpretation": "Archive first vertical review BLOCK; preserves earlier evidence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 431,
+      "ordinal": 1148,
+      "sha": "7d40c778e7825eb68968469ce466779fc43a785b",
+      "title": "\"fast-rail H-002 wip: funding_spread_hold family, venue pair from universe, HL-dYdX lane, builder, tests\"",
+      "interpretation": "Funding H002 builder and one-run route.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 432,
+      "ordinal": 1149,
+      "sha": "f42bc0abfeaf4c85bc7437af1a5aa42834f02be8",
+      "title": "\"fast-rail H-006: hl_listings_daily dataset + raw HL info API responses (0 trials)\"",
+      "interpretation": "Listings data/metadata added, scaling per token; 300-entry API ceiling.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 433,
+      "ordinal": 1150,
+      "sha": "3c40fdfd569f809675d90d769a0d087b5d3d339b",
+      "title": "\"fast-rail H-002 wip: HL vs dYdX v4 daily funding dataset + raw venue responses with manifest\"",
+      "interpretation": "Funding data selection by pre-funding volume rule; not evaluation itself.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 434,
+      "ordinal": 1151,
+      "sha": "bc9974d36eb1d90c11ca632cba0646114ec3c9b3",
+      "title": "\"fast-rail H-006: evaluated once (6 trials) -> REJECTED, validation t 1.82 < 2.64\"",
+      "interpretation": "Listings H006 REJECT despite positive net; exact result read.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 435,
+      "ordinal": 1152,
+      "sha": "3c2c6791f187da36c0c2436c79c217b9c2663b8b",
+      "title": "\"Merge remote-tracking branch 'origin/claude/new-session-3ujgeu-wip-h006' into claude/new-session-3ujgeu\"",
+      "interpretation": "Listings dataset merged, no extra trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 436,
+      "ordinal": 1153,
+      "sha": "7ede520834afd05d40a79c1db196712d4335bbee",
+      "title": "\"fast-rail: H-006 REJECT (validation t 1.82 < 2.64), state\"",
+      "interpretation": "State records H006 statistical rejection.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 437,
+      "ordinal": 1154,
+      "sha": "ddd3f45e05dcb126b915bd989f027b2c7a8e279f",
+      "title": "\"fast-rail: owner-approved checkpoint hooks (Stop/SubagentStop/PreCompact) + ignore raw caches\"",
+      "interpretation": "Session hooks and raw data ignore rules.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 438,
+      "ordinal": 1155,
+      "sha": "1903aed7212cda271948b42f5b446a1b1bb11ac8",
+      "title": "\"fast-rail H-002: HL vs dYdX funding spread with hysteresis exit — REJECT_RESEARCH\"",
+      "interpretation": "H002 result REJECT; cost flag conflicts with narrative, as recorded in 0003.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 439,
+      "ordinal": 1156,
+      "sha": "0950c72884162c62b476ccf23ea9a6c09d2ed9ce",
+      "title": "\"fast-rail H-004: declare sample rule + maker P&L logic before fetching trades\"",
+      "interpretation": "Other H004 weather maker dataset preparation; distinct expression.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 440,
+      "ordinal": 1157,
+      "sha": "d23fe08a61568befe29ffe9c61f2e0ba9d76cfe7",
+      "title": "\"fast-rail H-004: builder with resumable fetch, evaluator, tests; partial raw\"",
+      "interpretation": "H004 builder subject + STATE 458→473 discovered tests; partial raw, cap of 300 returned paths.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 441,
+      "ordinal": 1158,
+      "sha": "57b0c68a691f172db68318f7dacd76adbab40c01",
+      "title": "\"docs(governance): apply owner's no-negative-impact rule to branch cleanup\"",
+      "interpretation": "Branch cleanup decision criteria, no execution inferred.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 442,
+      "ordinal": 1159,
+      "sha": "57f56c30b1f86619222e3b1e93cc6ce549e2e928",
+      "title": "\"prompts: unify the two parallel fast-rail builders (stop 3ujgeu, 0ydmkg imports registry + Blue adoption)\"",
+      "interpretation": "Unification prompt identifies two sessions and trial overlap.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 443,
+      "ordinal": 1160,
+      "sha": "0f9c5309148c115dfbfbf7f396dcda11e170a17d",
+      "title": "\"fast-rail: iteration 1 partial — H-002 REJECT (val t -0.03 < 3.29), H-006 REJECT (val t 1.82 < 2.64); merge lanes, 470 tests\"",
+      "interpretation": "H002 funding result merged; same rejection.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 444,
+      "ordinal": 1161,
+      "sha": "fd1d2e1e09d6acc82667ac2bb163d3ccd089dc89",
+      "title": "\"fast-rail H-004: REJECTED (1-99c +0.46c/contract, clustered t 1.34 < 2.24; concentration fails)\"",
+      "interpretation": "Weather raw trade aggregation metadata, no new verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 445,
+      "ordinal": 1162,
+      "sha": "5255ba2a1c3f8983ac145ce107289db7685bdfe2",
+      "title": "\"fast-rail: STOP_OWNER — merge H-004 (REJECT), unify into claude/new-session-0ydmkg; 14 trials consumed\"",
+      "interpretation": "Large merge imports state/data; capped file list, not independent evidence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 446,
+      "ordinal": 1163,
+      "sha": "57a28cdf8cd0759aba516f5be9832b18f7ebb634",
+      "title": "\"prompts: trial-economy rules for the unified fast-rail builder (power first, minimal grids, no duplicates)\"",
+      "interpretation": "Trial-economy rule: power before testing; UNDERPOWERED zero trials.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 447,
+      "ordinal": 1164,
+      "sha": "b752dbbbb5613827fbefd12e1aa9c3dfd2c2067c",
+      "title": "\"fast-rail H-002: hysteresis funding_spread (venue-generic), HL-dYdX lane + market, builder, tests (dataset build in progress)\"",
+      "interpretation": "Funding panel price scale and tooling correction.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 448,
+      "ordinal": 1165,
+      "sha": "fd6256633c04dff00b7529af586c6a81fa4dac3b",
+      "title": "\"Merge remote-tracking branch 'origin/claude/new-session-kfwf1b' into claude/new-session-0ydmkg\"",
+      "interpretation": "Rail governance and prompt convergence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 449,
+      "ordinal": 1166,
+      "sha": "6b12ee99a5611e5aad9f66c4ab0f2ff863f567d0",
+      "title": "\"prompts: cross-source edge shortlist with power estimates and a do-not-test list\"",
+      "interpretation": "Candidate research challenge, power/data estimates not outcomes.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 450,
+      "ordinal": 1167,
+      "sha": "21c00f496c429294876c1ac76025b41426dd201e",
+      "title": "\"fast-rail: unify with 3ujgeu registry + Blue adoption bd19712\"",
+      "interpretation": "Registry imports/deduplicates hypotheses across branches; no trial double count.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 451,
+      "ordinal": 1168,
+      "sha": "46b62e6e06f49125d51c7a119bc2db9450d92aef",
+      "title": "\"fast-rail: owner reprioritisation (HL-vs-CEX underpowered/forward-only, Treasury auction cycle, weather frozen, H-001 KPI=CLV)\"",
+      "interpretation": "H008 UNDERPOWERED; negative external weather evidence and H009 declared route.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 452,
+      "ordinal": 1169,
+      "sha": "e8362596d7843b98a033627619ebda54a6facb12",
+      "title": "\"fast-rail H-009: declare treasury auction cycle (N=5, 10y auctions); verdict UNDERPOWERED (expected_t 0.99 < 1.96)\"",
+      "interpretation": "H009 expected t .99<1.96, no trial consumed.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 453,
+      "ordinal": 1170,
+      "sha": "b539f84ecec9ef21d9cd44090d9e4ce103fe4944",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "Checkpoint repeats H008/H007 statuses; no new trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 454,
+      "ordinal": 1171,
+      "sha": "81f297dd3931632cf1db6b4fef33f594337410cb",
+      "title": "\"fast-rail: H-009 Treasury auction cycle UNDERPOWERED (expected_t 0.99 < 1.96, 0 trials)\"",
+      "interpretation": "H009 rejection of feasibility reiterated; no price fetch asserted.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 455,
+      "ordinal": 1172,
+      "sha": "9cedaeefc5533ae7b86812eb78beb1fb16ec9fe9",
+      "title": "\"Merge branch 'worktree-agent-a72db9f8b4cec28c6' into claude/new-session-0ydmkg\"",
+      "interpretation": "H009 declaration/verdict merged, zero additional trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 456,
+      "ordinal": 1173,
+      "sha": "191a913ce28e546c11ebac8745644a755f1f90cf",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP cleanup after H009 merge.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 457,
+      "ordinal": 1174,
+      "sha": "a3e76734c65415769e5766b3af6d71d1b40ac3a3",
+      "title": "\"fast-rail H-001 collector: budgeted Pinnacle relay + same-run Polymarket/Kalshi quotes\"",
+      "interpretation": "H001 quote relay and budgeted scheduling code constructed.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 458,
+      "ordinal": 1175,
+      "sha": "1ae114f3e42214be7f10f138d7520834639fcba3",
+      "title": "\"fast-rail H-001 collector: per-bet CLV/net P&L + offline tests (invented fixtures)\"",
+      "interpretation": "CLV/net P&L code and invented-fixture tests; no economic proof.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 459,
+      "ordinal": 1176,
+      "sha": "502e95b28a227a4a43868b724af765ede05f4085",
+      "title": "\"prompts: deep practitioner research brief (60+ sources, evidence grades, power filter)\"",
+      "interpretation": "Practitioner research brief, not actual completed research.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 460,
+      "ordinal": 1177,
+      "sha": "b37e98356ab478e96857eea9f2bbf1f7c7914751",
+      "title": "\"fast-rail H-001 collector: gamma end_date_min paging, 7-day quote horizon, EPL 3-way match test\"",
+      "interpretation": "Quote horizon 72→168h and paging/matching correction.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 461,
+      "ordinal": 1178,
+      "sha": "4c822ccab8255e4a6bfaf3608f1f989e8b779a03",
+      "title": "\"Merge branch 'worktree-agent-a041a54537e8336ed' into claude/new-session-0ydmkg\"",
+      "interpretation": "H001 collector merge, no independent trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 462,
+      "ordinal": 1179,
+      "sha": "f5012f5fecb7fff2bdefc9023d2cb410c0c53ca7",
+      "title": "\"fast-rail: merge H-001 CLV collector (Pinnacle + PM/Kalshi same-run, budget guard) + fix Kalshi *_dollars quotes in shared connector\"",
+      "interpretation": "Kalshi dollar quote schema fix; funding scale caveat.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 463,
+      "ordinal": 1180,
+      "sha": "b4b80a7e6716e98742be32b3c1e1ee3bab271c83",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Data branch merge of rail with power policy, no new trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 464,
+      "ordinal": 1181,
+      "sha": "cc014244edcf93537366d7b4987fd1273931dcfd",
+      "title": "\"fast-rail: state — H-001 collector live on data branch\"",
+      "interpretation": "Collector reported active; 20 EPL matches, 9 matched; no profit.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 465,
+      "ordinal": 1182,
+      "sha": "becdffda6c68f0a10a835100801a0118875f4e94",
+      "title": "\"data: feeds 2026-09-27T04:18Z\"",
+      "interpretation": "Feed receipt; ingestion is not economic qualification.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 466,
+      "ordinal": 1183,
+      "sha": "5140a4f9f7be883dad5f2f6513177137de93dff3",
+      "title": "\"research: WIP checkpoint of independent practitioner study (in progress, not reviewed)\"",
+      "interpretation": "Practitioner study WIP source register.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 467,
+      "ordinal": 1184,
+      "sha": "4096fc60286cf57a3ebf9b15f4bebafc8d2e7e0f",
+      "title": "\"research: WIP checkpoint of practitioner study (agent still running)\"",
+      "interpretation": "Practitioner WIP combo market-maker lead; external claims unverified this session.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 468,
+      "ordinal": 1185,
+      "sha": "609b16797f51bf7934425b1e032a9c5b89ae99fa",
+      "title": "\"prompts: deep practitioner research brief (60+ sources, evidence grades, power filter)\"",
+      "interpretation": "Brief repeated, not new results.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 469,
+      "ordinal": 1186,
+      "sha": "720613607d82d5edde37653f7adc1bd697230153",
+      "title": "\"research: WIP checkpoint of practitioner study (agent still running)\"",
+      "interpretation": "Source scouting and negative leads.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 470,
+      "ordinal": 1187,
+      "sha": "2a836f497b410838a40d686f3e0eb853f6cf4776",
+      "title": "\"research: WIP checkpoint of practitioner study (agent still running)\"",
+      "interpretation": "WIP external datasets and paper results; not Quant PNL.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 471,
+      "ordinal": 1188,
+      "sha": "3375c1de7a826898264ff8a8c753d5a27c501661",
+      "title": "\"research: WIP checkpoint of practitioner study (agent still running)\"",
+      "interpretation": "WIP scope/avoid-retest clarification.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 472,
+      "ordinal": 1189,
+      "sha": "3edf4fa35b0ce4ad6cf1aa001caf31dbff49bc56",
+      "title": "\"research: final independent practitioner study (102 sources) + owner message to builder B and Blue (US jurisdiction, research-all scope, FOMC pristine_after HIGH)\"",
+      "interpretation": "Practitioner study final, paper scope and pristine-after defect escalated; source claims not newly verified.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 473,
+      "ordinal": 1190,
+      "sha": "638a06ff66c7b56747d7dd7497c52640c8b76d04",
+      "title": "\"fast-rail: fix HIGH invariant 6 — pristine_after >= lane first commit\"",
+      "interpretation": "HIGH corrected: FOMC one pre-lane observation excluded; zero pristine.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 474,
+      "ordinal": 1191,
+      "sha": "dde2fc4d283382d61b63a5800df4dbac880e5e27",
+      "title": "\"fast-rail: H-006 amended before data — 1 expression, KPI CLV\"",
+      "interpretation": "Soccer H006 four expressions reduced to one before data, CLV KPI.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 475,
+      "ordinal": 1192,
+      "sha": "1043e49f1d511e54a2855ef0b4b77895b81aada0",
+      "title": "\"prompts: owner message to builder B without jurisdiction section (test phase)\"",
+      "interpretation": "Owner paper-research scope widened, no actual jurisdiction/execution authority.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 476,
+      "ordinal": 1193,
+      "sha": "76eae85d83914cafe8f64e78976cc78088e24c74",
+      "title": "\"fast-rail: H-006 fetch football-data + Polymarket match events (raw gitignored, manifest committed)\"",
+      "interpretation": "Football data fetch manifest and loader; not result.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 477,
+      "ordinal": 1194,
+      "sha": "26e90829be4c9350a7a6edb1f20b6e3dfa2aa666",
+      "title": "\"fast-rail: H-006 power — 1263 matchable matches, CLV expected_t 7.5\"",
+      "interpretation": "1263 matchable observations, assumed 227 triggers, projected t7.5; later invalidated by 3 actual triggers.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 478,
+      "ordinal": 1195,
+      "sha": "29834306c96c0a971ee52dceeb97583fe9b27944",
+      "title": "\"fast-rail: declare R1-R4 from the practitioners study before any data (H-010 R1 3 trials; H-011/H-012/H-013 forward-only; H-012 BLOCKED access)\"",
+      "interpretation": "R1–R4 hypotheses declared; RFQ H012 access block; no outcomes.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 479,
+      "ordinal": 1196,
+      "sha": "7e44b8e4822a17a70253800647edb49724d38c6a",
+      "title": "\"fast-rail: state — scope (test everything in paper), R1-R4 routing, owner actions\"",
+      "interpretation": "State records paper-only scope and H012 401 access blocker.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 480,
+      "ordinal": 1197,
+      "sha": "bbf142c544fdcc7c93016a8213e52f07216e4d78",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP checkpoint file list only; patch absent. PARK raw WIP contents.",
+      "tier": "INDIVIDUAL_METADATA_AND_FILE_LIST_ONLY_PARK"
+    },
+    {
+      "line": 481,
+      "ordinal": 1198,
+      "sha": "60c8d110325d440fc18a6e098279327a1f8d5df0",
+      "title": "\"prompts: Blue amendment prompt for SHADOW_DIRECT (forward-only entry for underpowered hypotheses, alpha/M multiplicity control)\"",
+      "interpretation": "SHADOW_DIRECT amendment proposed; not yet adopted.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 482,
+      "ordinal": 1199,
+      "sha": "dc977895b440e540e566cf58780a39590a88360f",
+      "title": "\"fast-rail: H-006 prices fetched, compact dataset + analysis code\"",
+      "interpretation": "H006 dataset analysis code with spread/fee assumption.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 483,
+      "ordinal": 1200,
+      "sha": "a29700bfe2d03cab1767bd98052f8e9e8146cf45",
+      "title": "\"fast-rail: H-006 offline tests (closing odds never in signal, entry window, devig, untouched split)\"",
+      "interpretation": "Offline synthetic fixtures, no real data proof.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 484,
+      "ordinal": 1201,
+      "sha": "b883031078ac36d483b64170e19d6826c20b0516",
+      "title": "\"governance: Blue adopts SHADOW_DIRECT amendment to fast-rail proof ladder\"",
+      "interpretation": "Blue adopts bounded SHADOW_DIRECT with alpha spending; later decision-test correction supersedes t-SPRT.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 485,
+      "ordinal": 1202,
+      "sha": "09ba64b8bee1419076ec8a30f8d75a916932c2ba",
+      "title": "\"ci: enable the data-feeds schedule (workflow file only)\"",
+      "interpretation": "Schedule enabled by workflow file change; no run inferred.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 486,
+      "ordinal": 1203,
+      "sha": "d0709d857c8c3ff3ca3f32898a9556e36b456462",
+      "title": "\"fast-rail: state — data-feeds schedule enabled on default branch (09ba64b); ODDS_API_KEY secret still missing\"",
+      "interpretation": "Exact state patch records active schedule but missing relay secret.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 487,
+      "ordinal": 1204,
+      "sha": "4a430b5aa0435ffcb6b54e063e4fb8997f9a28a3",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP checkpoint file list only; patch absent. PARK raw WIP contents.",
+      "tier": "INDIVIDUAL_METADATA_AND_FILE_LIST_ONLY_PARK"
+    },
+    {
+      "line": 488,
+      "ordinal": 1205,
+      "sha": "b3691db2efb3e0754f4057cfad17a4c6868c63dd",
+      "title": "\"data: feeds 2026-09-27T20:26Z\"",
+      "interpretation": "Actual historical feed receipt UNREACHABLE missing secret.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 489,
+      "ordinal": 1206,
+      "sha": "c5253dae105c6b368491e99a46471518286a897a",
+      "title": "\"data: feeds 2026-09-27T21:46Z\"",
+      "interpretation": "Feed receipt, not trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 490,
+      "ordinal": 1207,
+      "sha": "bc0b768d08c72e0c88a1c38ca017f08b4759ff6d",
+      "title": "\"fast-rail H-006: results (computed before the usage-limit kill)\"",
+      "interpretation": "Soccer H006 results stored before usage-limit interruption.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 491,
+      "ordinal": 1208,
+      "sha": "20c54b438fa2f1327fe1834d1e7b6c34113aeb57",
+      "title": "\"merge H-006 (soccer Pinnacle vs Polymarket) + verdict REJECT (POWER+CONCENTRATION: 3 validation bets)\"",
+      "interpretation": "Merged soccer H006 REJECT; 3 validation bets; exact blob verified.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 492,
+      "ordinal": 1209,
+      "sha": "c962ab51c4266880d25075d67a19fe25c1417fed",
+      "title": "\"fast-rail: status refresh after H-006 merge\"",
+      "interpretation": "STATE 516→524 discovered unit tests, not run results.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 493,
+      "ordinal": 1210,
+      "sha": "75fbcc19bca31c87c567da739599d18ca79e831c",
+      "title": "\"fast-rail: state — H-006 REJECT, H-010 and R2/R4 collector relaunched (sonnet)\"",
+      "interpretation": "State updates H006 REJECT and relaunch routing.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 494,
+      "ordinal": 1211,
+      "sha": "64a8725bfd402409e678e9d96a6e4e430dafd6ff",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP checkpoint file list only; patch absent. PARK raw WIP contents.",
+      "tier": "INDIVIDUAL_METADATA_AND_FILE_LIST_ONLY_PARK"
+    },
+    {
+      "line": 495,
+      "ordinal": 1212,
+      "sha": "5a527b81010191e269d7c5679db44f09036f017c",
+      "title": "\"governance: Rail C owner checkpoint 2026-10-05, no jurisdiction filter in paper research, maker lanes paper-bounded\"",
+      "interpretation": "Owner resource checkpoint and maker paper upper bound; real capital false.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 496,
+      "ordinal": 1213,
+      "sha": "23489913f3e93b0f45e7ca61962c82fb55e978b6",
+      "title": "\"research: practitioner evidence study for prompt 7 (138 sources, power screen, do-not-test list)\"",
+      "interpretation": "Second practitioner study and citation audit, reported 138 sources; no fresh source check.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 497,
+      "ordinal": 1214,
+      "sha": "d33c1da4d846e9192d9ce7d7d406ac9785466eaf",
+      "title": "\"prompts: owner message to builder B synthesising the two independent practitioner studies (fees-adjusted H-001, B6 SHADOW_DIRECT candidate, do-not-test, maker = diagnostic)\"",
+      "interpretation": "Synthesis of practitioner studies; maker diagnostic, B6 candidate, no repeat leads.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 498,
+      "ordinal": 1215,
+      "sha": "06f54011b0fcd971180dc719205bd6103570fa25",
+      "title": "\"research: pre-register B6 and C2 for the fast-rail registry (proposed H-014, H-015)\"",
+      "interpretation": "B6/C2 declarations proposed H014/H015.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 499,
+      "ordinal": 1216,
+      "sha": "9b357e0b2b98b71c730dc30ee09efc32bf966ab9",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "Agent worktree checkpoint, tests code not run proof.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 500,
+      "ordinal": 1217,
+      "sha": "144e6986cd78a8afcf27f8bc53ca04db54baa0d6",
+      "title": "\"research: withdraw C2 declaration after cross-study arbitration\"",
+      "interpretation": "C2 withdrawn before trial after low detectable power arbitration.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 501,
+      "ordinal": 1218,
+      "sha": "ca6025a522e79a2aadc3a0bbdb6ad80fbde31814",
+      "title": "\"data: feeds 2026-09-27T22:37Z\"",
+      "interpretation": "Feed receipt, no economic decision.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 502,
+      "ordinal": 1219,
+      "sha": "9003a03ec5de96d7e5107dea63448bc1436204eb",
+      "title": "\"data: feeds 2026-09-27T23:25Z\"",
+      "interpretation": "Odds relay OK, one observation; not profit.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 503,
+      "ordinal": 1220,
+      "sha": "6bc55ed222a717db1b5af0bb21be2a1ffc1527b3",
+      "title": "\"data: feeds 2026-09-28T02:00Z\"",
+      "interpretation": "Odds relay OK, one observation; not profit.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 504,
+      "ordinal": 1221,
+      "sha": "da5739e67f6ed2b58d8047a36325a2ee55a1a823",
+      "title": "\"data: feeds 2026-09-28T05:58Z\"",
+      "interpretation": "Feed receipt, no economic decision.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 505,
+      "ordinal": 1222,
+      "sha": "529035d3d6093c4be030eb842428e8fe2c1c136d",
+      "title": "\"data: feeds 2026-09-28T08:58Z\"",
+      "interpretation": "Odds relay OK, one observation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 506,
+      "ordinal": 1223,
+      "sha": "b98ac896ace61c9489d982fc18620e44e2c7af31",
+      "title": "\"data: feeds 2026-09-28T14:21Z\"",
+      "interpretation": "Feed receipt, no economic decision.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 507,
+      "ordinal": 1224,
+      "sha": "b31d6b283d232cb7c0cd76741398beb4d1cde637",
+      "title": "\"data: feeds 2026-09-28T17:49Z\"",
+      "interpretation": "Odds relay OK, one observation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 508,
+      "ordinal": 1225,
+      "sha": "9310e76ee1449e3cc4ce174943d1ee07625b4b3b",
+      "title": "\"data: feeds 2026-09-28T23:50Z\"",
+      "interpretation": "Odds relay OK, one observation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 509,
+      "ordinal": 1226,
+      "sha": "62ec2d05000c22dfd7bda164df54e68d85ad0638",
+      "title": "\"data: feeds 2026-09-29T02:46Z\"",
+      "interpretation": "Odds relay OK, 35 observations.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 510,
+      "ordinal": 1227,
+      "sha": "f83ba1910b4cdbae34f6b8ad636e5b0359e5e81d",
+      "title": "\"data: feeds 2026-09-29T06:16Z\"",
+      "interpretation": "Feed receipt, no economic decision.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 511,
+      "ordinal": 1228,
+      "sha": "21465e084582d0d67ae80e0e7d0c2965167b36da",
+      "title": "\"data: feeds 2026-09-29T09:07Z\"",
+      "interpretation": "Odds relay OK, one observation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 512,
+      "ordinal": 1229,
+      "sha": "37dc3a788f7a97d96498ab017ed8117a6acb11f7",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP collector changes captured, not independent deployment.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 513,
+      "ordinal": 1230,
+      "sha": "938b775b1e74bb2beb0a7f7175ea8e3496f80281",
+      "title": "\"fast-rail: checkpoint — H-010 and R2/R4 interrupted by weekly limit (patches + H-010 index saved), ODDS key verified live\"",
+      "interpretation": "Weekly limit interrupted H010/R2/R4; 29 tests reported, exact run not verified here.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 514,
+      "ordinal": 1231,
+      "sha": "38844f6456cee324303d098cf75581de4b64a83d",
+      "title": "\"prompts: owner addendum to builder B — test B6 and H-001 on free data, corrected 2026 fee rates\"",
+      "interpretation": "Free data until net gain proven; fee correction directive.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 515,
+      "ordinal": 1232,
+      "sha": "44d34d188847059d90d5fc4fab7a903ad874ef44",
+      "title": "\"prompts: builder B autonomous resumption until 2026-10-05 checkpoint\"",
+      "interpretation": "Autonomous resume instructions, not proof task ran.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 516,
+      "ordinal": 1233,
+      "sha": "5fee0b6f4ba62864e871fbfaef017ca590edd091",
+      "title": "\"Merge remote-tracking branch 'origin/claude/new-session-z4pdlx' into claude/new-session-0ydmkg\"",
+      "interpretation": "SHADOW_DIRECT governance merged, not forward result.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 517,
+      "ordinal": 1234,
+      "sha": "0389c1cd240d67f27b42858143ba0c409c1f3906",
+      "title": "\"research: freeze B6 historical protocol before touching data (fill-based ask proxy, diagnostic verdict)\"",
+      "interpretation": "B6 historical diagnostic preregistered using taker-fill proxy, not book depth.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 518,
+      "ordinal": 1235,
+      "sha": "a1869c966d9c6cec0ec7c06abd31ca9f90a37d3d",
+      "title": "\"fast-rail: iteration 2 — event-indexed t-SPRT for SHADOW_DIRECT (declared H1, alpha schedule, horizon INCONCLUSIVE, sigma floor fixing HIGH rare-loss false acceptance)\"",
+      "interpretation": "Event-indexed t-SPRT and sigma-floor correction; later demoted to indicator.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 519,
+      "ordinal": 1236,
+      "sha": "e28523b373bda8aac629d4402009a5d6b9cf6355",
+      "title": "\"research: B6 historical diagnostic — INCONCLUSIVE (t 1.47 < 2.24), forward SHADOW_DIRECT next\"",
+      "interpretation": "B6 historical diagnostic INCONCLUSIVE t1.47<2.24.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 520,
+      "ordinal": 1237,
+      "sha": "4077c64415fa7c2d4dba29792017ee8e270eb1b0",
+      "title": "\"fast-rail: iteration 2 — H-001 corrected enters SHADOW_DIRECT (k=1, alpha 0.025): net-of-fee CLV per match, exact 2026 venue fees, Kalshi priority, venue-settled P&L proxy, automated forward eval in the full data run\"",
+      "interpretation": "H001 SHADOW_DIRECT declaration k1 alpha .025, initial proxy later corrected.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 521,
+      "ordinal": 1238,
+      "sha": "922897e78df61bd47a908a3e4be0ca2a764f2ac0",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Data branch merge, no additional trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 522,
+      "ordinal": 1239,
+      "sha": "5c7afeb78c3c791b64d2ff409403b7684f359ca4",
+      "title": "\"research: declare the B6 forward SHADOW_DIRECT protocol before the first snapshot\"",
+      "interpretation": "B6 forward protocol proposal, later not entered.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 523,
+      "ordinal": 1240,
+      "sha": "09b0974a38d705182e97f46ed4f5db17833f9266",
+      "title": "\"research: B6 relay lane patch (collector, shadow evaluator, offline tests) for claude/data-feeds-6vr22g\"",
+      "interpretation": "B6 relay patch prepared, no integration claim.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 524,
+      "ordinal": 1241,
+      "sha": "45a59b855a2a8d00322941f3eb085cfb30f6d457",
+      "title": "\"fast-rail H-014: inventory (metadata only) of Polymarket crypto above-K events\"",
+      "interpretation": "H014 metadata-only inventory; no observed outcome.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 525,
+      "ordinal": 1242,
+      "sha": "14c542d7f22c6da791a5a9e17d99ae070d70ae24",
+      "title": "\"fast-rail H-014: declared + UNDERPOWERED verdict (expected_t 0.36 < 1.96)\"",
+      "interpretation": "H014 UNDERPOWERED .36<1.96, no dataset built.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 526,
+      "ordinal": 1243,
+      "sha": "0e390c6aeddf58afc10d820cb09fc55b8e390d8e",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "Registry H008/H009 NOT_ENTERED in SHADOW_DIRECT.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 527,
+      "ordinal": 1244,
+      "sha": "e9d92c34f719bce46e9953088d110401ddb1400f",
+      "title": "\"fast-rail: iteration 2 — H-011 collector finished (niche leagues in the Odds planner, post-kickoff trade tapes); R4/LIP rewards removed from collection (do-not-test); H-009/H-008 not entered in SHADOW_DIRECT (no achievable verdict / carry)\"",
+      "interpretation": "H011 collector complete reported; rewards excluded; no economic outcome.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 528,
+      "ordinal": 1245,
+      "sha": "8b08e093e1d450d9ed8f81235d054c50c5800bc1",
+      "title": "\"fast-rail: merge H-014 (B6 hourly crypto above-K vs DVOL) — UNDERPOWERED (expected_t 0.36), not entered in SHADOW_DIRECT (no sourced effect)\"",
+      "interpretation": "H014 result merged, no sourced effect, NOT_ENTERED.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 529,
+      "ordinal": 1246,
+      "sha": "ae51f9161bef38529849c6f9369dcc8506c38863",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Data branch merge, no additional trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 530,
+      "ordinal": 1247,
+      "sha": "1e6dfbefefafe62c36f196c3df466c950854c5cf",
+      "title": "\"fast-rail: iteration 2 — state rewrite (SHADOW_DIRECT H-001 open, B6/H-008/H-009 decisions, H-010 resume path), H-010 index snapshot\"",
+      "interpretation": "H010 index progress 142400 scanned; not an economic sample result.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 531,
+      "ordinal": 1248,
+      "sha": "f495dfa83560963367f76c42fc1d765f03dda9ae",
+      "title": "\"fast-rail: iteration 2 — FAST_RAIL_STATE rewrite\"",
+      "interpretation": "State rewritten to reflect decisions, not new test.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 532,
+      "ordinal": 1249,
+      "sha": "03194fd90075a032921996a028e39e531c85e8ef",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "WIP checkpoint includes H006 prior rejection and rare-loss finding; no duplicate.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 533,
+      "ordinal": 1250,
+      "sha": "63e6c1822e6412324d6d1a1bc2ed6a5036b8d1db",
+      "title": "\"fast-rail: iteration 2 — H-001 SHADOW_DIRECT amended before any forward decision after independent red teams (3 HIGH fixed: venue-CLV statistic, frozen/sticky proxy gate, uncounted Odds API charges)\"",
+      "interpretation": "H001 three HIGH corrections before forward, same-venue CLV/frozen gate/API costs.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 534,
+      "ordinal": 1251,
+      "sha": "c7d54fe5fcb82dad97e4453f7db0834ace9b2fad",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Data branch merge of corrections, no trial.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 535,
+      "ordinal": 1252,
+      "sha": "4efefc790dcdcd42fd363b10c4b9138b0dd1e4c8",
+      "title": "\"data: feeds 2026-09-29T10:20Z\"",
+      "interpretation": "Feed receipt, no economic outcome.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 536,
+      "ordinal": 1253,
+      "sha": "c482defa30ed6aab97517a103cd3b31ca72ccb8f",
+      "title": "\"fast-rail: H-010 index snapshot (248k events)\"",
+      "interpretation": "H010 index progress ~250400 scanned; not actual usable independent outcomes.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 537,
+      "ordinal": 1254,
+      "sha": "f1b5e26781d1860b64f096ac7ab81bbebbd4a8fe",
+      "title": "\"fast-rail: registry corrections — B6/H-014 historical look charged (1 trial, e28523b t=1.47); 'at' timestamp correction note (real UTC from now on)\"",
+      "interpretation": "B6 historical look charged once; consumed 31→32, correction to timestamps.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 538,
+      "ordinal": 1255,
+      "sha": "34e4cb85730f6b216c3918d9c7e314f0586ac13f",
+      "title": "\"governance+prompts: proxy FORWARD_PASS proves price edge only; orders 12 (H-001 full economic accounting) and 12b (anytime-valid sequential test)\"",
+      "interpretation": "FORWARD_PASS proxy limited to price; economic accounting and anytime-valid orders.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 539,
+      "ordinal": 1256,
+      "sha": "d1f989da7dc8b237477d60fca50570dd44af80ec",
+      "title": "\"fast-rail: H-001 order-12 amended declaration (engagements kept until settlement, INCONCLUSIVE(data) >10% missing closes, 12b e-process as decision test, FORWARD_PASS(PRICE), Kalshi book required); PRISTINE_AFTER 14:00Z\"",
+      "interpretation": "H001 declaration amended before first forward match; settlement ledger and data guard.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 540,
+      "ordinal": 1257,
+      "sha": "0a0350490a2542fd96461ee0e8cbbf4b759a7d65",
+      "title": "\"fast-rail: H-001 order 12 — engagements kept until settlement, INCONCLUSIVE(DATA), FORWARD_PASS(PRICE) gated on settlement and P&L vs CLV, 12b e-process hook (no decision until delivered), Kalshi live order book required, economics report\"",
+      "interpretation": "H001 implementation: plugin statistic indicator only, decision hook pending.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 541,
+      "ordinal": 1258,
+      "sha": "257995e473d1ea4ff6f390962ba8bec1c99df711",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "interpretation": "H010 WIP detail sampler checkpoint.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 542,
+      "ordinal": 1259,
+      "sha": "7f52e3cec406d251e7238b073b78cd0e90e117bc",
+      "title": "\"fast-rail: H-001 venue prices written every run from the latest Pinnacle snapshot (Blue prerequisite); capacity measurement script; order-12 red-team fixes parked as a patch\"",
+      "interpretation": "H001 capacity diagnostic constructed, no verdict and no parameter change.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 543,
+      "ordinal": 1260,
+      "sha": "eabbb48e6f2059622d9e3be762499f09cc42812f",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Data merge with corrected trial budget.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 544,
+      "ordinal": 1261,
+      "sha": "49ca72df6ef973cf992e2eb00cef1fa4c0260c1d",
+      "title": "\"fast-rail: H-001 capacity prerequisite logged (chain fixed + proven on live APIs; measurement window 10-03..10-06)\"",
+      "interpretation": "Capacity prerequisite logged; live chain report not current runtime proof.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 545,
+      "ordinal": 1262,
+      "sha": "e43f74efdc07044504d4d1d6ca3ef70ad5331be1",
+      "title": "\"learning: anytime-valid betting test for SHADOW_DIRECT (ORDRE 12b)\"",
+      "interpretation": "Anytime-valid betting test code built, synthetic tests separate.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 546,
+      "ordinal": 1263,
+      "sha": "7802209cad983e0ce9e4b4500ce95a8927af4916",
+      "title": "\"fast-rail: H-001 order 12 red-team fixes (engagement ledger, full stopping prefix, INCONCLUSIVE(DATA), frozen stop, robust eval file, close-quote bounds)\"",
+      "interpretation": "Engagements append-only; full stopping prefix, missing data guard and frozen stop.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 547,
+      "ordinal": 1264,
+      "sha": "abcc8190dd55a0f3a9f5c4e9f0dfa2aef7b5de83",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Data merge of H001 red-team repairs.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 548,
+      "ordinal": 1265,
+      "sha": "fa2aaef93243a0553c6428223d7a7aec72663ac6",
+      "title": "\"fast-rail: H-001 diagnostic — Kalshi mid minus Pinnacle fair journaled every run (no verdict); order 12 remainder paused per Blue\"",
+      "interpretation": "Capacity 0/60 qualified, best -0.9c; diagnostic only, order remainder paused.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 549,
+      "ordinal": 1266,
+      "sha": "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "interpretation": "Merge diagnostic, not new test.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 550,
+      "ordinal": 1267,
+      "sha": "8856a096ae8495d644597f79125ed68c3c327206",
+      "title": "\"governance: anytime-valid grouped test is the only forward decision rule; plug-in t-SPRT demoted to indicator\"",
+      "interpretation": "Exact governance patch makes grouped anytime-valid test sole decision rule; t-SPRT indicator; historical false-acceptance contrast reported, not rerun.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 551,
+      "ordinal": 1268,
+      "sha": "cb3d0f49ecaa560af0abf856148c17fc0c3fa121",
+      "title": "\"prompts: order 13 — external receipt hunt (3 research agents + red team)\"",
+      "interpretation": "Order13 receipt-first research assignment; no trades.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 552,
+      "ordinal": 1269,
+      "sha": "84690075fbecd25fad26eaf11f34d878c6292a44",
+      "title": "\"agent2: init state file (Ordre 13)\"",
+      "interpretation": "Agent2 state initialized.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 553,
+      "ordinal": 1270,
+      "sha": "c4b1a225b485b14e2f268bda4505c60148dfad2f",
+      "title": "\"agent2: état après phases 1-2 (sources vérifiées, plan des fiches)\"",
+      "interpretation": "Agent2 research phases/checkpoint, not qualification.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 554,
+      "ordinal": 1271,
+      "sha": "80a1e30acc7c3df44091e0a9f00273f521307422",
+      "title": "\"research(ordre13/agent3): init state file\"",
+      "interpretation": "Agent3 state initialized.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 555,
+      "ordinal": 1272,
+      "sha": "8b490954c6bba1c951008cca60230a672df3e207",
+      "title": "\"agent2: fiches R1-R4 (Polymarket arb, Kalshi makers, Betfair makers, Metaculus)\"",
+      "interpretation": "Agent2 measured-profit literature receipts; third-party outcomes.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 556,
+      "ordinal": 1273,
+      "sha": "76a6e3c508601e4dd0aee3ed9459e9420500f084",
+      "title": "\"research(recus): agent 1 state file\"",
+      "interpretation": "Agent1 state initialized.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 557,
+      "ordinal": 1274,
+      "sha": "5daa65785843af3672b3996d6ab66c8141795b65",
+      "title": "\"agent2: fiches R5-R7, Négatifs utiles, rapport final\"",
+      "interpretation": "Agent2 final cards/negative evidence; reported receipts not Quant PNL.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 558,
+      "ordinal": 1275,
+      "sha": "94381734a22df464331c7654d70371faa48748c3",
+      "title": "\"agent2: statut DONE\"",
+      "interpretation": "Agent2 DONE status, not proof strategy.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 559,
+      "ordinal": 1276,
+      "sha": "c0372cd42a0fd75d7800268c5f18b05d5bbadc93",
+      "title": "\"research(ordre13/agent3): fiche F1 polymm/@b00k13\"",
+      "interpretation": "Agent3 F1 practitioner card; claimed receipts require reproducibility.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 560,
+      "ordinal": 1277,
+      "sha": "00395fd36f1bf4743a2b0f09ddcccae71014130e",
+      "title": "\"research(ordre13/agent3): fiche F2 vaults Hyperliquid L/S emission\"",
+      "interpretation": "Agent3 F2 vault card, external emissions/returns not Quant.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 561,
+      "ordinal": 1278,
+      "sha": "ed7e09dd84ae28d01dbb5c84fb090b94378d008d",
+      "title": "\"research(ordre13/agent3): fiche F3 Polymarket weather\"",
+      "interpretation": "Agent3 weather information lead.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 562,
+      "ordinal": 1279,
+      "sha": "aafab6891e9897c978d97b43c01a4124877d5089",
+      "title": "\"research(ordre13/agent3): fiche F4 Polymarket maker subsidies\"",
+      "interpretation": "Agent3 maker subsidy lead, requires net cost accounting.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 563,
+      "ordinal": 1280,
+      "sha": "0f9cb618997173155860afe6941e02cf20833481",
+      "title": "\"prompts: order 13 agents self-wake hourly, checkpoint per fiche, resume after token cutoff; red team waits for all 3 DONE\"",
+      "interpretation": "Historical prompt adds hourly wake/checkpoints; no present automation.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 564,
+      "ordinal": 1281,
+      "sha": "2a96771e8f8bf4b1a5ed9178faac0209e1cfad00",
+      "title": "\"research(ordre13/agent3): fiche F5 Polymarket rebalancing arb; F3 manipulation risk\"",
+      "interpretation": "Agent3 F5 arbitration lead and weather manipulation concern.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 565,
+      "ordinal": 1282,
+      "sha": "110e95255b934efc3c4079f2f1c19763a9f8860e",
+      "title": "\"research(recus): agent 1 state checkpoint (scouting notes)\"",
+      "interpretation": "Agent1 scouting and candidate map, in progress.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 566,
+      "ordinal": 1283,
+      "sha": "454d8522061c441659570dff4b3ec6b59cb526b5",
+      "title": "\"research(ordre13/agent3): ranking, useful negatives, state DONE\"",
+      "interpretation": "Agent3 ranking/negatives/DONE.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 567,
+      "ordinal": 1284,
+      "sha": "c87535ea533feaf96439dc6b25d334c6d9c47b84",
+      "title": "\"research(recus): agent 1 public-registry receipts deliverable (6 fiches) and DONE state\"",
+      "interpretation": "Agent1 six receipt cards/DONE, not replication.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 568,
+      "ordinal": 1285,
+      "sha": "4682fbbf335257f931209b433e0f10ea7b4f3b14",
+      "title": "\"research(recus): agent 1 — reflect owner-declared Polymarket access in deliverable\"",
+      "interpretation": "Owner-declared access noted; not independently verified current eligibility.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 569,
+      "ordinal": 1286,
+      "sha": "0afab36b3b78ce9d00b93626d3a1600071bbcdcc",
+      "title": "\"data: feeds 2026-09-29T16:09Z\"",
+      "interpretation": "Odds feed 35 observations, not profit.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 570,
+      "ordinal": 1287,
+      "sha": "722c4e137749a7a9dc4eb4c4b62c5194f89b2ed9",
+      "title": "\"research(agent4): initialise slow-public-info state file\"",
+      "interpretation": "Agent4 slow-public-information research initialized.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 571,
+      "ordinal": 1288,
+      "sha": "726070a199957a6fc05515ebb3027e945028fddc",
+      "title": "\"research(weather_forward): frozen forward falsification spec, freeze manifest and architect state\"",
+      "interpretation": "Weather forward V1 spec/manifest frozen, no outcome claim.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 572,
+      "ordinal": 1289,
+      "sha": "bcc39c3934c39cfb51715c2905a57441c8d07eef",
+      "title": "\"research(agent4): checkpoint after discovery and first receipt gate\"",
+      "interpretation": "Agent4 receipt gate checkpoint, API extraction in progress.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 573,
+      "ordinal": 1290,
+      "sha": "66102da87464d4f06feba59a5232f55408ec4b78",
+      "title": "\"research(recus/agent5): state checkpoint — Part A sources read\"",
+      "interpretation": "Agent5 structural receipt method checkpoint.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 574,
+      "ordinal": 1291,
+      "sha": "ffe9271339db388487d2f44c7ebe548fa91ab7ed",
+      "title": "\"research(agent4): deliverable skeleton with exclusion map; state checkpoint (phase C)\"",
+      "interpretation": "Agent4 slow public information deliverable scaffold.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 575,
+      "ordinal": 1292,
+      "sha": "8b1677304aa63caf66c93630573aa32263723944",
+      "title": "\"research(agent4): method, funnel and dropped-mechanism negatives\"",
+      "interpretation": "Agent4 exclusion gate: inaccessible per-account evidence; not blanket no-edge.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 576,
+      "ordinal": 1293,
+      "sha": "d37de8ec685d229062f53f0a16f30baff3b4573d",
+      "title": "\"research(agent4): checkpoint key findings after API-semantics correction\"",
+      "interpretation": "API semantics correction: closed realized PNL can exclude unredeemed losses, use conservative user-pnl receipt.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 577,
+      "ordinal": 1294,
+      "sha": "df36be266e0c747ecb9562b1ccf7b200fc491ebb",
+      "title": "\"research(agent4): receipt semantics table and five candidate cards\"",
+      "interpretation": "Five cards and accounting distinctions; not replication.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 578,
+      "ordinal": 1295,
+      "sha": "5611afe6ead6b496a238ae77e3a65aff271eeebd",
+      "title": "\"research(agent4): self-attack, ranking, negatives, terminal status\"",
+      "interpretation": "Self-attack identifies winner selection and information limitations.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 579,
+      "ordinal": 1296,
+      "sha": "1020b4ac3645a795bae44adf240beb5ae8b0f641",
+      "title": "\"research(agent4): state → finalisation\"",
+      "interpretation": "Finalization checkpoint, survivor sample pending.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 580,
+      "ordinal": 1297,
+      "sha": "4eeb687816bc49ed2f0651fa40954a53b2ffba11",
+      "title": "\"research(recus/agent5): Part A reconciliation table, bridge and account-level receipts\"",
+      "interpretation": "Agent5 reconciliation and cash check in progress.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 581,
+      "ordinal": 1298,
+      "sha": "6c3c3c80ed17fed05b1da42788dc8ef79f02222d",
+      "title": "\"research(recus/agent5): Part B funnel, cards S1-S3, useful negatives, self-audit draft\"",
+      "interpretation": "Agent5 clarifies gross favorable basket attribution, partial counterfactual, not cash profit.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 582,
+      "ordinal": 1299,
+      "sha": "501093d1f6760201a5d81e638e74aa16ff75c3a8",
+      "title": "\"research(agent4): survivorship section, loser fields, verification scripts, state DONE\"",
+      "interpretation": "Agent4 survivorship sample/verification scripts complete reported.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 583,
+      "ordinal": 1300,
+      "sha": "1a51e0d783db178f7c9f16a48e27f9427b6aa2ff",
+      "title": "\"research(recus/agent5): S2 live slices, synthesis, terminal statuses, final report\"",
+      "interpretation": "Agent5 synthesis preserves counterfactual leg valuation distinction.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 584,
+      "ordinal": 1301,
+      "sha": "dba671d5dc65b237158855df6be87c98d424237e",
+      "title": "\"research(recus/agent5): audit fix — #8 fetch was capped (account still active); add complete-lifetime cash check of #5\"",
+      "interpretation": "Capped fetch corrected and lifetime cash cross-check added; marginal candidate claim.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 585,
+      "ordinal": 1302,
+      "sha": "490c9ca637b3914529b79a63fc71b6ac2ca65000",
+      "title": "\"research(agent6): checkpoint — Polymarket reward cohort design, frames, scripts, partial results\"",
+      "interpretation": "Agent6 reward cohort sampling and partial PNL data; not strategy test.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 586,
+      "ordinal": 1303,
+      "sha": "cf9db0b8aeeef120155e2735b0e88b078447cea4",
+      "title": "\"research(agent6): checkpoint — cohort B sampling complete (160/160)\"",
+      "interpretation": "Cohort B sampling 160/160 reported; distinct from profitability.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 587,
+      "ordinal": 1304,
+      "sha": "d0cddae77ff8ec4e657a49d37474ba22bd87d1fd",
+      "title": "\"research(recus/agent5): wording fix in account-level findings\"",
+      "interpretation": "Wording clarifies actual economic result versus attributed turnover.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 588,
+      "ordinal": 1305,
+      "sha": "e1cf4ca0851eace2912ce8a9bcd4a8400ebf4250",
+      "title": "\"research(weather_forward): Astra experiment feasibility review of frozen spec 726070a\"",
+      "interpretation": "Astra weather V1 feasibility review; later V2 design addresses challenge.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 589,
+      "ordinal": 1306,
+      "sha": "85483fb9f85c6beea36e0af969e3f0a3e939e07f",
+      "title": "\"research(recus/agent5): #8 full in-window cash reconstruction (+17,353 $ vs 468,392 $ attributed)\"",
+      "interpretation": "Full account #8 cash reconstruction reported +17353 vs468392 attributed.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 590,
+      "ordinal": 1307,
+      "sha": "83cf539e99737cd225830de665179453405a943b",
+      "title": "\"handoff: checkpoint Quant economic reorientation and strategy evidence\"",
+      "interpretation": "Economic reorientation toward verified receipts and repeatable net edge.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 591,
+      "ordinal": 1308,
+      "sha": "0f8f2d1a99aa25a871a524c616b8e6beb06eaafd",
+      "title": "\"handoff: update checkpoint with Agent 5 final cash reconstruction\"",
+      "interpretation": "Checkpoint incorporates cash evidence; attribution not realized profit.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 592,
+      "ordinal": 1309,
+      "sha": "fff0cca0773f542e9039be726d9b49519fe2b56e",
+      "title": "\"research(agent6): small-player rents — cohort analysis, decay series, Numerai census, final deliverable\"",
+      "interpretation": "Agent6 cohort/decay/Numerai study; concentration and survivorship limitations.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 593,
+      "ordinal": 1310,
+      "sha": "5760ffa5b5da2a988cfe6d1503c86c561acf9b1f",
+      "title": "\"research: Weather V2 scientific design challenge memo (advisory, read-only)\"",
+      "interpretation": "Fable V2 advisory challenge, read-only.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 594,
+      "ordinal": 1311,
+      "sha": "d427638c434d2fd00a9afd14a7aa77ac5fba74ce",
+      "title": "\"merge: bring Fable Weather V2 design challenge (5760ffa) unchanged into the V2 architect branch\"",
+      "interpretation": "Advisory challenge merged, no independent re-run.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 595,
+      "ordinal": 1312,
+      "sha": "5e7bc7118183f92a08b8a0ffd6911942b618b8d0",
+      "title": "\"research(agent7): checkpoint 1 — source map, validation-latency model, measurements M1-M8\"",
+      "interpretation": "Agent7 edge-decay measurement plan.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 596,
+      "ordinal": 1313,
+      "sha": "94b59348d5b79cd3c53dcba0b791ce1daeb75d60",
+      "title": "\"research(weather_forward): Weather Forward V2 pre-registration (spec, manifest, state, delta, power table, synthetic sim)\"",
+      "interpretation": "Weather V2 preregistration, power table and synthetic simulation package.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 597,
+      "ordinal": 1314,
+      "sha": "fb2821911245c16ed8953f09ddfd4926e3fd5385",
+      "title": "\"research(agent7): checkpoint 2 — weather/settlement measurements, 11 case cards + controls\"",
+      "interpretation": "Agent7 weather and settlement measurements; reported historical estimates.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 598,
+      "ordinal": 1315,
+      "sha": "cef9eac69236b76dbaef7689868905ef9ddcea2a",
+      "title": "\"research(agent7): checkpoint 3 — synthesis, latency rails, decay-aware gate, self-audit, data + scripts\"",
+      "interpretation": "Agent7 synthesis/decay gate and data/scripts, not new production.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 599,
+      "ordinal": 1316,
+      "sha": "0f2fa0d821746781c26929d43e5f52f4d9243f56",
+      "title": "\"research(agent7): self-audit corrections (disclosure-vs-decay counts, fill count, commit spans, table hygiene)\"",
+      "interpretation": "Self-audit separates disclosure timing from decay, corrects counts.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 600,
+      "ordinal": 1317,
+      "sha": "10c025dca8bb082c5c9c8e012a427a90189bc5fd",
+      "title": "\"research(agent7): apply independent integrity review — weather filter and onset, tweet timing, statuses (NegRisk H, carry F), box-office decay UNKNOWN, settlement wording, archived outputs\"",
+      "interpretation": "Independent integrity review corrections including decay UNKNOWN.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 601,
+      "ordinal": 1318,
+      "sha": "594a3b7ea8eb1a4ec3b9ed350f7db8dcdf967454",
+      "title": "\"audit(weather_forward): Astra independent V2 re-audit\"",
+      "interpretation": "Astra V2 re-audit BLOCK D4 false economic exclusion.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 602,
+      "ordinal": 1319,
+      "sha": "7d95c00abccfbc805c0d8abca65a6b93268741a2",
+      "title": "\"audit(weather_forward): record Astra V2 re-audit state\"",
+      "interpretation": "State records critical D4; exact report values confirmed, no rerun.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 603,
+      "ordinal": 1320,
+      "sha": "1633ef111614729991908a245a38c9ea1a1bee7b",
+      "title": "\"data: feeds 2026-09-29T21:04Z\"",
+      "interpretation": "Feed receipt, no economic verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 604,
+      "ordinal": 1321,
+      "sha": "05836143a249f5571a29403727c6d90df2c8b7c8",
+      "title": "\"research(weather_forward): V2 D4 repair R1 — assumption-free tail supremum in the exclusion bound\"",
+      "interpretation": "Weather D4 repair R1 assumption-free tail supremum; recheck pending.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 605,
+      "ordinal": 1322,
+      "sha": "020ec60444e0425ce01a59d5db91c5f0a397f814",
+      "title": "\"checkpoint(weather_forward): V2 D4 repair R1 resume checkpoint (phase ledger, authority SHAs, run D evidence)\"",
+      "interpretation": "Resume checkpoint pins repair authority and evidence.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 606,
+      "ordinal": 1323,
+      "sha": "ea4d54f585a3a5f2c822e9bfb102cc64aa85402e",
+      "title": "\"research(settlement-liquidity): CKPT-0 resume surface, source probes, resumable enumerator\"",
+      "interpretation": "Settlement liquidity S2 initialized, source and enumerator prepared.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 607,
+      "ordinal": 1324,
+      "sha": "e9dbf1153fcf68524cc8401fac6edd69879dccd5",
+      "title": "\"research(box-office): CP1 — frozen universe, news archives, pre-registration, resume protocol\"",
+      "interpretation": "Box-office universe/news/pre-registration frozen before replay.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 608,
+      "ordinal": 1325,
+      "sha": "24d2342fcff8fd78a769a9ecaf7551ab2578e2ef",
+      "title": "\"checkpoint(weather_forward): mark P3 push verified; D4 repair R1 ready for Astra recheck\"",
+      "interpretation": "D4 repair push verification reported; recheck not yet delivered.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 609,
+      "ordinal": 1326,
+      "sha": "9c08f7e02ad85e696bb83730a0600e71e6a7d3f3",
+      "title": "\"research(box-office): CP2 — contemporaneous taker trades (compact window)\"",
+      "interpretation": "Contemporaneous taker trades acquired; release extraction pending.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 610,
+      "ordinal": 1327,
+      "sha": "acc469ce17ca0cd266b920f5ead783fd91420b3d",
+      "title": "\"research(box-office): CP3 in progress — lane-tagged PIT digests, extraction protocol addendum (pre-P&L)\"",
+      "interpretation": "PIT release extraction rules frozen before P&L.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 611,
+      "ordinal": 1328,
+      "sha": "3d83adfeb427cb85f72ed5a4c1e8a25666183a82",
+      "title": "\"research(box-office): fix digest writer (truncation bug), lane-A Friday-only window, replay engine\"",
+      "interpretation": "Digest truncation corrected and replay engine built.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 612,
+      "ordinal": 1329,
+      "sha": "4258f4d8f21963bb01d12dc84e857f6f67aa1349",
+      "title": "\"research(box-office): market-only absorption/volume diagnostic, PIT merge script\"",
+      "interpretation": "Market-only absorption diagnostic and merge code, not actual verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 613,
+      "ordinal": 1330,
+      "sha": "374d5af1177421647da54b1b9a6cfa9b79c429af",
+      "title": "\"research(box-office): CP3 partial — adjudicated part0\"",
+      "interpretation": "Partial PIT release adjudication batch0.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 614,
+      "ordinal": 1331,
+      "sha": "27aa53ac30dbf3e88c967ce6c73b1ec51a06ca40",
+      "title": "\"research(box-office): CP3 partial — adjudicated part2\"",
+      "interpretation": "Partial PIT adjudication batch2.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 615,
+      "ordinal": 1332,
+      "sha": "2f66b6d94c86637774a8be347319e5584d427926",
+      "title": "\"research(box-office): CP3 partial — adjudicated parts\"",
+      "interpretation": "Partial PIT adjudication additional batch.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 616,
+      "ordinal": 1333,
+      "sha": "1801dfde4e59f0212f64f462c4c133a2062af954",
+      "title": "\"research(box-office): CP3 partial — adjudicated part5 final\"",
+      "interpretation": "Partial PIT adjudication final parts.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 617,
+      "ordinal": 1334,
+      "sha": "3e1e609253c1d8e70d7a1c3cb9161f5d075e3f55",
+      "title": "\"research(box-office): CP3 DONE — merged PIT releases (612 rows), QA, addendum 2 (pre-P&L)\"",
+      "interpretation": "Merged 612 PIT rows and QA, pre-P&L addendum.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 618,
+      "ordinal": 1335,
+      "sha": "4433a2469a3a2ffcfff3330295a929a61d084c1a",
+      "title": "\"research(settlement-liquidity): CKPT-1 predeclared protocol frozen before economics; MLB/ESPN verifiers\"",
+      "interpretation": "Settlement protocol frozen before economics; verifier code.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 619,
+      "ordinal": 1336,
+      "sha": "6c3b44382850790cd27a06d6b1aa85796dfd49eb",
+      "title": "\"research(box-office): CP4 — replay run (primary + sensitivities); malformed duplicate-listing event excluded\"",
+      "interpretation": "Box-office replay completed, negative per prereg, malformed duplicate exclusion.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 620,
+      "ordinal": 1337,
+      "sha": "af5dcff5aade75d4cc4a3056b3f6217983f2a8cf",
+      "title": "\"research(box-office): CP5 — strict-timestamp replay report + final state (BOX_OFFICE_REPLAY = NEGATIVE)\"",
+      "interpretation": "Box-office final strict replay REJECT all four primary lanes; exact report blob read.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 621,
+      "ordinal": 1338,
+      "sha": "cd8a4a98de2d7f297a5b9f6b3f5135b506bb9e52",
+      "title": "\"research(settlement-liquidity): CKPT-2 cohort (115,574 markets), independent T_DET for 36,991 markets\"",
+      "interpretation": "Settlement cohort 115574 markets; independent determination 36991 checkpoint (final 36982).",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 622,
+      "ordinal": 1339,
+      "sha": "14727709c963da17295a4dd5293729c21ce002fd",
+      "title": "\"research(settlement-liquidity): CKPT-3a classifier QA, deviations D1/D2, S6/S7/S8b code\"",
+      "interpretation": "Classifier QA and deviations D1/D2, new fetch required.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 623,
+      "ordinal": 1340,
+      "sha": "2417147fe0e25b12c5fe03d2ccd00c2ce3e782d8",
+      "title": "\"research(settlement-liquidity): S5 refetches markets whose T_DET changed; state notes\"",
+      "interpretation": "Refetch changed determination-time markets, avoid stale cached window.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 624,
+      "ordinal": 1341,
+      "sha": "67988ffcb75d0d34594d7cfda8e07e54adb7d530",
+      "title": "\"research(settlement-liquidity): CKPT-4 fill accounting and newcomer model results\"",
+      "interpretation": "Fill accounting and newcomer modeled results, negative tail asymmetry.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 625,
+      "ordinal": 1342,
+      "sha": "c9fb10bf4dc56c64e24e45e49982be7a7dadadc3",
+      "title": "\"research(settlement-liquidity): CKPT-5 report draft (live section pending), competition diagnostics\"",
+      "interpretation": "Settlement draft pending live section, exclusions before economics.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 626,
+      "ordinal": 1343,
+      "sha": "1df592f0a431b363837835665b8e0448d73d6ec2",
+      "title": "\"data: feeds 2026-09-30T00:47Z\"",
+      "interpretation": "Odds relay receipt 170 observations, no economic verdict.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 627,
+      "ordinal": 1344,
+      "sha": "54d983bed4eab990a681a2ea165492671fe9e4f4",
+      "title": "\"research(settlement-liquidity): live monitor v2 tracks main markets from game start\"",
+      "interpretation": "Live queue monitor extended main markets.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 628,
+      "ordinal": 1345,
+      "sha": "0a80b90ef4282b66f1cfce1ed1dd33c6cd3fea1e",
+      "title": "\"research(settlement-liquidity): live summary fixes (unified book depth, game clusters), patient enumerator\"",
+      "interpretation": "Book-depth/game-cluster summary and retry correction.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    },
+    {
+      "line": 629,
+      "ordinal": 1346,
+      "sha": "7cdfe2ff8899a4a7788f4997db2bc2100a7d39bf",
+      "title": "\"research(settlement-liquidity): S2 = REJECTED_FILL_ACCESS — final report, live queue check, August replication\"",
+      "interpretation": "Settlement REJECTED_FILL_ACCESS, despite profitable aggregate fills; exact report read.",
+      "tier": "SELECTED_INDIVIDUAL_PATCH_EXCERPT"
+    }
+  ],
+  "coverage": {
+    "new_interpretations": 224,
+    "with_patch_excerpt": 220,
+    "metadata_only": 4,
+    "individual_interpretation_cursor": 1346,
+    "patch_excerpt_count_total": 1342,
+    "metadata_only_rows": [
+      {
+        "line": 412,
+        "ordinal": 1129
+      },
+      {
+        "line": 480,
+        "ordinal": 1197
+      },
+      {
+        "line": 487,
+        "ordinal": 1204
+      },
+      {
+        "line": 494,
+        "ordinal": 1211
+      }
+    ],
+    "uninterrupted_patch_excerpt_prefix": 1128,
+    "mixed_inventory": 6804,
+    "source_docs": 172
+  },
+  "next": {
+    "line": 630,
+    "ordinal": 1347,
+    "sha": "94e90d55e0b8b382344d0d2ff6c5422d7aa95821"
+  },
+  "park": "Do not reopen metadata-only large merge and WIP patches unless decision-changing question emerges. Do not equate 300-entry capped commit file lists with full inventory. All material evidence in consolidated receipt; C0 current tests NOT_RUN and PNL UNKNOWN."
+}
