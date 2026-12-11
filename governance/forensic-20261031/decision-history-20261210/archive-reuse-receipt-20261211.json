@@ -1,0 +1,46 @@
+{
+  "archive_sha256": "5ca98410b1e78427d9d2e8a433c9f4d2c282ca8042b2703359cfd35c03257ffe",
+  "archive_verified_bytes": 3183558,
+  "part_blobs": [
+    "ac03d217fb1a7edca99ba0ddba4aeaaebb906729",
+    "dd6abb1430cd5774920bc5f7b25ea4b6669c3357",
+    "07e80ff9152243489f73be46e07ed60402cd79e1",
+    "2c4bf9908de56e3ad40f4a102232867dd3665f27",
+    "e13fe12059a528d122cee16f55e8a98dd53e2dac",
+    "9ba116548f09011346774514f27cc5149da06b40",
+    "0bee96dd68949c8547652f13af010a88e1ccbdb0",
+    "5f9021d9a4d45bdebff5296eb924544a34e2155a",
+    "bde2a53a66e3a2ec49db22dffa377567eab769ff",
+    "3d9bd4a7a9a2117a9478b43df4e6b2006ca5323f",
+    "33544cf08645eeb221ca20193ee41c1cf8dbbab0",
+    "b3d9ec08da8eaefd8e9e067aaada89200552e443",
+    "c9bd92fa5f7ef8c613655cc54456999be1258df0"
+  ],
+  "gzip_crc_pass": true,
+  "archive_commits": 6393,
+  "archive_runs": 4806,
+  "unique_run_ids": 4806,
+  "unique_run_heads": 2480,
+  "run_heads_without_archive_commit": 3,
+  "run_status_counts": {
+    "UNKNOWN": 1,
+    "success": 3116,
+    "cancelled": 117,
+    "action_required": 4,
+    "failure": 1551,
+    "skipped": 17
+  },
+  "join_rows": 6396,
+  "first_shard_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "first_shard_rows": 718,
+  "first_shard_archived_sha_overlap": 718,
+  "first_shard_with_archived_run": 411,
+  "raw_git_change_manifest": {
+    "path": "raw/git-changes.txt",
+    "bytes": 10176471,
+    "sha256": "59761c38a635bf2aae641d4e67dc671811b7d12f55a6316ffc585c4112d88a63",
+    "status": "COLLECTED",
+    "read": false
+  },
+  "limitations": "Historical metadata snapshot, not fresh CI status/job logs; run absence means absent from archive, not never executed. Source archive hash recomputed in prior extraction and identical 13 blob IDs rechecked here."
+}
