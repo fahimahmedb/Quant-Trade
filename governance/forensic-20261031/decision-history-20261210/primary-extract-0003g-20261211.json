@@ -1,0 +1,1549 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 374,
+      "ordinal": 1091,
+      "sha": "158ce24414e1b35754355d1e5b3a2b6c9f375d53",
+      "files": [
+        {
+          "path": "PROTOTYPE_FUTURES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Every expression was pre-registered, with costs by contract and rolls charged on |w|. Validation Sharpe (SR) values are annualised on daily returns.",
+            "+| Lane (dataset) | Discovery winner | Discovery SR | Validation | Validation SR / t | Required t (trials) | Alpha t vs baseline | Verdict |",
+            "+| `ts_trend_carry_futures`: 31 aligned contracts | trend 0.5 + carry 0.5 | 0.82 (2002-2014) | 2014-05 → 2020-09 | **0.07 / 0.18** | 2.84 (11) | 0.11 | **REJECT** |",
+            "+| `ts_trend_carry_futures_broad`: 144 contracts, staggered | trend only | 0.58 (1990-2009) | 2009-03 → 2019-05 | **-0.52 / -1.69** (costs 128% > gross 108%) | 3.02 (20) | -1.66 | **REJECT** |",
+            "+| `..._broad_speed_limited`: cost ≤ 0.13 SR | trend 0.5 + carry 0.5 | 1.15 | 2009-03 → 2019-05 | **0.49 / 1.59** | 3.07 (23) | 1.49 | **REJECT** |",
+            "+Shadow Desk results (evaluation ledger, rejected strategies, windows seen by the lab, **not evidence**): see §6.",
+            "+1. **Real forward data.** Open network access to a daily futures source (for example Norgate, CSI or Databento, which need owner approval) and let the instances accumulate sessions after 2024-03-28. That is the only way to decide on the speed-limited lane.",
+            "+2. Include **roll costs in the speed-limit**. This is a new hypothesis and may only be tested on forward data.",
+            "+3. **Batch ledger writes** (one atomic write per session, with the same op-ids). This needs a dedicated mission with restart tests."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 375,
+      "ordinal": 1092,
+      "sha": "3af8255ec5cd85b14dfb36243ba1d9b893f50a88",
+      "files": [
+        {
+          "path": "PROTOTYPE_FUTURES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| R1 | HIGH | A **RETIRED** sleeve kept its positions in the CAPITAL Book, and nothing managed them any more. | `CapitalDesk.liquidating()` / `ledger_for()`: a strategy with no entitlement that still holds a capital sleeve is flattened through the normal chain. There is a `SCAN LIQUIDATE` trace, a RISK throttle cannot trap the exit, closes are exa",
+            "+| R2 | MED | At boot, a committed snapshot was registered without checking the fingerprint in its sidecar. | A mismatch makes the dataset INVALID and emits a `snapshot_fingerprint_mismatch` FAULT, and the check still holds through `refresh_availability`. Tested with one tampered bar. |",
+            "+| R5 | LOW | Position-level fields (`opened_at`, position `realized_pnl`) depend on crash history. | Existing ledger behaviour. Sleeve attribution and `sleeve_pnl` are unaffected. Documented. |",
+            "+| R7 | LOW | The `shadow` stats were sampled monthly and some fields stayed at zero. | The stats are now derived from the full per-mark `sleeve_pnl` path (costs, gross, wins/losses, peak, max drawdown). |",
+            "+| R9 | LOW | Test gaps. | Added: end-to-end review (pristine data), liquidation + restart, tampered snapshot, orphan sweep, full-instance replay. |"
+          ]
+        },
+        {
+          "path": "scripts/quant.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        raise SystemExit(2)"
+          ]
+        },
+        {
+          "path": "src/quant/clock.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def _sweep_staging_files(self) -> list[str]:",
+            "+        return sorted(removed)",
+            "-            pnl = ledger.sleeve_pnl().get(definition.strategy_id, 0.0)",
+            "-            definition.shadow.update({\"sessions\": len(full), \"net_pnl\": pnl,",
+            "-                                      \"peak_pnl\": max(definition.shadow.get(\"peak_pnl\", 0.0), pnl)})",
+            "-            definition.shadow[\"max_drawdown\"] = min(definition.shadow.get(\"max_drawdown\", 0.0),",
+            "-                                                    pnl - definition.shadow[\"peak_pnl\"])",
+            "+    def _sleeve_path_stats(ledger: Any, strategy_id: str) -> dict[str, Any]:",
+            "+        path = [(point.get(\"sleeve_pnl\") or {}).get(strategy_id)",
+            "+                for point in ledger.state.nav_history if \"sleeve_pnl\" in point]",
+            "+        costs = bucket.get(\"costs\", 0.0)",
+            "+        return {\"sessions\": len(path), \"net_pnl\": net, \"costs\": costs,",
+            "+                \"gross_pnl\": net + costs, \"wins\": wins, \"losses\": losses,",
+            "+                \"peak_pnl\": peak, \"max_drawdown\": worst}"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/ingest.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            record.validation[\"passed\"] = False"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/registry.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                    validation[\"passed\"] = False"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        return self.capital if definition.tradable else self.evaluation",
+            "+            return self.capital",
+            "+            return self.capital",
+            "+        return self.evaluation",
+            "+    def _holds(ledger: Ledger, strategy_id: str) -> bool:",
+            "+        return any(abs(position.quantity) > 1e-9",
+            "+    def liquidating(self, definition: StrategyDefinition) -> bool:",
+            "+        return (not definition.tradable and not definition.evaluation_track"
+          ]
+        },
+        {
+          "path": "tests/test_futures_prototype.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    unittest.main()",
+            "+class LifecycleRedTeamTests(unittest.TestCase):",
+            "+    def _system(self, root: Path):",
+            "+        return FuturesInstanceRestartTests._system(self, root)",
+            "+    def _root(self, tmp: Path) -> Path:",
+            "+        return FuturesInstanceRestartTests._root(self, tmp)",
+            "+    def _tradable(self, system, lifecycle: str = \"SHADOW\"):",
+            "+        from quant.factory.strategies import StrategyDefinition",
+            "+        definition = StrategyDefinition(strategy_id=\"STR-TEST-TS\", version=1,",
+            "+        return definition",
+            "+    def test_retired_capital_sleeve_is_liquidated_once_and_restart_safe(self):",
+            "+            self.assertTrue(system.desk.capital.sleeves.get(\"STR-TEST-TS\"))",
+            "+            held = sum(abs(p.quantity) for p in system.desk.capital.sleeves[\"STR-TEST-TS\"].values())",
+            "+            self.assertGreater(held, 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 376,
+      "ordinal": 1093,
+      "sha": "e2d8ea17062f78c7daca9eff47043b87a8b21b16",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 377,
+      "ordinal": 1094,
+      "sha": "40e73eab3af9da344d4d3ed5ba28cbf86a97876d",
+      "files": [
+        {
+          "path": "PROTOTYPE_FUTURES.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Shadow Desk results (evaluation ledger, rejected strategies, windows seen by the lab, **not evidence**): see §6.",
+            "+The rejected strategies run on the evaluation ledger, which has zero capital authority. The windows were seen by the lab, so these results are **not evidence**.",
+            "+| Instance | Sessions | Simulated fills | Ledger NAV (1 M) | Shadow SR | Costs (incl. rolls) | SPRT (monitoring) |",
+            "+In the broad instance, the unlimited sleeve paid **40.8 k$ of costs, 39.0 k$ of them rolls**, against 8.8 k$ for the speed-limited sleeve. This confirms the research diagnosis: breadth only pays when the contracts are affordable to hold.",
+            "+Learning counts 1 \"false reject\" and 1 \"undetermined\". These are indicative only, because they are scored on a window the lab had already seen."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 378,
+      "ordinal": 1095,
+      "sha": "9c8350da70fd6dfdcd593acb040fec4a114fd360",
+      "files": [
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"decisions\": \"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md §D5-D6 plus the lead's repair-round decisions (2026-09-24)\",",
+            "+    \"decisions\": \"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md \\u00a7D5-D6 plus the lead's repair-round decisions (2026-09-24)\","
+          ]
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Status `FINAL_FOR_SEAL`, sealed in `research/fastlane/prereg/QUANT_FASTLANE_HPIT_V1_PREREG_SEALED.json`. Sealed protocol sha256: `sha256:78b3a501e609e135def64783f53f0f02ecbc8df2ea3d86e99c4d00fa206a6999` (the pre-flip draft sha was `sha256:726b0db2…`; only `status` differs). Seal readiness: independent adversarial review round 3 = SEAL_READY at 738"
+          ]
+        },
+        {
+          "path": "research/fastlane/prereg/QUANT_FASTLANE_HPIT_V1_PREREG_SEALED.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"lineage\":\"QUANT_FASTLANE_HPIT_V1\",\"protocol\":{\"authority\":{\"decisions\":\"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md §D5-D6 plus the lead's repair-round decisions (2026-09-24)\",\"design\":\"handoff/CLAUDE_PROJECT_REVIEW_AUDIT_2026-09-23.md §4\",\"frozen_signal_definition\":\"governance/D07_OPEN_SPACE_BOUNDARY.md §2.1-2.3\",\"source_sha256\":{"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 379,
+      "ordinal": 1096,
+      "sha": "e521a61519e3e8dbfe3adb72fd57c4b9080f06b8",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - tour 3 : **SEAL_READY**."
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_firewall_prereg.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    def test_repository_draft_is_complete_but_unsealable_as_draft(self):",
+            "+    def test_repository_protocol_is_the_sealed_protocol(self):",
+            "-            self.skipTest(\"draft protocol not generated\")",
+            "+            self.skipTest(\"protocol not generated or not sealed\")",
+            "-        self.assertEqual(protocol[\"status\"], pr.STATUS_DRAFT)",
+            "+        self.assertEqual(protocol[\"status\"], pr.STATUS_FINAL)",
+            "-        self.assertUnsealable(protocol)",
+            "+        self.assertEqual(pr.protocol_sha256(protocol), record[\"protocol_sha256\"])",
+            "+        self.assertEqual(pr.protocol_sha256(record[\"protocol\"]), record[\"protocol_sha256\"])",
+            "+        self.assertEqual(record[\"lineage\"], LINEAGE_ID)",
+            "+        self.assertUnsealable({**protocol, \"status\": pr.STATUS_DRAFT})"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 380,
+      "ordinal": 1097,
+      "sha": "65697ef433535cd050db0c58d4de8cf5d232a3bf",
+      "files": [
+        {
+          "path": "PROTOTYPE_FUTURES.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| `ts_trend_carry_futures`: 31 aligned contracts | trend 0.5 + carry 0.5 | 0.82 (2002-2014) | 2014-05 → 2020-09 | **0.07 / 0.18** | 2.84 (11) | 0.11 | **REJECT** |",
+            "-| `ts_trend_carry_futures_broad`: 144 contracts, staggered | trend only | 0.58 (1990-2009) | 2009-03 → 2019-05 | **-0.52 / -1.69** (costs 128% > gross 108%) | 3.02 (20) | -1.66 | **REJECT** |",
+            "-| `..._broad_speed_limited`: cost ≤ 0.13 SR | trend 0.5 + carry 0.5 | 1.15 | 2009-03 → 2019-05 | **0.49 / 1.59** | 3.07 (23) | 1.49 | **REJECT** |",
+            "+| `ts_trend_carry_futures`: 31 aligned contracts | trend 0.5 + carry 0.5 | 0.82 (2002-2014) | 2014-03 → 2020-09 | **0.07 / 0.18** | 2.84 (11) | 0.11 | **REJECT** |",
+            "+| `ts_trend_carry_futures_broad`: 144 contracts, staggered | trend only | 0.58 (1990-2008) | 2008-11 → 2019-02 | **-0.52 / -1.69** (costs 128% > gross 108%) | 3.10 (26) | -1.66 | **REJECT** |",
+            "+| `..._broad_speed_limited`: cost ≤ 0.13 SR | trend 0.5 + carry 0.5 | 1.16 | 2008-11 → 2019-02 | **0.47 / 1.52** | 3.13 (29) | 1.45 | **REJECT** |",
+            "-| E7 | LOW | The flat 4 bp cost undercharged expensive commodities. | A per-contract `cost_bps` feature is added. Research and the Desk both charge max(uniform cost, contract cost). |",
+            "+| E7 | LOW | The flat 4 bp cost undercharged expensive commodities. | A per-contract `cost_bps` feature is added. Research charges max(4 bp, contract cost); a Desk fill charges max(model cost of 2 bp, contract cost). Research is therefore the more conservative of the two. |",
+            "-| R1 | HIGH | A **RETIRED** sleeve kept its positions in the CAPITAL Book, and nothing managed them any more. | `CapitalDesk.liquidating()` / `ledger_for()`: a strategy with no entitlement that still holds a capital sleeve is flattened through the normal chain. There is a `SCAN LIQUIDATE` trace, a RISK throttle cannot trap the exit, closes are exa",
+            "+| R1 | HIGH | A **RETIRED** sleeve kept its positions in the CAPITAL Book, and nothing managed them any more. | `CapitalDesk.liquidating()` / `ledger_for()`: a strategy with no entitlement that still holds a capital sleeve is flattened through the normal chain. There is a `SCAN LIQUIDATE` trace, a RISK throttle cannot trap the exit, closes are exa",
+            "+The audit passed every item **except R2**, and it confirmed the figures in §3 for the narrow lane. Its summary: 402 tests OK, statuses fresh, and E1-E8, R3-R9 and A1-A4 PASS.",
+            "+It found 4 new defects, all fixed in the next commit with a test for each (`FinalAuditTests`):",
+            "+| F3 | LOW | A crash after the last liquidation fill but before the commit lost the ticket, because the plan never resumed once the sleeve was flat. | Every pending plan of the session is resumed, even for a strategy that is no longer actionable. `_apply` uses the **ledger recorded in the ticket**: a fresh lookup would have sent the replay to the ",
+            "+| F4 | LOW-MED | In a staggered universe the survivors were levered up (N = the contracts that passed the filter). | N now counts the contracts listed and past warmup, **before** the speed limit, and the IDM is capped at √N. The broad lanes were re-evaluated and **6 extra trials charged**. The verdicts are unchanged (REJECT). |"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "src/quant/dataplane/registry.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                # The committed sidecar is the authority, not the copy cached in",
+            "+                from ..state import read_json"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        return (not definition.tradable and not definition.evaluation_track",
+            "+        return not definition.tradable and self._holds(self.capital, definition.strategy_id)",
+            "+        a fresh lookup: after a crash the strategy's current ledger can differ",
+            "+        ledger = (self.capital if ticket.ledger == self.capital.state.authority"
+          ]
+        },
+        {
+          "path": "src/quant/factory/lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "+#: sizing, so their earlier runs count as looks at this data.)"
+          ]
+        },
+        {
+          "path": "src/quant/factory/signals.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def live_breadth(panel: PricePanel, spec: StrategySpec, asof: str) -> int:",
+            "+    \"\"\"Instruments quoted on ``asof`` and past warmup, before any cost filter.",
+            "+    return sum(1 for symbol in spec.universe"
+          ]
+        },
+        {
+          "path": "tests/test_futures_prototype.py",
+          "patch_present": true,
+          "excerpt": [
+            "+class FinalAuditTests(unittest.TestCase):",
+            "+    UNIVERSE = LifecycleRedTeamTests.UNIVERSE",
+            "+    _root = LifecycleRedTeamTests._root",
+            "+    _system = LifecycleRedTeamTests._system",
+            "+    _tradable = LifecycleRedTeamTests._tradable",
+            "+    def _held(self, ledger, strategy_id):",
+            "+        return sum(abs(p.quantity) for p in ledger.sleeves.get(strategy_id, {}).values())",
+            "+    def test_evaluation_track_redefinition_flattens_capital_first(self):",
+            "+            self.assertGreater(self._held(system.desk.capital, \"STR-TEST-TS\"), 0)",
+            "+            definition = system.strategies.get(\"STR-TEST-TS\")",
+            "+            from quant.factory.strategies import StrategyDefinition",
+            "+            self.assertTrue(system.desk.liquidating(again))",
+            "+            self.assertEqual(self._held(system.desk.capital, \"STR-TEST-TS\"), 0)",
+            "+            self.assertEqual(self._held(system.desk.capital, \"STR-TEST-TS\"), 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 381,
+      "ordinal": 1098,
+      "sha": "37dcd73eb40b53018dc4d26c368391caa097f641",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/PROTOCOL_CLARIFICATIONS_PRE_OUTCOME.md",
+          "patch_present": true,
+          "excerpt": [
+            "+When this was written, no price vendor was licensed. No price, return, market cap or delisting status had been read in any split. The holdout request pins the code fingerprint, so these choices are frozen before the look. Any change must be made, committed and pushed before `HOLDOUT_REQUEST.json` exists.",
+            "+| C2 | Benchmark on the entry session. The position earns open to close, while `r_SPY,t` is close to close. Same issue for a next-open exit. | (a) the sealed formula as written, with the same `r_SPY,t` for every position; (b) a matched SPY open-to-close or close-to-open return | **(a), as written.** In expectation it subtracts the SPY overnight re",
+            "+| C3 | The \"one-sided 95 % upper bound\" behind INCONCLUSIVE, and how finalists combine | bootstrap percentile-t, fixed-b HAC, or both; per finalist or multiplicity-adjusted | **max(bootstrap percentile-t UB, fixed-b HAC UB)** per finalist, unadjusted. NO_GO then needs both methods to exclude 3 %/yr. Overall verdict: GO if any finalist passes every",
+            "+| C4 | \"net result positive at 1x C0 after frictions\" | net alpha > 0; net USD P&L > 0; both | **Both**: net annualized alpha > 0 and net paper P&L in USD > 0 (a stricter GO). |",
+            "+| C5 | Friction inputs for the exit leg | reuse entry ADV20, σ and spread; or recompute over \"the sessions before the leg\" | **Before each leg**, for both legs, as the text says for σ and the spread: ADV20 over present bars among the 20 prior sessions (entry ADV20 if none); σ = sample stdev of log total returns between adjacent sessions among the ",
+            "+| C6 | When and how the delisting treatment is booked | at the scheduled exit, after the 20-session look, or after the last trade; with or without an exit cost | Booked **on the session after the last traded bar**, as last close × (1 + class return). The position then leaves invested capital, so cash is never counted as alpha. Its slot stays held ",
+            "+| C7 | The 20-session look for a missing exit bar runs past the price-window end | extend the window, truncate, or drop the event | **Truncate at the window end, then apply the delisting treatment** (the count is logged). Discovery and walk-forward windows end at their split ends, so no holdout price becomes reachable. |",
+            "+| C12 | Studentization and gaps in the bootstrap and HAC | several standard variants | The series runs over vendor sessions from the first to the last invested session. Sessions with no position are gaps, handled by linearizing the ratio mean (so the mean is the sealed alpha mean). Observed studentizer: Bartlett window of 80 (Götze–Künsch). Bootst",
+            "+| C13 | Deflated Sharpe inputs | per-session or annualized SR; which trials enter V[SR]; N | Per-session SR of discovery net `r_ex` (sample sd), with biased skewness and kurtosis. V[SR] = sample variance across the discovery SRs of the evaluated (not dropped) variants. N = `n_trials_for_dsr` from the ledger, which counts discovery **and** walk-for",
+            "+| C15 | A vendor attestation that is not go_eligible | the verdict `NOT_GO_ELIGIBLE` (`prices.resolve_verdict`), or the GO leg simply fails | **Sealed outcomes only**: the GO leg fails and the verdict is INCONCLUSIVE or NO_GO, with the evidence label reported. `evaluate-holdout` also **refuses to open the holdout** on such a vendor, so the one loo",
+            "+| C16 | Kiefer–Vogelsang one-sided 5 % critical value (Bartlett, b = 0.1) | cite KV (2005), or simulate | The KV (2005) polynomial could not be verified here (no download). Recalled as 1.6449 + 2.1859b + 0.3142b² − 0.3427b³ = **1.8663**. **Simulated instead** (`inference.simulate_fixed_b_null`, i.i.d. N(0,1), T = 2000, M = 200, R = 200,000, seed 2",
+            "+| C18 | Trial identity for the ledger | per variant and split, or tied to the configuration | `variant|split|screen-config digest` (code fingerprint, prereg, event-table digest, vendor identity and manifests). Every declared variant gets both a discovery and a walk-forward record, including dropped ones. A replay is idempotent. A changed configura",
+            "+| C19 | Romano–Wolf and finalist ties | several variants | One-sided studentized step-down on discovery net `r_ex`, aligned to a common span with shared block draws (sealed block, B and seed). Hansen SPA is reported only. Equal DSRs are broken by variant id. |"
+          ]
+        },
+        {
+          "path": "scripts/fastlane.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        write-once HOLDOUT_REQUEST.json (commit and push both before the look).",
+            "+        The single holdout look (needs the committed request and the vendor):",
+            "+def _refusal(what: str, exc: BaseException) -> int:",
+            "+    return 2",
+            "+def _vendor(env=None):",
+            "+    from quant.fastlane import prices as px",
+            "+    return px.SharadarVendor(env)",
+            "+def cmd_screen(fw: Firewall, args) -> int:",
+            "+    from quant.fastlane import evaluation as ev",
+            "+    from quant.fastlane import holdout as ho",
+            "+    from quant.fastlane import prices as px",
+            "+    from quant.fastlane import screen as sc",
+            "+    from quant.fastlane.preregistration import OutcomeAccessRefused, PreregError",
+            "+        return _refusal(\"screen\", exc)"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/__init__.py",
+          "patch_present": true,
+          "excerpt": [
+            "+``inference`` (block bootstrap, fixed-b HAC, DSR, Holm, Romano-Wolf),",
+            "+``verdict`` (GO / INCONCLUSIVE / NO_GO and the one holdout look)."
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/constructor.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    return [a.entry for a in admit_detailed(entries, slots=slots, horizon=horizon,",
+            "+REJECT_ISSUER_ACTIVE = \"issuer_active_slot\"",
+            "+REJECT_BOOK_FULL = \"book_full\"",
+            "+def admit_detailed(entries: Sequence[Entry], *, slots: int, horizon: int,",
+            "+    same issuer in the same session) or a full book is rejected with its reason.",
+            "+        raise ValueError(\"slots and horizon must be >= 1\")",
+            "+    rejected: list[tuple[Entry, str]] = []",
+            "+                rejected.append((entry, REJECT_ISSUER_ACTIVE))",
+            "+                rejected.append((entry, REJECT_BOOK_FULL))",
+            "-    return admitted",
+            "+    return admitted, rejected"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/evaluation.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Holding: buy-and-hold on invested capital, total return from raw prices plus",
+            "+Return: ``r_ex,t = sum_i w_{i,t-1} (r_{i,t} - r_SPY,t) / sum_i w_{i,t-1}`` over",
+            "+never in alpha; ``alpha = 252 x mean r_ex``. Scenarios: ``net`` (primary: base",
+            "+from __future__ import annotations",
+            "+import bisect",
+            "+import hashlib",
+            "+import math",
+            "+import statistics",
+            "+from collections import Counter, defaultdict",
+            "+from dataclasses import asdict, dataclass, field",
+            "+from datetime import date, timedelta",
+            "+from typing import Any, Iterable, Mapping, Sequence",
+            "+from quant.fastlane import census",
+            "+from quant.fastlane import constructor as ct"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"\"\"Cost of one leg. ``require_tradeable=False`` is for exit legs only: a held"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/inference.py",
+          "patch_present": true,
+          "excerpt": [
+            "+position. The annualized alpha is ``252 x`` the mean over non-missing sessions,",
+            "+* :func:`studentized_block_bootstrap` - primary test (sealed): one-sided",
+            "+  (H1: mean > 0) studentized moving-block bootstrap, block 80, B = 10,000, seed",
+            "+  window = block (Goetze & Kuensch 1996); bootstrap studentizer: the variance of",
+            "+  the k = ceil(n / block) resampled block means (the \"natural\" MBB variance);",
+            "+* :func:`fixed_b_hac_test` - co-check (sealed): HAC t-test, Bartlett kernel,",
+            "+* :func:`deflated_sharpe` - Bailey & Lopez de Prado (2014), N = N_trials.",
+            "+  on a joint moving-block bootstrap (shared block draws), plus Hansen's (2005)",
+            "+from __future__ import annotations",
+            "+import math",
+            "+from statistics import NormalDist",
+            "+from typing import Mapping, Sequence",
+            "+    def __init__(self, seed: int) -> None:",
+            "+            raise TypeError(\"seed must be an integer\")"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/prices.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def benchmark_total_returns(self, start: date, end: date, *,",
+            "+        \"\"\"SPY daily total return (close to close, dividends reinvested) per vendor",
+            "+    def benchmark_total_returns(self, start, end, *, grant):",
+            "+        self._not_wired(\"benchmark_total_returns\")"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/screen.py",
+          "patch_present": true,
+          "excerpt": [
+            "+2. Before any return is computed, PIT mapping and pre-entry eligibility are",
+            "+   event table) is a new trial and raises ``N_trials``.",
+            "+   are ranked by discovery Deflated Sharpe; Romano-Wolf step-down (Hansen SPA",
+            "+   positive walk-forward net annualized alpha. Zero finalists -> NO_GO, holdout",
+            "+from __future__ import annotations",
+            "+import statistics",
+            "+from pathlib import Path",
+            "+from typing import Any, Callable, Mapping",
+            "+from quant.fastlane import evaluation as ev",
+            "+from quant.fastlane import holdout as ho",
+            "+from quant.fastlane import inference as inf",
+            "+from quant.fastlane import prices as px",
+            "+from quant.fastlane import verdict as vd",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/verdict.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"GO / INCONCLUSIVE / NO_GO for ``QUANT_FASTLANE_HPIT_V1`` and the single holdout look.",
+            "+* GO needs, for at least one finalist, ALL of: annualized net alpha vs SPY",
+            "+  studentized block bootstrap and the fixed-b HAC co-check (Holm over the",
+            "+  finalists, each test separately); net result positive at 1x C0 after",
+            "+  frictions (C4: net alpha > 0 AND net P&L in USD > 0); discovery DSR > 0.95",
+            "+  with N = N_trials; vendor attestation ``go_eligible`` (a vendor without",
+            "+  delisted names never passes this leg).",
+            "+  annualized net alpha is >= 3 %/yr (C3: the larger of the bootstrap",
+            "+:func:`evaluate_holdout` performs the one look: it refuses without the",
+            "+screen, and a ``go_eligible`` attestation, and only then asks",
+            "+from __future__ import annotations",
+            "+from typing import Any, Mapping",
+            "+from quant.fastlane import evaluation as ev",
+            "+from quant.fastlane import holdout as ho"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_evaluation.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Every price, volume, action, mapping and benchmark return here is SYNTHETIC and",
+            "+import copy",
+            "+import gzip",
+            "+import json",
+            "+import math",
+            "+import random",
+            "+import tempfile",
+            "+import unittest",
+            "+from datetime import date, timedelta",
+            "+from pathlib import Path",
+            "+from quant.fastlane import constructor as ct",
+            "+from quant.fastlane import evaluation as ev",
+            "+from quant.fastlane import frictions as fr",
+            "+from quant.fastlane import inference as inf"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_evaluation_screen.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Fast-lane screen, trial ledger, holdout request and the one holdout look.",
+            "+SYNTHETIC data only (see tests/test_fastlane_evaluation.py). Every scenario runs",
+            "+import copy",
+            "+import importlib.util",
+            "+import io",
+            "+import os",
+            "+import tempfile",
+            "+import unittest",
+            "+from contextlib import redirect_stdout",
+            "+from datetime import date",
+            "+from pathlib import Path",
+            "+from unittest import mock",
+            "+from quant.fastlane import evaluation as ev",
+            "+from quant.fastlane import holdout as ho"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 382,
+      "ordinal": 1099,
+      "sha": "290d8c73024ae769f60aec0e36760f0ab109bed5",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/PROTOCOL_CLARIFICATIONS_PRE_OUTCOME.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| C2 | Benchmark on the entry session. The position earns open to close, while `r_SPY,t` is close to close. Same issue for a next-open exit. | (a) the sealed formula as written, with the same `r_SPY,t` for every position; (b) a matched SPY open-to-close or close-to-open return | **(a), as written.** In expectation it subtracts the SPY overnight re",
+            "+| C2 | Benchmark on the entry session. The position earns open to close, while `r_SPY,t` is close to close. Same issue for a next-open exit. | (a) the sealed formula as written, with the same `r_SPY,t` for every position; (b) a matched SPY open-to-close or close-to-open return | **(a), as written.** In expectation it subtracts the SPY overnight re",
+            "-| C13 | Deflated Sharpe inputs | per-session or annualized SR; which trials enter V[SR]; N | Per-session SR of discovery net `r_ex` (sample sd), with biased skewness and kurtosis. V[SR] = sample variance across the discovery SRs of the evaluated (not dropped) variants. N = `n_trials_for_dsr` from the ledger, which counts discovery **and** walk-for",
+            "+| C13 | Deflated Sharpe inputs | per-session or annualized SR; which trials enter V[SR]; N | Per-session SR of discovery net `r_ex` (sample sd), with biased skewness and kurtosis. V[SR] = sample variance across the discovery SRs of the evaluated (not dropped) variants. N = `n_trials_for_dsr` from the ledger, which counts discovery **and** walk-for",
+            "-| C18 | Trial identity for the ledger | per variant and split, or tied to the configuration | `variant|split|screen-config digest` (code fingerprint, prereg, event-table digest, vendor identity and manifests). Every declared variant gets both a discovery and a walk-forward record, including dropped ones. A replay is idempotent. A changed configura",
+            "+| C18 | Trial identity for the ledger | per variant and split, or tied to the configuration | `variant|split|screen-config digest` (code fingerprint, prereg, event-table digest, vendor identity and manifests). Every declared variant gets both a discovery and a walk-forward record, including dropped ones. A replay is idempotent. A changed configura",
+            "+| C22 | Discovery and walk-forward reads outside the screen (another seed, capacity multiple, code or vendor configuration) | count only trial records (the sealed rule), or count every configuration that read outcomes | **Count both.** Before reading, every discovery or walk-forward candidate build or evaluation appends an idempotent record to the",
+            "+| C23 | Realized size of the C2 benchmark-timing terms | not reported, or reported | **Reported, labelled as a bias diagnostic, non-gating**, per finalist in `HOLDOUT_RESULT.json` (`c2_bias_diagnostic`): the entry-day SPY overnight term and the next-open-exit SPY intraday term. Each is −252/T Σ_t (weight share_t × term_t), i.e. what the literal fo",
+            "+| C24 | The Sharadar adapter | — | **Still unwired.** Action and spin-off conversion to SPLIT / CASH_DIVIDEND, delisting codes, PIT CIK → security mapping, the vendor calendar, and the SPY total-return (and SPY-open) source are all still `VendorUnavailable` stubs. The adapter is in `src/quant/fastlane/`, so it is part of the code fingerprint pinne",
+            "+| C25 | Authority of the holdout request and the look | trust the stored report and spec, or recompute | **Recompute.** `screen.request_holdout` and `verdict.evaluate_holdout` each re-run the whole discovery and walk-forward screen under normal grants. Every declared variant must have discovery AND walk-forward trial records whose spec (and so out"
+          ]
+        },
+        {
+          "path": "scripts/fastlane.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        write-once HOLDOUT_REQUEST.json (commit and push both before the look).",
+            "+        HOLDOUT_REQUEST.json (commit and push all three before the look).",
+            "-        except (OutcomeAccessRefused, ho.NoFinalists, ho.HoldoutAlreadyConsumed) as exc:",
+            "+        except (OutcomeAccessRefused, ho.NoFinalists, ho.HoldoutAlreadyConsumed,"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/evaluation.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from pathlib import Path",
+            "+from quant.fastlane import holdout as ho",
+            "+    def spy_intraday(self) -> dict[int, float] | None:",
+            "+        \"\"\"Optional SPY open-to-close returns (C2 bias diagnostic only; never gating).\"\"\"",
+            "+        fetch = getattr(self.vendor, \"benchmark_intraday_returns\", None)",
+            "+            return None",
+            "+        return self._spy_intraday",
+            "+def access_config_digest(market: MarketData, table: EventTable, seed: int,",
+            "+    return digest({\"prereg_sha256\": market.grant.prereg_sha256, \"events_digest\": table.digest,",
+            "+def record_access(market: MarketData, variant_id: str, table: EventTable, seed: int,",
+            "+    multiple, code or vendor configuration is a new key and raises N_trials (C22).",
+            "+        return                          # the holdout is governed by the one-look request",
+            "+def c2_bias_diagnostic(plans: Sequence[Plan], sims: Sequence[dict] | None,",
+            "+    \"\"\"Realized size of the C2 benchmark-timing terms in net alpha (non-gating diagnostic)."
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/holdout.py",
+          "patch_present": true,
+          "excerpt": [
+            "-* every declared variant must already have a discovery trial record, and each",
+            "+import hashlib",
+            "+import hmac",
+            "+    def __init__(self, fw: Firewall) -> None:",
+            "+    def records(self) -> list[dict]:",
+            "+        return read_ledger(self.fw.guard(self.path, write=False))",
+            "+    def head(self) -> str:",
+            "+        return ledger_head(self.fw.guard(self.path, write=False))",
+            "+    def record(self, *, variant_id: str, split: str, config_digest: str, prereg_sha256: str,",
+            "+            raise TrialConflict(f\"access records are for {ACCESS_SPLITS}, not {split!r}\")",
+            "+                    return existing",
+            "+            return _append_chained(self.path, {",
+            "+def n_trials_conservative(fw: Firewall, sealed: Mapping[str, Any]) -> dict:",
+            "+    return {\"n_trials_for_dsr\": max(sealed_rule, 2 * m_declared, len(accessed)),"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/inference.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def floored_sr_variance(cross_variance: float, sr: float, n_obs: int) -> float:",
+            "+        raise InsufficientData(\"need at least one observation\")",
+            "+    return max(float(cross_variance), (1.0 + 0.5 * sr * sr) / n_obs)"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/preregistration.py",
+          "patch_present": true,
+          "excerpt": [
+            "-  ``research/fastlane/prereg/HOLDOUT_REQUEST.json`` (see",
+            "-  :mod:`quant.fastlane.holdout`); the ``var/`` ledger is only a cache.",
+            "+  ``research/fastlane/prereg/HOLDOUT_REQUEST.json`` with its committed screen",
+            "+  report and evaluation spec, plus an in-process receipt from a fresh",
+            "+  recomputation of the screen (see :mod:`quant.fastlane.holdout`); the ``var/``",
+            "+  ledger is only a cache.",
+            "-                           eval_spec_digest: str | None = None) -> OutcomeAccessGrant:",
+            "+                           eval_spec_digest: str | None = None,",
+            "+                           holdout_receipt: str | None = None) -> OutcomeAccessGrant:",
+            "-                                         eval_spec_digest, seal_commit=seal_commit)",
+            "+                                         eval_spec_digest, seal_commit=seal_commit,",
+            "+                                         receipt=holdout_receipt)"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/prices.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def benchmark_intraday_returns(self, start, end, *, grant):",
+            "+        self._not_wired(\"benchmark_intraday_returns\")"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/screen.py",
+          "patch_present": true,
+          "excerpt": [
+            "-   are ranked by discovery Deflated Sharpe; Romano-Wolf step-down (Hansen SPA",
+            "+   Sharpe (V[SR] floored at the SR sampling variance, C21); Romano-Wolf",
+            "+   and pushes all three before the look. :func:`recompute_and_verify` is the same",
+            "-    return fw.artifact(*PREREG_DIR, EVAL_SPEC_NAME)",
+            "+    return ho.eval_spec_path(fw)",
+            "+def screen_report_path(fw: Firewall) -> Path:",
+            "+    return ho.screen_report_path(fw)",
+            "-def finalize_screen(fw: Firewall, screen: Mapping[str, Any]) -> dict:",
+            "-    \"\"\"Rank, test, select finalists and build the holdout request payload.\"\"\"",
+            "+def verify_trials(fw: Firewall, sealed: Mapping[str, Any],",
+            "+    the output digest) of THIS recomputation; returns the listing pinned in the report.\"\"\"",
+            "+                raise ScreenIncomplete(",
+            "+    return {vid: listing[vid] for vid in sorted(listing)}",
+            "+def derive_screen(sealed: Mapping[str, Any], screen: Mapping[str, Any], *, n_trials: int,"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/verdict.py",
+          "patch_present": true,
+          "excerpt": [
+            "-screen, and a ``go_eligible`` attestation, and only then asks",
+            "+as the screen, and a ``go_eligible`` attestation; it then re-runs the whole",
+            "-    \"\"\"The single holdout look (refuses unless every precondition holds).\"\"\"",
+            "+    \"\"\"The single holdout look (refuses unless every precondition holds).",
+            "-        raise OutcomeAccessRefused(f\"{spec_path.name} is missing\")",
+            "-        raise OutcomeAccessRefused(\"evaluation spec differs from the one pinned by the request\")",
+            "-        raise OutcomeAccessRefused(\"evaluation spec and request name different finalists\")",
+            "+        raise OutcomeAccessRefused(\"committed SCREEN_REPORT.json carries no screen configuration\")",
+            "+        raise OutcomeAccessRefused(\"the recomputed screen differs from the committed \"",
+            "+                                   \"SCREEN_REPORT.json; the look is refused\")",
+            "+        raise OutcomeAccessRefused(\"the recomputed screen does not reproduce the committed request\")",
+            "-        raise OutcomeAccessRefused(\"event table differs from the screened one\")",
+            "-        dsr = inf.deflated_sharpe(sr=disc[\"sr\"], n_obs=disc[\"n\"], skew=disc[\"skew\"],",
+            "+        moments = inf.sharpe_moments(screen[\"variants\"][v][\"evaluations\"][\"discovery\"][\"net_r_ex\"])"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_evaluation.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def benchmark_intraday_returns(self, start, end, *, grant):",
+            "+        return {d: r for d, r in self._spy_intraday.items() if start <= d <= end}",
+            "+    def test_discovery_reads_are_counted_as_access_records(self):",
+            "+        from quant.fastlane import holdout as ho",
+            "+        self.assertTrue(any(r[\"variant_id\"] == \"OD_V10K_H20\" and r[\"split\"] == \"discovery\"",
+            "+        self.assertEqual({r[\"access_id\"] for r in ledger.records()}, keys)   # same config: no-op",
+            "+        self.assertEqual(after[\"distinct_configurations_accessed\"],",
+            "+        self.assertGreaterEqual(after[\"n_trials_for_dsr\"], 2 * len(ENGINE_VARIANTS))",
+            "+        self.assertGreaterEqual(after[\"n_trials_for_dsr\"], after[\"distinct_configurations_accessed\"])",
+            "+    def test_c2_bias_diagnostic_is_reported_and_non_gating(self):",
+            "+        self.assertTrue(diag[\"available\"])",
+            "+        self.assertIs(diag[\"gating\"], False)",
+            "+        self.assertAlmostEqual(diag[\"entry_day_spy_overnight_term_annual\"], -252 * total / active)",
+            "+        self.assertEqual(diag[\"next_open_exit_spy_intraday_term_annual\"], 0.0)   # no such exit"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_evaluation_screen.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from quant.fastlane import prices as px",
+            "+def pr_json(obj):",
+            "+    import json",
+            "+    return json.loads(pr.canonical_json(obj))",
+            "-        with self.assertRaises(sc.ScreenIncomplete):",
+            "-        self.assertFalse(ho.request_path(fw).exists())",
+            "-        with self.assertRaises(pr.OutcomeAccessRefused):",
+            "+        with self.assertRaises(pr.OutcomeAccessRefused):                  # no request yet",
+            "+        self.assertEqual(ho.json_digest(committed), request[\"screen_report_digest\"])",
+            "+        self.assertEqual({k: v for k, v in committed.items() if k != \"trials\"},",
+            "-        self.assertEqual(sc.request_holdout(fw, report), request)         # idempotent replay",
+            "-        with self.assertRaises(ho.HoldoutAlreadyConsumed):                # one request only",
+            "+        self.assertEqual(sc.request_holdout(fw, self.vendor), request)    # idempotent replay",
+            "+        with self.assertRaises(pr.OutcomeAccessRefused):"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_firewall_prereg.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def write_request(self, request_id, variants):",
+            "+        handed to the private writer, to test git anchoring and the one-look cache. The",
+            "+        verified path (full screen recomputation) is tested in test_fastlane_evaluation_screen.\"\"\"",
+            "+        return record",
+            "-    def holdout(self, request_id, variants, spec=EVAL_SPEC):",
+            "-        return pr.require_outcome_access(self.fw, \"holdout\", self.sha,",
+            "+    def receipt(self):",
+            "+        return ho._screen_receipt(self.fw, self.sha, str(req.get(\"request_id\")),",
+            "+    def holdout(self, request_id, variants, spec=None, receipt=True):",
+            "+        return pr.require_outcome_access(",
+            "-            ho.write_holdout_request(self.w.fw, \"look-1\", [\"NOT_IN_GRID\"], EVAL_SPEC)",
+            "+            self.w.write_request(\"look-1\", [\"NOT_IN_GRID\"])",
+            "-            ho.write_holdout_request(self.w.fw, \"look-1\", [v], EVAL_SPEC)",
+            "+            self.w.write_request(\"look-1\", [v])"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 383,
+      "ordinal": 1100,
+      "sha": "ef0f66ecdc806867783e35d8a960c29f433714a8",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md",
+          "patch_present": true,
+          "excerpt": [
+            "+EVALUATION_ENGINE = PIN_READY (revue indépendante, 290d8c7)",
+            "+TESTS             = 525 OK ; demo 35/35 ; schémas OK",
+            "+   - SPY total return ;"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 384,
+      "ordinal": 1101,
+      "sha": "337c4b7c78cb769550e165be00e0b12da4c9d65d",
+      "files": [
+        {
+          "path": "research/structural_edges_2026-09-25/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Méthode** : 4 recherches parallèles (forums, dépôts GitHub, X, papiers, post-mortems). Chacune a testé ses hypothèses sur des données réelles récupérées via des miroirs GitHub. Les scripts et les résultats bruts sont dans `scripts/`. Environ 60 variantes ont été testées au total : un t de 2 à 2,5 ne vaut donc qu'indice, et la validation doit se ",
+            "+   - `poly-maker`, le bot de market making open source de référence, écrit lui-même dans son README : « not profitable, will lose money ».",
+            "+| # | Opportunité | Test du lab | Capacité | Verdict |",
+            "+| 3 | **Rééquilibrage de fin de mois des fonds de pension** (contrarien sur l'écart SPY−TLT depuis le début du mois) | 119 mois. **+26 bp net, t = 2,15**, plus fort sur 2021-26 (t = 2,20) | Grande | **Shadow immédiat.** Indicatif (≈ 20 variantes testées) |",
+            "+| 4 | **Cote sharp (Pinnacle, marge retirée par méthode power/Shin) comme juste valeur, appliquée aux marchés sport de Polymarket et Kalshi** | Foot, 69 k matchs : **+4,3 à +4,8 % de ROI, t ≈ 4** au meilleur prix. La CLV prédit le ROI à ≈ 1:1. Bet365 seul : 0. Retirer la marge par la méthode multiplicative crée de faux edges | 10–50 k$ par compte.",
+            "+### Testé et rejeté",
+            "+1. **Deux sleeves calendaires en shadow tout de suite**, sans nouvelle donnée. Chacune est une stratégie distincte avec son propre sleeve et sa propre attribution, jugée **uniquement sur les données futures** par le test mensuel déjà en place :"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_crypto/cap.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import numpy as np"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_crypto/liq_by.out",
+          "patch_present": true,
+          "excerpt": [
+            "+bybit coins 158 hours 20785 2023-01-01 00:00:00+00:00 2025-05-16 00:00:00+00:00",
+            "+K=4 V=5 idio=False minADV=$0M n=5408 | h1: raw -0.13% (tDay 1.9) net -0.28% mktAdj +0.02% (t 0.8) 2025+ -0.03% | h4: raw +0.25% (tDay 1.2) net +0.10% mktAdj +0.01% (t -0.1) 2025+ -0.02% | h24: raw +1.29% (tDay -0.4) net +1.14% mktAdj +0.37% (t -0.5) 2025+ -1.17% | h72: raw +1.52% (tDay -0.7) net +1.37% mktAdj +1.98% (t 2.7) 2025+ -0.76%",
+            "+K=4 V=5 idio=True minADV=$0M n=1448 | h1: raw +0.07% (tDay 1.1) net -0.08% mktAdj +0.02% (t 0.6) 2025+ -0.31% | h4: raw -0.13% (tDay 0.3) net -0.28% mktAdj -0.19% (t 0.1) 2025+ -0.46% | h24: raw -1.19% (tDay -2.8) net -1.34% mktAdj -0.65% (t -1.2) 2025+ -2.81% | h72: raw -1.17% (tDay -2.4) net -1.32% mktAdj +0.56% (t 1.2) 2025+ -2.42%",
+            "+K=6 V=8 idio=False minADV=$0M n=1817 | h1: raw -0.06% (tDay 0.5) net -0.21% mktAdj -0.02% (t -0.2) 2025+ +0.04% | h4: raw +0.96% (tDay -0.9) net +0.81% mktAdj -0.09% (t -1.7) 2025+ -0.87% | h24: raw +2.59% (tDay -3.3) net +2.44% mktAdj +0.18% (t -3.2) 2025+ -3.94% | h72: raw +2.07% (tDay -2.9) net +1.92% mktAdj +1.42% (t -1.4) 2025+ -3.60%",
+            "+K=6 V=8 idio=True minADV=$0M n=361 | h1: raw +0.06% (tDay 0.2) net -0.09% mktAdj +0.03% (t 0.1) 2025+ -0.47% | h4: raw -0.62% (tDay -0.9) net -0.77% mktAdj -0.56% (t -1.1) 2025+ -1.32% | h24: raw -2.91% (tDay -3.5) net -3.06% mktAdj -2.17% (t -2.8) 2025+ -5.82% | h72: raw -4.10% (tDay -4.1) net -4.25% mktAdj -1.86% (t -1.9) 2025+ -5.39%",
+            "+K=4 V=5 idio=False minADV=$5M n=2413 | h1: raw -0.26% (tDay 0.9) net -0.41% mktAdj -0.04% (t 0.1) 2025+ -0.57% | h4: raw +0.23% (tDay -0.1) net +0.08% mktAdj -0.08% (t -0.9) 2025+ -0.87% | h24: raw +1.13% (tDay -1.6) net +0.98% mktAdj +0.27% (t -1.5) 2025+ -1.88% | h72: raw +1.50% (tDay -0.6) net +1.35% mktAdj +2.02% (t 1.3) 2025+ -0.60%",
+            "+K=6 V=8 idio=False minADV=$5M n=788 | h1: raw -0.29% (tDay -0.8) net -0.44% mktAdj -0.14% (t -1.4) 2025+ -0.45% | h4: raw +0.98% (tDay -1.3) net +0.83% mktAdj -0.31% (t -2.1) 2025+ -1.51% | h24: raw +2.18% (tDay -3.6) net +2.03% mktAdj -0.26% (t -3.7) 2025+ -5.47% | h72: raw +1.50% (tDay -3.0) net +1.35% mktAdj +0.96% (t -2.2) 2025+ -0.83%",
+            "+MARKET cascade K=4 events=80 | h1: +0.06% (t 0.2, hit 66%) | h4: +0.20% (t 0.6, hit 61%) | h24: +0.33% (t 0.6, hit 60%) | h72: -0.98% (t -1.2, hit 51%)",
+            "+   dates: ['2024-12-02 08', '2024-12-03 13', '2024-12-09 20', '2024-12-19 17', '2025-01-19 21', '2025-02-02 16', '2025-02-04 05', '2025-02-24 22', '2025-03-07 00', '2025-03-11 00', '2025-04-02 22', '2025-04-07 06']",
+            "+MARKET cascade K=6 events=31 | h1: -0.04% (t -0.1, hit 68%) | h4: +0.88% (t 1.9, hit 74%) | h24: +2.05% (t 2.2, hit 65%) | h72: +0.77% (t 0.6, hit 65%)",
+            "+   dates: ['2024-02-28 17', '2024-03-05 19', '2024-04-12 18', '2024-04-13 19', '2024-06-07 18', '2024-06-18 01', '2024-07-05 02', '2024-08-05 01', '2024-11-12 09', '2025-01-19 21', '2025-02-03 01', '2025-04-07 06']",
+            "+baseline mean fwd per coin-hour h24: -0.082%, h72: -0.219%"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_crypto/liq_hl.out",
+          "patch_present": true,
+          "excerpt": [
+            "+hl coins 256 hours 13561 2024-08-14 14:00:00+00:00 2026-03-02 14:00:00+00:00",
+            "+K=4 V=5 idio=False minADV=$0M n=4897 | h1: raw -0.75% (tDay 1.6) net -0.87% mktAdj +0.02% (t 1.1) 2025+ +0.16% | h4: raw -0.64% (tDay 1.7) net -0.76% mktAdj +0.13% (t 1.6) 2025+ +0.25% | h24: raw -0.43% (tDay 1.2) net -0.55% mktAdj +0.68% (t 1.9) 2025+ +0.27% | h72: raw +1.23% (tDay 0.6) net +1.11% mktAdj +2.40% (t 4.2) 2025+ -0.35%",
+            "+K=4 V=5 idio=True minADV=$0M n=1737 | h1: raw +0.13% (tDay 2.2) net +0.01% mktAdj +0.15% (t 2.5) 2025+ +0.19% | h4: raw +0.23% (tDay 1.0) net +0.11% mktAdj +0.26% (t 1.7) 2025+ +0.20% | h24: raw -0.51% (tDay -0.6) net -0.63% mktAdj +0.41% (t 1.7) 2025+ -0.32% | h72: raw +0.73% (tDay -0.7) net +0.61% mktAdj +2.41% (t 3.9) 2025+ -0.97%",
+            "+K=6 V=8 idio=False minADV=$0M n=1123 | h1: raw -2.66% (tDay 1.5) net -2.78% mktAdj +0.09% (t 1.2) 2025+ +0.31% | h4: raw -1.25% (tDay 1.5) net -1.37% mktAdj +0.59% (t 1.7) 2025+ +0.41% | h24: raw -0.51% (tDay 0.3) net -0.63% mktAdj +1.19% (t 1.0) 2025+ +0.32% | h72: raw +3.68% (tDay -0.2) net +3.56% mktAdj +2.79% (t 1.6) 2025+ -0.65%",
+            "+K=6 V=8 idio=True minADV=$0M n=514 | h1: raw +0.36% (tDay 0.7) net +0.24% mktAdj +0.24% (t 0.7) 2025+ +0.12% | h4: raw +0.88% (tDay 1.2) net +0.76% mktAdj +0.79% (t 1.6) 2025+ +0.44% | h24: raw -0.00% (tDay -0.2) net -0.12% mktAdj +0.56% (t 0.9) 2025+ -0.06% | h72: raw +1.79% (tDay -0.7) net +1.67% mktAdj +1.92% (t 1.2) 2025+ -0.89%",
+            "+K=4 V=5 idio=False minADV=$5M n=1026 | h1: raw -0.40% (tDay 1.1) net -0.52% mktAdj +0.35% (t 0.6) 2025+ +0.18% | h4: raw -0.42% (tDay 1.7) net -0.54% mktAdj +0.38% (t 1.6) 2025+ +0.34% | h24: raw -0.13% (tDay 0.8) net -0.25% mktAdj +0.85% (t 1.7) 2025+ +0.24% | h72: raw +1.12% (tDay 0.4) net +1.00% mktAdj +2.34% (t 3.1) 2025+ -0.01%",
+            "+K=6 V=8 idio=False minADV=$5M n=234 | h1: raw -1.87% (tDay 0.9) net -1.99% mktAdj +1.02% (t 0.3) 2025+ +0.36% | h4: raw -1.11% (tDay 1.5) net -1.23% mktAdj +0.97% (t 1.3) 2025+ +0.57% | h24: raw -0.81% (tDay 0.5) net -0.93% mktAdj +1.09% (t 0.5) 2025+ +0.61% | h72: raw +3.54% (tDay -0.0) net +3.42% mktAdj +2.79% (t 1.3) 2025+ +0.25%",
+            "+MARKET cascade K=4 events=45 | h1: +0.06% (t 0.2, hit 58%) | h4: -0.04% (t -0.1, hit 49%) | h24: -0.37% (t -0.4, hit 53%) | h72: -1.65% (t -1.6, hit 41%)",
+            "+   dates: ['2025-10-10 15', '2025-11-03 15', '2025-11-20 16', '2025-12-01 00', '2025-12-12 15', '2025-12-18 17', '2026-01-18 23', '2026-01-21 16', '2026-01-31 14', '2026-02-05 15', '2026-02-23 01', '2026-02-28 06']",
+            "+MARKET cascade K=6 events=6 | h1: -1.50% (t -1.5, hit 33%) | h4: -0.80% (t -0.5, hit 33%) | h24: -2.52% (t -0.4, hit 33%) | h72: -1.56% (t -0.3, hit 50%)",
+            "+   dates: ['2024-11-12 09', '2025-02-03 01', '2025-04-07 06', '2025-10-10 15', '2025-12-01 00', '2026-01-18 23']",
+            "+baseline mean fwd per coin-hour h24: -0.351%, h72: -1.045%"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_crypto/liqrev.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Post-forced-selling reversal test on 1h perp OHLCV (paper research only).",
+            "+No liquidation feed -> proxy: 1h return <= -K * trailing 30d hourly vol AND volume >= V * trailing 7d median volume.",
+            "+import glob, os, sys",
+            "+import numpy as np, pandas as pd",
+            "+def load():",
+            "+    return out",
+            "+MKT = R.median(axis=1)  # cross-sectional median hourly return",
+            "+def fwd(h):",
+            "+    return np.log(CL).shift(-h) - np.log(CL)",
+            "+def events(K, V, min_adv=0, idio=False):",
+            "+    return m",
+            "+cost = {'hl': 0.0012, 'bybit': 0.0015}[src]  # round-trip taker + slippage, liquid-ish alts",
+            "+        line += f' | h{h}: raw {f.mean()*100:+.2f}% (tDay {t:.1f}) net {(f.mean()-cost)*100:+.2f}% mktAdj {ex.mean()*100:+.2f}% (t {te:.1f}) 2025+ {y25.mean()*100:+.2f}%'",
+            "+# Market-wide cascade: median hourly return <= -3 * trailing vol of median, buy EW basket of top-liquidity coins"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_crypto/xvenue.out",
+          "patch_present": true,
+          "excerpt": [
+            "+thr=20% look=3 fee/leg=0.07% univ=149 price=False: ann_net=19.4% SR=19.57 fundOnly=26.9% priceLeg=0.0% avgPairs=24.5 days=705 2025ann=6.9% (n=135) byYr=2023:34% 2024:16% 2025:7%",
+            "+thr=20% look=3 fee/leg=0.07% univ=149 price=True: ann_net=20.1% SR=18.45 fundOnly=26.9% priceLeg=0.7% avgPairs=24.5 days=705 2025ann=7.6% (n=135) byYr=2023:35% 2024:16% 2025:8%",
+            "+thr=50% look=3 fee/leg=0.07% univ=149 price=False: ann_net=33.7% SR=16.22 fundOnly=42.2% priceLeg=0.0% avgPairs=10.2 days=626 2025ann=19.3% (n=132) byYr=2023:46% 2024:31% 2025:19%",
+            "+thr=50% look=3 fee/leg=0.07% univ=149 price=True: ann_net=34.6% SR=14.62 fundOnly=42.2% priceLeg=0.9% avgPairs=10.2 days=626 2025ann=19.3% (n=132) byYr=2023:47% 2024:33% 2025:19%",
+            "+thr=100% look=3 fee/leg=0.07% univ=149 price=False: ann_net=55.3% SR=13.16 fundOnly=64.7% priceLeg=0.0% avgPairs=3.6 days=392 2025ann=32.7% (n=81) byYr=2023:66% 2024:55% 2025:33%",
+            "+thr=100% look=3 fee/leg=0.07% univ=149 price=True: ann_net=56.5% SR=12.81 fundOnly=64.7% priceLeg=1.1% avgPairs=3.6 days=392 2025ann=33.7% (n=81) byYr=2023:67% 2024:57% 2025:34%",
+            "+thr=20% look=3 fee/leg=0.07% univ=17 price=True: ann_net=19.0% SR=14.72 fundOnly=25.2% priceLeg=1.0% avgPairs=6.4 days=602 2025ann=0.9% (n=74) byYr=2023:30% 2024:16% 2025:1%",
+            "+thr=50% look=3 fee/leg=0.07% univ=17 price=True: ann_net=41.3% SR=23.37 fundOnly=47.7% priceLeg=0.5% avgPairs=4.5 days=297 2025ann=nan% (n=0) byYr=2023:48% 2024:34%",
+            "+thr=50% look=3 fee/leg=0.03% univ=149 price=True: ann_net=39.4% SR=17.22 fundOnly=42.2% priceLeg=0.9% avgPairs=10.2 days=626 2025ann=26.3% (n=132) byYr=2023:50% 2024:38% 2025:26%",
+            "+thr=50% look=1 fee/leg=0.07% univ=149 price=True: ann_net=27.5% SR=10.45 fundOnly=45.5% priceLeg=0.2% avgPairs=11.0 days=645 2025ann=10.6% (n=133) byYr=2023:47% 2024:22% 2025:11%",
+            "+thr=50% look=7 fee/leg=0.07% univ=149 price=True: ann_net=32.9% SR=11.41 fundOnly=37.6% priceLeg=-0.1% avgPairs=9.7 days=590 2025ann=13.7% (n=127) byYr=2023:45% 2024:33% 2025:14%"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_crypto/xvenue.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Cross-venue funding spread test: Hyperliquid vs Bybit, same coin (paper research only).",
+            "+import glob, os",
+            "+import numpy as np, pandas as pd",
+            "+def hl_coin_to_bybit(c):",
+            "+        return '1000' + c[1:] + 'USDT'",
+            "+    return c + 'USDT'",
+            "+# price legs (daily return per venue)",
+            "+def run(thr_in, look=3, fee_leg=0.0007, liquid=None, price=True):",
+            "+    sig = S.rolling(look).mean() * 365",
+            "+    cost = turn * 2 * fee_leg  # two legs",
+            "+    net = fund + pr - cost",
+            "+    print(f'thr={thr_in:.0%} look={look} fee/leg={fee_leg:.2%} univ={len(cols)} price={price}: '",
+            "+    return daily",
+            "+run(0.5, look=1, price=True)"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_eq/results.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+TOM per-trade (4d hold), 2bp RT cost                    n=  120 mean=  29.40bp t= 1.65 | net(2bp)=  27.40bp t_net= 1.54"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_eq/t2.py",
+          "patch_present": true,
+          "excerpt": [
+            "+exec(open('tests.py').read().split('print(\"=== 1.')[0])",
+            "+exec(\"\\n\".join(l for l in open('tests.py').read().split('print(\"=== 4.')[1].split('print(\"=== 5.')[0].splitlines()[1:] if not l.startswith('rep(') and not l.startswith('print')))",
+            "+from scipy import stats",
+            "+print(\"SPY last2d when bonds outperf (long leg): n=%d mean=%.1fbp; when equities outperf: n=%d mean=%.1fbp; welch t=%.2f\"%(len(L),L.mean()*1e4,len(S),S.mean()*1e4,stats.ttest_ind(L,S,equal_var=False).statistic))",
+            "+    oo=o.loc[lo:hi]; x=-np.sign(oo.spread)*oo.ret; print(lo,\"signed SPY mean %.1fbp t=%.2f n=%d\"%(x.mean()*1e4,stats.ttest_1samp(x,0).statistic,len(x)))",
+            "+exec(open('tests.py').read().split('print(\"=== 5. FOMC ===\")')[1].split('print(\"n FOMC\"')[0])",
+            "+print(\"FOMC overnight vs other overnight welch t=%.2f\"%stats.ttest_ind(onF,onN,equal_var=False).statistic)",
+            "+    x=onF.loc[lo:hi]; print(lo,\"FOMC ON mean %.1fbp t=%.2f n=%d hit=%.2f\"%(x.mean()*1e4,stats.ttest_1samp(x,0).statistic,len(x),(x>0).mean()))"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_eq/tests.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np",
+            "+from scipy import stats",
+            "+def prep(s):",
+            "+    return d",
+            "+def rep(name,x,cost_bps_per_trade=0,trades_per_obs=1.0):",
+            "+    x=pd.Series(x).dropna(); n=len(x); m=x.mean()*1e4; t=stats.ttest_1samp(x,0).statistic",
+            "+    net=m-cost_bps_per_trade*trades_per_obs",
+            "+    print(f\"{name:55s} n={n:5d} mean={m:7.2f}bp t={t:5.2f} | net({cost_bps_per_trade}bp)={net:7.2f}bp t_net={tn:5.2f}\")",
+            "+    return x",
+            "+tom=(s.tdr==1)|(s.tdm<=3)   # daily returns earned on last day and first 3 days (entry close TD-2)",
+            "+print(\"welch TOM vs other t=%.2f\"%stats.ttest_ind(s.cc[tom].dropna(),s.cc[~tom].dropna(),equal_var=False).statistic)",
+            "+# per-trade window returns",
+            "+rep(\"TOM per-trade (4d hold), 2bp RT cost\",g,2,1)"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_pm/book.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, pandas as pd, numpy as np",
+            "+def replay(path, K=5):",
+            "+    \"\"\"Yield per-row top-K book state (after applying row). Returns DataFrame rows at each event time.\"\"\"",
+            "+    return out,trades"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_pm/markout.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np, random, sys, json",
+            "+from book import D",
+            "+def mids(path):",
+            "+    return np.array(T),np.array(BB),np.array(BA),tr"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_pm/mo2.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np",
+            "+def wm(g,c):",
+            "+    if len(x)==0: return np.nan,np.nan",
+            "+    return mu,t"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_pm/mo3.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_pm/negrisk.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import sys, pandas as pd, numpy as np, pickle",
+            "+from book import replay, D",
+            "+def fee(p, rate):  # Polymarket-style taker fee per share: rate*p*(1-p)  (assumption; param)",
+            "+    return rate*p*(1-p)",
+            "+            # ladder walk for buy-all: increase q in steps until marginal cost>=1",
+            "+        def ep(mask):",
+            "+            return len(starts), (np.median(durs) if durs else np.nan)"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_pm/nr2.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pickle, pandas as pd, numpy as np"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_sports/out.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+                                               test     X      n   ROI%     t  edge%  CLV% seasons+",
+            "+24                   MaxOpen vs PinOpen POWER devig  0.02  18546   2.56  2.04   4.12  2.72     8/10",
+            "+25                 MaxClose vs PinClose POWER devig  0.02  23525   3.56  3.24   5.51   NaN      5/7",
+            "+                                               test                                                                                                       seas",
+            "+24                   MaxOpen vs PinOpen POWER devig        1617:+4.1 1718:+0.2 1819:+7.9 1920:+0.5 2021:+4.6 2122:+3.4 2223:+0.6 2324:+0.8 2425:-1.9 2526:-6.2",
+            "+25                 MaxClose vs PinClose POWER devig                                    1920:+10.3 2021:+3.7 2122:+2.6 2223:+4.7 2324:-1.1 2425:+5.4 2526:-11.3"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_sports/out2.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+      dev               test     X  cap      n    ROI     t  t_clu   CLV",
+            "+12  power    MaxOpen/PinOpen  0.02  100  18546   2.56  2.04   1.99  2.72",
+            "+13  power    MaxOpen/PinOpen  0.02    4  13989   4.78  4.31   4.28  2.67",
+            "+14  power    MaxOpen/PinOpen  0.05    4   2116   7.86  2.58   2.58  4.99",
+            "+15  power   B365Open/PinOpen  0.02  100   3154  -0.27 -0.08  -0.08  1.48",
+            "+16  power   B365Open/PinOpen  0.02    4   1815   1.08  0.31   0.31  1.72",
+            "+17  power   B365Open/PinOpen  0.05    4    262  19.92  1.99   1.99  3.22",
+            "+18  power  MaxClose/PinClose  0.02  100  23524   3.57  3.24   2.96   NaN",
+            "+19  power  MaxClose/PinClose  0.02    4  17438   4.34  4.30   4.17   NaN",
+            "+20  power  MaxClose/PinClose  0.05    4   5059   5.69  2.96   2.95   NaN",
+            "+21  power     B365C/PinClose  0.02  100   1930  -1.59 -0.40  -0.39   NaN",
+            "+22  power     B365C/PinClose  0.02    4   1246   0.59  0.14   0.14   NaN",
+            "+23  power     B365C/PinClose  0.05    4    252   2.63  0.29   0.29   NaN",
+            "+MaxOpen power cap4 by season"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_sports/t.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np, glob, os, warnings; warnings.filterwarnings(\"ignore\")",
+            "+def fair(cols,method='mult'):",
+            "+    if method=='mult': return q/q.sum(1,keepdims=True)",
+            "+    # power method: find k with sum q^k=1",
+            "+    return q**k[:,None]",
+            "+def num(c): return pd.to_numeric(d[c],errors='coerce').values if c in d else np.full(len(d),np.nan)",
+            "+def run(name,price_pref,fair_cols,X,comm=0.0,clv_cols=None,method='mult',out=[]):",
+            "+    res={'test':name,'X':X,'n':int(m.sum()),'ROI%':100*ret.mean() if m.sum() else np.nan,",
+            "+    out.append(res); return res",
+            "+    run('MaxOpen vs PinOpen POWER devig','Max',PO,X,clv_cols=PC,method='power',out=R)",
+            "+    run('MaxClose vs PinClose POWER devig','MaxC',PC,X,method='power',out=R)",
+            "+print(r[r.X==0.02][['test','seas']].to_string())"
+          ]
+        },
+        {
+          "path": "research/structural_edges_2026-09-25/scripts/lab2_sports/t2.py",
+          "patch_present": true,
+          "excerpt": [
+            "+for meth in ['mult','power']:",
+            "+      # cluster by match: sum returns per match",
+            "+      s=dict(dev=meth,test=lab,X=X,cap=cap,n=int(m.sum()),ROI=round(100*r.mean(),2),t=round(r.mean()/r.std()*np.sqrt(len(r)),2),t_clu=round(tcl,2))",
+            "+# by league for MaxClose power X=.02 cap 4",
+            "+pc=fair(PC,'power'); P=np.stack([num('MaxC'+o) for o in 'HDA'],1); e=P*pc-1; m=(e>0.02)&(P<4)&np.isfinite(e)",
+            "+po=fair(PO,'power');P=np.stack([num('Max'+o) for o in 'HDA'],1); e=P*po-1; m=(e>0.02)&(P<4)&np.isfinite(e); r=np.where(win==1,P-1,-1)",
+            "+print('MaxOpen power cap4 by season');print(pd.Series(r[m]).groupby(S[m]).agg(['size','mean']).round(3).T.to_string())",
+            "+print('best-of-named-books open power cap4 X2: n',m2.sum(),'ROI',100*r2.mean(),'t',r2.mean()/r2.std()*np.sqrt(len(r2)))"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 385,
+      "ordinal": 1102,
+      "sha": "4c7cd443785c2c74b0ec2fe9254c47c488cbeb6f",
+      "files": [
+        {
+          "path": ".github/workflows/data-feeds.yml",
+          "patch_present": true,
+          "excerpt": [
+            "+    runs-on: ubuntu-latest"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+time it was fetched) and a ``key``. A key already present is never rewritten:",
+            "+from __future__ import annotations",
+            "+import argparse",
+            "+import json",
+            "+import sys",
+            "+from datetime import datetime, timedelta, timezone",
+            "+from pathlib import Path",
+            "+from quant.dataplane import connectors as c  # noqa: E402",
+            "+from quant.dataplane.adapters import DataUnavailable  # noqa: E402",
+            "+    def __init__(self, path: Path):",
+            "+    def add(self, key: str, record: dict, observed_at: str) -> str:",
+            "+            return \"duplicate\"",
+            "+                return \"duplicate\"",
+            "+        return kind"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/connectors.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"External data connectors: ready to plug in the moment a network path exists.",
+            "+  records. Parsers are unit-tested offline against fixtures that mirror the",
+            "+  (so ``HTTPS_PROXY`` and the system CA bundle apply) and raises",
+            "+  ``DataUnavailable`` on any transport failure, which the Control Plane already",
+            "+  turns into a named BLOCKED dependency.",
+            "+from __future__ import annotations",
+            "+import csv",
+            "+import io",
+            "+import json",
+            "+import os",
+            "+import re",
+            "+import time",
+            "+import urllib.error",
+            "+import urllib.parse"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 386,
+      "ordinal": 1103,
+      "sha": "076391c013fac86a5f2d0bb0f2d571e680e8b347",
+      "files": [
+        {
+          "path": "data/calendars/fomc_scheduled.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+decision_date",
+            "+2016-09-21",
+            "+2016-11-02",
+            "+2016-12-14",
+            "+2017-02-01",
+            "+2017-03-15",
+            "+2017-05-03",
+            "+2017-06-14",
+            "+2017-07-26",
+            "+2017-09-20",
+            "+2017-11-01",
+            "+2017-12-13",
+            "+2018-01-31",
+            "+2018-03-21"
+          ]
+        },
+        {
+          "path": "data/calendars/fomc_scheduled.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"point_in_time\": \"the schedule is published about a year ahead, so conditioning on it is not look-ahead\","
+          ]
+        },
+        {
+          "path": "data/datasets/us_calendar_legs_daily.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/us_calendar_legs_daily.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"information_available_at\": \"the close of the dated session\",",
+            "+    \"passed\": true,"
+          ]
+        },
+        {
+          "path": "scripts/quant.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    parser.add_argument(\"--market\", choices=(\"etf\", \"futures\", \"futures-broad\"), default=\"etf\",",
+            "+    parser.add_argument(\"--market\", choices=(\"etf\", \"futures\", \"futures-broad\", \"calendar\"),",
+            "+                        default=\"etf\",",
+            "+    elif args.market == \"calendar\":",
+            "+        system = QuantSystem(args.root, initial_capital=args.capital,",
+            "+                             universe=[\"SPY\", \"TLT\", \"SPY_ON\"],",
+            "+                             dataset_id=\"us_calendar_legs_daily\", state_dir=\"var/calendar\",",
+            "+                             calendar=[\"SPY\"])",
+            "+                \"calendar\": \"CHIEF_BRIEF_CALENDAR.md\","
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/calendar_legs.py",
+          "patch_present": true,
+          "excerpt": [
+            "+open(d+1) return, i.e. the economic position \"buy SPY market-on-close on d,",
+            "+is the true cost of the MOC/MOO pair.",
+            "+from __future__ import annotations",
+            "+import csv",
+            "+from datetime import date, timedelta",
+            "+from pathlib import Path",
+            "+from typing import Any",
+            "+from .panel import PricePanel",
+            "+def _easter(year: int) -> date:",
+            "+    return date(year, month, day)",
+            "+def _observed(day: date) -> date:",
+            "+        return day - timedelta(days=1)",
+            "+        return day + timedelta(days=1)",
+            "+    return day"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/connectors.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            if \"Tunnel connection failed: 403\" in str(exc):",
+            "+                break                      # egress policy refusal: permanent here"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/ingest.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def ingest_calendar_panel(paths: QuantPaths, registry: DatasetRegistry,",
+            "+    from .calendar_legs import (CALENDAR_BASE, CALENDAR_DATASET, OVERNIGHT_SUFFIX,",
+            "+        raise DataUnavailable(f\"{SECTOR_DATASET} snapshot missing\")",
+            "+        point_in_time={\"information_available_at\": \"the close of the dated session\",",
+            "+    return registered"
+          ]
+        },
+        {
+          "path": "src/quant/desk/profiles.py",
+          "patch_present": true,
+          "excerpt": [
+            "+#: strategy, so the neutrality limit is lifted; SPY costs ~0.3bp half-spread.",
+            "+        return CALENDAR_PROFILE"
+          ]
+        },
+        {
+          "path": "src/quant/factory/evaluate.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .signals import TIME_SERIES_FAMILIES, StrategySpec, should_rebalance, weights_for",
+            "+from .signals import DIRECTIONAL_FAMILIES, StrategySpec, should_rebalance, weights_for"
+          ]
+        },
+        {
+          "path": "src/quant/factory/lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .signals import BASELINE_FAMILY, TREND_FAMILY, StrategySpec",
+            "+from .signals import (BASELINE_FAMILY, FOMC_BASELINE, FOMC_OVERNIGHT, MONTH_END,",
+            "+        return StrategySpec(**{**spec.to_dict(), \"family\": calendar_baselines[spec.family]})",
+            "+CALENDAR_COST_BPS = 2.0",
+            "+def _calendar_spec(universe: list[str], dataset_id: str, family: str,",
+            "+    return StrategySpec(family=family, universe=universe, lookback_days=0, direction=1,",
+            "+                        holding_days=holding, no_trade_band=0.0, dataset_id=dataset_id,",
+            "+def calendar_lane_definitions(universe: list[str], dataset_id: str) -> dict[str, dict[str, Any]]:",
+            "+              \"benchmark\": \"SPY\", \"cost_bps\": CALENDAR_COST_BPS, \"calendar\": [\"SPY\"],",
+            "+    return {",
+            "+            \"question\": \"Does SPY's close-to-open return into a scheduled FOMC decision day \"",
+            "+                        \"exceed its ordinary overnight return, net of a MOC/MOO round trip?\",",
+            "+            \"falsification\": \"Declared tests; the passive baseline is holding the overnight leg \"",
+            "+            \"falsification\": \"Declared tests; the passive baseline is long SPY over the same \""
+          ]
+        },
+        {
+          "path": "src/quant/factory/signals.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            return f\"{self.family}_x{self.gross_exposure:g}_h{self.holding_days}\"",
+            "+        return calendar_weights(panel, spec, asof)",
+            "+# These families always return an explicit target, including an explicit zero",
+            "+def _month_to_date(panel: PricePanel, symbol: str, asof: str) -> float | None:",
+            "+        return None",
+            "+    return panel.price(asof, symbol) / start - 1.0 if start > 0 else None",
+            "+def calendar_weights(panel: PricePanel, spec: StrategySpec, asof: str) -> dict[str, float]:",
+            "+        return {}",
+            "+        return {OVERNIGHT_LEG: exposure if on else 0.0}",
+            "+        return {EQUITY: 0.0}",
+            "+        return {EQUITY: exposure}",
+            "+        return {EQUITY: 0.0}",
+            "+    return {EQUITY: -exposure if equity > bonds else exposure}",
+            "+#: Families that take directional risk by design: judged against a passive"
+          ]
+        },
+        {
+          "path": "src/quant/factory/workers.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .signals import TIME_SERIES_FAMILIES, StrategySpec  # noqa: E402",
+            "+from .signals import DIRECTIONAL_FAMILIES, StrategySpec  # noqa: E402"
+          ]
+        },
+        {
+          "path": "tests/test_calendar_flows.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Synthetic panels here are test fixtures, never evidence.",
+            "+from __future__ import annotations",
+            "+import unittest",
+            "+from datetime import date",
+            "+from quant.dataplane.calendar_legs import (build_calendar_panel, calendar_features,",
+            "+from quant.dataplane.panel import PricePanel, Window",
+            "+from quant.factory.evaluate import walk_forward",
+            "+from quant.factory.lanes import (CALENDAR_DATASET, CALENDAR_PRIOR_TRIALS, baseline_spec,",
+            "+from quant.factory.signals import (FOMC_BASELINE, MONTH_END, MONTH_END_BASELINE, weights_for)",
+            "+def _panel(days: list[str], moves: dict[str, list[tuple[float, float]]]) -> PricePanel:",
+            "+    return PricePanel(rows)",
+            "+class NyseCalendarTests(unittest.TestCase):",
+            "+    def test_known_holidays_and_rules(self):",
+            "+        self.assertIn(date(2024, 3, 29), nyse_holidays(2024))      # Good Friday"
+          ]
+        },
+        {
+          "path": "tests/test_connectors.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for the external connectors' pure parsers and the feed collector.",
+            "+from __future__ import annotations",
+            "+import json",
+            "+import sys",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.dataplane import connectors as c",
+            "+class EquityParsers(unittest.TestCase):",
+            "+    def test_yahoo_drops_incomplete_bars_and_uses_exchange_date(self):",
+            "+        self.assertEqual([r[\"date\"] for r in rows], [\"2024-09-12\", \"2024-09-14\"])",
+            "+        self.assertEqual(rows[1][\"adj_close\"], 12.4)",
+            "+        self.assertEqual(c.parse_yahoo_chart({\"chart\": {\"error\": {\"code\": \"x\"}}}, \"SPY\"), [])",
+            "+    def test_stooq_and_fred(self):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 387,
+      "ordinal": 1104,
+      "sha": "3986d624d7a4fd3229583cd2171a05fd3639bd3e",
+      "files": [
+        {
+          "path": ".github/workflows/data-feeds.yml",
+          "patch_present": true,
+          "excerpt": [
+            "-    paths:",
+            "-      - '.github/workflows/data-feeds.yml'",
+            "-      - 'scripts/fetch_feeds.py'",
+            "-      - 'src/quant/dataplane/connectors.py'"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 388,
+      "ordinal": 1105,
+      "sha": "fdc6c4ccfb32b502618832a0996ec5ba45107212",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+  \"binance_futures\": {",
+            "+    \"error\": \"https://fapi.binance.com/fapi/v1/fundingRate: HTTPError: HTTP Error 451: \",",
+            "+    \"status\": \"UNREACHABLE\",",
+            "+    \"terms\": \"documented\"",
+            "+  },",
+            "+  \"bybit\": {",
+            "+    \"error\": \"https://api.bybit.com/v5/market/funding/history: HTTPError: HTTP Error 403: Forbidden\",",
+            "+    \"status\": \"UNREACHABLE\",",
+            "+    \"terms\": \"documented\"",
+            "+  },",
+            "+  \"fomc_calendar\": {",
+            "+    \"records\": 56,",
+            "+    \"seconds\": 0.06,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 0, \"observation\": 3114, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 0, \"observation\": 56, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 0, \"observation\": 90, \"restatement\": 0, \"status\": \"OK\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 1000, \"restatement\": 0, \"status\": \"OK"
+          ]
+        },
+        {
+          "path": "data/feeds/fomc/scheduled.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-01-27\\\", \\\"projections\\\": false}\", \"key\": \"2021-01-27\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-01-27\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-03-17\\\", \\\"projections\\\": true}\", \"key\": \"2021-03-17\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-03-17\", \"projections\": true}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-04-28\\\", \\\"projections\\\": false}\", \"key\": \"2021-04-28\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-04-28\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-06-16\\\", \\\"projections\\\": true}\", \"key\": \"2021-06-16\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-06-16\", \"projections\": true}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-07-28\\\", \\\"projections\\\": false}\", \"key\": \"2021-07-28\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-07-28\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-09-22\\\", \\\"projections\\\": true}\", \"key\": \"2021-09-22\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-09-22\", \"projections\": true}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-11-03\\\", \\\"projections\\\": false}\", \"key\": \"2021-11-03\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-11-03\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2021-12-15\\\", \\\"projections\\\": true}\", \"key\": \"2021-12-15\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2021-12-15\", \"projections\": true}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2022-01-26\\\", \\\"projections\\\": false}\", \"key\": \"2022-01-26\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2022-01-26\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2022-03-16\\\", \\\"projections\\\": true}\", \"key\": \"2022-03-16\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2022-03-16\", \"projections\": true}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2022-05-04\\\", \\\"projections\\\": false}\", \"key\": \"2022-05-04\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2022-05-04\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2022-06-15\\\", \\\"projections\\\": true}\", \"key\": \"2022-06-15\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2022-06-15\", \"projections\": true}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2022-07-27\\\", \\\"projections\\\": false}\", \"key\": \"2022-07-27\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2022-07-27\", \"projections\": false}}",
+            "+{\"digest\": \"{\\\"decision_date\\\": \\\"2022-09-21\\\", \\\"projections\\\": true}\", \"key\": \"2022-09-21\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"decision_date\": \"2022-09-21\", \"projections\": true}}"
+          ]
+        },
+        {
+          "path": "data/feeds/fred/series.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-12\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.87}\", \"key\": \"2026-08-12|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-12\", \"series\": \"DGS3MO\", \"value\": 3.87}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-13\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.87}\", \"key\": \"2026-08-13|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-13\", \"series\": \"DGS3MO\", \"value\": 3.87}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-14\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.86}\", \"key\": \"2026-08-14|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-14\", \"series\": \"DGS3MO\", \"value\": 3.86}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-17\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.87}\", \"key\": \"2026-08-17|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-17\", \"series\": \"DGS3MO\", \"value\": 3.87}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-18\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.86}\", \"key\": \"2026-08-18|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-18\", \"series\": \"DGS3MO\", \"value\": 3.86}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-19\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.86}\", \"key\": \"2026-08-19|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-19\", \"series\": \"DGS3MO\", \"value\": 3.86}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-20\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.87}\", \"key\": \"2026-08-20|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-20\", \"series\": \"DGS3MO\", \"value\": 3.87}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-21\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.88}\", \"key\": \"2026-08-21|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-21\", \"series\": \"DGS3MO\", \"value\": 3.88}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-24\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.87}\", \"key\": \"2026-08-24|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-24\", \"series\": \"DGS3MO\", \"value\": 3.87}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-25\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.86}\", \"key\": \"2026-08-25|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-25\", \"series\": \"DGS3MO\", \"value\": 3.86}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-26\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.85}\", \"key\": \"2026-08-26|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-26\", \"series\": \"DGS3MO\", \"value\": 3.85}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-27\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.84}\", \"key\": \"2026-08-27|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-27\", \"series\": \"DGS3MO\", \"value\": 3.84}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-28\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.9}\", \"key\": \"2026-08-28|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-28\", \"series\": \"DGS3MO\", \"value\": 3.9}}",
+            "+{\"digest\": \"{\\\"date\\\": \\\"2026-08-31\\\", \\\"series\\\": \\\"DGS3MO\\\", \\\"value\\\": 3.91}\", \"key\": \"2026-08-31|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"date\": \"2026-08-31\", \"series\": \"DGS3MO\", \"value\": 3.91}}"
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"coin\\\": \\\"BTC\\\", \\\"day_notional_volume\\\": 3169707340.4120173, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 84698.0, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|BTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 3169707340.4120173, \"funding_now\": 1.25e-05, \"mark\":",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ETH\\\", \\\"day_notional_volume\\\": 925167779.761899, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 2713.4, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ETH\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 925167779.761899, \"funding_now\": 1.25e-05, \"mark\": 2713",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"HYPE\\\", \\\"day_notional_volume\\\": 585796181.8141834, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 94.034, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|HYPE\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"HYPE\", \"day_notional_volume\": 585796181.8141834, \"funding_now\": 1.25e-05, \"mark\":",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ZEC\\\", \\\"day_notional_volume\\\": 544669590.307002, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 1600.9309, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ZEC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 544669590.307002, \"funding_now\": 1.25e-05, \"mark\": 1",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"NEAR\\\", \\\"day_notional_volume\\\": 313507065.606671, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 4.9494, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|NEAR\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"NEAR\", \"day_notional_volume\": 313507065.606671, \"funding_now\": 1.25e-05, \"mark\": 4",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"SOL\\\", \\\"day_notional_volume\\\": 270865556.2419002, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 119.17, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|SOL\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"SOL\", \"day_notional_volume\": 270865556.2419002, \"funding_now\": 1.25e-05, \"mark\": 11",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ONDO\\\", \\\"day_notional_volume\\\": 174621827.61176014, \\\"funding_now\\\": 6.42399e-05, \\\"mark\\\": 0.55081, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ONDO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"ONDO\", \"day_notional_volume\": 174621827.61176014, \"funding_now\": 6.42399e-05",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"XRP\\\", \\\"day_notional_volume\\\": 167540770.88069993, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 1.5584, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|XRP\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"XRP\", \"day_notional_volume\": 167540770.88069993, \"funding_now\": 1.25e-05, \"mark\": ",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"XPL\\\", \\\"day_notional_volume\\\": 106377435.86815692, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 0.11491, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|XPL\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"XPL\", \"day_notional_volume\": 106377435.86815692, \"funding_now\": 1.25e-05, \"mark\":",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ENA\\\", \\\"day_notional_volume\\\": 78939879.2358, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 0.2291, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ENA\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"ENA\", \"day_notional_volume\": 78939879.2358, \"funding_now\": 1.25e-05, \"mark\": 0.2291, \"v",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"LTC\\\", \\\"day_notional_volume\\\": 63734661.75071003, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 70.834, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|LTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"LTC\", \"day_notional_volume\": 63734661.75071003, \"funding_now\": 1.25e-05, \"mark\": 70",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"LIT\\\", \\\"day_notional_volume\\\": 58212707.27130004, \\\"funding_now\\\": -4.9211e-06, \\\"mark\\\": 4.959, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|LIT\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"LIT\", \"day_notional_volume\": 58212707.27130004, \"funding_now\": -4.9211e-06, \"mark",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"PUMP\\\", \\\"day_notional_volume\\\": 54033249.599107035, \\\"funding_now\\\": 5.51058e-05, \\\"mark\\\": 0.004182, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|PUMP\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"PUMP\", \"day_notional_volume\": 54033249.599107035, \"funding_now\": 5.51058e-0",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"TAO\\\", \\\"day_notional_volume\\\": 46935042.17897, \\\"funding_now\\\": 4.48287e-05, \\\"mark\\\": 304.64, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|TAO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:58:50+00:00\", \"record\": {\"coin\": \"TAO\", \"day_notional_volume\": 46935042.17897, \"funding_now\": 4.48287e-05, \"mark\": 30"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/polymarket/books.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"ask_depth\\\": 6248531.420000001, \\\"asks\\\": [[0.002, 296057.35], [0.01, 581576.04], [0.02, 13678.5], [0.153, 40.0], [0.154, 50.0], [0.156, 38.0], [0.157, 26.0], [0.159, 5.0], [0.173, 45.0], [0.174, 87.0]], \\\"best_ask\\\": 0.002, \\\"best_bid\\\": 0.001, \\\"bid_depth\\\": 435157.51, \\\"bids\\\": [[0.001, 435157.51]], \\\"market\\\": \\\"4865811310965824",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 4912760.649999999, \\\"asks\\\": [[0.008, 103.03], [0.009, 10105.09], [0.01, 23011.4], [0.011, 31789.0], [0.012, 1795.0], [0.013, 2670.86], [0.015, 1149.35], [0.016, 150000.0], [0.017, 3500.0], [0.019, 150000.0]], \\\"best_ask\\\": 0.008, \\\"best_bid\\\": 0.007, \\\"bid_depth\\\": 763597.16, \\\"bids\\\": [[0.007, 3819.5], [0.006, 7286.36",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 5915776.670000001, \\\"asks\\\": [[0.002, 561148.21], [0.004, 102000.16], [0.02, 13678.5], [0.153, 40.0], [0.154, 50.0], [0.158, 26.0], [0.159, 5.0], [0.173, 45.0], [0.174, 87.0], [0.184, 61.0]], \\\"best_ask\\\": 0.002, \\\"best_bid\\\": 0.001, \\\"bid_depth\\\": 107338.06, \\\"bids\\\": [[0.001, 107338.06]], \\\"market\\\": \\\"823226067876895",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 8579375.16, \\\"asks\\\": [[0.21, 7178.2], [0.211, 15307.36], [0.213, 631.3], [0.214, 986.28], [0.215, 677.13], [0.217, 765.0], [0.22, 11221.0], [0.221, 2345.0], [0.226, 200.0], [0.228, 10.0]], \\\"best_ask\\\": 0.21, \\\"best_bid\\\": 0.209, \\\"bid_depth\\\": 2255228.35, \\\"bids\\\": [[0.209, 4527.21], [0.207, 3744.99], [0.206, 10337.57",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 4141159.27, \\\"asks\\\": [[0.044, 4364.23], [0.045, 5222.68], [0.046, 5848.05], [0.047, 9201.78], [0.048, 16564.97], [0.049, 7954.0], [0.05, 27700.0], [0.051, 3410.74], [0.052, 1030.0], [0.053, 74173.93]], \\\"best_ask\\\": 0.044, \\\"best_bid\\\": 0.043, \\\"bid_depth\\\": 16275230.569999998, \\\"bids\\\": [[0.043, 3777.47], [0.042, 3059",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 15609474.690000001, \\\"asks\\\": [[0.117, 297.98], [0.118, 615.32], [0.119, 5430.57], [0.12, 11147.93], [0.121, 5395.0], [0.122, 413.62], [0.124, 16220.0], [0.125, 1640.0], [0.127, 440.0], [0.128, 2250.0]], \\\"best_ask\\\": 0.117, \\\"best_bid\\\": 0.116, \\\"bid_depth\\\": 3042253.39, \\\"bids\\\": [[0.116, 783.92], [0.115, 20029.03], [",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 5721645.87, \\\"asks\\\": [[0.005, 800.0], [0.006, 111730.15], [0.007, 9580.0], [0.008, 37805.62], [0.009, 19032.57], [0.01, 23721.73], [0.011, 4657.13], [0.012, 28432.99], [0.013, 9723.96], [0.014, 10413.18]], \\\"best_ask\\\": 0.005, \\\"best_bid\\\": 0.004, \\\"bid_depth\\\": 1437036.3, \\\"bids\\\": [[0.004, 173625.07], [0.003, 569116.",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 1052340.41, \\\"asks\\\": [[0.044, 7315.92], [0.045, 17811.65], [0.046, 906.68], [0.047, 1400.0], [0.048, 20251.49], [0.049, 37386.0], [0.05, 139745.53], [0.051, 1226.74], [0.053, 422.38], [0.054, 5482.15]], \\\"best_ask\\\": 0.044, \\\"best_bid\\\": 0.043, \\\"bid_depth\\\": 13057247.01, \\\"bids\\\": [[0.043, 55690.34], [0.042, 864.37], ",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 14518893.85, \\\"asks\\\": [[0.015, 867.0], [0.016, 27310.69], [0.017, 8779.67], [0.018, 4415.99], [0.019, 8567.12], [0.02, 6625.93], [0.021, 7578.61], [0.022, 14702.79], [0.023, 9090.0], [0.024, 3100.0]], \\\"best_ask\\\": 0.015, \\\"best_bid\\\": 0.013, \\\"bid_depth\\\": 1129727.06, \\\"bids\\\": [[0.013, 39.86], [0.011, 5371.16], [0.01",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 5878436.79, \\\"asks\\\": [[0.011, 5151.56], [0.012, 931.2], [0.013, 859.0], [0.014, 1112.99], [0.016, 20000.0], [0.017, 116695.17], [0.018, 111.99], [0.019, 2553.85], [0.02, 3100.0], [0.021, 190.45]], \\\"best_ask\\\": 0.011, \\\"best_bid\\\": 0.01, \\\"bid_depth\\\": 1800542.6400000001, \\\"bids\\\": [[0.01, 45848.51], [0.009, 15758.95],",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 11278581.059999999, \\\"asks\\\": [[0.131, 3540.31], [0.133, 200.0], [0.134, 5871.99], [0.135, 2227.48], [0.136, 2932.0], [0.137, 10289.0], [0.138, 3495.44], [0.14, 3200.0], [0.141, 4531.0], [0.142, 2700.0]], \\\"best_ask\\\": 0.131, \\\"best_bid\\\": 0.13, \\\"bid_depth\\\": 1338564.93, \\\"bids\\\": [[0.13, 14073.0], [0.129, 151.84], [0.",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 16567901.28, \\\"asks\\\": [[0.15, 540.45], [0.151, 225.9], [0.152, 179.49], [0.154, 234.58], [0.155, 7879.7], [0.156, 1528.11], [0.159, 2000.0], [0.16, 5920.94], [0.165, 2587.69], [0.166, 3209.83]], \\\"best_ask\\\": 0.15, \\\"best_bid\\\": 0.148, \\\"bid_depth\\\": 1140900.0, \\\"bids\\\": [[0.148, 2610.72], [0.145, 748.87], [0.144, 240.",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 17182693.61, \\\"asks\\\": [[0.183, 12617.94], [0.184, 317.64], [0.186, 200.0], [0.187, 5124.33], [0.188, 200.0], [0.189, 1259.62], [0.19, 4925.2], [0.191, 5136.0], [0.192, 108.0], [0.193, 16605.0]], \\\"best_ask\\\": 0.183, \\\"best_bid\\\": 0.182, \\\"bid_depth\\\": 939930.09, \\\"bids\\\": [[0.182, 4860.82], [0.181, 240.0], [0.18, 259.0",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 2807636.37, \\\"asks\\\": [[0.028, 78141.61], [0.03, 50149.4], [0.031, 2551.81], [0.034, 21957.39], [0.035, 19669.35], [0.04, 11111.0], [0.041, 31475.44], [0.042, 20258.1], [0.047, 205.07], [0.05, 29.0]], \\\"best_ask\\\": 0.028, \\\"best_bid\\\": 0.027, \\\"bid_depth\\\": 1350711.44, \\\"bids\\\": [[0.027, 37162.18], [0.026, 22152.29], [0"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/yahoo/daily_bars.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 389,
+      "ordinal": 1106,
+      "sha": "f481a5a473863b5af35607da0d0ba62ebdb86c09",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"seconds\": 0.06,",
+            "+    \"seconds\": 0.05,",
+            "-    \"seconds\": 0.23,",
+            "+    \"seconds\": 0.17,",
+            "-    \"seconds\": 0.18,",
+            "+    \"seconds\": 0.4,",
+            "-    \"seconds\": 0.08,",
+            "+    \"seconds\": 0.14,",
+            "-    \"seconds\": 0.06,",
+            "+    \"seconds\": 0.11,",
+            "-    \"seconds\": 0.55,",
+            "+    \"seconds\": 0.52,",
+            "-    \"seconds\": 0.11,",
+            "+    \"seconds\": 0.1,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 2941, \"observation\": 23, \"restatement\": 173, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 90, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 1000, \"restatement\": 0, \"status\": "
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"coin\\\": \\\"XMR\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.25e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|XMR|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"XMR\", \"interval_hours\": 1, \"rate\": 1.25e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"DOGE\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 2.67492e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|DOGE|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"DOGE\", \"interval_hours\": 1, \"rate\": 2.67492e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQ",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"VVV\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 2.46327e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|VVV|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"VVV\", \"interval_hours\": 1, \"rate\": 2.46327e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ARB\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.25e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|ARB|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ARB\", \"interval_hours\": 1, \"rate\": 1.25e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"PONS\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 0.0001218745, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|PONS|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"PONS\", \"interval_hours\": 1, \"rate\": 0.0001218745, \"time_ms\": 1790334000005, \"venue\": \"HYPERL",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"NIL\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 4.72189e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|NIL|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"NIL\", \"interval_hours\": 1, \"rate\": 4.72189e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"WLD\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.33075e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|WLD|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"WLD\", \"interval_hours\": 1, \"rate\": 1.33075e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"kPEPE\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.25e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|kPEPE|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"kPEPE\", \"interval_hours\": 1, \"rate\": 1.25e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ADA\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.25e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|ADA|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ADA\", \"interval_hours\": 1, \"rate\": 1.25e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"AVAX\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.25e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|AVAX|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"AVAX\", \"interval_hours\": 1, \"rate\": 1.25e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"CASHCAT\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 0.0001910331, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|CASHCAT|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"CASHCAT\", \"interval_hours\": 1, \"rate\": 0.0001910331, \"time_ms\": 1790334000005, \"venue\"",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ZRO\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.59241e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|ZRO|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ZRO\", \"interval_hours\": 1, \"rate\": 1.59241e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"AAVE\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 1.25e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|AAVE|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"AAVE\", \"interval_hours\": 1, \"rate\": 1.25e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"JUP\\\", \\\"interval_hours\\\": 1, \\\"rate\\\": 6.18256e-05, \\\"time_ms\\\": 1790334000005, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"HL|JUP|1790334000005\", \"kind\": \"observation\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"JUP\", \"interval_hours\": 1, \"rate\": 6.18256e-05, \"time_ms\": 1790334000005, \"venue\": \"HYPERLIQUID"
+          ]
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"coin\\\": \\\"BTC\\\", \\\"day_notional_volume\\\": 3169971635.1089797, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 84701.0, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|BTC#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 3169971635.108979",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ETH\\\", \\\"day_notional_volume\\\": 925726621.287999, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 2714.0, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ETH#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 925726621.287999, \"f",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"HYPE\\\", \\\"day_notional_volume\\\": 585960235.4682341, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 94.004, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|HYPE#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"HYPE\", \"day_notional_volume\": 585960235.468234",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ZEC\\\", \\\"day_notional_volume\\\": 544727261.9480021, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 1600.4, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ZEC#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 544727261.9480021, ",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"NEAR\\\", \\\"day_notional_volume\\\": 313616372.8167108, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 4.9526, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|NEAR#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"NEAR\", \"day_notional_volume\": 313616372.816710",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"SOL\\\", \\\"day_notional_volume\\\": 270905381.14170015, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 119.16, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|SOL#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"SOL\", \"day_notional_volume\": 270905381.14170015",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ONDO\\\", \\\"day_notional_volume\\\": 174659766.97516018, \\\"funding_now\\\": 6.47479e-05, \\\"mark\\\": 0.55105, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ONDO#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ONDO\", \"day_notional_volume\": 174659766.9",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"XRP\\\", \\\"day_notional_volume\\\": 167645686.77359992, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 1.5578, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|XRP#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"XRP\", \"day_notional_volume\": 167645686.77359992",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"XPL\\\", \\\"day_notional_volume\\\": 106394557.55299695, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 0.11492, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|XPL#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"XPL\", \"day_notional_volume\": 106394557.5529969",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"ENA\\\", \\\"day_notional_volume\\\": 79049465.26817998, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 0.2288, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|ENA#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"ENA\", \"day_notional_volume\": 79049465.26817998, ",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"LTC\\\", \\\"day_notional_volume\\\": 63737296.498450026, \\\"funding_now\\\": 1.25e-05, \\\"mark\\\": 70.884, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|LTC#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"LTC\", \"day_notional_volume\": 63737296.498450026",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"LIT\\\", \\\"day_notional_volume\\\": 58885803.52130004, \\\"funding_now\\\": -5.3344e-06, \\\"mark\\\": 4.9369, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|LIT#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"LIT\", \"day_notional_volume\": 58885803.5213000",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"PUMP\\\", \\\"day_notional_volume\\\": 54080150.89810701, \\\"funding_now\\\": 5.4549e-05, \\\"mark\\\": 0.004185, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|PUMP#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"PUMP\", \"day_notional_volume\": 54080150.898",
+            "+{\"digest\": \"{\\\"coin\\\": \\\"TAO\\\", \\\"day_notional_volume\\\": 46936143.67257, \\\"funding_now\\\": 4.47933e-05, \\\"mark\\\": 304.98, \\\"venue\\\": \\\"HYPERLIQUID\\\"}\", \"key\": \"2026-09-25T10|TAO#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"coin\": \"TAO\", \"day_notional_volume\": 46936143.67257, \"fu"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/polymarket/books.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"ask_depth\\\": 6265160.08, \\\"asks\\\": [[0.002, 296057.35], [0.01, 581576.04], [0.02, 13678.5], [0.153, 40.0], [0.154, 50.0], [0.157, 26.0], [0.159, 5.0], [0.173, 45.0], [0.174, 87.0], [0.184, 61.0]], \\\"best_ask\\\": 0.002, \\\"best_bid\\\": 0.001, \\\"bid_depth\\\": 435157.51, \\\"bids\\\": [[0.001, 435157.51]], \\\"market\\\": \\\"48658113109658242530433",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 4913023.649999999, \\\"asks\\\": [[0.008, 103.03], [0.009, 10105.09], [0.01, 23011.4], [0.011, 31789.0], [0.012, 1795.0], [0.013, 2670.86], [0.015, 1149.35], [0.016, 150000.0], [0.017, 3500.0], [0.019, 150000.0]], \\\"best_ask\\\": 0.008, \\\"best_bid\\\": 0.007, \\\"bid_depth\\\": 763697.16, \\\"bids\\\": [[0.007, 3919.5], [0.006, 7286.36",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 5957850.510000001, \\\"asks\\\": [[0.002, 561148.21], [0.004, 102000.16], [0.02, 13678.5], [0.153, 40.0], [0.154, 50.0], [0.158, 26.0], [0.159, 5.0], [0.173, 45.0], [0.174, 87.0], [0.184, 61.0]], \\\"best_ask\\\": 0.002, \\\"best_bid\\\": 0.001, \\\"bid_depth\\\": 107338.06, \\\"bids\\\": [[0.001, 107338.06]], \\\"market\\\": \\\"823226067876895",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 8580385.16, \\\"asks\\\": [[0.21, 7178.2], [0.211, 15307.36], [0.213, 631.3], [0.214, 986.28], [0.215, 677.13], [0.217, 765.0], [0.219, 7.0], [0.22, 11224.0], [0.221, 2345.0], [0.226, 200.0]], \\\"best_ask\\\": 0.21, \\\"best_bid\\\": 0.209, \\\"bid_depth\\\": 2256028.35, \\\"bids\\\": [[0.209, 4527.21], [0.207, 3744.99], [0.206, 10337.57]",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 4140660.27, \\\"asks\\\": [[0.044, 4364.23], [0.045, 5222.68], [0.046, 5848.05], [0.047, 9201.78], [0.048, 16564.97], [0.049, 7954.0], [0.05, 27700.0], [0.051, 3410.74], [0.052, 1030.0], [0.053, 74173.93]], \\\"best_ask\\\": 0.044, \\\"best_bid\\\": 0.043, \\\"bid_depth\\\": 16275458.569999998, \\\"bids\\\": [[0.043, 3777.47], [0.042, 3059",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 15609676.690000001, \\\"asks\\\": [[0.117, 297.98], [0.118, 615.32], [0.119, 5430.57], [0.12, 11097.93], [0.121, 5395.0], [0.122, 413.62], [0.124, 16220.0], [0.125, 1640.0], [0.127, 440.0], [0.128, 2250.0]], \\\"best_ask\\\": 0.117, \\\"best_bid\\\": 0.116, \\\"bid_depth\\\": 3042196.39, \\\"bids\\\": [[0.116, 783.92], [0.115, 20029.03], [",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 5717030.87, \\\"asks\\\": [[0.005, 800.0], [0.006, 111730.15], [0.007, 9580.0], [0.008, 37805.62], [0.009, 19032.57], [0.01, 23721.73], [0.011, 4657.13], [0.012, 28432.99], [0.013, 9723.96], [0.014, 10413.18]], \\\"best_ask\\\": 0.005, \\\"best_bid\\\": 0.004, \\\"bid_depth\\\": 1437136.3, \\\"bids\\\": [[0.004, 173725.07], [0.003, 569116.",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 1053046.41, \\\"asks\\\": [[0.044, 7315.92], [0.045, 17811.65], [0.046, 906.68], [0.047, 1405.0], [0.048, 18251.49], [0.049, 39386.0], [0.05, 139745.53], [0.051, 1226.74], [0.053, 422.38], [0.054, 5482.15]], \\\"best_ask\\\": 0.044, \\\"best_bid\\\": 0.043, \\\"bid_depth\\\": 13057247.01, \\\"bids\\\": [[0.043, 55690.34], [0.042, 864.37], ",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 14519000.5, \\\"asks\\\": [[0.015, 867.0], [0.016, 27310.69], [0.017, 8779.67], [0.018, 4415.99], [0.019, 8567.12], [0.02, 6625.93], [0.021, 7578.61], [0.022, 14702.79], [0.023, 9090.0], [0.024, 3100.0]], \\\"best_ask\\\": 0.015, \\\"best_bid\\\": 0.013, \\\"bid_depth\\\": 1129727.06, \\\"bids\\\": [[0.013, 39.86], [0.011, 5371.16], [0.01,",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 5878436.79, \\\"asks\\\": [[0.011, 5151.56], [0.012, 931.2], [0.013, 859.0], [0.014, 1112.99], [0.016, 20000.0], [0.017, 116695.17], [0.018, 111.99], [0.019, 2553.85], [0.02, 3100.0], [0.021, 190.45]], \\\"best_ask\\\": 0.011, \\\"best_bid\\\": 0.01, \\\"bid_depth\\\": 1800542.6400000001, \\\"bids\\\": [[0.01, 45848.51], [0.009, 15758.95],",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 11294785.059999999, \\\"asks\\\": [[0.131, 3563.31], [0.133, 200.0], [0.134, 5871.99], [0.135, 2227.48], [0.136, 2932.0], [0.137, 10289.0], [0.138, 3495.44], [0.14, 3200.0], [0.141, 4531.0], [0.142, 2700.0]], \\\"best_ask\\\": 0.131, \\\"best_bid\\\": 0.13, \\\"bid_depth\\\": 1347983.08, \\\"bids\\\": [[0.13, 14073.0], [0.129, 151.84], [0.",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 16377948.81, \\\"asks\\\": [[0.15, 526.45], [0.151, 225.9], [0.152, 179.49], [0.154, 234.58], [0.155, 7879.7], [0.156, 1528.11], [0.159, 2000.0], [0.16, 5920.94], [0.165, 2587.69], [0.166, 3209.83]], \\\"best_ask\\\": 0.15, \\\"best_bid\\\": 0.148, \\\"bid_depth\\\": 1140398.01, \\\"bids\\\": [[0.148, 2610.72], [0.145, 748.87], [0.144, 240",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 17239650.61, \\\"asks\\\": [[0.183, 12608.94], [0.184, 317.64], [0.186, 200.0], [0.187, 5424.33], [0.188, 200.0], [0.189, 1259.62], [0.19, 4925.2], [0.191, 5136.0], [0.192, 108.0], [0.193, 16605.0]], \\\"best_ask\\\": 0.183, \\\"best_bid\\\": 0.182, \\\"bid_depth\\\": 939928.09, \\\"bids\\\": [[0.182, 4860.82], [0.181, 240.0], [0.18, 259.0",
+            "+{\"digest\": \"{\\\"ask_depth\\\": 2807631.37, \\\"asks\\\": [[0.028, 78141.61], [0.03, 50149.4], [0.031, 2551.81], [0.034, 21957.39], [0.035, 19669.35], [0.04, 11111.0], [0.041, 31475.44], [0.042, 20258.1], [0.047, 205.07], [0.05, 24.0]], \\\"best_ask\\\": 0.028, \\\"best_bid\\\": 0.027, \\\"bid_depth\\\": 1350712.44, \\\"bids\\\": [[0.027, 37162.18], [0.026, 22152.29], [0"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/yahoo/daily_bars.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"digest\": \"{\\\"adj_close\\\": 7784.75, \\\"close\\\": 7784.75, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 7792.5, \\\"low\\\": 7748.5, \\\"open\\\": 7759.0, \\\"symbol\\\": \\\"ES=F\\\", \\\"volume\\\": 140674.0}\", \"key\": \"2026-09-25|ES=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"adj_close\": 7784.75, \"close",
+            "+{\"digest\": \"{\\\"adj_close\\\": 30919.75, \\\"close\\\": 30919.75, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 30963.25, \\\"low\\\": 30679.0, \\\"open\\\": 30726.5, \\\"symbol\\\": \\\"NQ=F\\\", \\\"volume\\\": 70708.0}\", \"key\": \"2026-09-25|NQ=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"adj_close\": 30919.75, ",
+            "+{\"digest\": \"{\\\"adj_close\\\": 104.796875, \\\"close\\\": 104.796875, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 104.9375, \\\"low\\\": 104.59375, \\\"open\\\": 104.625, \\\"symbol\\\": \\\"ZN=F\\\", \\\"volume\\\": 471185.0}\", \"key\": \"2026-09-25|ZN=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"adj_close\": 104",
+            "+{\"digest\": \"{\\\"adj_close\\\": 104.875, \\\"close\\\": 104.875, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 105.15625, \\\"low\\\": 104.625, \\\"open\\\": 104.6875, \\\"symbol\\\": \\\"ZB=F\\\", \\\"volume\\\": 90957.0}\", \"key\": \"2026-09-25|ZB=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"adj_close\": 104.875, \"",
+            "+{\"digest\": \"{\\\"adj_close\\\": 4340.5, \\\"close\\\": 4340.5, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 4345.2998046875, \\\"low\\\": 4290.2998046875, \\\"open\\\": 4309.5, \\\"symbol\\\": \\\"GC=F\\\", \\\"volume\\\": 48656.0}\", \"key\": \"2026-09-25|GC=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {\"adj_close\": ",
+            "+{\"digest\": \"{\\\"adj_close\\\": 93.08000183105469, \\\"close\\\": 93.08000183105469, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 94.75, \\\"low\\\": 92.13999938964844, \\\"open\\\": 94.75, \\\"symbol\\\": \\\"CL=F\\\", \\\"volume\\\": 76566.0}\", \"key\": \"2026-09-25|CL=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T10:59:38+00:00\", \"record\": {",
+            "+{\"digest\": \"{\\\"adj_close\\\": 1.1433000564575195, \\\"close\\\": 1.1433000564575195, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 1.1438000202178955, \\\"low\\\": 1.1405500173568726, \\\"open\\\": 1.141700029373169, \\\"symbol\\\": \\\"6E=F\\\", \\\"volume\\\": 58095.0}\", \"key\": \"2026-09-25|6E=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-25T",
+            "+{\"digest\": \"{\\\"adj_close\\\": 0.006376499775797129, \\\"close\\\": 0.006376499775797129, \\\"date\\\": \\\"2026-09-25\\\", \\\"high\\\": 0.006384000182151794, \\\"low\\\": 0.0063344999216496944, \\\"open\\\": 0.006335000041872263, \\\"symbol\\\": \\\"6J=F\\\", \\\"volume\\\": 92571.0}\", \"key\": \"2026-09-25|6J=F#restated@2026-09-25T10:59:38+00:00\", \"kind\": \"restatement\", \"observed_at\": "
+          ]
+        }
+      ]
+    }
+  ]
+}
