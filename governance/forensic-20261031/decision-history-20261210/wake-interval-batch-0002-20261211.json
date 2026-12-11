@@ -1,0 +1,589 @@
+{
+  "scope": "Net interval comparison; single-commit intervals are exact parent-to-child net changes, multi-commit intervals do not attribute intermediate changes.",
+  "previous_receipt_blob": "47ec35df0abda93b91498794963b086d9bf14d61",
+  "groups_total": 34,
+  "missing_wake_title_rows": 421,
+  "groups": [
+    {
+      "first": "e1712f131f3d21f1208562ccf4cbab00f7b0166d",
+      "last": "e1712f131f3d21f1208562ccf4cbab00f7b0166d",
+      "base": "23c559e2670ed7206f7bceab2a949d425108adfa",
+      "n": 1,
+      "dates": [
+        "2026-11-02T01:40:12Z",
+        "2026-11-02T01:40:12Z"
+      ],
+      "rows": [
+        {
+          "sha": "e1712f131f3d21f1208562ccf4cbab00f7b0166d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 443
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "23c559e2670ed7206f7bceab2a949d425108adfa",
+        "merge_base": "23c559e2670ed7206f7bceab2a949d425108adfa",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T014012Z-16c5a09bb4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "aedf4ef2c435689e8e1ebc994f60216a85b0a888",
+      "last": "aedf4ef2c435689e8e1ebc994f60216a85b0a888",
+      "base": "39c52f5697992c20d66b03f1820b46c40607ae9e",
+      "n": 1,
+      "dates": [
+        "2026-11-02T01:50:16Z",
+        "2026-11-02T01:50:16Z"
+      ],
+      "rows": [
+        {
+          "sha": "aedf4ef2c435689e8e1ebc994f60216a85b0a888",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 447
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "39c52f5697992c20d66b03f1820b46c40607ae9e",
+        "merge_base": "39c52f5697992c20d66b03f1820b46c40607ae9e",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T015016Z-13f781af94.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "9e063f372da1d844aa6a94f944b5cbb5a57ed34c",
+      "last": "3f74ea8821fc68a8da0f9df4bb576c7de514e4bc",
+      "base": "00f233cf9ea7d4a703d53cf6e9eb800a98d2f4b1",
+      "n": 2,
+      "dates": [
+        "2026-11-02T02:00:16Z",
+        "2026-11-02T02:10:16Z"
+      ],
+      "rows": [
+        {
+          "sha": "9e063f372da1d844aa6a94f944b5cbb5a57ed34c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 450
+        },
+        {
+          "sha": "3f74ea8821fc68a8da0f9df4bb576c7de514e4bc",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 451
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 2,
+        "behind": 0,
+        "total": 2,
+        "too_large": null,
+        "base": "00f233cf9ea7d4a703d53cf6e9eb800a98d2f4b1",
+        "merge_base": "00f233cf9ea7d4a703d53cf6e9eb800a98d2f4b1",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T020016Z-09cb8f544e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T021016Z-e377e0074c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 2
+      }
+    },
+    {
+      "first": "280c67f96e4ba8deeb2b212d6277fd6bee1c5d21",
+      "last": "280c67f96e4ba8deeb2b212d6277fd6bee1c5d21",
+      "base": "72b73428307d4a3bdb966a99fef9f147a41e2592",
+      "n": 1,
+      "dates": [
+        "2026-11-02T02:20:06Z",
+        "2026-11-02T02:20:06Z"
+      ],
+      "rows": [
+        {
+          "sha": "280c67f96e4ba8deeb2b212d6277fd6bee1c5d21",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 455
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "72b73428307d4a3bdb966a99fef9f147a41e2592",
+        "merge_base": "72b73428307d4a3bdb966a99fef9f147a41e2592",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T022006Z-be5a15db51.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "6161ef22bfb78a0f5c74f2b35791ee640f771d78",
+      "last": "6161ef22bfb78a0f5c74f2b35791ee640f771d78",
+      "base": "d61cd4b6398376d4e4878003d64360a8e3ee1ffb",
+      "n": 1,
+      "dates": [
+        "2026-11-02T02:30:16Z",
+        "2026-11-02T02:30:16Z"
+      ],
+      "rows": [
+        {
+          "sha": "6161ef22bfb78a0f5c74f2b35791ee640f771d78",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 458
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "d61cd4b6398376d4e4878003d64360a8e3ee1ffb",
+        "merge_base": "d61cd4b6398376d4e4878003d64360a8e3ee1ffb",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T023016Z-573c42f9eb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "c58753604799eafaae6e06924efc57c809a62f9c",
+      "last": "c58753604799eafaae6e06924efc57c809a62f9c",
+      "base": "69541aac14b216ffafa18be7b57451b01505286f",
+      "n": 1,
+      "dates": [
+        "2026-11-02T02:40:15Z",
+        "2026-11-02T02:40:15Z"
+      ],
+      "rows": [
+        {
+          "sha": "c58753604799eafaae6e06924efc57c809a62f9c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 462
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "69541aac14b216ffafa18be7b57451b01505286f",
+        "merge_base": "69541aac14b216ffafa18be7b57451b01505286f",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T024015Z-8cf8daf9ed.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "e091dbef080007f6b30b5e40692ed12999bd425f",
+      "last": "bf30608a43932890fb1dd40e87dcf945fe9c508d",
+      "base": "0137ce0e7438a51e2d835c3fc4dc759c465cdf05",
+      "n": 5,
+      "dates": [
+        "2026-11-03T01:10:24Z",
+        "2026-11-03T01:50:08Z"
+      ],
+      "rows": [
+        {
+          "sha": "e091dbef080007f6b30b5e40692ed12999bd425f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 608
+        },
+        {
+          "sha": "987c52015ec41cddb1e1095143809b3680067c61",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 609
+        },
+        {
+          "sha": "3721c70c50d082051f0f8e8358c1df08ffcc910e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 610
+        },
+        {
+          "sha": "9233866f3e8bbdde486f00a39483c5bd854d8cf1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 611
+        },
+        {
+          "sha": "bf30608a43932890fb1dd40e87dcf945fe9c508d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 612
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 5,
+        "behind": 0,
+        "total": 5,
+        "too_large": null,
+        "base": "0137ce0e7438a51e2d835c3fc4dc759c465cdf05",
+        "merge_base": "0137ce0e7438a51e2d835c3fc4dc759c465cdf05",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T011024Z-7ab123105c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T012006Z-39170cb57d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T013007Z-9b56b728e8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T014006Z-92bda0025d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T015008Z-5990225a41.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 5
+      }
+    },
+    {
+      "first": "b9a055c7cd80759f0cbd3c858d85d7e760d091d1",
+      "last": "7a13d217e0eaed96655f101110f37574003422c0",
+      "base": "9a75cb4a113f2a3cfd5fb71c7e02521778564d05",
+      "n": 6,
+      "dates": [
+        "2026-11-03T02:00:06Z",
+        "2026-11-03T02:50:22Z"
+      ],
+      "rows": [
+        {
+          "sha": "b9a055c7cd80759f0cbd3c858d85d7e760d091d1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 614
+        },
+        {
+          "sha": "9557376b434cc9edc7a59f6b02b7ce1fd7fb538d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 615
+        },
+        {
+          "sha": "44ee497f47d183e9be67c451345e06fe587db07d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 616
+        },
+        {
+          "sha": "8adc5d8cdca57516aac6ac7ac5670786bc7f58ab",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 617
+        },
+        {
+          "sha": "3872d53f34778026a29ff3e96a845ac3ab08ec74",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 618
+        },
+        {
+          "sha": "7a13d217e0eaed96655f101110f37574003422c0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 619
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 6,
+        "behind": 0,
+        "total": 6,
+        "too_large": null,
+        "base": "9a75cb4a113f2a3cfd5fb71c7e02521778564d05",
+        "merge_base": "9a75cb4a113f2a3cfd5fb71c7e02521778564d05",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T020006Z-5899e55e0e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T021016Z-ab7afbe7d2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T022006Z-58bcffd91e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T023013Z-6e33f33192.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T024023Z-f229113d32.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T025022Z-53ec796933.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 6
+      }
+    },
+    {
+      "first": "0db804bf3ae503b0d11682dbd8c6493f2b832290",
+      "last": "0db804bf3ae503b0d11682dbd8c6493f2b832290",
+      "base": "4ab3f9fbe34a68a20153d4850845bcdedb117ed1",
+      "n": 1,
+      "dates": [
+        "2026-11-03T03:00:24Z",
+        "2026-11-03T03:00:24Z"
+      ],
+      "rows": [
+        {
+          "sha": "0db804bf3ae503b0d11682dbd8c6493f2b832290",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 621
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "4ab3f9fbe34a68a20153d4850845bcdedb117ed1",
+        "merge_base": "4ab3f9fbe34a68a20153d4850845bcdedb117ed1",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T030024Z-b9eee38299.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "afb7ab1af052e355f72ef729538af041394a4a43",
+      "last": "afb7ab1af052e355f72ef729538af041394a4a43",
+      "base": "74057412c66bbc6372a23e6549109bd1af47f697",
+      "n": 1,
+      "dates": [
+        "2026-11-03T03:10:06Z",
+        "2026-11-03T03:10:06Z"
+      ],
+      "rows": [
+        {
+          "sha": "afb7ab1af052e355f72ef729538af041394a4a43",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 624
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "74057412c66bbc6372a23e6549109bd1af47f697",
+        "merge_base": "74057412c66bbc6372a23e6549109bd1af47f697",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T031006Z-397b1fe866.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "b9ed3a49a8e6ff8172cf1ec896226599a50945a5",
+      "last": "b9ed3a49a8e6ff8172cf1ec896226599a50945a5",
+      "base": "b01bc88d3e7330b7e1b60631e43a51e2a6840c52",
+      "n": 1,
+      "dates": [
+        "2026-11-03T03:20:06Z",
+        "2026-11-03T03:20:06Z"
+      ],
+      "rows": [
+        {
+          "sha": "b9ed3a49a8e6ff8172cf1ec896226599a50945a5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 627
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "b01bc88d3e7330b7e1b60631e43a51e2a6840c52",
+        "merge_base": "b01bc88d3e7330b7e1b60631e43a51e2a6840c52",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T032006Z-dbd6e2ec65.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "934602276488699d21be5508b181e6c80655a145",
+      "last": "d0cf17a6f1fad94ab889baa86fb1dfa37d6ca348",
+      "base": "f7949decd0e1b23c017c03bf57951f91a7303192",
+      "n": 2,
+      "dates": [
+        "2026-11-03T19:18:09Z",
+        "2026-11-03T19:20:25Z"
+      ],
+      "rows": [
+        {
+          "sha": "934602276488699d21be5508b181e6c80655a145",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 650
+        },
+        {
+          "sha": "d0cf17a6f1fad94ab889baa86fb1dfa37d6ca348",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 651
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 2,
+        "behind": 0,
+        "total": 2,
+        "too_large": null,
+        "base": "f7949decd0e1b23c017c03bf57951f91a7303192",
+        "merge_base": "f7949decd0e1b23c017c03bf57951f91a7303192",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T191809Z-5ebfccdd20.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T192025Z-0bef4e179a.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 2
+      }
+    }
+  ],
+  "source_index_blobs": [
+    "89541df0a15a2f31bd8c1ba23205cb8f23664458",
+    "087611267ac12a2fce66a9e3d9d2e4522bcea838",
+    "c846ed073c0778d79a533d1e93caad958b5f174e"
+  ]
+}
