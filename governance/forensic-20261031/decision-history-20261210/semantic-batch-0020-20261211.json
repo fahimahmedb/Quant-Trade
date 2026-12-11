@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "scope": "First chronological adjudication from exact per-commit diff excerpts plus primary selected artifacts and historical job metadata. No new test runs or current target-host inference.",
+  "source_head": "380b32734ae744bd3bb4059cf7b45ca92e48882b",
+  "source_index": "01-20260910-20260920.csv",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "c4cf7812b735c1dc9efb5cac2abe4b6feee06846",
+  "commit_review": {
+    "count": 28,
+    "cumulative_count": 718,
+    "rows": [
+      {
+        "ordinal": 691,
+        "index_line": 692,
+        "sha": "785734cfebdb7303ab575968ab3e9fc4ed911f98",
+        "utc": "2026-09-20T21:11:44Z",
+        "parents": "14b4cfe8dd7eceed06415c1f77a09f2ed67ddd12",
+        "title": "blue: refresh hygiene runbook for 34-ref batch",
+        "refs": "code project",
+        "status": "RUNBOOK",
+        "observed": "34-ref preflight, owner-retained branch excluded, expected 74−34=40 if no concurrent ref changes.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 692,
+        "index_line": 693,
+        "sha": "95cacf323b12b41d16f85888c92d60d2182d9998",
+        "utc": "2026-09-20T21:11:48Z",
+        "parents": "785734cfebdb7303ab575968ab3e9fc4ed911f98",
+        "title": "blue: apply owner retention override for restaurant branch",
+        "refs": "code project",
+        "status": "DECISION",
+        "observed": "Owner retention override; reduce safe immediate group and full deletion batch.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 693,
+        "index_line": 694,
+        "sha": "f11508db2bdd5b08575188866f31a56f19b77fab",
+        "utc": "2026-09-20T21:11:51Z",
+        "parents": "95cacf323b12b41d16f85888c92d60d2182d9998",
+        "title": "blue: record owner retention override in current governance",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Sync override in current governance.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 694,
+        "index_line": 695,
+        "sha": "126dbc56c71dbc185adece473de30359914b98ee",
+        "utc": "2026-09-20T21:26:53Z",
+        "parents": "f11508db2bdd5b08575188866f31a56f19b77fab",
+        "title": "blue: record completed repository hygiene execution",
+        "refs": "code project",
+        "status": "EXECUTION_RECEIPT",
+        "observed": "Historical admin clone reports default migration and 34/34 physical deletes, 0 failures/survivors, 40 remaining. Restricted log hash bound, log bytes not available here.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 695,
+        "index_line": 696,
+        "sha": "c0b7f80b96b055d5cc8948900c940315b27cdc73",
+        "utc": "2026-09-20T21:26:56Z",
+        "parents": "126dbc56c71dbc185adece473de30359914b98ee",
+        "title": "blue: close repository hygiene in current governance",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Record completed namespace hygiene, no P0 authority.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 696,
+        "index_line": 697,
+        "sha": "3a52c80ae0b3c2b8d544ddaba94b255e4111df9c",
+        "utc": "2026-09-20T21:26:59Z",
+        "parents": "c0b7f80b96b055d5cc8948900c940315b27cdc73",
+        "title": "blue: reconcile branch registry to 40 live refs",
+        "refs": "code project",
+        "status": "REGISTRY",
+        "observed": "Reconcile registry to 40 refs and executed cleanup.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 697,
+        "index_line": 698,
+        "sha": "ed4e5a9370bf18f5bfb89a595e8435ae417e672a",
+        "utc": "2026-09-20T21:27:02Z",
+        "parents": "3a52c80ae0b3c2b8d544ddaba94b255e4111df9c",
+        "title": "blue: close branch cleanup plan after 34 deletions",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Mark cleanup plan executed, not just ready.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 698,
+        "index_line": 699,
+        "sha": "433ba3e38fbdb5a4306e4ac518c12c133c553dd1",
+        "utc": "2026-09-20T21:27:05Z",
+        "parents": "ed4e5a9370bf18f5bfb89a595e8435ae417e672a",
+        "title": "blue: record default branch migration executed",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Default branch migration reported executed; historical previous default retained.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 699,
+        "index_line": 700,
+        "sha": "c232529d11abeededd3dae922d7aa9da87fabfb4",
+        "utc": "2026-09-20T21:27:07Z",
+        "parents": "433ba3e38fbdb5a4306e4ac518c12c133c553dd1",
+        "title": "blue: mark repository hygiene runbook executed",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Mark admin runbook executed.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 700,
+        "index_line": 701,
+        "sha": "05f31a94918d734b358d762d36616feac5864c3a",
+        "utc": "2026-09-20T21:27:10Z",
+        "parents": "c232529d11abeededd3dae922d7aa9da87fabfb4",
+        "title": "blue: close delete-ready index after execution",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Delete-ready index executed/closed, 34 removed.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 701,
+        "index_line": 702,
+        "sha": "201ed6a694317988b128a262ee58a398974c1b49",
+        "utc": "2026-09-20T21:27:35Z",
+        "parents": "05f31a94918d734b358d762d36616feac5864c3a",
+        "title": "blue: add repository hygiene closure to master state",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Master sync hygiene closure.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 702,
+        "index_line": 703,
+        "sha": "c21707a50e8717bcb0a4a26f1c25ca6554174f6c",
+        "utc": "2026-09-20T21:54:29Z",
+        "parents": "4d06bdbf8ed008af5c9d4ab9469e61f34c3ba072",
+        "title": "builder: scaffold P0 hybrid qualification harness, Gate A timing matrix",
+        "refs": "project",
+        "status": "HARNESS",
+        "observed": "External hybrid qualification timing matrix, synthetic fixtures and evidence writer, not production change.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 703,
+        "index_line": 704,
+        "sha": "96f5ed534d3b62d006255f1df5e1e64f49600792",
+        "utc": "2026-09-20T22:04:45Z",
+        "parents": "c21707a50e8717bcb0a4a26f1c25ca6554174f6c",
+        "title": "builder: Gate A calendar matrix done; long-history campaign in progress",
+        "refs": "project",
+        "status": "HARNESS",
+        "observed": "Calendar matrix and long-history campaign in progress; fixture correction.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 704,
+        "index_line": 705,
+        "sha": "d4d446c412258b2a9e4792cdcd9e2442ef24b615",
+        "utc": "2026-09-20T22:21:21Z",
+        "parents": "96f5ed534d3b62d006255f1df5e1e64f49600792",
+        "title": "builder: Gate A long-history campaign done, full 14d/2016-obligation horizon",
+        "refs": "project",
+        "status": "HARNESS_RECEIPT",
+        "observed": "2016 polls in 14 virtual days, reported wall time 118.26s, clean and intentionally broken cases distinguishable. At 10-min cadence, not production minute cadence; exact_sha points parent 96f5ed53, harness input tree not bound in long-history artifact.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 705,
+        "index_line": 706,
+        "sha": "d127091e6f9d9c51e00e0359372636830246f048",
+        "utc": "2026-09-20T23:09:36Z",
+        "parents": "201ed6a694317988b128a262ee58a398974c1b49",
+        "title": "governance: final Red Team of fixed P14D replacement",
+        "refs": "code project",
+        "status": "DECISION_CANDIDATE",
+        "observed": "Final P14D red-team method review finds no unique exactly-14-day enumerated property; passive residual value acknowledged; amendment not promoted.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 706,
+        "index_line": 707,
+        "sha": "19d81856726d2b3dfbe503e94e5243ee7f3fb5c3",
+        "utc": "2026-09-20T23:09:39Z",
+        "parents": "d127091e6f9d9c51e00e0359372636830246f048",
+        "title": "governance: prepare hybrid P0 amendment candidate v2",
+        "refs": "code project",
+        "status": "DRAFT",
+        "observed": "Hybrid amendment V2 remains candidate only; require A/B/C0/C/D and precommitted launch t0.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 707,
+        "index_line": 708,
+        "sha": "801e6ccafce6cdf688c63b03e2c84ec8c17571c4",
+        "utc": "2026-09-20T23:10:10Z",
+        "parents": "19d81856726d2b3dfbe503e94e5243ee7f3fb5c3",
+        "title": "governance: record P14D final Red Team and parallel lanes",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Record P14D method review and parallel work lanes, still fixed P14D.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 708,
+        "index_line": 709,
+        "sha": "fdc4136a0482629f262f059c050763ce978fa8e0",
+        "utc": "2026-09-20T23:10:13Z",
+        "parents": "801e6ccafce6cdf688c63b03e2c84ec8c17571c4",
+        "title": "handoff: persist active parallel P14D and audit lanes",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Persist active method and audit lanes.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 709,
+        "index_line": 710,
+        "sha": "7d920f897b8c4ca5108909851ed4788b397b7127",
+        "utc": "2026-09-20T23:10:43Z",
+        "parents": "fdc4136a0482629f262f059c050763ce978fa8e0",
+        "title": "governance: prepare Gate B to t0 entrance binding",
+        "refs": "code project",
+        "status": "DRAFT",
+        "observed": "Specify Gate B to t0 binding, not operational authority.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 710,
+        "index_line": 711,
+        "sha": "50d7c2b9a9007c93f7d2fc65c888a3effae75532",
+        "utc": "2026-09-20T23:12:59Z",
+        "parents": "7d920f897b8c4ca5108909851ed4788b397b7127",
+        "title": "governance: add hybrid P14D promotion checklist",
+        "refs": "code project",
+        "status": "CHECKLIST",
+        "observed": "Promotion ready FALSE; gates still open.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 711,
+        "index_line": 712,
+        "sha": "554879834f191a79e33a1d634d9bd7ea66116474",
+        "utc": "2026-09-20T23:13:01Z",
+        "parents": "50d7c2b9a9007c93f7d2fc65c888a3effae75532",
+        "title": "governance: prepare target-host runbook reconciliation plan",
+        "refs": "code project",
+        "status": "PLAN",
+        "observed": "Target-host runbook reconciliation prepared not applied; hybrid B not authorized.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 712,
+        "index_line": 713,
+        "sha": "0b1b4f4f1ba67045ada94e77dd7ec690f8b7c8eb",
+        "utc": "2026-09-20T23:13:17Z",
+        "parents": "554879834f191a79e33a1d634d9bd7ea66116474",
+        "title": "governance: route current blocker to v4 review and hybrid evidence",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "Route blocker to V4 independent audit and hybrid evidence.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 713,
+        "index_line": 714,
+        "sha": "fc90b579a5e261ad4ece6012760ceaeeb989a180",
+        "utc": "2026-09-20T23:13:19Z",
+        "parents": "0b1b4f4f1ba67045ada94e77dd7ec690f8b7c8eb",
+        "title": "handoff: refresh current v4 blocker and ownership",
+        "refs": "code project",
+        "status": "STATE",
+        "observed": "No target-host re-entry pending proof lanes and Blue decision.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 714,
+        "index_line": 715,
+        "sha": "b3b9ceae2958bf06cd08d0b6ae50623308fcdd8b",
+        "utc": "2026-09-20T23:26:06Z",
+        "parents": "b636a04b6f8f7786679907d01a4fa22bdfc4e329",
+        "title": "astra: add independent Gate A v4 adversarial probe",
+        "refs": "project",
+        "status": "TEST",
+        "observed": "Independent V4 A1–A10 probe and ancestry-bound workflow.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 715,
+        "index_line": 716,
+        "sha": "1744a897d57dddef524a880d317557c660a17897",
+        "utc": "2026-09-20T23:26:43Z",
+        "parents": "b3b9ceae2958bf06cd08d0b6ae50623308fcdd8b",
+        "title": "astra: fix audit probe artifact upload name",
+        "refs": "project",
+        "status": "CI_REPAIR",
+        "observed": "Fix independent probe artifact upload naming.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 716,
+        "index_line": 717,
+        "sha": "686f77a383fb0e8c7ecd1b4a737585bedb544701",
+        "utc": "2026-09-20T23:28:59Z",
+        "parents": "d4d446c412258b2a9e4792cdcd9e2442ef24b615",
+        "title": "builder: add Gate A durability fault matrix",
+        "refs": "project",
+        "status": "HARNESS_RECEIPT",
+        "observed": "19 fault rows, 15 existing citations plus four new discriminants; report zero real defects, repository domain only, exact candidate plus harness tree digest.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 717,
+        "index_line": 718,
+        "sha": "afe25984b0ddd261fda143d858106c3c71e45149",
+        "utc": "2026-09-20T23:39:36Z",
+        "parents": "1744a897d57dddef524a880d317557c660a17897",
+        "title": "astra: finalize independent Gate A v4 audit",
+        "refs": "project",
+        "status": "AUDIT_PASS",
+        "observed": "Independent V4 repository correction PASS, old raw digest failure reproduced, current-unit probes green; two final exact-head workflows success; target host residual.",
+        "financial_impact": "UNKNOWN / not realized"
+      },
+      {
+        "ordinal": 718,
+        "index_line": 719,
+        "sha": "e5c4c720e758cd8ab3f0e04faf541b26e204be16",
+        "utc": "2026-09-20T23:49:42Z",
+        "parents": "686f77a383fb0e8c7ecd1b4a737585bedb544701",
+        "title": "handoff: checkpoint Gate A fault matrix",
+        "refs": "project",
+        "status": "HANDOFF",
+        "observed": "Codex hybrid fault matrix checkpoint, no economic edge or runtime mutation.",
+        "financial_impact": "UNKNOWN / not realized"
+      }
+    ],
+    "next_sha": "a4a3700b135ebce779de8e216fa9fa6fc5fcde47",
+    "next_index": "02-20260921-20261010.csv",
+    "next_index_line": 2
+  },
+  "primary_documents": [
+    {
+      "sha": "126dbc56c71dbc185adece473de30359914b98ee",
+      "path": "handoff/BLUE_REPOSITORY_HYGIENE_EXECUTION_2026-09-20.md",
+      "blob": "a97508c47af1e592dc174b30566ea0b337208b0f",
+      "finding": "Reported 34 physical ref deletes, 0 failures, default migration, 40 refs; restricted log sha256:d9500fc9ec90871d7861932e5afb9b7729f59fec87e85bff1265f7655e285070 not independently read."
+    },
+    {
+      "sha": "d4d446c412258b2a9e4792cdcd9e2442ef24b615",
+      "path": "tools/p0_qualification/evidence/gate_a/long_history.json",
+      "blob": "ac9df6605c0e52282d38ecabf00e919e9f34eea1",
+      "finding": "2016 polls at 600s virtual cadence, 14 days virtual, 118.26 seconds wall, 2035 total obligations, 2025 attempt+8 supersession, zero unexplained reported, two not split out in body; broken case caught. exact_sha=96f5ed534d3b62d006255f1df5e1e64f49600792 predates harness fixture changes in publication; not exact clean-tree run proof. Separate prior 20160 unit stress."
+    },
+    {
+      "sha": "19d81856726d2b3dfbe503e94e5243ee7f3fb5c3",
+      "path": "governance/BLUE_P14D_HYBRID_AMENDMENT_CANDIDATE_V2_2026-09-21.md",
+      "blob": "113b0294e5a13965305af90e84e87d9875e504e9",
+      "finding": "Candidate only; no retrospective t0; Gate B remains real host prerequisite; postqualification surveillance for residual risks"
+    },
+    {
+      "sha": "686f77a383fb0e8c7ecd1b4a737585bedb544701",
+      "path": "tools/p0_qualification/evidence/gate_a/fault_matrix.json",
+      "blob": "590b33d310e7d3e9b2e5112a059862837b259b42",
+      "finding": "19 rows, 15 existing discriminants, 4 new, 0 missing and 0 real defects per report; exact production SHA 4d06bdbf8ed008af5c9d4ab9469e61f34c3ba072, harness digest 34d14e8b8bfec6088a66099a8f51b87ba52333f7027ecc1b9cbfcc2404de9de0. Physical power loss/target-host residuals retained."
+    },
+    {
+      "sha": "afe25984b0ddd261fda143d858106c3c71e45149",
+      "path": "handoff/ASTRA_GATE_A_V4_INDEPENDENT_AUDIT_2026-09-20.md",
+      "blob": "fe904534b146c883c3bbb08feceb73399526393a",
+      "finding": "PASS_REPOSITORY_CORRECTION, 22 focused tests reported, one lifecycle-named builder test defect nonblocking after independent probe; future parser limitations not reachable under frozen contract"
+    }
+  ],
+  "jobs": [
+    {
+      "run": 35544664445,
+      "job": 106168332832,
+      "head": "1744a897d57dddef524a880d317557c660a17897",
+      "all": "success"
+    },
+    {
+      "run": 35544664469,
+      "job": 106168332878,
+      "head": "1744a897d57dddef524a880d317557c660a17897",
+      "all": "success"
+    },
+    {
+      "run": 35545297473,
+      "job": 106170004705,
+      "head": "afe25984b0ddd261fda143d858106c3c71e45149",
+      "all": "success"
+    },
+    {
+      "run": 35545297451,
+      "job": 106170004697,
+      "head": "afe25984b0ddd261fda143d858106c3c71e45149",
+      "all": "success"
+    }
+  ],
+  "decision_edges": [
+    [
+      "cleanup authorization and retention override",
+      "historical execution receipt",
+      "registry closure"
+    ],
+    [
+      "P14D method review",
+      "hybrid candidate only",
+      "harness timing/calendar/long history/fault",
+      "actual host residual"
+    ],
+    [
+      "V3 host digest defect",
+      "V4 correction",
+      "independent current-unit reproduction and discriminants",
+      "repository PASS",
+      "target host re-entry not yet authorized"
+    ]
+  ],
+  "limits": "No new runtime/test or admin mutations; historical restricted logs not available. Simulated time is not measured real-time service or monetary savings. First CSV exhausted; next source explicit."
+}
