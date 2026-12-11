@@ -1,0 +1,689 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 502,
+      "ordinal": 1219,
+      "sha": "9003a03ec5de96d7e5107dea63448bc1436204eb",
+      "title": "\"data: feeds 2026-09-27T23:25Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-27T23:25:17+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-27T23:25:17+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-27T23:25:17+00:00\", \"record\": {\"last_remaining\": 498, \"plan\": [], \"used_month\": 2, \"used_today\": 2}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 503,
+      "ordinal": 1220,
+      "sha": "6bc55ed222a717db1b5af0bb21be2a1ffc1527b3",
+      "title": "\"data: feeds 2026-09-28T02:00Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-28T02:00:19+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T02:00:19+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T02:00:19+00:00\", \"record\": {\"last_remaining\": 498, \"plan\": [], \"used_month\": 2, \"used_today\": 0}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 504,
+      "ordinal": 1221,
+      "sha": "da5739e67f6ed2b58d8047a36325a2ee55a1a823",
+      "title": "\"data: feeds 2026-09-28T05:58Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"seconds\": 0.71,",
+            "+    \"seconds\": 0.48,",
+            "-    \"seconds\": 0.24,",
+            "+    \"seconds\": 0.09,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 8862, \"observation\": 1452, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 90, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 400, \"restatement\": 0, \"status\": \"OK\"}, \"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}, \"polymarket\": {\"duplicate\": 100, \"observation\": 120, \"restatem"
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates/2026-09.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T05|BTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 1751755612.5935202, \"funding_now\": -6.7529e-06, \"mark\": 83020.2, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-28T05|ETH\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 721857343.6842498, \"funding_now\": 1.25e-05, \"mark\": 2645.6, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-28T05|ZEC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 409955106.1290005, \"funding_now\": 1.36468e-05, \"mark\": 1557.5, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-28T05|HYPE\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"coin\": \"HYPE\", \"day_notional_volume\": 333513154.24907017, \"funding_now\": 1.25e-05, \"mark\": 89.445, \"venue\": \"HYPERLIQUID\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T05|KXMVECROSSCATEGORY-S202624FF544CC4D-1988073504E\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S202624FF544CC4D-1988073504E\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-28T05|KXMVECROSSCATEGORY-S2026B53787AE5D3-3D67E7330D1\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026B53787AE5D3-3D67E7330D1\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-28T05|KXMVECROSSCATEGORY-S20268075F60A049-2AF62012553\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S20268075F60A049-2AF62012553\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-28T05|KXMVECROSSCATEGORY-S202689E49642456-B5D7E67EE57\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S202689E49642456-B5D7E67EE57\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/rules/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026F8E897A3E6F-E11A619A248\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"close_time\": \"2026-10-12T10:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026F8E897A3E6F\", \"rules_primary\": \"\", \"title\": \"yes Evan Zhu,yes Alejo Sanchez Quilez,yes Lucrezia Stefanini,yes Emerson Jones,yes Sofia Costoulas,yes Kyoka Okamura,yes Anna Blinkova,yes Marina Bassols Ribera,yes Elvina Kalieva,yes Han Shi,yes Aliaksandra Sasnovich,yes Linda Fruhvirtov",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026C2376D46CFD-21A06AA6BC1\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"close_time\": \"2026-10-13T02:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026C2376D46CFD\", \"rules_primary\": \"\", \"title\": \"yes Pablo Carreno Busta,yes Carlos Alcaraz,yes Casper Ruud,yes Lorenzo Musetti,yes Brandon Nakashima,yes Frances Tiafoe,yes Stefanos Tsitsipas,yes Alexander Blockx\"}}",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026F49B6170508-E9AA2F750C4\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"close_time\": \"2026-10-12T14:10:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026F49B6170508\", \"rules_primary\": \"\", \"title\": \"yes Terence Atmane,yes Mattia Bellucci,yes Alexander Binda,yes Evan Zhu,yes Grigor Dimitrov,yes Matthew William Donald,yes Mathys Erhard,yes Enrico Dalla Valle,yes Zsombor Piros,yes Patrick Zahraj,yes Lorenzo Joaquin Rodriguez,yes Pedro S",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S20269F26BECCDCB-C28A83C4341\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"close_time\": \"2026-10-12T10:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S20269F26BECCDCB\", \"rules_primary\": \"\", \"title\": \"yes Evan Zhu,yes Alejo Sanchez Quilez,yes Lucrezia Stefanini,yes Emerson Jones,yes Sofia Costoulas,yes Kyoka Okamura,yes Anna Blinkova,yes Marina Bassols Ribera,yes Elvina Kalieva,yes Aliaksandra Sasnovich,yes Linda Fruhvirtova\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T05:31:05+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"last_remaining\": 498, \"plan\": [], \"used_month\": 2, \"used_today\": 0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/books/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T05:31:05+00:00|102504892414163237174864879683522880588750452841477290216845150938663289742135\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"ask_depth\": 4723290.95, \"asks\": [[0.001, 431506.54], [0.002, 232821.72], [0.003, 113097.0], [0.004, 131865.96], [0.005, 240.0], [0.006, 240.0], [0.007, 1595789.22], [0.008, 240.0], [0.009, 240.0], [0.01, 260.84]], \"best_ask\": 0.001, \"best_bid\": null, \"bid_depth\": 0, \"bids\": [], \"market\": \"10250489241416",
+            "+{\"key\": \"2026-09-28T05:31:05+00:00|350977769852917329387037893294763093471844346281449484439085576212613048126\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"ask_depth\": 1124899.16, \"asks\": [[0.039, 1510.04], [0.04, 1200.13], [0.041, 3236.63], [0.042, 4128.27], [0.043, 6903.44], [0.044, 44455.33], [0.045, 16371.36], [0.046, 6409.64], [0.047, 800.0], [0.048, 19517.48]], \"best_ask\": 0.039, \"best_bid\": 0.038, \"bid_depth\": 10732911.06, \"bids\": [[0.038, 2797.5], [0.",
+            "+{\"key\": \"2026-09-28T05:31:05+00:00|6349038249650226718426900942104344803413105653564595362433352811865798195800\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"ask_depth\": 7989091.909999999, \"asks\": [[0.002, 26143.35], [0.003, 10548.87], [0.004, 52791.24], [0.005, 3538.83], [0.006, 10000.0], [0.007, 26428.0], [0.008, 1001025.58], [0.009, 952224.44], [0.01, 5563.69], [0.015, 200.0]], \"best_ask\": 0.002, \"best_bid\": 0.001, \"bid_depth\": 154045.02, \"bids\": [[0.001, 1",
+            "+{\"key\": \"2026-09-28T05:31:05+00:00|60590045489347122735554346200880179420435533609307820342798544098823516727807\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"ask_depth\": 12594570.51, \"asks\": [[0.002, 647496.85], [0.003, 48475.02], [0.004, 40531.06], [0.005, 19410.41], [0.006, 37568.87], [0.007, 26925.33], [0.008, 16168.02], [0.009, 10618.06], [0.01, 6488.81], [0.011, 682405.32]], \"best_ask\": 0.002, \"best_bid\": 0.001, \"bid_depth\": 645618.94, \"bids\": [[0.001, 6"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T05|0x450810ae738a0ff820d3248f2b24937f63fb8c8cf422ed2a915125adb4d9d3c8\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"liquidity\": 2560570.66251, \"market_id\": \"0x450810ae738a0ff820d3248f2b24937f63fb8c8cf422ed2a915125adb4d9d3c8\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0005, \"token_id\": \"102504892414163237174864879683522880588750452841477290216845150938663289742135\"}, {\"outcome\": \"No\", \"price\": 0.9995, \"token_id\": \"2123488608300097820344058298",
+            "+{\"key\": \"2026-09-28T05|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"liquidity\": 789754.17534, \"market_id\": \"0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0385, \"token_id\": \"350977769852917329387037893294763093471844346281449484439085576212613048126\"}, {\"outcome\": \"No\", \"price\": 0.9615, \"token_id\": \"87073899845581463485186346288398",
+            "+{\"key\": \"2026-09-28T05|0x663b88d3a8f2341bb8d878709dc78632bcaf7512e577bd15521e5d8ed933efbc\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"liquidity\": 2726372.25868, \"market_id\": \"0x663b88d3a8f2341bb8d878709dc78632bcaf7512e577bd15521e5d8ed933efbc\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0015, \"token_id\": \"6349038249650226718426900942104344803413105653564595362433352811865798195800\"}, {\"outcome\": \"No\", \"price\": 0.9985, \"token_id\": \"579318826776069432947731356040",
+            "+{\"key\": \"2026-09-28T05|0xc8f1cf5d4f26e0fd9c8fe89f2a7b3263b902cf14fde7bfccef525753bb492e47\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T05:31:05+00:00\", \"record\": {\"liquidity\": 1910557.18918, \"market_id\": \"0xc8f1cf5d4f26e0fd9c8fe89f2a7b3263b902cf14fde7bfccef525753bb492e47\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0015, \"token_id\": \"60590045489347122735554346200880179420435533609307820342798544098823516727807\"}, {\"outcome\": \"No\", \"price\": 0.9985, \"token_id\": \"76005700027045000587004110133"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 505,
+      "ordinal": 1222,
+      "sha": "529035d3d6093c4be030eb842428e8fe2c1c136d",
+      "title": "\"data: feeds 2026-09-28T08:58Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-28T08:58:40+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T08:58:40+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T08:58:40+00:00\", \"record\": {\"last_remaining\": 498, \"plan\": [], \"used_month\": 2, \"used_today\": 0}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 506,
+      "ordinal": 1223,
+      "sha": "b98ac896ace61c9489d982fc18620e44e2c7af31",
+      "title": "\"data: feeds 2026-09-28T14:21Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"seconds\": 0.48,",
+            "+    \"seconds\": 0.5,",
+            "-    \"seconds\": 0.15,",
+            "+    \"seconds\": 0.16,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 8807, \"observation\": 1607, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 90, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 400, \"restatement\": 0, \"status\": \"OK\"}, \"odds_api\": {\"duplicate\": 0, \"observation\": 23, \"restatement\": 0, \"status\": \"OK\"}, \"polymarket\": {\"duplicate\": 100, \"observation\": 120, \"restate"
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates/2026-09.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14|BTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 2086215001.1659467, \"funding_now\": 1.25e-05, \"mark\": 83378.0, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-28T14|ETH\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 890631335.7869098, \"funding_now\": 1.25e-05, \"mark\": 2680.6, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-28T14|ZEC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 430489633.5149999, \"funding_now\": 1.25e-05, \"mark\": 1576.1, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-28T14|HYPE\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"coin\": \"HYPE\", \"day_notional_volume\": 405120867.5830401, \"funding_now\": 1.25e-05, \"mark\": 88.722, \"venue\": \"HYPERLIQUID\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14|KXMVECROSSCATEGORY-S2026FBD8501F191-A45279F90E5\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026FBD8501F191-A45279F90E5\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-28T14|KXMVECROSSCATEGORY-S2026B94E7C6E4E1-C21D22A8704\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026B94E7C6E4E1-C21D22A8704\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-28T14|KXMVECROSSCATEGORY-S202680CAF5844A8-F4A414890E8\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S202680CAF5844A8-F4A414890E8\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-28T14|KXMVECROSSCATEGORY-S2026702D1AA065B-EFF421E9BEF\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026702D1AA065B-EFF421E9BEF\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/rules/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026F401BCA12C5-C540EC59E2B\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"close_time\": \"2026-10-12T16:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026F401BCA12C5\", \"rules_primary\": \"\", \"title\": \"yes Alberto Barroso Campos,yes Samuel Heredia,yes Anton Matusevich,yes Vitaliy Sachko,yes Zsombor Piros,yes Lorenzo Joaquin Rodriguez,yes Paulo Andre Saraiva Dos Santos,yes Alex Rybakov,yes Niklas Grunewald,yes Mario Martinez Serrano,yes ",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026F4E2869768D-B6D9EA6739A\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"close_time\": \"2026-10-12T16:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026F4E2869768D\", \"rules_primary\": \"\", \"title\": \"yes Mario Martinez Serrano,yes David Naharro,yes Michele Mecarelli,yes Salma Djoubri,yes Amelie Brooks,yes Liv Zingg,yes Hanna Bougouffa,yes Sofia Costoulas\"}}",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S20267D9E63B5693-FF1F2A75748\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"close_time\": \"2026-10-13T02:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S20267D9E63B5693\", \"rules_primary\": \"\", \"title\": \"yes Cuba,yes Kyrgyzstan,yes Mario Martinez Serrano,yes David Naharro,yes Salma Djoubri,yes Liv Zingg,yes Heerae Im,yes Jalen Hurts: 150+,yes Saquon Barkley: 40+,yes Over 23.5 points,yes Sofia Costoulas,yes Alexandra Shubladze,yes Zhuoxuan",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026D8C272417C0-B21E6F8885D\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"close_time\": \"2026-10-13T02:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026D8C272417C0\", \"rules_primary\": \"\", \"title\": \"yes Gustavo Heide,yes Lorenzo Joaquin Rodriguez,yes Paulo Andre Saraiva Dos Santos,yes Carlos Alcaraz,yes Frances Tiafoe,yes Alexander Zverev,yes Michele Mecarelli,yes Salma Djoubri,yes Amelie Brooks,yes Liv Zingg,yes Zoe Doldan,yes Hanna"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/pinnacle_h2h/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|b870dcfba5e5920d3f1551a3aa1ea435\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"away\": \"Leeds United\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T11:30:00Z\", \"event_id\": \"b870dcfba5e5920d3f1551a3aa1ea435\", \"home\": \"Arsenal\", \"prices\": {\"Arsenal\": 1.38, \"Draw\": 4.93, \"Leeds United\": 7.65}, \"quote_time\": \"2026-09-28T14:21:56Z\", \"snapshot_to_kickoff_min\": 17124.8, \"source_url\": \"https://api.the-odds-api.com/v4/sports/s",
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|02e6c0ccb11bb7ce78989ce49d67110b\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"away\": \"Brentford\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"02e6c0ccb11bb7ce78989ce49d67110b\", \"home\": \"Aston Villa\", \"prices\": {\"Aston Villa\": 2.63, \"Brentford\": 2.58, \"Draw\": 3.54}, \"quote_time\": \"2026-09-28T14:21:56Z\", \"snapshot_to_kickoff_min\": 17274.8, \"source_url\": \"https://api.the-odds-api.com/v4/sports",
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|45d4a466e32cd2b4ea535207923ceaf5\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"away\": \"Bournemouth\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"45d4a466e32cd2b4ea535207923ceaf5\", \"home\": \"Chelsea\", \"prices\": {\"Bournemouth\": 4.42, \"Chelsea\": 1.71, \"Draw\": 4.08}, \"quote_time\": \"2026-09-28T14:21:56Z\", \"snapshot_to_kickoff_min\": 17274.8, \"source_url\": \"https://api.the-odds-api.com/v4/sports/soc",
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|380b8f24ec5430fb545a7490c1017285\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"away\": \"Brighton and Hove Albion\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"380b8f24ec5430fb545a7490c1017285\", \"home\": \"Sunderland\", \"prices\": {\"Brighton and Hove Albion\": 2.4, \"Draw\": 3.52, \"Sunderland\": 2.87}, \"quote_time\": \"2026-09-28T14:21:56Z\", \"snapshot_to_kickoff_min\": 17274.8, \"source_url\": \"https://api"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14:05:10+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"last_remaining\": 498, \"plan\": [[\"soccer_epl\", \"anchor\"], [\"basketball_nba\", \"anchor\"]], \"used_month\": 2, \"used_today\": 0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/requests/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14:21:57+00:00|soccer_epl\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"charged\": true, \"events\": 20, \"fetched_at\": \"2026-09-28T14:21:57+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 497, \"sport\": \"soccer_epl\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/soccer_epl/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 3}}",
+            "+{\"key\": \"2026-09-28T14:21:58+00:00|basketball_nba\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"charged\": true, \"events\": 0, \"fetched_at\": \"2026-09-28T14:21:58+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 496, \"sport\": \"basketball_nba\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/basketball_nba/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 4}}"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/books/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|32338220190071351435772801779725302244575775216413325951443816017994629993401\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"ask_depth\": 4232133.63, \"asks\": [[0.036, 4905.59], [0.037, 23801.97], [0.038, 3587.25], [0.039, 32740.61], [0.04, 20297.6], [0.041, 11052.07], [0.042, 8409.13], [0.043, 6477.61], [0.044, 88180.02], [0.045, 8523.68]], \"best_ask\": 0.036, \"best_bid\": 0.035, \"bid_depth\": 16635254.479999999, \"bids\": [[0.035, ",
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|102504892414163237174864879683522880588750452841477290216845150938663289742135\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"ask_depth\": 4728071.01, \"asks\": [[0.001, 430506.54], [0.002, 232830.7], [0.003, 113113.0], [0.004, 131726.06], [0.005, 256.0], [0.006, 256.0], [0.007, 1595805.22], [0.008, 256.0], [0.009, 256.0], [0.01, 276.84]], \"best_ask\": 0.001, \"best_bid\": null, \"bid_depth\": 0, \"bids\": [], \"market\": \"102504892414163",
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|350977769852917329387037893294763093471844346281449484439085576212613048126\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"ask_depth\": 1062110.67, \"asks\": [[0.038, 1253.53], [0.039, 1182.16], [0.04, 9776.78], [0.041, 1451.34], [0.042, 3928.27], [0.043, 10266.33], [0.044, 41618.56], [0.045, 16780.78], [0.046, 6200.0], [0.047, 63323.04]], \"best_ask\": 0.038, \"best_bid\": 0.037, \"bid_depth\": 10615566.03, \"bids\": [[0.037, 2228.22], ",
+            "+{\"key\": \"2026-09-28T14:05:10+00:00|6349038249650226718426900942104344803413105653564595362433352811865798195800\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"ask_depth\": 8012049.699999999, \"asks\": [[0.002, 26114.88], [0.003, 39390.95], [0.004, 52791.24], [0.005, 3538.83], [0.006, 10000.0], [0.007, 26428.0], [0.008, 1001025.58], [0.009, 952224.44], [0.01, 5563.69], [0.015, 200.0]], \"best_ask\": 0.002, \"best_bid\": 0.001, \"bid_depth\": 153829.61, \"bids\": [[0.001, 1"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T14|0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"liquidity\": 598001.31945, \"market_id\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0355, \"token_id\": \"32338220190071351435772801779725302244575775216413325951443816017994629993401\"}, {\"outcome\": \"No\", \"price\": 0.9645, \"token_id\": \"256593106749936755623457596651",
+            "+{\"key\": \"2026-09-28T14|0x450810ae738a0ff820d3248f2b24937f63fb8c8cf422ed2a915125adb4d9d3c8\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"liquidity\": 2563805.37707, \"market_id\": \"0x450810ae738a0ff820d3248f2b24937f63fb8c8cf422ed2a915125adb4d9d3c8\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0005, \"token_id\": \"102504892414163237174864879683522880588750452841477290216845150938663289742135\"}, {\"outcome\": \"No\", \"price\": 0.9995, \"token_id\": \"2123488608300097820344058298",
+            "+{\"key\": \"2026-09-28T14|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"liquidity\": 759124.23109, \"market_id\": \"0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0375, \"token_id\": \"350977769852917329387037893294763093471844346281449484439085576212613048126\"}, {\"outcome\": \"No\", \"price\": 0.9625, \"token_id\": \"87073899845581463485186346288398",
+            "+{\"key\": \"2026-09-28T14|0x663b88d3a8f2341bb8d878709dc78632bcaf7512e577bd15521e5d8ed933efbc\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T14:05:10+00:00\", \"record\": {\"liquidity\": 2769620.60273, \"market_id\": \"0x663b88d3a8f2341bb8d878709dc78632bcaf7512e577bd15521e5d8ed933efbc\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0015, \"token_id\": \"6349038249650226718426900942104344803413105653564595362433352811865798195800\"}, {\"outcome\": \"No\", \"price\": 0.9985, \"token_id\": \"579318826776069432947731356040"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 507,
+      "ordinal": 1224,
+      "sha": "b31d6b283d232cb7c0cd76741398beb4d1cde637",
+      "title": "\"data: feeds 2026-09-28T17:49Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-28T17:49:46+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T17:49:46+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T17:49:46+00:00\", \"record\": {\"last_remaining\": 496, \"plan\": [], \"used_month\": 4, \"used_today\": 2}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 508,
+      "ordinal": 1225,
+      "sha": "9310e76ee1449e3cc4ce174943d1ee07625b4b3b",
+      "title": "\"data: feeds 2026-09-28T23:50Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-28T23:50:39+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-28T23:50:39+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-28T23:50:39+00:00\", \"record\": {\"last_remaining\": 496, \"plan\": [], \"used_month\": 4, \"used_today\": 2}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 509,
+      "ordinal": 1226,
+      "sha": "62ec2d05000c22dfd7bda164df54e68d85ad0638",
+      "title": "\"data: feeds 2026-09-29T02:46Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-29T02:46:43+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/pinnacle_h2h/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T02:46:43+00:00|b870dcfba5e5920d3f1551a3aa1ea435\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"away\": \"Leeds United\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T11:30:00Z\", \"event_id\": \"b870dcfba5e5920d3f1551a3aa1ea435\", \"home\": \"Arsenal\", \"prices\": {\"Arsenal\": 1.38, \"Draw\": 4.93, \"Leeds United\": 7.65}, \"quote_time\": \"2026-09-29T02:46:14Z\", \"snapshot_to_kickoff_min\": 16363.3, \"source_url\": \"https://api.the-odds-api.com/v4/sports/s",
+            "+{\"key\": \"2026-09-29T02:46:43+00:00|02e6c0ccb11bb7ce78989ce49d67110b\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"away\": \"Brentford\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"02e6c0ccb11bb7ce78989ce49d67110b\", \"home\": \"Aston Villa\", \"prices\": {\"Aston Villa\": 2.63, \"Brentford\": 2.58, \"Draw\": 3.54}, \"quote_time\": \"2026-09-29T02:46:14Z\", \"snapshot_to_kickoff_min\": 16513.3, \"source_url\": \"https://api.the-odds-api.com/v4/sports",
+            "+{\"key\": \"2026-09-29T02:46:43+00:00|45d4a466e32cd2b4ea535207923ceaf5\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"away\": \"Bournemouth\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"45d4a466e32cd2b4ea535207923ceaf5\", \"home\": \"Chelsea\", \"prices\": {\"Bournemouth\": 4.42, \"Chelsea\": 1.71, \"Draw\": 4.08}, \"quote_time\": \"2026-09-29T02:46:14Z\", \"snapshot_to_kickoff_min\": 16513.3, \"source_url\": \"https://api.the-odds-api.com/v4/sports/soc",
+            "+{\"key\": \"2026-09-29T02:46:43+00:00|380b8f24ec5430fb545a7490c1017285\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"away\": \"Brighton and Hove Albion\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"380b8f24ec5430fb545a7490c1017285\", \"home\": \"Sunderland\", \"prices\": {\"Brighton and Hove Albion\": 2.4, \"Draw\": 3.52, \"Sunderland\": 2.87}, \"quote_time\": \"2026-09-29T02:46:14Z\", \"snapshot_to_kickoff_min\": 16513.3, \"source_url\": \"https://api"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T02:46:43+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"last_remaining\": 496, \"plan\": [[\"soccer_epl\", \"anchor\"], [\"basketball_nba\", \"anchor\"]], \"used_month\": 4, \"used_today\": 0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/requests/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T02:46:43+00:00|soccer_epl\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"charged\": true, \"events\": 20, \"fetched_at\": \"2026-09-29T02:46:43+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 495, \"sport\": \"soccer_epl\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/soccer_epl/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 5}}",
+            "+{\"key\": \"2026-09-29T02:46:43+00:00|basketball_nba\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T02:46:43+00:00\", \"record\": {\"charged\": true, \"events\": 12, \"fetched_at\": \"2026-09-29T02:46:43+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 494, \"sport\": \"basketball_nba\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/basketball_nba/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 6}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 510,
+      "ordinal": 1227,
+      "sha": "f83ba1910b4cdbae34f6b8ad636e5b0359e5e81d",
+      "title": "\"data: feeds 2026-09-29T06:16Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"seconds\": 0.5,",
+            "+    \"seconds\": 0.73,",
+            "-    \"seconds\": 0.16,",
+            "+    \"seconds\": 0.07,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 8796, \"observation\": 1645, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 87, \"observation\": 3, \"restatement\": 0, \"status\": \"OK\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 400, \"restatement\": 0, \"status\": \"OK\"}, \"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}, \"polymarket\": {\"duplicate\": 100, \"observation\": 120, \"restatem"
+          ]
+        },
+        {
+          "path": "data/feeds/fred/series/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-25|DGS3MO\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"date\": \"2026-09-25\", \"series\": \"DGS3MO\", \"value\": 4.24}}",
+            "+{\"key\": \"2026-09-25|DGS2\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"date\": \"2026-09-25\", \"series\": \"DGS2\", \"value\": 4.81}}",
+            "+{\"key\": \"2026-09-25|DGS10\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"date\": \"2026-09-25\", \"series\": \"DGS10\", \"value\": 5.17}}"
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates/2026-09.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T05|BTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 2294114183.445011, \"funding_now\": 7.8937e-06, \"mark\": 83327.0, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-29T05|ETH\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 1217633563.804319, \"funding_now\": 1.25e-05, \"mark\": 2672.8, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-29T05|ZEC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 691370507.8249995, \"funding_now\": 7.2028e-06, \"mark\": 1387.2, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-29T05|HYPE\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"coin\": \"HYPE\", \"day_notional_volume\": 555595546.112529, \"funding_now\": -6.5632e-06, \"mark\": 87.324, \"venue\": \"HYPERLIQUID\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T05|KXMVECROSSCATEGORY-S2026782E40B4E57-04A48EFB913\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026782E40B4E57-04A48EFB913\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-29T05|KXMVECROSSCATEGORY-S202640720AE3E68-FD7C1B51EE5\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S202640720AE3E68-FD7C1B51EE5\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-29T05|KXMVECROSSCATEGORY-S2026A9258430339-C2F4BBB322F\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026A9258430339-C2F4BBB322F\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-29T05|KXMVECROSSCATEGORY-S202665B62017183-4234D352004\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S202665B62017183-4234D352004\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/rules/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026782E40B4E57-04A48EFB913\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"close_time\": \"2026-10-13T05:30:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026782E40B4E57\", \"rules_primary\": \"\", \"title\": \"yes Luka Pavlovic,yes Pablo Carreno Busta,yes Adolfo Daniel Vallejo,yes Saitama Seibu Lions,yes Elvina Kalieva\"}}",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S202640720AE3E68-FD7C1B51EE5\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"close_time\": \"2026-10-03T02:00:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S202640720AE3E68\", \"rules_primary\": \"\", \"title\": \"yes Jes\\u00fas Luzardo: 3+,yes Cam Schlittler: 5+,yes Over 2.5 runs scored,yes Over 2.5 runs scored,yes Over 2.5 runs scored,yes Over 2.5 runs scored\"}}",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S2026A9258430339-C2F4BBB322F\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"close_time\": \"2026-09-29T06:30:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S2026A9258430339\", \"rules_primary\": \"\", \"title\": \"no Target Price: $762.32,yes Target Price: $83,822.95,no Target Price: $0.0945357,yes Target Price: $2,691.40,no Target Price: $88.0404,no Target Price: $4.7423,no Target Price: $118.9967,no Target Price: $1.5032,no Target Price: $1,404.6",
+            "+{\"key\": \"KXMVECROSSCATEGORY-S202665B62017183-4234D352004\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"close_time\": \"2026-10-13T04:40:00Z\", \"event_ticker\": \"KXMVECROSSCATEGORY-S202665B62017183\", \"rules_primary\": \"\", \"title\": \"yes Pablo Carreno Busta,yes Adolfo Daniel Vallejo,yes Botic Van de Zandschulp,yes Pablo Carreno Busta,yes Adolfo Daniel Vallejo,yes Botic Van de Zandschulp,yes Marina Bassols Ribera\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T05:52:35+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"last_remaining\": 494, \"plan\": [], \"used_month\": 6, \"used_today\": 2}}"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/books/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T05:52:35+00:00|350977769852917329387037893294763093471844346281449484439085576212613048126\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"ask_depth\": 1217815.64, \"asks\": [[0.029, 10241.81], [0.03, 3901.58], [0.031, 4909.43], [0.032, 3321.89], [0.033, 1666.66], [0.035, 4201.13], [0.036, 1050.0], [0.037, 14526.82], [0.038, 5420.8], [0.039, 700.0]], \"best_ask\": 0.029, \"best_bid\": 0.028, \"bid_depth\": 14814807.61, \"bids\": [[0.028, 15274.76], [0.0",
+            "+{\"key\": \"2026-09-29T05:52:35+00:00|32338220190071351435772801779725302244575775216413325951443816017994629993401\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"ask_depth\": 4277113.21, \"asks\": [[0.035, 7574.33], [0.036, 2741.59], [0.037, 19654.36], [0.038, 11987.24], [0.039, 13375.55], [0.04, 23097.6], [0.041, 89411.36], [0.042, 13317.89], [0.043, 6700.63], [0.044, 39915.07]], \"best_ask\": 0.035, \"best_bid\": 0.034, \"bid_depth\": 16548179.91, \"bids\": [[0.034, 43272",
+            "+{\"key\": \"2026-09-29T05:52:35+00:00|54533043819946592547517511176940999955633860128497669742211153063842200957669\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"ask_depth\": 16534136.77, \"asks\": [[0.175, 4567.29], [0.176, 1956.35], [0.177, 1365.48], [0.178, 1741.22], [0.179, 50.0], [0.18, 824.45], [0.181, 210.0], [0.182, 5120.0], [0.184, 6.12], [0.185, 1787.76]], \"best_ask\": 0.175, \"best_bid\": 0.168, \"bid_depth\": 896354.57, \"bids\": [[0.168, 1887.54], [0.167, 64.8",
+            "+{\"key\": \"2026-09-29T05:52:35+00:00|107064985435494333113391038470401719113272800530429703182710416066774068907304\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"ask_depth\": 17206249.26, \"asks\": [[0.186, 6921.35], [0.187, 693.72], [0.188, 3610.0], [0.189, 10250.0], [0.19, 5220.2], [0.191, 80.0], [0.192, 100.0], [0.193, 6810.36], [0.194, 50.0], [0.195, 2224.32]], \"best_ask\": 0.186, \"best_bid\": 0.185, \"bid_depth\": 765227.91, \"bids\": [[0.185, 788.26], [0.184, 55.39"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T05|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"liquidity\": 887668.53312, \"market_id\": \"0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0285, \"token_id\": \"350977769852917329387037893294763093471844346281449484439085576212613048126\"}, {\"outcome\": \"No\", \"price\": 0.9715, \"token_id\": \"87073899845581463485186346288398",
+            "+{\"key\": \"2026-09-29T05|0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"liquidity\": 616248.68439, \"market_id\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0345, \"token_id\": \"32338220190071351435772801779725302244575775216413325951443816017994629993401\"}, {\"outcome\": \"No\", \"price\": 0.9655, \"token_id\": \"256593106749936755623457596651",
+            "+{\"key\": \"2026-09-29T05|0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"liquidity\": 419648.86585, \"market_id\": \"0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.1715, \"token_id\": \"54533043819946592547517511176940999955633860128497669742211153063842200957669\"}, {\"outcome\": \"No\", \"price\": 0.8285, \"token_id\": \"878541741480746520604679210811",
+            "+{\"key\": \"2026-09-29T05|0xe6bcc2f1dd025ce5e1833190f7c60a71171c94f805df55b9ab0ded695ec93565\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"liquidity\": 335311.97267, \"market_id\": \"0xe6bcc2f1dd025ce5e1833190f7c60a71171c94f805df55b9ab0ded695ec93565\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.1855, \"token_id\": \"107064985435494333113391038470401719113272800530429703182710416066774068907304\"}, {\"outcome\": \"No\", \"price\": 0.8145, \"token_id\": \"65176072261324737856085688071"
+          ]
+        },
+        {
+          "path": "data/feeds/yahoo/daily_bars/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-25|SPY#restated@2026-09-29T05:52:35+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"adj_close\": 771.3499755859375, \"close\": 771.3499755859375, \"date\": \"2026-09-25\", \"high\": 772.280029296875, \"low\": 766.2899780273438, \"open\": 768.780029296875, \"symbol\": \"SPY\", \"volume\": 36666700.0, \"volume_reported\": true}}",
+            "+{\"key\": \"2026-09-28|SPY\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"adj_close\": 765.6099853515625, \"close\": 765.6099853515625, \"date\": \"2026-09-28\", \"high\": 769.5399780273438, \"low\": 763.719970703125, \"open\": 768.3499755859375, \"symbol\": \"SPY\", \"volume\": 42296700.0, \"volume_reported\": true}}",
+            "+{\"key\": \"2026-09-25|TLT#restated@2026-09-29T05:52:35+00:00\", \"kind\": \"restatement\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"adj_close\": 79.31999969482422, \"close\": 79.31999969482422, \"date\": \"2026-09-25\", \"high\": 79.45999908447266, \"low\": 78.83000183105469, \"open\": 79.37000274658203, \"symbol\": \"TLT\", \"volume\": 62576700.0, \"volume_reported\": true}}",
+            "+{\"key\": \"2026-09-28|TLT\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T05:52:35+00:00\", \"record\": {\"adj_close\": 78.62000274658203, \"close\": 78.62000274658203, \"date\": \"2026-09-28\", \"high\": 78.87000274658203, \"low\": 78.2699966430664, \"open\": 78.6500015258789, \"symbol\": \"TLT\", \"volume\": 63229300.0, \"volume_reported\": true}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 511,
+      "ordinal": 1228,
+      "sha": "21465e084582d0d67ae80e0e7d0c2965167b36da",
+      "title": "\"data: feeds 2026-09-29T09:07Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-29T09:07:24+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T09:07:24+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:07:24+00:00\", \"record\": {\"last_remaining\": 494, \"plan\": [], \"used_month\": 6, \"used_today\": 2}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 512,
+      "ordinal": 1229,
+      "sha": "37dc3a788f7a97d96498ab017ed8117a6acb11f7",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "files": [
+        {
+          "path": "research/fast_rail/wip/agent-ae1e43ef74c5516a4.patch",
+          "patch_present": true,
+          "excerpt": [
+            "-@@ -178,12 +178,21 @@ def _collect(out: Path, now: datetime, only: set[str] | None = None) -> dict:",
+            "+@@ -178,12 +178,29 @@ def _collect(out: Path, now: datetime, only: set[str] | None = None) -> dict:",
+            "-@@ -470,3 +554,144 @@ def _venue_quotes(sport: str, events: list[dict[str, Any]], now: datetime, stamp",
+            "+@@ -470,3 +554,318 @@ def _venue_quotes(sport: str, events: list[dict[str, Any]], now: datetime, stamp"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/events_index.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/index_checkpoint.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"cursor\": \"CgYIoIuf1QYSFUtYR09MRDE1TS0yNlNFUDE0MDAxNQ\", \"pages\": 337, \"events_scanned\": 67400, \"kept\": {\"Sports\": 36517, \"Entertainment\": 702, \"World\": 1}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 513,
+      "ordinal": 1230,
+      "sha": "938b775b1e74bb2beb0a7f7175ea8e3496f80281",
+      "title": "\"fast-rail: checkpoint — H-010 and R2/R4 interrupted by weekly limit (patches + H-010 index saved), ODDS key verified live\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+       - Code complet et testé (29 tests). Patch : `wip/agent-ac9a307db8faaf614.patch`.",
+            "+       - Pour reprendre : `git apply` du patch ; copier `wip/h010_index/*` (index décompressé) dans `data/fast_rail/h010/raw/` ; `python3 research/fast_rail/h010/sample.py index` jusqu'à épuisement du curseur ; puis `sample.py detail`, `sample.py build`, `fetch.py`, `analysis.py`, verdicts au registre.",
+            "+       - World ≈ 1 marché : la catégorie tombera en REJECT(POWER).",
+            "+     - Collecteur R2/R4 : **INTERROMPU**. 2 commits : ligues de niche dans le planner et balayage des trades après le coup d'envoi. Travail non committé : snapshots récompenses/carnets, évaluateurs, 24 tests. Patch : `wip/agent-ae1e43ef74c5516a4.patch`. À finir, tester, puis fusionner dans la branche de données."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 514,
+      "ordinal": 1231,
+      "sha": "38844f6456cee324303d098cf75581de4b64a83d",
+      "title": "\"prompts: owner addendum to builder B — test B6 and H-001 on free data, corrected 2026 fee rates\"",
+      "files": [
+        {
+          "path": "prompts/11_ADDITIF_B_TEST_GRATUIT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# Additif propriétaire → 🟩 B : tester sans rien acheter (complète l'ordre 10)",
+            "+ADDITIF À L'ORDRE 10. Règle du propriétaire : on teste avec les données gratuites. On n'achète une offre de données qu'APRÈS un gain net prouvé.",
+            "+Réponse : 3 lignes (SHA, H-014 importée, collecte B6 active oui/non)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 515,
+      "ordinal": 1232,
+      "sha": "44d34d188847059d90d5fc4fab7a903ad874ef44",
+      "title": "\"prompts: builder B autonomous resumption until 2026-10-05 checkpoint\"",
+      "files": [
+        {
+          "path": "prompts/11_BUILDER_REPRISE_AUTONOME.md",
+          "patch_present": true,
+          "excerpt": [
+            "+PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+## 3. Ordre de travail (dans cet ordre ; passe au suivant dès qu'un point est BLOCKED)",
+            "+   - H1 déclaré par observation (effet/σ), sans la borne [0,5 ; 2,0] de alternative_sharpe ;",
+            "+   - paramètre alpha ;"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 516,
+      "ordinal": 1233,
+      "sha": "5fee0b6f4ba62864e871fbfaef017ca590edd091",
+      "title": "\"Merge remote-tracking branch 'origin/claude/new-session-z4pdlx' into claude/new-session-0ydmkg\"",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "governance/FAST_RAIL_BUILDER_PROMPT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `SHADOW_DIRECT` | Hypothèse UNDERPOWERED, une expression aux paramètres fixés par la source, déclarée (statistique, H1 = effet source × 0,5, horizon) avant la première décision forward ; α = 0,05/(k·(k+1)), 5 ouvertes au plus, 0 essai historique. Conditions complètes : §4 de `governance/TWO_SPEED_RESEARCH_PROPOSAL.md` |"
+          ]
+        },
+        {
+          "path": "governance/TWO_SPEED_RESEARCH_PROPOSAL.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `SHADOW_DIRECT` | Hypothèse UNDERPOWERED à une expression, paramètres fixés par la source ; entrée en `SHADOW` sans `CANDIDATE`, jugée par le seul t-SPRT forward (conditions ci-dessous) | Le builder, dans les conditions ci-dessous | Un slot de shadow, 0 essai historique |",
+            "+**`SHADOW_DIRECT`** (amendement du 2026-09-27) : entrée en `SHADOW` sans passer par `CANDIDATE`, si toutes ces conditions sont réunies.",
+            "+   - la statistique de test (P&L net, CLV, markouts…) ;",
+            "+5. **Statistique proxy.** Si la statistique de test n'est pas le P&L net (CLV, markouts), `FORWARD_PASS` exige en plus un P&L net papier positif sur la même période."
+          ]
+        },
+        {
+          "path": "prompts/11_BUILDER_REPRISE_AUTONOME.md",
+          "patch_present": true,
+          "excerpt": [
+            "+PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+## 3. Ordre de travail (dans cet ordre ; passe au suivant dès qu'un point est BLOCKED)",
+            "+   - H1 déclaré par observation (effet/σ), sans la borne [0,5 ; 2,0] de alternative_sharpe ;",
+            "+   - paramètre alpha ;"
+          ]
+        },
+        {
+          "path": "prompts/2_BUILDER_RAIL_RAPIDE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `SHADOW_DIRECT` | Hypothèse UNDERPOWERED, une expression aux paramètres fixés par la source, déclarée (statistique, H1 = effet source × 0,5, horizon) avant la première décision forward ; α = 0,05/(k·(k+1)), 5 ouvertes au plus, 0 essai historique. Conditions complètes : §4 de `governance/TWO_SPEED_RESEARCH_PROPOSAL.md` |"
+          ]
+        },
+        {
+          "path": "prompts/6_PISTES_CHALLENGE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| # | Piste | Mécanisme | Puissance (t attendu, 1 essai, seuil 1,96) | Données | Verdict |",
+            "+| 1 | **Consensus sharp (Pinnacle + autres books sharp de l'Odds API, marge retirée par power/Shin) contre sport Polymarket/Kalshi**, taker seulement si écart > frais + 1 % | Les takers sport perdent (maker +1,12 % sur 43,6 M de trades) ; Pinnacle est la référence sharp | **Très forte si on juge sur la CLV** (écart entre prix d'entrée et juste valeur de clôture, σ de quelques %) : t ≈ 7 sur 200 paris. Sur le P&L seul, il faut des milliers de paris | Odds API (clé fournie, 500 req/mois : cibler ",
+            "+| 3 | **Base perp-spot hors bornes de no-arbitrage** (He-Manela-Ross-von Wachter), règle et coûts retail de l'article, archives Binance 2020 → aujourd'hui | Demande de levier retail qui paie le funding ; SR 1,8 sur BTC avec coûts retail, **en déclin** | SR récent probablement ≈ 1 : sur 2,5 ans de validation, t ≈ 1,6 → **UNDERPOWERED** en historique | data.binance.vision (200, frais) | Candidat **SHADOW_DIRECT** si Blue l'adopte ; sinon, attendre |",
+            "+| — | Fin de mois pension, veille de FOMC | Flux forcés | Forward seulement : 12 et 8 événements par an, donc SPRT lent (des années) | Déjà là | Ne rien retester |"
+          ]
+        },
+        {
+          "path": "prompts/7_RECHERCHE_PRATICIENS.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Découvrir **comment les petits opérateurs (1 à 10 personnes, capital de 10 k$ à 5 M$) qui gagnent durablement de l'argent sur les marchés y parviennent vraiment**, en 2024-2026, sur des niches accessibles à un système papier/shadow qui dispose de données publiques gratuites. Tu dois en tirer des **hypothèses testables**, chacune avec son mécanisme économique, ses données et une estimation de puissance statistique.",
+            "+Déjà testées et rejetées sur nos données :",
+            "+6. **Industrie** : rapports Keyrock, Kaiko, Galaxy, Paradigm, Wintermute ; interviews de fondateurs de petits fonds ; podcasts (Flirting with Models, Top Traders Unplugged, Chat With Traders), avec les passages retranscrits.",
+            "+2. **Tableau des pistes classées** (au moins 10 évaluées, au plus 6 recommandées) : mécanisme | qui perd | preuve (A/B/C, nombre de sources) | décroissance | expected_t historique | faisable en forward (délai) | données | capacité | verdict (TESTER / FORWARD SEULEMENT / REJETER)."
+          ]
+        },
+        {
+          "path": "prompts/8_ORDRE_B_RECHERCHE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+1. PÉRIMÈTRE : on est en phase de test. On teste TOUT en papier/shadow, sur tous les marchés et toutes les venues, sans se limiter à ce qui serait déployable aujourd'hui. L'accès réel sera traité plus tard, séparément. Restent en vigueur : invariants du §3, règles d'économie des essais, aucun capital réel, aucun ordre réel.",
+            "+   - R1, rente maker par catégorie sur Kalshi, hors échantillon publié : TESTER, avec calcul de puissance d'abord. Au règlement il faut environ 8 600 événements, donc UNDERPOWERED en dessous. En markouts, environ 38 marchés suffisent : privilégie les markouts.",
+            "+   L'étude confirme les rejets : carry funding, déblocages de tokens, merger arb, mention markets, longshot Polymarket, copy-trading. Ne les teste pas."
+          ]
+        },
+        {
+          "path": "prompts/9_BLUE_SHADOW_DIRECT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Tu es **Blue**, gouverneur de Quant. Ta tâche est unique et bornée : **statuer sur l'amendement `SHADOW_DIRECT`** de l'échelle de preuve du rail rapide et, s'il passe les vérifications, l'inscrire. La décision de principe vient du propriétaire ; ton rôle est de la vérifier et de l'écrire.",
+            "+Aujourd'hui, l'échelle (§4 de la proposition) exige de passer par `CANDIDATE`, c'est-à-dire une validation historique, avant `SHADOW`. Or plusieurs hypothèses sont **UNDERPOWERED en historique** : l'historique ne peut pas trancher, même si l'edge est réel. C'est le cas de H-008 (funding HL contre CEX), de H-009 (adjudications du Trésor, `expected_t` 0,99 < 1,96) et des pistes R2 à R4 de l'étude praticiens. Ces hypothèses ne peuvent donc jamais être observées, ou poussent le builder à brûler des",
+            "+> **`SHADOW_DIRECT`** (amendement du <date>) : entrée en `SHADOW` sans passer par `CANDIDATE`, si toutes ces conditions sont réunies.",
+            "+>    - la statistique de test (P&L net, CLV, markouts…) ;"
+          ]
+        },
+        {
+          "path": "research/practitioners_2026-09-27/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Périmètre** : petits opérateurs (1-10 personnes, 10 k$-5 M$), 2024-2026, données publiques gratuites. Les pistes déjà testées ou rejetées (§1 du brief) ne sont pas reproposées, sauf fait nouveau signalé.",
+            "+**Colonne juridiction** : « Accès légal depuis les USA (compte réel) : oui / non / par État / à vérifier ». Le coordinateur a fixé cette juridiction en remplacement des versions France puis Maroc. C'est une information de classement, pas un filtre de la recherche papier. Aucun contournement n'est proposé (VPN, prête-nom, fausse résidence). Les conditions KYC sont signalées, car le séjour peut être temporaire.",
+            "+   - Le bot esports de kacho est passé de 2 506 $/mois à 180 $/mois après l'arrivée des frais et des concurrents (S59).",
+            "+Mais les contrats **sport** sont contestés **État par État** : scission entre le 3e Circuit (pour Kalshi) et le 9e Circuit (contre, 2026-08-28), poursuites de NV, NJ, MD, OH, NY, UT, WA, MA, MI, et pénal en AZ (S96). L'accès réel au sport dépend donc de l'État de résidence. Hyperliquid est interdit aux US persons par ses CGU (S98, S99), et le Polymarket international l'est aussi (S09).",
+            "+| # | Piste | Mécanisme | Qui perd | Preuve (grade, nb sources) | Décroissance | expected_t historique | Forward (délai) | Données | Capacité | Accès légal USA (compte réel) | Verdict |",
+            "+| R1 | **Rente maker par catégorie, hors échantillon publié (Kalshi)** | Les makers encaissent spread + surplus YES | Takers impatients, acheteurs de YES | A ×5 (S30, S34, S86, S87, S22) | Inversion 2024 (S30) ; frais makers depuis avr. 2025 (S34) | Règlement : 0,94 (2 000 événements) à 1,89 (8 000) → **UNDERPOWERED** au niveau événement si n < 8 600 ; markouts : n = 38 suffit | Continu (données publiques) | Kalshi `GET /historical/trades` (taker_side), gratuit (S88) | Diagnostic, non tradé | L",
+            "+| R2 | **Maker papier sur sport de niche, juste valeur sharp (PM et Kalshi)** | Coter autour du consensus sharp sans marge ; les takers paient le spread | Takers sport retail | A ×4 (S22, S30, S37-S41), B ×2 (S59, S13) ; contre : S53, S94, S59 | Forte (S59, S83) | 0,22 (1 mois hors échantillon) → **UNDERPOWERED** | **t ≈ 1,96 en ~300 marchés, ≈ 2,7 en 600 (2-3 mois)** | Carnet PM/Kalshi en WebSocket (forward) + Odds API | 10-50 k$ (S81 : profondeur faible) | Kalshi : oui, sport **par État** (S9",
+            "+| R3 | **Pricing papier des combos (RFQ Kalshi) contre produit corrélé des jambes sharp** | Le retail paie 19 ¢/$ ; les makers majorent de 2,76 % | Acheteurs de parlays | B ×3 (S66-S68), A ×1 (S69) ; contre : S68, S82, S94 | Majoration × 4 après les frais du 2026-08-20 (S68) | n.d. (historique RFQ non public) | CLV combo : **n ≈ 580 combos (< 1 semaine)** ; P&L : 181 000 → UNDERPOWERED | Flux RFQ : **authentification requise** (S92) → à vérifier | Grande (68 M$/j de taker combos, S68) | Oui : t",
+            "+| 5 | Mention markets (fréquence historique des mots) | Base rate issu des transcripts contre prix | Acheteurs de YES | C ×1 (S51) ; contre : S76 (manipulation par l'orateur) | Inconnue | 0,32 (≈ 300 appels) → UNDERPOWERED | Plusieurs années | Transcripts (sources gratuites non vérifiées) + Kalshi | Faible (84 k$ misés sur Coinbase, S76) | Oui (Kalshi, KYC US) | **REJETER** (C + manipulable) |",
+            "+| 6 | Merger arb, petits deals (EDGAR) | Prime de liquidité et de risque de rupture | Actionnaires cibles qui vendent tôt | A ×2 (S49, S77), B ×1 (S70) ; contre : S49, S91 | −400 bp depuis 2002 (S49) | 1,11 (220 deals 2021-26) → UNDERPOWERED ; 17 ans pour t = 1,96 | Non (≈ 40 deals/an) | EDGAR gratuit, prix quotidiens | 1-20 M$ | Oui (actions US via courtier SEC/FINRA, par ex. IBKR) ; pas de source ouverte | **REJETER** (puissance) |",
+            "+| 10 | Dépôt dans le vault HLP | MM de plateforme + liquidations | Traders liquidés | A (S44) | 41 % des profits sur < 2 semaines | ≈ 2 événements/an → non testable | — | API vaultDetails | Grande | Non (S98, S99) | **REJETER** (bêta d'événements) |",
+            "+| 12 | « Nothing ever happens » : NO partout hors sport | 73 % des marchés résolvent NO | — | C (S60) | — | Backtest avec anticipation ; −5 % en réel | — | — | — | PM international : non | **REJETER** |"
+          ]
+        },
+        {
+          "path": "research/practitioners_2026-09-27/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| S03 | https://github.com/hummingbot/hummingbot/issues?q=is%3Aissue+loss+OR+losing+OR+profit | 2 | B | #8457 ordres acceptés perdus pendant une coupure réseau → position non suivie ; #8462 ordre de clôture Kalshi qui ouvre une position ; #8413 funding HL affiché 1,79e+11 % |",
+            "+| S04 | https://github.com/hummingbot/hummingbot/issues?q=is%3Aissue+funding+rate+arb | 2 | B | #7295 « Double fill on hyperliquid_perpetual after stopping strategy » ; #7591 PnL net non mis à jour ; #8162 « Funding rate Arb v2 strategy not working » (fermé 2026-08-03) ; #7301 calcul incorrect |",
+            "+| S05 | https://github.com/freqtrade/freqtrade/issues?q=is%3Aissue+dry-run+live+difference | 2 | B | #12675 comportement incohérent backtest vs dry-run ; #11815 incohérence quand le calcul est long ; #12440 données dry-run ≠ bourse |",
+            "+| S07 | https://github.com/Lisandro79/BeatTheBookie | 2 | B | 658 étoiles ; « We would definitely bet on these games if the bookies did not block our accounts » ; 880 494 matchs 2000-2015 |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 517,
+      "ordinal": 1234,
+      "sha": "0389c1cd240d67f27b42858143ba0c409c1f3906",
+      "title": "\"research: freeze B6 historical protocol before touching data (fill-based ask proxy, diagnostic verdict)\"",
+      "files": [
+        {
+          "path": "research/praticiens/declarations_registre.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"P7-B6\", \"proposed_id\": \"H-014\", \"at\": \"2026-09-29T09:35:39Z\", \"event\": \"amended_before_data\", \"reason\": \"historical order books do not exist; the executable price is taken from real on-chain taker fills; historical run becomes a diagnostic under the owner's SHADOW_DIRECT order (prompt 10 §3)\", \"universe\": \"markets.parquet questions '^(Bitcoin|Ethereum) above <K> on <date>, <h>(AM|PM) ET\\\\?$' (hourly), end_date in [2026-04-01, last date of the on-chain dataset], resolved (outcome_prices "
+          ]
+        }
+      ]
+    }
+  ]
+}
