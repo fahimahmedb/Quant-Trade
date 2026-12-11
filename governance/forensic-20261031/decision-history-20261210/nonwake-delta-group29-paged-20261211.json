@@ -1,0 +1,2089 @@
+{
+  "scope": "Paged direct commit file list relative to first parent, not comparison against all merge parents.",
+  "id": 29,
+  "sha": "fac556b52ff048255d987bed6a6755eab4766fd5",
+  "parents": [
+    "77ef69acddc997a613f5f133abbe6a81e687f24b",
+    "d14415c09b63b26e5839fee445ba100989c429fe",
+    "0881c2b765837d8f833fb7b2567dab7ac3cca081",
+    "e11a9da0f8b11e7fbce06a537412baeae26625ab",
+    "0950ac0dcb9e4b196bb5b4a4eb5c856a331961e1"
+  ],
+  "source_page1_blob": "97f8be48de4d7cc884d64103b4a7a98ba1a99bb0",
+  "status": "DIRECT_COMMIT_FILES_API_COMPLETE_PAGED",
+  "page_counts": [
+    100,
+    100,
+    95,
+    0
+  ],
+  "unique_paths": 295,
+  "files": [
+    {
+      "path": ".github/workflows/final-two-branch-cleanup.yml",
+      "blob": "785c76521d2d082947122f11db7a9a90ddea5a7a",
+      "status": "removed",
+      "additions": 0,
+      "deletions": 572
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "336e3ce3b7d8ed2b3bf2a78f94d752c50af518f1",
+      "status": "added",
+      "additions": 113,
+      "deletions": 0
+    },
+    {
+      "path": "QUANT_NORTH_STAR.md",
+      "blob": "8295041a8d253636d8f8aab941b811dce64939d9",
+      "status": "added",
+      "additions": 235,
+      "deletions": 0
+    },
+    {
+      "path": "README.md",
+      "blob": "4c79e046018d1ce754ef58cfee02d5dec390fa89",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 61
+    },
+    {
+      "path": "governance/CURRENT_PROJECT_STATE_2026-10-31.md",
+      "blob": "0cffb6a596db577a646e3b8a0d7db48fb9146909",
+      "status": "added",
+      "additions": 149,
+      "deletions": 0
+    },
+    {
+      "path": "governance/cleanup-20261101/FINAL_DELETION_RECEIPT.md",
+      "blob": "04ca4daa58f7dc18085862de841719719105c21c",
+      "status": "added",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "path": "governance/cleanup-20261101/FINAL_MIGRATION_STATE.json",
+      "blob": "d27b4e933631e74376f498861bcde41cf21b2636",
+      "status": "added",
+      "additions": 301,
+      "deletions": 0
+    },
+    {
+      "path": "governance/cleanup-20261101/MIGRATION_RECEIPT.md",
+      "blob": "1c2be814e5440f264f1c74ae82efdedeff14f240",
+      "status": "added",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "path": "governance/cleanup-20261101/SURVIVOR_DEPENDENCY_MATRIX.csv",
+      "blob": "e813feccfacaa7f9a4fd5d31feb7ad37b8d16682",
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/deep/CHECKPOINT_DECISION_HISTORY_FINAL_20261101.md",
+      "blob": "ce0b4497cce16505c8216cacf110b30b18cf4f62",
+      "status": "added",
+      "additions": 223,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/DISCUSSION_SEMANTIC_CLOSURE_20261101.json",
+      "blob": "fd508adcde9dbd80c91350d2e111003906984d6f",
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/DOCUMENT_BUNDLE_TRIGGER.txt",
+      "blob": "02ade67507e720b680fe245155a73175771cc875",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/DOCUMENT_GIT_COUNTS.json",
+      "blob": "51e93d3aa2919f1128b71258163c6bdb44c2f7eb",
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/DOCUMENT_INDEX_EXTRACTION_RECEIPT.json",
+      "blob": "cb546dcd1a94d3334e27b9a6bcdfea503c6f2a25",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/DOCUMENT_VERSIONS.csv",
+      "blob": "0413b0a7557429660840966e6a2a8b983fd2c2df",
+      "status": "added",
+      "additions": 12937,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/EXHAUSTIVE_CURSOR.json",
+      "blob": "e0ab24153717a8f401ae516392abc60e094e1b4e",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/EXTRACT_DOCUMENT_INDEX_TRIGGER.txt",
+      "blob": "6503938ec6499204c0a6bded0d83010bb937bffe",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_001_20261101.json",
+      "blob": "1d406edf180b76b3f89ecd69e1f3e024f4c21e05",
+      "status": "added",
+      "additions": 128,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_002_20261101.json",
+      "blob": "9e76d853c425917812f58d961282cd69edb6813a",
+      "status": "added",
+      "additions": 117,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_003_20261101.json",
+      "blob": "4a9fd0b87445a11a775049dbcfb21c0e7fcf5a35",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_004_20261101.json",
+      "blob": "d3902893f6ff89b4a7da1b483ccba011e42f01e2",
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_005_20261101.json",
+      "blob": "ca22b6068610173522b11e73d87554d51b0524e0",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_006_20261101.json",
+      "blob": "6fb8d171624b484deee7e5aea4b73c62b9b6b99d",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_007_20261101.json",
+      "blob": "5fc23fdba7deb4b2e1020ed48d343b82069bd7a6",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_008_20261101.json",
+      "blob": "89803cc36ebe54c3ac39e60e607f309d972694c4",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_009_20261101.json",
+      "blob": "4bf441cdca5155e016eb831787833d5b09a6c0e0",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_010_20261101.json",
+      "blob": "6ffd6e21969455c5791bc3ce8b60bc5851c34284",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_011_20261101.json",
+      "blob": "4a119f2f88edbec7efc6fdadc06b135ed7a5eb9e",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_012_20261101.json",
+      "blob": "af6d5a1180282cbf47bb961d1a68a8b733a94009",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_013_20261101.json",
+      "blob": "95721451caf6ee97a4e3d44cb95369e01fda79ef",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_014_20261101.json",
+      "blob": "dac2a4c3422b9720b2a90c291e029023e227f195",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_015_20261101.json",
+      "blob": "e96fb763c60a201821a2401ea08a5f20b0fb7f39",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_016_20261101.json",
+      "blob": "be2a6eeef98cf3d7e95649744a541c2651cfe3aa",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_017_20261101.json",
+      "blob": "90f1ced00edfac6f8037780212294f4fcc6037d1",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_018_20261101.json",
+      "blob": "4be4b2bd8b22effa36aedb281d9e4ff2929d2ec2",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_019_20261101.json",
+      "blob": "9147884a5aa4672a02b90544aed74eead9e0ec55",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_020_20261101.json",
+      "blob": "93579d9cffab73133792a67b888853105d15ff72",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_021_20261101.json",
+      "blob": "b80cb09fc96853fe2f417bd7ca905d1bacac9384",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_022_20261101.json",
+      "blob": "a3f1c438906531c4d0cd7f4dd5df4b2480e3f4f3",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_023_20261101.json",
+      "blob": "e465e68fc1790638ea67e8bca471fa724043918f",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_024_20261101.json",
+      "blob": "48deeeeb4acc121c33830135d8490a6736a65860",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_025_20261101.json",
+      "blob": "62676b798be0089c8a6d596ff9631797fafd9f1a",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_026_20261101.json",
+      "blob": "b4a16e7ed00928e572c3a1dd75b77107c3963b90",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_027_20261101.json",
+      "blob": "abf9887e010a71bf6e51e7dcac8bd8b00ea3fc0d",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_028_20261101.json",
+      "blob": "04a5852e563f642ebfb6fe7650b403e0b054a478",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_029_20261101.json",
+      "blob": "57a831629b9e3599084dfdfd3c916b35fc563dda",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_030_20261101.json",
+      "blob": "4be9947309dca7c46c08e9b40ec173d0c489ef6d",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_031_20261101.json",
+      "blob": "bf9c037572ff5bfd79837c4b896b2db67ff460fa",
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_032_20261101.json",
+      "blob": "9a2790c8d901fd7afb94f4ec9c01d2ff4bf042b9",
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_033_20261101.json",
+      "blob": "2b3dce279840de23d3fe45f482c55bca2212026a",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_034_20261101.json",
+      "blob": "0b9de04aabc1dbcef4820b8ef49c96ab4e7f92d8",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_035_20261101.json",
+      "blob": "250af244c119e4b1830e8b8d5bcdd23c812aaf76",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_036_20261101.json",
+      "blob": "7e3e03aea13979832fe1b272a2e52e38db65752f",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_037_20261101.json",
+      "blob": "9c9b1552f41f374cbff1d3cdd3c0ccb3c68a4d3a",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_038_20261101.json",
+      "blob": "1a0ec1c0ad71600e9dab990aba52d5274c6d8087",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_039_20261101.json",
+      "blob": "b01c00e43097e270cc2622b5ae000bc8e64cf96a",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_040_20261101.json",
+      "blob": "1fb2fd4d76eb5516610e1e6f79b3897df30ab1b4",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_041_20261101.json",
+      "blob": "fa6caf003d59249715614212cc122817349764bc",
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_042_20261101.json",
+      "blob": "c4f4a8b86ea65af57b6842cb17080c0989e2eec0",
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_043_20261101.json",
+      "blob": "88701fad042fe280777a292e06eb8614d36ea4a5",
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_044_20261101.json",
+      "blob": "628a8f11ee7f9aa245f174e090991899ecc3f96c",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_045_20261101.json",
+      "blob": "9a8684d641c397b578ae46d74428d1931f9950ef",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_046_20261101.json",
+      "blob": "98c3920c865e220dd91db4b1f8d6f05ee736813d",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/READ_BATCH_047_20261101.json",
+      "blob": "d40e973846488b9bd4818af4e417b66357d577bd",
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0001.json",
+      "blob": "d364c88f6778b63652b2b0b029016dbb17192e2e",
+      "status": "added",
+      "additions": 309,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0001.md",
+      "blob": "5a7f9970bc8d8afe7b828ab070326c469da3360a",
+      "status": "added",
+      "additions": 1086,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0002.json",
+      "blob": "0108ade706cb68399e18c503515c83016e021ecf",
+      "status": "added",
+      "additions": 255,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0002.md",
+      "blob": "82c2d0afc8dc3cef815ffa33d3c16e205ce163fc",
+      "status": "added",
+      "additions": 3575,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0003.json",
+      "blob": "0b446f326361ea4744a262e01e5dda6975c3da3e",
+      "status": "added",
+      "additions": 276,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0003.md",
+      "blob": "b1873707ee83db5a59e236da151dd90ec321d4f7",
+      "status": "added",
+      "additions": 2468,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0004.json",
+      "blob": "0fc03653f5b835827c7ecab3d961f74fd6bbc3b1",
+      "status": "added",
+      "additions": 262,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0004.md",
+      "blob": "51e55cc2f2d566563d59c3038339762914c35dd9",
+      "status": "added",
+      "additions": 2470,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0005.json",
+      "blob": "eb17259f20cdf69660226b5b4ae4e7370dc41096",
+      "status": "added",
+      "additions": 235,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0005.md",
+      "blob": "ed49dd50dae05f77f08337b96373ef476c8c5d8d",
+      "status": "added",
+      "additions": 1396,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0006.json",
+      "blob": "12fe318f1a7f7c5331e936b417cef13b1400558d",
+      "status": "added",
+      "additions": 254,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_BUNDLE_0006.md",
+      "blob": "8fedd3fd18c09fb059b1313fb03420d3d44cc53c",
+      "status": "added",
+      "additions": 2380,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_READ_BATCH_0001_20261101.json",
+      "blob": "980155c661feeb20af3663a90cf094da10128c1e",
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_READ_BATCH_0002_20261101.json",
+      "blob": "066ddffcbc08cb34ed8c42cd1ea275d27457fe85",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_READ_BATCH_0003_20261101.json",
+      "blob": "32e9d5d417b5e9b6570c5d71cd1f50d97543b531",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_READ_BATCH_0004_20261101.json",
+      "blob": "b906a16ea469cc981e2b9b195ef0ed6489c614b4",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/exhaustive/documents/DOC_READ_BATCH_0005_20261101.json",
+      "blob": "ece819757e66f175aaff0acce891a8d993fb8561",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "path": "governance/forensic-20261031/resume.json",
+      "blob": "854ec2bbe13406d811298fe2e84804e075db7977",
+      "status": "modified",
+      "additions": 45,
+      "deletions": 24
+    },
+    {
+      "path": "governance/meta-audit-20261101/EVIDENCE_INDEX.md",
+      "blob": "d0937a4ce6ee513e2d1b81f237ee8e33a3de18c1",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "path": "governance/meta-audit-20261101/INDEPENDENT_META_AUDIT.md",
+      "blob": "bb0436720fef84abf275477ec681c9aca0bcfc9b",
+      "status": "added",
+      "additions": 278,
+      "deletions": 0
+    },
+    {
+      "path": "governance/meta-audit-20261101/PRIMARY_EXCERPTS.json",
+      "blob": "d6ec4dedb431abee3674c50c034068bd36d7bba0",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "governance/meta-audit-20261101/TURNING_POINTS.csv",
+      "blob": "c1c0e584ad3a851f46ed78744d4c50849ca4c069",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "path": "governance/meta-audit-20261101/resume.json",
+      "blob": "de9a8061e601d42c726e9f77480abf4e01b9cff2",
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "path": "governance/meta-audit-20261101/verification.json",
+      "blob": "71092daaee65e9eb35d854bcb8f782889ac20d2a",
+      "status": "added",
+      "additions": 105,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/.gitignore",
+      "blob": "46efabb63ba3017c7c4e7fe4250167f18b5af8f7",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/BUILDER_AUTONOMY_E2E_HANDOFF.md",
+      "blob": "9071cdeaf39f34a9eb8c51289987e1ca5e100c34",
+      "status": "added",
+      "additions": 214,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/BUILDER_SITE_E2E_HANDOFF.md",
+      "blob": "be0b6dff5190c5981ade99ccbf03ef3ef4466e7c",
+      "status": "added",
+      "additions": 231,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/CHECKPOINT.md",
+      "blob": "f8074f9dfb753df4ccda188d68a89de6cd02f025",
+      "status": "added",
+      "additions": 610,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/CLAUDE_OPUS_5_5_CHALLENGE_V4.md",
+      "blob": "b49fc2098eb2fcad63ae9d3b77748ce702168550",
+      "status": "added",
+      "additions": 734,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/CODEX_CONTINUOUS_DISCOVERY_HANDOFF_2026-10-12.md",
+      "blob": "6776365a27eab041ae6d8697e2851f66f675daec",
+      "status": "added",
+      "additions": 208,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/CODEX_HANDOFF_V4_2.md",
+      "blob": "b68c321e099eb70c6a026403fbb99cb036737e1e",
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/CONTROL.json",
+      "blob": "c913ffed759707972d605f9dfb5567a87cf09261",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/DISCOVERY_FIRST_V4.md",
+      "blob": "a10f5b1670f620b5b612536fb3962c7bfe0421f1",
+      "status": "added",
+      "additions": 327,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/EDGE_DISCOVERY_METHOD.md",
+      "blob": "f69f7ec7ed424aa4a813bbefc7ab91fd804dc8b5",
+      "status": "added",
+      "additions": 200,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/LIVE.json",
+      "blob": "7b5c4cc2904c27490a78323f0088f0c27fcd4d70",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/README.md",
+      "blob": "75b5ac33651ea1e41218cc2fe9c0642f303f973b",
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/STATE.json",
+      "blob": "9ab3cdf16b03cff333c4de59733eb4d3d89a440b",
+      "status": "added",
+      "additions": 5710,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/STATUS.md",
+      "blob": "be61b59c978095588fc302f1218448b5358f606b",
+      "status": "added",
+      "additions": 126,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/V4_2_SYNTHESIS_AFTER_CLAUDE_AUDIT.md",
+      "blob": "c4a7395af691657621334555890f9bd8332ec579",
+      "status": "added",
+      "additions": 429,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/POLICY.json",
+      "blob": "49ce3435f7b8e2e20812753c5a249053ca945435",
+      "status": "added",
+      "additions": 76,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/REQUIREMENTS.md",
+      "blob": "43d4865665a92f4bfb580d4efb912780bc18343f",
+      "status": "added",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/STATE.json",
+      "blob": "a1db8fcce69afa19cec27f08a2c27076ebfe55ea",
+      "status": "added",
+      "additions": 5532,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/checkpoint_2026-10-15T1328Z.json",
+      "blob": "4bfb32b15f36a30d7b325fed3239a9ae60ec7e53",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/claims/disc-binance-extreme-funding-reversal-l1-v1.owner-manual-20261012-a1.json",
+      "blob": "c28dbde8465b4a77d45f7726627214b3e10a467f",
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/claims/disc-market-sentiment-vix-fear-spike-reversal-l1-v1.owner-interactive-20261015-a1.json",
+      "blob": "9ea6a133d97ccdf470efabec1e8060de3cfdf373",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/claims/disc-monthend-pension-rebalance-spytlt-l1-v1.owner-manual-20261012-a1.json",
+      "blob": "4e97289b94ee8a3d5532ca7510ba6e8aa96d7a6e",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/claims/disc-sector-relative-shock-reversal-l1-v1.owner-manual-20261012-a1.json",
+      "blob": "f7ef515e60cc09bada21a37ebce97eadbacc69c0",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/claims/disc-stockbond-joint-stress-rebound-l1-v1.owner-manual-20261012-a1.json",
+      "blob": "96bc804d09e04299f4a9475bc51c606babf6e483",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/claims/disc-zf-auction-pressure-daily-l1-v1.owner-v42-zf-daily-20261012-a1.json",
+      "blob": "a6a4af022540429c2cf088eb8f80594c701e91bb",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-binance-extreme-funding-reversal-l1-v1.md",
+      "blob": "a95b30170b48cc6d94f73fd110ce6b1c91d26e94",
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-binance-extreme-funding-reversal-l1-v1.result.json",
+      "blob": "fe77e8bcd8bde4a682859468ca4484e0e05238e0",
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-binance-extreme-funding-reversal-l1-v1.run.py",
+      "blob": "250f88c8d60f46decf3b7c2f9945585ee49f660b",
+      "status": "added",
+      "additions": 325,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v0.acquisition.py",
+      "blob": "67eb876c4500a99639f2648bcecfa2821f8f6b8f",
+      "status": "added",
+      "additions": 30,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v0.manifest.json",
+      "blob": "a08dcf4b1b17b068506b45ad1dc1569e5bb9bdd6",
+      "status": "added",
+      "additions": 370,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v0.md",
+      "blob": "cebfb715d00875fe777946fe3fb5b403830bed56",
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v0.result.json",
+      "blob": "cb1d295f2bf6b1384c19c98320a38e8c52435cb6",
+      "status": "added",
+      "additions": 1009,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v1.contract.json",
+      "blob": "e1d6273d00bd4e5b7d3cf521dd5a1d0ce8e8857a",
+      "status": "added",
+      "additions": 122,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v1.manifest.json",
+      "blob": "015ef628acca1ae86956c7ed511bcb123411d4fb",
+      "status": "added",
+      "additions": 369,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v1.result.json",
+      "blob": "de5812f29f6de130f796199f43c88e416d38f56f",
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v2-reader.contract.json",
+      "blob": "4784e9af2b22cac19d229fd6dc42bab567575358",
+      "status": "added",
+      "additions": 126,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v2-reader.manifest.json",
+      "blob": "0efe6cfa4550a319d886a50e1e2069736506e20c",
+      "status": "added",
+      "additions": 376,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v2-reader.result.json",
+      "blob": "44a792e222f5cd763dcf1becdab9a6eb4d728286",
+      "status": "added",
+      "additions": 874,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-prospective-oos-v1.md",
+      "blob": "b0c75dfbe0c641a4b68d8ae914dcfdd4656bffef",
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-prospective-oos-v1.register.json",
+      "blob": "aee888228843bee6281b5cd7fde42d1047de248c",
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.md",
+      "blob": "c62b759ff7337a340282d04c9103fcd5b1cc89a8",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.original_calculation.py",
+      "blob": "a24fb2296061f1044d1c6ea007402c65639b631c",
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.original_capture.py",
+      "blob": "19abb16d8980003f808132d10c2e8fe570ac0e7a",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.quality.json",
+      "blob": "6e56218941825491122d6ab6b860999da21b808d",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.result.json",
+      "blob": "a28ff8775ffb9233a788f79d7a487ba4631d3f92",
+      "status": "added",
+      "additions": 708,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-debt-release-l1-v1.md",
+      "blob": "4c79b7076f899235ef94536cf2f558918afe414e",
+      "status": "added",
+      "additions": 165,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v0.acquisition.py",
+      "blob": "bc11d9c4278f32467e796e27779f310c5b780395",
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v0.manifest.json",
+      "blob": "523c4f7c94143fb666202f1bd94ef2f811a19419",
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v0.md",
+      "blob": "9ec7110f6c53c321bc9fa2eaa71b948955af5a44",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v0.result.json",
+      "blob": "5eb8efe8452a7a4a47491f1948b4947c2d92ecac",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v1-public-daily-route.md",
+      "blob": "ef4ef11f083d1b43dc8e1d3dcf2cbb50ec8ea4cb",
+      "status": "added",
+      "additions": 116,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v1-public-daily-route.result.json",
+      "blob": "9f64f51a144087b2aeae2b56d9ac0ce176c8a57f",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-cftc-es-leveraged-extremes-l1-v1.md",
+      "blob": "32bf98ed4274000388e86942540bf3b75809a3be",
+      "status": "added",
+      "additions": 148,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-cftc-es-leveraged-extremes-l1-v1.result.json",
+      "blob": "4008cd576a29da0d776522c0835d37ae55ed4644",
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-vix-fear-spike-reversal-l1-v1.md",
+      "blob": "743a983cfe93db5f359f4cba8b9e6647df067841",
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-vix-fear-spike-reversal-l1-v1.result.json",
+      "blob": "06e9e5f6bdcaff00099f1c8f87884c8e0a592c31",
+      "status": "added",
+      "additions": 63,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-monthend-pension-rebalance-spytlt-l1-v1.md",
+      "blob": "dfd4edcea8aa585f8b3b07355bb6961681976318",
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-monthend-pension-rebalance-spytlt-l1-v1.result.json",
+      "blob": "cb7805a102bcfc35d32a60932e560b6298c767ef",
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-monthend-pension-rebalance-spytlt-l1-v1.run.py",
+      "blob": "821539090569f1d59724c8c69f397197a5d8bda2",
+      "status": "added",
+      "additions": 308,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-russell-deletion-calendar-basket-l1-v1.md",
+      "blob": "7250e20d06e7aa302ed3eaed4eae3cba41869e65",
+      "status": "added",
+      "additions": 89,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-sec-form4-eod-l1-v0.md",
+      "blob": "caae71d8d85a44bda4af4f5f297a02d5e5dbac6e",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-sec-form4-eod-l1-v0.result.json",
+      "blob": "33ca4a6b31352b9d94b84781b42166f9cd6b06ff",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-sector-relative-shock-reversal-l1-v1.md",
+      "blob": "aea994ef19eb564f46287009b0dec84e09a117ef",
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-sector-relative-shock-reversal-l1-v1.result.json",
+      "blob": "03c0176a3363d1980050d43f44712dd42752b551",
+      "status": "added",
+      "additions": 207,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-sector-relative-shock-reversal-l1-v1.run.py",
+      "blob": "9f25371e90ea9ca64e41ee6450dc9771978094df",
+      "status": "added",
+      "additions": 337,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-stockbond-joint-stress-rebound-l1-v1.md",
+      "blob": "7c5eda13d5b6c079cdd7d454f2ff33333fff7174",
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-stockbond-joint-stress-rebound-l1-v1.result.json",
+      "blob": "b4b0460483e1c978d2cc3202df788c0f6a7e5368",
+      "status": "added",
+      "additions": 135,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-stockbond-joint-stress-rebound-l1-v1.run.py",
+      "blob": "09e5a686579b74499504191e0dc04f33553b4339",
+      "status": "added",
+      "additions": 285,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-treasury-5y-auction-concession-l1-v1.md",
+      "blob": "cb43c8cfb25feae97276093632789c7ee40e93c2",
+      "status": "added",
+      "additions": 121,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-treasury-5y-auction-concession-l1-v1.result.json",
+      "blob": "1d5722b472261b0b828b4009a435d2ea3b291be3",
+      "status": "added",
+      "additions": 100,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-cef-drip-discounted-issuance-prospective-l1-v1.md",
+      "blob": "923ea7897fa171539887fb402724590dcc11dc3b",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-cef-optional-cash-discount-tyg-prospective-l1-v1.md",
+      "blob": "6efba53dfdfacee97ca4cd290cd59efb939e3107",
+      "status": "added",
+      "additions": 133,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-cef-rights-stepup-prospective-l1-v1.md",
+      "blob": "0c2d4bb089160db91ae39aa04bc7eb1eaeb44ad7",
+      "status": "added",
+      "additions": 154,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-etf-liquidation-nav-convergence-prospective-l1-v1.md",
+      "blob": "8670c2b7efaa35d6181d9d2e7ce8ac3571edf69a",
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-issuer-oddlot-priority-prospective-l1-v1.md",
+      "blob": "929f7b2bd87c80960c854b42e2b1d3ac71c74dbe",
+      "status": "added",
+      "additions": 103,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-reverse-split-cash-in-lieu-prospective-l1-v1.md",
+      "blob": "efe60aac93141e3277868860ddc9487ad8735cc5",
+      "status": "added",
+      "additions": 106,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-reverse-split-cash-in-lieu-prospective-l1-v2.md",
+      "blob": "164a38e964cb196c483aefe99d98b64431490e04",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-reverse-split-round-up-prospective-l1-v1.md",
+      "blob": "b34a678e55e1b3f1841e8a7aadee731145c0ea47",
+      "status": "added",
+      "additions": 92,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-reverse-split-round-up-prospective-l1-v2.md",
+      "blob": "70d94dda122ce86433cfca2b5a4e03488ba34d5d",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-spac-redemption-floor-prospective-l1-v1.md",
+      "blob": "945e6cdd4a5179efbbbd301783665ea96c6e879c",
+      "status": "added",
+      "additions": 86,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-us-spinoff-mandate-disposal-prospective-l1-v1.md",
+      "blob": "c404e98cfd6fe94c5ad1f414d662f879fd97c137",
+      "status": "added",
+      "additions": 139,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-zf-auction-pressure-daily-l1-v1.md",
+      "blob": "b21a860a6568935c98e8f93376e7c081ef3a2662",
+      "status": "added",
+      "additions": 171,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/experiments/disc-zf-auction-pressure-daily-l1-v1.result.json",
+      "blob": "91c4aa4c55828aaaa6ce7f68e4264c3453ed8917",
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/pass_2026-10-11.json",
+      "blob": "3320918659eaa1f38abd3812a534cdd3cfd05258",
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/aitx-8k-ae-admission-2026-10-15.json",
+      "blob": "381edc11d4439c762f89e0279c01ff17a1e9067c",
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/armlogi-roundup-pre-t0-quarantine-2026-10-15.json",
+      "blob": "db08ec41e1979ffcb3783318ab848a5e811cec21",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/calamos-497-ae-admission-2026-10-15.json",
+      "blob": "ae5561ba4369d59189ff3890b4f66e58421195b9",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/cfe-vix-l2-zero-cost-access-2026-10-12.md",
+      "blob": "6299a9f84afd3bc6bb7cffc272cdddf9b39b2b31",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/evotec-6k-ae-admission-2026-10-15.json",
+      "blob": "eb9f4d58c3fd66ceaa0af1bfcc698a7812b72446",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/fortunex-8k-ae-admission-2026-10-15.json",
+      "blob": "c137248901491bc3db4b0a5ce49484ee64c7fdc9",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/france-fiscal-seed-overlap-l0-2026-10-14.json",
+      "blob": "817e607ba58a8482e8b79de77c97dda9b1129af0",
+      "status": "added",
+      "additions": 342,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/france-oat-bund-l1-rights-block-2026-10-12.md",
+      "blob": "850fc191e8c7672f54b58ad94d6c436c228f5dc8",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/france-oat-bund-l1-source-pair-2026-10-12.md",
+      "blob": "39c0d26d425865fff7bf38b14ab149bae7b59b7b",
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/hcti-reverse-split-post-t0-watch-2026-10-15.json",
+      "blob": "5a593e11423bb0704e16eca7b94da7b377a45057",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/hdfc-6k-ae-admission-2026-10-15.json",
+      "blob": "c66de65275975661dfbf21499d58a7ece97ad1f7",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/hurricane-forecast-insurance-source-l0-2026-10-13.json",
+      "blob": "8b50ff0bfad4fab85652afd03317bda1e793be89",
+      "status": "added",
+      "additions": 161,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/hurricane-insurer-prospective-feasibility-2026-10-13.json",
+      "blob": "b4b2f86914574fd007de7d7f455f71a4d2ec2421",
+      "status": "added",
+      "additions": 142,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/ibic-etf-liquidation-pre-t0-exposure-2026-10-15.json",
+      "blob": "afe2ad27b5ea326ac33d63bdecf777a9562c1049",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/jagx-duebill-primary-clock-followup-2026-10-15.json",
+      "blob": "31a7bf1de003171df73cc68f637adc8bd076d3b3",
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/market-sentiment-cftc-es-leveraged-extremes-l0-2026-10-14.json",
+      "blob": "ace5d4305fa69e517fd7e9a15d30297323e2d427",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/market-sentiment-cot-access-followup-2026-10-14.json",
+      "blob": "83d7c0834cf8d2d62b6184f79f5760d4ab54ea29",
+      "status": "added",
+      "additions": 303,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/market-sentiment-cot-clock-l0-2026-10-14.json",
+      "blob": "75c3dc83e880e096f72b4b77ae944f5037eeda5c",
+      "status": "added",
+      "additions": 379,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/market-sentiment-vix-fear-spike-reversal-l0-2026-10-14.json",
+      "blob": "530662b1a651b729dd2fd1cc5a439c40c0146d5f",
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/medtronic-exchange-offer-ae-admission-2026-10-15.json",
+      "blob": "d30411afe40c93e2194b2843891ba9ee3d49bea5",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/municipal-discount-tax-clientele-l0-and-aitx-admission-2026-10-15.json",
+      "blob": "ac8a73ea47495581662b2f795e2ff612850e8066",
+      "status": "added",
+      "additions": 423,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/nomura-6k-ae-admission-2026-10-15.json",
+      "blob": "767cebfa3322525d7fe178a544734e2e97e32150",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/permissionless-liquidation-service-l0-2026-10-14.json",
+      "blob": "791d491b96d357e6f8723efb4142dd9951ce8958",
+      "status": "added",
+      "additions": 307,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/pharming-6k-ae-admission-2026-10-15.json",
+      "blob": "e7854d75510d0fe98ec6ae4464919f07a7dd1306",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-amplitech-and-oddlot-feed-2026-10-13.json",
+      "blob": "13aa8cf47a6c29e814f47c8eaf3b729bcaedac7d",
+      "status": "added",
+      "additions": 318,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-and-convertible-flow-l0-2026-10-13.json",
+      "blob": "bbcd6535b006c085eb822943450eb2b79f0c7dde",
+      "status": "added",
+      "additions": 256,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-and-lockup-design-2026-10-13.json",
+      "blob": "24a318bde3e920c64d5670a9fd43c94714fdb386",
+      "status": "added",
+      "additions": 8755,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-and-spinoff-flow-l0-2026-10-14.json",
+      "blob": "1143f04ed5ffab96163a947e9ecaec3cb9f9507b",
+      "status": "added",
+      "additions": 280,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-calamos-sktelecom-fortunex-2026-10-15.json",
+      "blob": "43a7b3ee17d22ab3051c75475e38d1246bf0c435",
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-codiagnostics-amplitech-bound-2026-10-13.json",
+      "blob": "e94e2a2380324921a6648d1f1367e8e99c691e0b",
+      "status": "added",
+      "additions": 199,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-fusion-bioaffinity-2026-10-13.json",
+      "blob": "df5888b561a176e7b223999de6d1a5b0b12efba2",
+      "status": "added",
+      "additions": 209,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-hdfc-skhynix-evotec-2026-10-15.json",
+      "blob": "e6ab9f3de8e9fb0abe950fe3df406cb80fbbc3b8",
+      "status": "added",
+      "additions": 81,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-invesco-497k-minimed-2026-10-13.json",
+      "blob": "cd4be33c85b8870ddc2bb3fe6e1fc3c92985032b",
+      "status": "added",
+      "additions": 257,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-invesco-management-supplement-2026-10-13.json",
+      "blob": "7039ab861377a6bbd2a3720bf44534cf51fc623b",
+      "status": "added",
+      "additions": 239,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-liquidia-2026-10-14.json",
+      "blob": "2899530720a55e0ad33872d804db9e0f0a7d9f9d",
+      "status": "added",
+      "additions": 466,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-mitesco-adagio-2026-10-13.json",
+      "blob": "14b848f7016ec12923066718bca1624dc3b194ca",
+      "status": "added",
+      "additions": 210,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-news-corp-2026-10-14.json",
+      "blob": "450f65ff9d55e35406e28a5c5c9c07d18757d068",
+      "status": "added",
+      "additions": 569,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-nomura-2026-10-15.json",
+      "blob": "514eb944cae9170753997e127eb44d57c186072e",
+      "status": "added",
+      "additions": 387,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-santander-pharming-transocean-verastem-2026-10-15.json",
+      "blob": "0a9fe7e36e010013f4a51aac68d8664bfa859c19",
+      "status": "added",
+      "additions": 96,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-admission-xponential-conditional-rights-2026-10-13.json",
+      "blob": "02361db3f150928a335f69888ad1ef6e9d31c7de",
+      "status": "added",
+      "additions": 241,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/prospective-feed-check-2026-10-12T2106Z.json",
+      "blob": "953eb0cf19c725fabf96a9826ba1cfa2e42bf033",
+      "status": "added",
+      "additions": 106,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/reverse-split-post-t0-ordering-kndi-skin-2026-10-15.json",
+      "blob": "e5e4722d7b8539e34ea2e722b8995e442b97a818",
+      "status": "added",
+      "additions": 79,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/russell-deletion-calendar-preflight-2026-10-13.json",
+      "blob": "c181afd11fc40e6d5fc7223437cc041747620feb",
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/russell-deletion-forced-flow-l0-2026-10-12.json",
+      "blob": "d558c979133f6ef8da0beb2e0365baf42b9c2973",
+      "status": "added",
+      "additions": 78,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/russell-deletion-yahoo-route-rights-preflight-2026-10-15.json",
+      "blob": "a28a6be9011209740770b3a562b4ebbaaa6ec5bf",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/santander-6k-ae-admission-2026-10-15.json",
+      "blob": "aaf94ff9238a37fdaeffaa584fffa1a9504aeaf4",
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/santander-coco-call-convergence-l0-2026-10-15.json",
+      "blob": "ecc77a10029e9e548ae9a931ddaba9a51960aea8",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/santander-coco-redemption-convergence-l0-2026-10-15.json",
+      "blob": "b860753b3b4db05e376781944833194ab2060560",
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/savings-book-entry-value-route-park-and-asml-admission-2026-10-15.json",
+      "blob": "6d8ba1717fa4a561eb1126ac31d62bf725e3fc75",
+      "status": "added",
+      "additions": 531,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/savings-calendar-l1-preparation-and-valaris-scope-2026-10-15.json",
+      "blob": "6bfc723cbca27504985dcc648aa66f60f135252f",
+      "status": "added",
+      "additions": 498,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/sec-form4-census-reuse-2026-10-12.md",
+      "blob": "dc865fff747bf6b8a6f69178b12edc2bef90ec49",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/sk-hynix-6k-ae-admission-2026-10-15.json",
+      "blob": "b84d5d18f07a0b9217ab7799d80d841a7fc5d423",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/sk-telecom-6k-ae-admission-2026-10-15.json",
+      "blob": "12cf8bae3c114eb4c5c9a914ef5b00ab1bd0389d",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/skinhealth-reverse-split-ae-admission-2026-10-15.json",
+      "blob": "983962a701b7f47c3c0c69382fff9b4c3b4b854a",
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/skyai-precommencement-self-tender-watch-2026-10-15.json",
+      "blob": "7d17cf26055e98a5ef537068cb4db2d778ed3348",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/source-gap-resolution-valaris-hdfc-2026-10-15.json",
+      "blob": "af59247363f0251bb7f1f0c0b0e80999bf6998b8",
+      "status": "added",
+      "additions": 76,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/spac-oct15-redemption-deadlines-pre-t0-quarantine-2026-10-15.json",
+      "blob": "206c72950902b2d7e8b85255c16c80f355e57c59",
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/spinoff-clock-price-feasibility-2026-10-14.json",
+      "blob": "48edc490153376a67b9e11c98f058e81a6901f8d",
+      "status": "added",
+      "additions": 265,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/tenaya-reverse-split-post-t0-watch-2026-10-15.json",
+      "blob": "b148389c2a9bb401429b2911f79e979378657cc1",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/transocean-defm14a-ae-admission-2026-10-15.json",
+      "blob": "66c238655f7aad68b1cf81b2856867ecc2bed8c7",
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/treasury-auction-5y-public-proxy-l0-2026-10-14.json",
+      "blob": "1411a994a647328bc8ba01412e71ecd9226e1640",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/trump-policy-customs-clock-l0-2026-10-14.json",
+      "blob": "b0de605b479652ea980592316a7380675d9cf928",
+      "status": "added",
+      "additions": 326,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/tyg-optional-cash-clock-gate-2026-10-15.json",
+      "blob": "a2b8aee28bd3554db7e49d80705695b7195c81ee",
+      "status": "added",
+      "additions": 63,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-cef-drip-discounted-issuance-l0-route-2026-10-12.json",
+      "blob": "e03c21119b6d8dd5d7288179ce78cf332213274c",
+      "status": "added",
+      "additions": 141,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-cef-optional-cash-discount-l0-2026-10-15.json",
+      "blob": "ea301c22138a3602169ad8ddee566d1edf353829",
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-cef-periodic-nav-tender-l0-2026-10-12.json",
+      "blob": "2b6c60beeaccb3510a0ba609511ca7adae41c197",
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-cef-periodic-nav-tender-route-2026-10-12.json",
+      "blob": "f7a7771f3dc9a9e634ee974faa332e7c2ecc7dc7",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-cef-rights-stepup-l0-2026-10-15.json",
+      "blob": "402baa5803eb80dd3b427bfcd4007a56841d6497",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-etf-liquidation-nav-convergence-l0-2026-10-12.md",
+      "blob": "05b7239594ce2d2c17b60912063108828671b88e",
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-exchange-traded-debt-full-call-l0-2026-10-12.json",
+      "blob": "0d2ff9d868e6f7f2d5be5139ca76b6dae81bad5e",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-fda-recall-disclosure-diffusion-l0-2026-10-12.json",
+      "blob": "8a2ca1dae2e51a39615caf9e8ea1ab5416f66609",
+      "status": "added",
+      "additions": 88,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-fda-recall-public-clock-followup-2026-10-15.json",
+      "blob": "05cfde7278e6e0ae17a51afc5b6de2ba571b657b",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-ipo-lockup-clock-and-supply-l0-2026-10-13.json",
+      "blob": "a904219bc0c657a1f4433bfffb982f8038e16662",
+      "status": "added",
+      "additions": 163,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-issuer-oddlot-priority-anebulo-calibration-2026-10-12.md",
+      "blob": "0637763e48e9ad08c0d455eb464297c083b0495a",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-issuer-oddlot-priority-l0-2026-10-12.md",
+      "blob": "4cca0db6a5ff4c13c139a7ff93acbf64c9f5f44d",
+      "status": "added",
+      "additions": 122,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-merger-statutory-appraisal-l0-2026-10-12.json",
+      "blob": "6ed1be01e1841feed17ebd5d2eab52003abcbefc",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-nyse-algorithmic-retail-access-l0-2026-10-12.md",
+      "blob": "ee2340e3b844f972d12993b5ab1b12021f63c95c",
+      "status": "added",
+      "additions": 108,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-retail-liquidity-priority-l0-2026-10-12.json",
+      "blob": "5939ce5ddbeda09e2ae073c12a3ce14b677e221d",
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-reverse-forward-forced-cashout-l0-2026-10-12.json",
+      "blob": "3d234ce15a59367250da5398fcc27c6fa6485792",
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-reverse-split-cash-in-lieu-l0-2026-10-12.md",
+      "blob": "32a40b5df082fa4a281ca4b2f4bced0c97aaefeb",
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-reverse-split-round-up-l0-2026-10-12.md",
+      "blob": "47e2ec0ba92553c920291413568cfb134d6864b4",
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-rights-offering-oversubscription-l0-2026-10-12.md",
+      "blob": "33c868859eada2fed23efa418047be74536eae58",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-savings-bond-calendar-l0-2026-10-14.json",
+      "blob": "9ad478e8e674d1cc527b383e308db2975202a03b",
+      "status": "added",
+      "additions": 322,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-savings-bond-calendar-legal-followup-2026-10-14.json",
+      "blob": "9e7cb883339991045724150fd4ecdde0c6b5cded",
+      "status": "added",
+      "additions": 57,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-spac-redemption-floor-l0-2026-10-12.md",
+      "blob": "4857751ef283c6d88eb57a7db5b820bf631bfc25",
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-special-stock-dividend-duebill-jagx-l0-2026-10-15.json",
+      "blob": "715bf2f70cf712a4d73dc80493ac15f1e9f65ea9",
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-spinoff-mandate-disposal-route-2026-10-15.json",
+      "blob": "822b35dd66fbd4cd0f033b90044147106289769d",
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/us-transferable-rights-forced-selling-l0-2026-10-12.json",
+      "blob": "2100bbac56f81d5d6684f4f01970d507e5556612",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/verastem-8k-ae-admission-2026-10-15.json",
+      "blob": "82d69815216151ab9bb7fa3e1532128f3b4a973a",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/vix-fear-spike-fred-bulk-recovery-2026-10-15.json",
+      "blob": "595e9065714c60895238e57cf277c5013219636e",
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/whlrd-holder-redemption-monthly-l0-2026-10-15.json",
+      "blob": "a89630144d4d872357210598408e322ceadfea23",
+      "status": "added",
+      "additions": 81,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/wti-producer-hedging-pressure-free-futures-route-2026-10-12.md",
+      "blob": "27695e9605c5455b5df3d4cac41f2a7748f463a8",
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/qualifications/wti-producer-hedging-pressure-l0-2026-10-12.md",
+      "blob": "024fb1c0fcf6908c28f052e7c368287b5db67bb6",
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/v4_2_pilot/README.md",
+      "blob": "6d7a88d2a325c5d0b1007582bad46f92b5e22f6a",
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/v4_2_pilot/disc-cfe-vix-term-premium-l1-v0.md",
+      "blob": "9f86f3e2725a5dd48f05169c2de6fab85bb90838",
+      "status": "added",
+      "additions": 139,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/v4_2_pilot/disc-france-oat-bund-l1-v0.md",
+      "blob": "9324b4fad5deefc628bd18eb1bf52849e6773547",
+      "status": "added",
+      "additions": 140,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/v4_2_pilot/disc-sec-form4-eod-l1-v0.md",
+      "blob": "35ac87cff2ce99b153693bd03f576e74fb3dde8a",
+      "status": "added",
+      "additions": 136,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/discovery/v4_2_pilot/disc-us-savings-bond-calendar-l1-v0.md",
+      "blob": "6626d0ff10a2928c0a93f1a4e4f334632e2262ba",
+      "status": "added",
+      "additions": 81,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/e2e/site/SITE_CANARY_20261012_1246_6DCE23A9.json",
+      "blob": "1590a312b64536b05d43556a4a752035fc85404d",
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/protocols/smard-2025-fixed-hours-proxy-v1.json",
+      "blob": "6037b4e6330e89fa6c49ff1f91f690375df41672",
+      "status": "added",
+      "additions": 92,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/protocols/smard-2025-solar-noon-evening-proxy-v1.json",
+      "blob": "dda8caf360b456e44b8ea434d8fb3a41c0aad97c",
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/1a9da9ccf2d5f0574dd7544a4f1e540b198bbdfa0039aa90da8d70edfaccf814/receipt.json",
+      "blob": "c037aa408e501428d2114f54a6e0c1c574da1284",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/1a9da9ccf2d5f0574dd7544a4f1e540b198bbdfa0039aa90da8d70edfaccf814/stderr.bin",
+      "blob": "30a117fb619251f08ad9e4a264643dfd38808cf0",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/1a9da9ccf2d5f0574dd7544a4f1e540b198bbdfa0039aa90da8d70edfaccf814/stdout.bin",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/36da4ff66aac906cc6fd296de97482cc791b8e4d569f0c45620edc9a727f4f49/input-manifest.json",
+      "blob": "0babb68bc369e324223f71cc77d35770038782a7",
+      "status": "added",
+      "additions": 378,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/36da4ff66aac906cc6fd296de97482cc791b8e4d569f0c45620edc9a727f4f49/inputs.jsonl",
+      "blob": "6e681c9cb697722e580d6aabb737009536e6a259",
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/36da4ff66aac906cc6fd296de97482cc791b8e4d569f0c45620edc9a727f4f49/receipt.json",
+      "blob": "f6c79c620966714086d42863ebef2ec9606f6ee1",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/36da4ff66aac906cc6fd296de97482cc791b8e4d569f0c45620edc9a727f4f49/stderr.bin",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/receipts/36da4ff66aac906cc6fd296de97482cc791b8e4d569f0c45620edc9a727f4f49/stdout.bin",
+      "blob": "3452266c9b762126af71e39d1507b49ecb76f152",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/research_seeds/france_fiscal_political_stress_l0.md",
+      "blob": "b13b158a9e0075fe35f99d5386862f72207e9535",
+      "status": "added",
+      "additions": 91,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/research_seeds/market_sentiment_dislocation_l0.md",
+      "blob": "1c79560a5a5219da377a3a016d2a001945a670cb",
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/research_seeds/trump_policy_event_transmission_l0.md",
+      "blob": "73adea0b60aa987b96506fbe2f3b8424ff69c0a7",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/results/smard-2025-solar-noon-evening-proxy-v1.json",
+      "blob": "3452266c9b762126af71e39d1507b49ecb76f152",
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/MACRO_POLITICAL_RESEARCH.json",
+      "blob": "ef5bfc4dee9b951c9e3f1394d19083e910376f4c",
+      "status": "added",
+      "additions": 142,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/SOURCE_INVENTORY.json",
+      "blob": "6ea2fdddbc67fe05373ab054813b93c08788c1b0",
+      "status": "added",
+      "additions": 379,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/bitmex_api_metadata_20261011.json",
+      "blob": "ab3ea98e55504b9fae94d53c1400a694e5d3bb49",
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/bitmex_catalogue_20261011.json",
+      "blob": "5d4e811f8a4a983a14f5e83286d171347addcaa5",
+      "status": "added",
+      "additions": 4404,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/federal-register-clock-metadata-20261011.json",
+      "blob": "cb69f7c89255203d9c60f7f492a562c7365f8e0f",
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/macro-primary-document-receipts-20261011.json",
+      "blob": "46d2df73ee9dd384d3a64f888aa1b90080e23f2e",
+      "status": "added",
+      "additions": 113,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/metadata_receipts_20261011.json",
+      "blob": "a85ff8ed5d79a1d4a6a86491502ba3270318bcde",
+      "status": "added",
+      "additions": 665,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/smard-2025-header-manifest.json",
+      "blob": "7c9ed818e7ff0911fcfe97feb29b9ad15602d982",
+      "status": "added",
+      "additions": 603,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/smard-endpoint-docs.json",
+      "blob": "59311d081cac8a310b39c0659d463d6cb2ad26c7",
+      "status": "added",
+      "additions": 77,
+      "deletions": 0
+    },
+    {
+      "path": "research/edge_lab/sources/smard-source-metadata.json",
+      "blob": "39f99e463ddff0171fbba7f8c7d482077b40c7f8",
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    }
+  ],
+  "errors": []
+}
