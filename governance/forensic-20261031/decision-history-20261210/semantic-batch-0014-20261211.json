@@ -1,0 +1,601 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned patch scanned programmatically, excerpts retained; not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "7e23fcc8a50b956afc9b14f07428884e72f168b7",
+  "commit_review": {
+    "count": 13,
+    "cumulative_count": 320,
+    "rows": [
+      {
+        "sha": "af1157224fbf8e8296307d71f20fed49dd30c2d3",
+        "utc": "2026-09-17T16:10:58Z",
+        "parents": "4aad7250a3a73a40152e67aa0da18c69bb459ca7",
+        "title": "governance: freeze window-specific calendar and serial dependence contract",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_WINDOW_SPECIFIC_CALENDAR_SERIAL_DEPENDENCE_CONTRACT_2026-09-17.md",
+              "patch_chars": 14233,
+              "added_lines": 154,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 WINDOW-SPECIFIC CALENDAR / SERIAL DEPENDENCE CONTRACT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL CONTRACT — EXACT JOINT RESAMPLING / BLOCK-HORIZON RULE STILL OPEN  ",
+                "+**Parents:** `D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_BREACH_FREQUENCY_Q_SELECTION_RETIREMENT_AMENDMENT_2026-09-17.md`, `D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md`",
+                "+This contract closes the architecture of the joint dependence problem for breach-frequency calibration. It recognizes that common market/session shocks can dominate cross-sectional dependence and that rolling ADV construction creates a **window-specific serial dependence horizon**. It does not yet choose a numerical calendar block length, bootstrap implementation, HAC/mixing model, `BETA_LIQ_MAX`, `TAU_BETA`, `ALPHA_BETA`, candidate windows, provider values, D05 counts or Form-4 outcomes.",
+                "+No candidate-window breach results or available-capacity counts are consumed by this contract.",
+                "+## 1. Dependence is window-specific, not a common scalar correction",
+                "+For candidate lookback `W`, calibration anchor session `t`, security lineage `i`, and normalized lambda endpoint `x`, let:",
+                "+`I_i,t(W,x) = 1{ L_bar_x(E_i,t(W)) > EPSILON_ADV_BAR }`.",
+                "+The uncertainty of the weighted breach estimator is not governed by one universal effective-sample multiplier shared across candidate windows.",
+                "+The rolling predictor `ADV_NOTIONAL(W,t)` changes the dependence structure itself. Longer windows mechanically reuse more of the same historical market observations across neighboring calibration anchors.",
+                "+Therefore the authority-bearing uncertainty construction must be indexed by `W`:",
+                "+`UCB_W(x) = JOINT_DEPENDENCE_UCB(W, x, frozen calibration panel, frozen dependence contract)`.",
+                "+A shorter-window uncertainty estimate may not be reused for a longer window merely because the sample contains the same anchor dates.",
+                "+- `BREACH_DEPENDENCE_IS_WINDOW_SPECIFIC`",
+                "+- `ONE_COMMON_NEFF_REQUIRES_SEPARATE_PROOF`",
+                "+## 2. Mechanical influence span of one breach observation",
+                "+At anchor `t`, the `W`-session ADV predictor consumes the `W` completed regular sessions ending at `t`, and its prediction target is the immediately following regular session `t+1`.",
+                "+Neighboring breach observations can therefore share raw inputs even before any economic or market-regime serial dependence is considered.",
+                "+Any block/resampling/bandwidth construction claiming to absorb the deterministic rolling-window overlap must not use a dependence horizon shorter than the structural overlap requirement without an independent theorem proving validity.",
+                "+`H_OVERLAP(W)` is a **minimum structural horizon**, not a claim that all dependence vanishes after `W+1` sessions."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "536122c4b41996afab8fd0c71ee700ce9fa5fcf6",
+        "utc": "2026-09-17T16:11:21Z",
+        "parents": "af1157224fbf8e8296307d71f20fed49dd30c2d3",
+        "title": "governance: checkpoint window-specific joint dependence",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_WINDOW_SPECIFIC_JOINT_DEPENDENCE_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 4795,
+              "added_lines": 76,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — WINDOW-SPECIFIC JOINT DEPENDENCE — 2026-09-17",
+                "+**Parents:** `BLUE_ROUTE_B_BETA_MULTIPLICITY_DEPENDENCE_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_WINDOW_SPECIFIC_CALENDAR_SERIAL_DEPENDENCE_CONTRACT_2026-09-17.md`",
+                "+This addendum controls where more recent/specific than prior liquidity/breach checkpoints.",
+                "+`governance/D05A_D09_WINDOW_SPECIFIC_CALENDAR_SERIAL_DEPENDENCE_CONTRACT_2026-09-17.md`.",
+                "+## 2. Joint-dependence state",
+                "+Current state is now:",
+                "+`BREACH_JOINT_DEPENDENCE_CONTRACT = STRUCTURALLY_CLOSED / NUMERICAL_METHOD_NOT_YET_CONSUMABLE`.",
+                "+The unresolved remainder is no longer whether common-session, serial-overlap and corporate dependence matter. They all matter and must be represented.",
+                "+Still open are the exact numerical/mathematical implementation of the joint construction and its UCB/capacity consequences.",
+                "+## 3. Dependence is window-specific",
+                "+For every frozen candidate `W`, breach uncertainty and capacity must be evaluated under a `W`-specific dependence rule.",
+                "+Rolling ADV creates a raw-data influence span:",
+                "+`W+1` is not asserted to be the complete dependence horizon. Common market/regime persistence can extend dependence beyond that span.",
+                "+Longer windows may not inherit shorter-window precision or block length by convenience.",
+                "+## 4. Calendar/session dependence is a first-class axis",
+                "+Common market liquidity shocks can synchronize breaches across otherwise unrelated corporate groups.",
+                "+- security-date pair count is not authority-bearing capacity;",
+                "+- row-level independence is forbidden;",
+                "+- if calendar blocks are used, the full eligible cross-section for each session/block is kept synchronized;",
+                "+- distinct-date/calendar information is a required capacity dimension."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "257d7ab0f8a97e4eb3090887ad6c4de81779b627",
+        "utc": "2026-09-18T00:18:28Z",
+        "parents": "536122c4b41996afab8fd0c71ee700ce9fa5fcf6",
+        "title": "governance: freeze non-overlap thinning and common calibration target",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_NONOVERLAP_THINNING_COMMON_CALIBRATION_TARGET_CONTRACT_2026-09-18.md",
+              "patch_chars": 12632,
+              "added_lines": 173,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 NON-OVERLAP THINNING / COMMON CALIBRATION TARGET CONTRACT — 2026-09-18",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL CONTRACT — EXACT THINNING PHASE / DESIGN WEIGHTS / RESIDUAL BLOCK RULE STILL OPEN  ",
+                "+**Parents:** `D05A_D09_WINDOW_SPECIFIC_CALENDAR_SERIAL_DEPENDENCE_CONTRACT_2026-09-17.md`, `D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_BREACH_FREQUENCY_Q_SELECTION_RETIREMENT_AMENDMENT_2026-09-17.md`",
+                "+This contract removes deterministic rolling-window overlap from the authority-bearing calibration design where feasible, while preventing window-specific date sampling from changing the calibration estimand or support. It does not choose numerical windows, persistence horizons, block lengths, participation values, breach tolerances, provider values, or Form-4 outcomes.",
+                "+No candidate-window breach results or available-capacity counts are consumed by this contract.",
+                "+## 1. Overlap intuition is structural, not a correlation theorem",
+                "+For an arithmetic rolling mean of iid equal-variance daily inputs, adjacent W-session means have correlation `(W-1)/W`. This illustrates why overlap can create near-unit serial dependence for long W.",
+                "+The current lineage does **not** use that expression as an authority formula for breach indicators, because actual traded-notional inputs may be serially dependent / heteroskedastic and the breach statistic is nonlinear and includes the next-session target.",
+                "+- `W_MINUS_ONE_OVER_W_IS_INTUITION_NOT_BREACH_AUTHORITY`",
+                "+such that consecutive selected anchors for W are separated by at least `W+1` regular sessions.",
+                "+The schedule constructor must be frozen before market-data loss/breach results and may depend only on predeclared calendar/session identifiers, W, protocol version, and any immutable seed/phase rule.",
+                "+- realized ADV or next-session notional;",
+                "+- breach indicators;",
+                "+- which W passes;",
+                "+- Form-4 support or outcomes;",
+                "+- available capacity after candidate results.",
+                "+This converts deterministic overlap from an estimated variance correction into an explicit sampling-design cost.",
+                "+- `MECHANICAL_OVERLAP_IS_REMOVED_BY_PRE_FROZEN_THINNING_WHERE_AUTHORIZED`",
+                "+- `THINNING_SCHEDULE_IS_MARKET_VALUE_BLIND`",
+                "+## 3. Window-specific thinning must not create window-specific estimands"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "b834719bdcd5baf6a80ed51d3b4fb76a97df8a35",
+        "utc": "2026-09-18T00:18:45Z",
+        "parents": "257d7ab0f8a97e4eb3090887ad6c4de81779b627",
+        "title": "governance: checkpoint non-overlap thinning common target",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_NONOVERLAP_THINNING_COMMON_TARGET_CHECKPOINT_ADDENDUM_2026-09-18.md",
+              "patch_chars": 4517,
+              "added_lines": 73,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — NON-OVERLAP THINNING / COMMON CALIBRATION TARGET — 2026-09-18",
+                "+**Parents:** `BLUE_ROUTE_B_WINDOW_SPECIFIC_DEPENDENCE_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_NONOVERLAP_THINNING_COMMON_CALIBRATION_TARGET_CONTRACT_2026-09-18.md`",
+                "+`governance/D05A_D09_NONOVERLAP_THINNING_COMMON_CALIBRATION_TARGET_CONTRACT_2026-09-18.md`.",
+                "+`MECHANICAL_OVERLAP_HANDLING = W_SPECIFIC_PRE_FROZEN_THINNING`.",
+                "+This removes shared predictor/target sessions by design but does not establish independence.",
+                "+If thinning is not used in the final implementation, the prior overlap-aware H_SERIAL(W) dependence contract again carries the full burden.",
+                "+All candidate windows must estimate the same:",
+                "+`COMMON_LIQUIDITY_CALIBRATION_TARGET_MEASURE`.",
+                "+Before W-specific thinning, construct one common support valid for the full candidate family, including the history required by:",
+                "+Window-specific anchor subsets require a frozen design/inclusion-weight rule that maps them back to the common target measure.",
+                "+`WINDOW_SPECIFIC_THINNING_AUTHORITY_UNRESOLVED`.",
+                "+## 4. Residual dependence",
+                "+After thinning, current authority still requires:",
+                "+- common-session / market-regime dependence;",
+                "+- security-level residual persistence;",
+                "+- corporate-reorganization dependence;",
+                "+- W-specific UCB/precision.",
+                "+`W+1` is no longer treated as a complete serial-dependence horizon.",
+                "+If resampling is used, common calendar block/market-state draws must be coupled across all windows/endpoints within each replicate.",
+                "+## 6. Capacity reporting"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "0740cc1a0aaf2636a737118a08382d50e5e42f10",
+        "utc": "2026-09-18T00:22:11Z",
+        "parents": "b834719bdcd5baf6a80ed51d3b4fb76a97df8a35",
+        "title": "governance: freeze phase-complete ensemble and persistence materiality diagnostic",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_PHASE_COMPLETE_ENSEMBLE_AND_PERSISTENCE_MATERIALITY_AMENDMENT_2026-09-18.md",
+              "patch_chars": 11528,
+              "added_lines": 158,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 PHASE-COMPLETE ENSEMBLE / RESIDUAL-PERSISTENCE MATERIALITY AMENDMENT — 2026-09-18",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — EXACT RESIDUAL-PERSISTENCE DIAGNOSTIC / JOINT UCB METHOD STILL OPEN  ",
+                "+**Parents:** `D05A_D09_NONOVERLAP_THINNING_COMMON_CALIBRATION_TARGET_CONTRACT_2026-09-18.md`, `D05A_D09_WINDOW_SPECIFIC_CALENDAR_SERIAL_DEPENDENCE_CONTRACT_2026-09-17.md`, `D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md`",
+                "+This amendment removes thinning phase as a discretionary object by using every non-overlap phase deterministically. It also distinguishes a cheap residual-persistence materiality diagnostic from the final authority-bearing dependence/UCB construction.",
+                "+No candidate-window breach results, available-capacity counts, Form-4 target values, D05 ceilings or outcomes are consumed by this amendment.",
+                "+For candidate lookback W define:",
+                "+Within one phase, consecutive anchors are separated by at least W+1 regular sessions, so their raw influence intervals do not overlap mechanically.",
+                "+Let the already-frozen common target measure assign normalized target weight `a_{i,t}` to eligible security-date calibration observations, with total mass 1 under the existing equal-security semantics.",
+                "+For endpoint x define the phase-specific breach estimator using the inherited target weights normalized within phase:",
+                "+Thus the ensemble is exactly the common-target weighted full-support breach estimator. It does not introduce a W-specific calendar estimand and it uses every eligible anchor once.",
+                "+An empty required phase under the frozen support/weighting convention is a design failure requiring an explicit rule; it may not be silently renormalized after results if doing so changes the target measure.",
+                "+## 3. Critical correction: phase completeness removes phase discretion, not total mechanical dependence",
+                "+The variance/UCB of:",
+                "+must account for the full covariance matrix across phases, together with residual calendar/regime and corporate dependence.",
+                "+`MECHANICAL_OVERLAP_HANDLING = W_SPECIFIC_THINNING`",
+                "+is superseded by the more precise state:",
+                "+- `NONOVERLAP_WITHIN_PHASE_DOES_NOT_IMPLY_INDEPENDENCE_ACROSS_PHASES`",
+                "+- `PHASE_ENSEMBLE_UCB_INCLUDES_INTERPHASE_COVARIANCE`",
+                "+- `PHASE_AVERAGING_DOES_NOT_CLAIM_ZERO_MECHANICAL_DEPENDENCE`",
+                "+## 4. Information cost of long W remains visible, but not as a reduced total point-estimate count"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "765a139e7d909d95ee559f9fe3c46f97d4bdf62e",
+        "utc": "2026-09-18T00:22:27Z",
+        "parents": "0740cc1a0aaf2636a737118a08382d50e5e42f10",
+        "title": "governance: checkpoint phase-complete ensemble and persistence diagnostic",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_PHASE_COMPLETE_PERSISTENCE_CHECKPOINT_ADDENDUM_2026-09-18.md",
+              "patch_chars": 3913,
+              "added_lines": 69,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — PHASE-COMPLETE ENSEMBLE / PERSISTENCE MATERIALITY — 2026-09-18",
+                "+**Parents:** `BLUE_ROUTE_B_NONOVERLAP_THINNING_COMMON_TARGET_CHECKPOINT_ADDENDUM_2026-09-18.md`, `D05A_D09_PHASE_COMPLETE_ENSEMBLE_AND_PERSISTENCE_MATERIALITY_AMENDMENT_2026-09-18.md`",
+                "+`governance/D05A_D09_PHASE_COMPLETE_ENSEMBLE_AND_PERSISTENCE_MATERIALITY_AMENDMENT_2026-09-18.md`.",
+                "+The prior open thinning-phase/seed choice is retired.",
+                "+- aggregate phases by their frozen common-target mass.",
+                "+Current state:",
+                "+`PHASE_HANDLING = CLOSED / PHASE_COMPLETE_ENSEMBLE`.",
+                "+## 3. Point estimate versus uncertainty",
+                "+The phase-complete point estimator is algebraically the full common-target breach estimator over all common-support anchors.",
+                "+- all windows use the same common-support anchor universe in the point estimate;",
+                "+- longer-W information cost appears in per-phase sparsity and interphase/residual covariance.",
+                "+The previous shorthand that preferred thinning globally \"removes mechanical overlap\" is superseded.",
+                "+Current state:",
+                "+## 4. Residual dependence",
+                "+All phase estimators must be treated jointly.",
+                "+Cross-phase mechanical covariance, common calendar/regime dependence, W-specific response to common shocks, and corporate dependence remain authority-bearing.",
+                "+Common shocks are shared in source; their induced dependence magnitude need not be equal across W.",
+                "+`UCB_W(x)` remains W-specific.",
+                "+A pre-result, W-independent external-market liquidity-state diagnostic may instantiate:",
+                "+- change BETA/TAU/ALPHA;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "092fe212d1732c7c760bef08a121c958c1f73850",
+        "utc": "2026-09-18T00:25:39Z",
+        "parents": "765a139e7d909d95ee559f9fe3c46f97d4bdf62e",
+        "title": "governance: retire thinning and freeze single robust breach UCB architecture",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_DIRECT_FULL_SUPPORT_SINGLE_ROBUST_UCB_SIMPLIFICATION_AMENDMENT_2026-09-18.md",
+              "patch_chars": 13014,
+              "added_lines": 165,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 DIRECT FULL-SUPPORT / SINGLE ROBUST UCB SIMPLIFICATION AMENDMENT — 2026-09-18",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL SIMPLIFICATION — EXACT RESAMPLING / BLOCK-LENGTH RULE STILL OPEN  ",
+                "+**Parents:** `D05A_D09_PHASE_COMPLETE_ENSEMBLE_AND_PERSISTENCE_MATERIALITY_AMENDMENT_2026-09-18.md`, `D05A_D09_NONOVERLAP_THINNING_COMMON_CALIBRATION_TARGET_CONTRACT_2026-09-18.md`, `D05A_D09_WINDOW_SPECIFIC_CALENDAR_SERIAL_DEPENDENCE_CONTRACT_2026-09-17.md`, `D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md`",
+                "+This amendment simplifies the active liquidity-breach inference path after proving that a phase-complete non-overlap decomposition reproduces the original full-support point estimator while retaining cross-phase overlap covariance. It retires thinning/phase decomposition and persistence-diagnostic method branching from the active authority path and freezes one robust joint-UCB method class to be instantiated prospectively.",
+                "+No candidate-window breach results, available-capacity counts, Form-4 target values, D05 ceilings, outcomes, provider values or numerical risk tolerances are consumed by this amendment.",
+                "+## 1. Phase-complete thinning has no active inferential advantage",
+                "+This is exactly the original common-target full-support weighted breach estimator.",
+                "+- does not remove the mechanical-overlap burden from the final uncertainty calculation;",
+                "+- introduces phase bookkeeping without reducing the required joint covariance problem.",
+                "+The current lineage therefore retires phase/thinning decomposition as an active authority mechanism.",
+                "+Historical phase/thinning artifacts remain as governance evidence documenting the attempted simplification and its exact failure mode.",
+                "+- `DIRECT_FULL_SUPPORT_ESTIMATOR_IS_THE_ACTIVE_BREACH_ESTIMATOR`",
+                "+- `FAILED_SIMPLIFICATION_IS_RETAINED_AS_GOVERNANCE_EVIDENCE_NOT_RUNTIME_COMPLEXITY`",
+                "+## 2. Active breach estimator returns to the direct common-target form",
+                "+For every candidate W and lambda endpoint x:",
+                "+`I_i,t(W,x) = 1{ L_bar_x(E_i,t(W)) > EPSILON_ADV_BAR }`.",
+                "+- `BREACH_POINT_ESTIMATOR_IS_DIRECT_COMMON_TARGET_WEIGHTED_FREQUENCY`",
+                "+- `NO_PHASE_OBJECT_IS_REQUIRED_FOR_WINDOW_SELECTION`",
+                "+For W, one breach observation depends on:",
+                "+The resulting rolling-window overlap remains part of the time-series dependence structure of `B_hat_W(x)`."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "3d3a9ad8bf99698063be5d32f92ffe7bc46a69f1",
+        "utc": "2026-09-18T00:25:52Z",
+        "parents": "092fe212d1732c7c760bef08a121c958c1f73850",
+        "title": "governance: checkpoint direct estimator and single robust UCB",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_DIRECT_FULL_SUPPORT_SINGLE_UCB_CHECKPOINT_ADDENDUM_2026-09-18.md",
+              "patch_chars": 3245,
+              "added_lines": 49,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — DIRECT FULL-SUPPORT / SINGLE ROBUST UCB — 2026-09-18",
+                "+**Parents:** `BLUE_ROUTE_B_PHASE_COMPLETE_PERSISTENCE_CHECKPOINT_ADDENDUM_2026-09-18.md`, `D05A_D09_DIRECT_FULL_SUPPORT_SINGLE_ROBUST_UCB_SIMPLIFICATION_AMENDMENT_2026-09-18.md`",
+                "+`ACTIVE_BREACH_ESTIMATOR = DIRECT_FULL_SUPPORT_WEIGHTED_FREQUENCY`.",
+                "+## 2. Phase/thinning status",
+                "+`PHASE_THINNING_AUTHORITY = RETIRED_CURRENT_LINEAGE`.",
+                "+Reason: the phase-complete estimator is algebraically identical to the direct estimator while cross-phase rolling-overlap covariance remains in the authority-bearing uncertainty problem.",
+                "+No phase object is required on the active calibration path.",
+                "+No diagnostic branch threshold or intermediate-case rule is required.",
+                "+## 4. Single UCB architecture",
+                "+`ACTIVE_UCB_ARCHITECTURE = SINGLE_SYNCHRONIZED_CALENDAR_X_CORPORATE_METHOD_CLASS`.",
+                "+The exact final method must:",
+                "+- preserve rolling-window / serial dependence through a frozen block/bandwidth rule;",
+                "+- preserve corporate-dependence grouping;",
+                "+- produce W-specific simultaneous one-sided UCBs;",
+                "+A synchronized max-statistic construction is preferred to Bonferroni if the final theorem supports it.",
+                "+## 5. Dependence-length rule",
+                "+Block/bandwidth selection remains open but is one nuisance-calibration rule within the single UCB method, not a method selector.",
+                "+The rule must be frozen before its empirical value and cannot be tuned by W pass/fail results.",
+                "+## 6. Capacity / failure state",
+                "+Uniform selector authority still requires all frozen windows to meet the predeclared precision design."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "48d732982dae72b573d59d134b311c57283f6f24",
+        "utc": "2026-09-18T00:48:19Z",
+        "parents": "3d3a9ad8bf99698063be5d32f92ffe7bc46a69f1",
+        "title": "governance: reclassify P0 raw capture critical path",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/P0_RAW_CAPTURE_CRITICAL_PATH_RECLASSIFICATION_2026-09-18.md",
+              "patch_chars": 10113,
+              "added_lines": 148,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# P0 RAW CAPTURE CRITICAL-PATH RECLASSIFICATION — 2026-09-18",
+                "+**Status:** CLOSED / FROZEN STRATEGIC RECLASSIFICATION — BUILDER IMPLEMENTATION NOT YET CERTIFIED  ",
+                "+This amendment applies the capture-critical-path test retroactively to the current open governance backlog. Its purpose is to stop later inference/economic dependencies from preventing acquisition of irreversible point-in-time evidence.",
+                "+> What material error does this requirement prevent at the next step, and why must it be resolved before that step?",
+                "+## 1. Four capture-critical-path classes",
+                "+Every current or future dependency must be classified for the immediate step:",
+                "+1. `BLOCKS_CAPTURE_INTEGRITY`",
+                "+   - failure would corrupt, overwrite, misidentify, or make the acquired raw source bytes unverifiable.",
+                "+2. `BLOCKS_PIT_RECONSTRUCTABILITY`",
+                "+   - failure would destroy an irrecoverable timestamp/source-state fact needed later to reconstruct what was known/received when.",
+                "+3. `BLOCKS_ANTI_SELECTION_OR_VISIBILITY_FIREWALL`",
+                "+4. `BLOCKS_ONLY_LATER_INFERENCE_OR_ECONOMICS`",
+                "+   - the object matters for later support, inference, economics, execution, or certification but does not determine which source bytes can be acquired and preserved faithfully now.",
+                "+Only classes 1-3 may block raw P0 capture. Class 4 remains scientifically required but leaves the acquisition critical path.",
+                "+- `LATER_INFERENCE_DOES_NOT_BLOCK_RAW_CAPTURE`",
+                "+- `CAPTURE_BLOCKER_REQUIRES_NEXT_STEP_MATERIAL_ERROR_ARGUMENT`",
+                "+## 2. Retroactive classification of current Route-B / liquidity backlog",
+                "+The following currently open objects are classified for **raw SEC/Form-4 capture** as:",
+                "+`BLOCKS_ONLY_LATER_INFERENCE_OR_ECONOMICS`",
+                "+- numerical liquidity gate / support threshold;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "abef0f15bfc2b09a092f53ba8bb516b4b9bd7dcd",
+        "utc": "2026-09-18T00:48:43Z",
+        "parents": "48d732982dae72b573d59d134b311c57283f6f24",
+        "title": "governance: checkpoint P0 raw capture unblocking",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_P0_RAW_CAPTURE_CHECKPOINT_ADDENDUM_2026-09-18.md",
+              "patch_chars": 3218,
+              "added_lines": 49,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE P0 RAW CAPTURE CHECKPOINT ADDENDUM — 2026-09-18",
+                "+**Parent:** `P0_RAW_CAPTURE_CRITICAL_PATH_RECLASSIFICATION_2026-09-18.md`",
+                "+This addendum controls the acquisition critical path where older Route-B / D05 / D09 checkpoints are broader.",
+                "+## 1. Critical-path decision",
+                "+`P0_RAW_CAPTURE_BLOCKER_STATE = NO_SCIENTIFIC_BLOCKER_IDENTIFIED`.",
+                "+The current open scientific backlog does not block acquisition of raw SEC/Form-4 response bytes.",
+                "+Specifically, current liquidity-gate parameters, P_MAX_REF/P_TARGET_REF, BETA_LIQ_MAX, candidate windows, lambda, UCB/dependence method, K_forward, M_economic, mini-D09, D05 ceiling mechanics, final D07 geometry and D19 mechanics remain required for their downstream consumers but are classified for P0 acquisition as:",
+                "+`BLOCKS_ONLY_LATER_INFERENCE_OR_ECONOMICS`.",
+                "+## 2. Day-1 P0 minimum",
+                "+P0 may begin when Builder proves:",
+                "+No complete manifest, parser, gap-reconciliation engine, resume system, liquidity rule or inference stack is required before the first compliant capture.",
+                "+- success/no-new-data/failure;",
+                "+`CAPTURE_PERMISSION != CONTENT_VISIBILITY_PERMISSION != CONFIRMATION_ADMISSIBILITY`.",
+                "+## 4. Progressive hardening",
+                "+After compliant capture begins, Builder should add without rewriting historical raw objects:",
+                "+- scientific admissibility state.",
+                "+## 5. Current implementation state",
+                "+Current Blue system state identifies the insider-filings lane as blocked on the absence of a point-in-time filing feed.",
+                "+`P0_IMPLEMENTATION_GAP = TRUE`.",
+                "+The next implementation mission should target the minimal durable SEC/Form-4 capture slice before returning to deeper Route-B specification work, unless a newly discovered issue demonstrates a concrete `BLOCKS_CAPTURE_INTEGRITY`, `BLOCKS_PIT_RECONSTRUCTABILITY`, or `BLOCKS_ANTI_SELECTION_OR_VISIBILITY_FIREWALL` failure."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "be54d8a9f221a58ebb1cfce5ad64c6b96f0574bd",
+        "utc": "2026-09-18T00:50:52Z",
+        "parents": "abef0f15bfc2b09a092f53ba8bb516b4b9bd7dcd",
+        "title": "build: set next mission to durable SEC Form-4 P0 capture",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "NEXT_BUILD_MISSION.md",
+              "patch_chars": 14200,
+              "added_lines": 165,
+              "removed_lines": 40,
+              "added_excerpt": [
+                "+# Next Build Mission — P0 SEC / Form-4 Durable Raw Capture",
+                "+Before acting, read `QUANT_NORTH_STAR.md`, `STATE.md`, and:",
+                "+- `governance/P0_RAW_CAPTURE_CRITICAL_PATH_RECLASSIFICATION_2026-09-18.md`",
+                "+- `governance/BLUE_P0_RAW_CAPTURE_CHECKPOINT_ADDENDUM_2026-09-18.md`",
+                "+Do not reopen Route-B scientific specification as part of this mission. The current decision is:",
+                "+`P0_RAW_CAPTURE_BLOCKER_STATE = NO_SCIENTIFIC_BLOCKER_IDENTIFIED`",
+                "+`P0_IMPLEMENTATION_GAP = TRUE`.",
+                "+Build and start the smallest durable SEC/EDGAR Form-4 raw-capture slice that preserves the evidence that cannot be reconstructed later.",
+                "+The first successful live run must not wait for:",
+                "+- liquidity thresholds;",
+                "+- ADV window selection;",
+                "+- lambda / breach UCB;",
+                "+- K_forward / M_economic / BEEE / MEUE;",
+                "+- final D05/D07/D19 mechanics;",
+                "+For every captured SEC response:",
+                "+Derived files may be added later. They must reference the raw object, not replace it.",
+                "+- HTTP/result state;",
+                "+- collector version / git commit;",
+                "+SEC publication/acceptance time is a distinct source field. Never substitute it for local receipt time.",
+                "+Historical backfill acquired today must retain today's local receipt time."
+              ],
+              "removed_excerpt": [
+                "-Before acting, read the specification hierarchy beginning with `QUANT_NORTH_STAR.md`. Do not restate or reinterpret the target architecture locally.",
+                "-## Required workstreams",
+                "-Create first-class dataset state:",
+                "-Required outcomes:",
+                "-Keep stage/function state explicit, persistent and traceable. Prefer deterministic logic where appropriate rather than creating an LLM per role.",
+                "-### E. Persistent economic state and learning",
+                "-Add the persistent paper/shadow economic state required by the North Star and status surface. Preserve continuity across process restarts and feed material outcomes into system learning.",
+                "-It must render persistent state, not mocked values.",
+                "-Visual polish is secondary to truthful state.",
+                "-Generate `CHIEF_BRIEF.md` automatically from persistent state at meaningful milestones.",
+                "-It should summarize system health, available/missing data, research changes, strongest evidence/rejections, lifecycle changes, blockers, next autonomous actions and remaining North-Star gaps.",
+                "-Resolve ordinary engineering failures yourself. Preserve external blockers explicitly.",
+                "-## Required demonstration",
+                "-Rejected/no-action outcomes are valid. Activity is not the objective.",
+                "-## Scope boundary",
+                "-Do not add credentials, paid-data requirements, irreversible external integrations or real-capital authority in this milestone."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "d203c92a658bd18bc821e0a25bb68f57cf100a5c",
+        "utc": "2026-09-18T01:06:13Z",
+        "parents": "be54d8a9f221a58ebb1cfce5ad64c6b96f0574bd",
+        "title": "build: harden P0 acceptance against false discovery success and silent gaps",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "NEXT_BUILD_MISSION.md",
+              "patch_chars": 12438,
+              "added_lines": 87,
+              "removed_lines": 10,
+              "added_excerpt": [
+                "+- preserve transport metadata needed to establish whether the stored body is complete, including Content-Encoding / Content-Length / transfer outcome where available;",
+                "+- never silently hash a transparently decompressed representation when the mission requires the exact received body bytes.",
+                "+A truncated/incomplete transfer must be recorded as incomplete/error evidence, never promoted to a valid raw capture.",
+                "+The limiter must be designed as a **global SEC traffic budget**, not merely a local P0 loop limit, so future/parallel SEC consumers cannot collectively exceed the frozen policy.",
+                "+Persist any active cooldown/backoff state across restart.",
+                "+### P0 blocker: prove discovery semantics before accepting NO_NEW_DATA",
+                "+Before production `NO_NEW_DATA` may be emitted, Builder must prove the discovery path end to end using a known Form-4 fixture/reference:",
+                "+Tests must reject as ERROR/BLOCKED rather than `NO_NEW_DATA`:",
+                "+- unexpected HTML/error pages returned with nominal HTTP success;",
+                "+- missing required continuation/pagination metadata;",
+                "+Perform the first real SEC probe as soon as this functional slice exists, before optional hardening. Persist only opaque operational proof on Blue-visible surfaces.",
+                "+### P0 blocker: coverage continuity must never be silently inferred",
+                "+- traverse all required pages/continuations available for that poll under the same global limiter;",
+                "+- maintain a durable last-validated coverage/cursor state.",
+                "+Never report complete coverage merely because the poll returned successfully.",
+                "+The full backfill/reconciliation engine may remain later work. Day-1 only requires truthful detection and durable recording of unknown coverage.",
+                "+Tests must include:",
+                "+- a successful heartbeat with unresolved coverage, which must remain `COVERAGE_UNKNOWN`.",
+                "+- opaque coverage state such as COMPLETE / COVERAGE_UNKNOWN, without filing counts or identifying content.",
+                "+- any scientific aggregate;"
+              ],
+              "removed_excerpt": [
+                "-The collector must survive restart without losing historical attempt/raw-object state or duplicating/mutating already-captured objects.",
+                "-9. restart preserves collector state and append-only history;",
+                "-10. production status serialization cannot expose raw filing body or parsed scientific aggregates.",
+                "-After tests pass and current SEC policy has been rechecked:",
+                "-This milestone is complete when Quant has a durable, policy-compliant SEC/Form-4 capture path that is actively accumulating or polling for irreversible point-in-time evidence, with immutable raw bytes, local receipt timing, liveness history, conservative request controls, restart safety, and no scientific-content exposure.",
+                "-If the collector is blocked by SEC/network behavior, leave the system in an explicit persistent `BLOCKED` state with the attempt history intact rather than weakening request policy."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "7d061e7768d44f92a3a7a0d5a1b2d44e0a7c55cc",
+        "utc": "2026-09-18T01:07:31Z",
+        "parents": "be54d8a9f221a58ebb1cfce5ad64c6b96f0574bd",
+        "title": "p0: add immutable SEC raw evidence store",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "src/quant/dataplane/sec_form4_raw.py",
+              "patch_chars": 14702,
+              "added_lines": 309,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+\"\"\"Durable raw evidence primitives for SEC/Form-4 capture.",
+                "+from ..state import append_jsonl, read_jsonl, utc_now",
+                "+CAPTURED = \"CAPTURED\"",
+                "+class SecAttemptRecord:",
+                "+    result_state: str",
+                "+    git_commit: str",
+                "+        return asdict(self)",
+                "+class SecRawObjectRecord:",
+                "+    capture_state: str = CAPTURED",
+                "+    visibility_state: str = NOT_VISIBLE",
+                "+    admissibility_state: str = NOT_ADMISSIBLE",
+                "+        return asdict(self)",
+                "+class SecSourceVersionRecord:",
+                "+    package_state: str = \"RAW_RESPONSE_COMPLETE\"",
+                "+    capture_state: str = CAPTURED",
+                "+    visibility_state: str = NOT_VISIBLE",
+                "+    admissibility_state: str = NOT_ADMISSIBLE",
+                "+        return asdict(self)",
+                "+class SecCaptureStore:",
+                "+        self.raw_root = paths.sec_form4_raw"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "de6bfa82b60fbb681a0e472be194ca623b7b0850",
+    "next_index_line": 322
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep triage separate from manually adjudicated 219-prefix. Missing patch flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
