@@ -292,7 +292,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A003 | Dukascopy XAU/USD | E | Prix spot et contrôles de source; replays minute et journaliers |
 | A004 | Shanghai Gold Exchange (SGE) | C | Spécifications et références de place documentées; pas de série empirique propre |
 | A005 | Shanghai Futures Exchange, future or AU et horaires officiels | C | Spécifications et références de place documentées; pas de série empirique propre |
-| A006 | MCX Gold, Inde | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A006 | MCX Gold, Inde | C | MCX official GOLD contract quote: trading unit 1kg and quoted 10g; USD/oz conversion defined; historical synchronized prices pending; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A007 | JPX / Osaka Exchange Gold Standard Futures | C | JPX specs 1kg, JPY/gram, day/night sessions; synchronized series pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A008 | World Gold Council, volumes mondiaux de négoce | C | WGC volume methodology: OTC estimates, revisions, counting differences and publication lag; no replay; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A009 | Règlement quotidien du contrat GC | C | CME SER-9637 original PDF p2: settlement 13:29–13:30 ET; no GC intraday replay; journal OR 2026-12-11 financement/crédit/pétrole. |
@@ -336,7 +336,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A047 | Footprint et Numbers Bars | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A048 | Delta de volume cumulé (CVD) | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A049 | Volume Profile, point de contrôle et zones de valeur | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
-| A050 | Market Profile / Time Price Opportunity (TPO) | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A050 | Market Profile / Time Price Opportunity (TPO) | E | TPO approximate on 33991 H1 bars, 1268 eligible daily origins, POC/structure direction and risk tests; no actual transaction profile; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A051 | Bookmap, carte de liquidité | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A052 | Volume relatif par heure et par séance | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A053 | Mesures de découverte des prix et d’avance entre places | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
@@ -349,8 +349,8 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A060 | Écart entre volatilité implicite et réalisée | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
 | A061 | Risk reversal à 25 delta | B | Historique options détaillé et CVOL asymétrique non acquis |
 | A062 | Courbe GC, écarts entre échéances et roulement | C | CME SER-9637 active-month roll schedule incl October checked; actual curve history pending; journal OR 2026-12-11 financement/crédit/pétrole. |
-| A063 | Base Londres–COMEX et exchange for physical (EFP) | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
-| A064 | Forwards, swaps et prêts d’or de gré à gré | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A063 | Base Londres–COMEX et exchange for physical (EFP) | C | LBMA OTC guide and CME EFP documentation inspected: settlement, rates, transport, purity and taxes; true EFP transactions not acquired; journal OR 2026-12-11 TPO/attribution/RSI. |
+| A064 | Forwards, swaps et prêts d’or de gré à gré | C | LBMA forward/lease/swap conventions and ACT/360 numerical example checked; historical metal-rate curve pending; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A065 | Volumes et intérêt ouvert GC par échéance | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A066 | CFTC Commitments of Traders désagrégé | E | COT et marges; replays et études appariées, pas causalité |
 | A067 | CFTC Bank Participation Report | C | CFTC BPR explanatory notes verified; monthly bank positions distinct from COT and signed flow; historical replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
@@ -364,10 +364,10 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A075 | Stocks en coffres et compensation à Londres | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
 | A076 | Flux transfrontaliers suisses et retraits de Shanghai | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
 | A077 | Bijouterie, lingots, pièces et demande technologique | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
-| A078 | Production minière, recyclage et couvertures des producteurs | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A078 | Production minière, recyclage et couvertures des producteurs | C | WGC 2010+ quarterly/annual supply series documented; official XLSX inaccessible via web and direct download; empirical history pending; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A079 | Dépêches financières horodatées et annonces officielles | B | Consensus historique certifié, actualités horodatées ou droits d'accès non établis |
 | A080 | Indice de risque géopolitique et stress financier | E | GPR officiel; OFR non testé |
-| A081 | Attribution des variations de l’or avec GRAM et la Fed de Chicago | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
+| A081 | Attribution des variations de l’or avec GRAM et la Fed de Chicago | E | Independent 842-week econometric attribution, group Shapley R²/HAC and lagged forward models executed on two price archives; not GRAM replication; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A082 | Qaurum et travaux de la BCE sur le rôle de l’or dans les réserves | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
 | A083 | Prévisions des analystes de l’or, enquête annuelle LBMA | C | LBMA annual forecasts and archive verified; numerical dispersion/replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A084 | Suivi de tendance et momentum temporel | E | Momentum, annonces, séances, or/argent; tests historiques |
@@ -386,11 +386,11 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A097 | Calibration des probabilités, diagramme de fiabilité et score de Brier | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
 | A098 | CME DataMine, Databento GLBX.MDP3 et LSEG Tick History | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A099 | Bloomberg Terminal et CME QuikStrike | B | Historique options détaillé et CVOL asymétrique non acquis |
-| A100 | Pine Script et TA-Lib | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A100 | Pine Script et TA-Lib | E | Pine confirmation/repainting reviewed; official Wilder RSI formula independently implemented, 5 fixtures and 4992 common-date countercheck executed; native TA-Lib absent; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A101 | Sierra Chart et Bookmap | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A102 | Calendriers de marché, fuseaux et séances partielles | E | Contrôles horaires/DST et réutilisation des journaux internes |
-| A103 | DuckDB et fichiers Parquet horodatés | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
-| A104 | Simulation événementielle avec NautilusTrader | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A103 | DuckDB et fichiers Parquet horodatés | B | DuckDB/Parquet timestamp documentation inspected; local importlib duckdb and pyarrow absent; no integration or runtime execution; journal OR 2026-12-11 TPO/attribution/RSI. |
+| A104 | Simulation événementielle avec NautilusTrader | B | NautilusTrader backtest/API event timing documentation inspected; local nautilus_trader package absent; no engine replay; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A105 | MIT Sloan 15.401, supports sur les forwards et futures | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
 | A106 | Dauphine-PSL, master 203 Financial Markets | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
 | A107 | Duke ECON 883, économétrie des données à haute fréquence | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
@@ -429,3 +429,9 @@ Appliquer à la séquence des cinq passes ci-dessus, sans nouveau routeur ni nou
 ### Checkpoint courant — financement/crédit/pétrole et documentation
 
 Journal OR commit f57ca615f8fbf291ec08e071d73a328d169b918b, blob aa3e504da1a1c14dc4886b424aa11e8dc5210435. Trois P→E (A029, A031, A033), neuf P→C (A007, A008, A009, A012, A021, A022, A062, A067, A083). A006 page ouverte mais spécification pertinente non confirmée, reste P. E=47, C=36, B=26, P=8, total 117. E=40,17%, E+C=83/117=70,94%, disposition E/C/B=109/117=93,16%. Dénominateur historique inchangé; L01–L07 0/7 exécutés; ensemble élargi 47/124=37,90%. Les tableaux et chiffres précédents sont le checkpoint initial, celui-ci est le courant; lignes individuelles mises à jour. Pas de nouvelle qualification ni code modifié. Restent P A006, A050, A063, A064, A078, A100, A103, A104. Priorité : ces huit entrées et dépendances B actionnables; traiter LuxAlgo via code/licence/confirmation des signaux; ne pas perdre l'attribution économétrique et les autres interactions prévues. 
+
+### Checkpoint courant — tri initial complet, structure, attribution et RSI
+
+Journal OR commit 3f678a7a57d2780093cbe89cd1eee8ec305f5678, blob 8f8363ebe120ffc44a24bfd5928bdc8193a15e6e. Huit anciennes P traitées avec preuve de décision: A050/A100 P→E; A006/A063/A064/A078 P→C; A103/A104 P→B (runtime local absent). A081 C→E (attribution indépendante, pas réplication GRAM). Compteur courant E=50 C=39 B=28 P=0 =117. E=42,74%; E+C=89/117=76,07%; disposition E/C/B=117/117. La première passe de triage est terminée, PAS l'exploitation scientifique complète: sous-composantes encore ouvertes, 28 B et 39 C sans expérience propre, E souvent partiels. LuxAlgo L01 source miroir inspectée (CC BY-NC-SA, version officielle non vérifiée), L04 description officielle inspectée, L02/L03/L05/L06/L07 accès exact non résolu; 0/7 algorithmes exacts exécutés. Proxy générique de pivots/structure et TPO testé, ne pas compter comme parité LuxAlgo. Périmètre élargi 50/124=40,32% avec trace expérimentale au moins partielle.
+Autocorrection exécutée: 1) TPO utilise uniquement fenêtre antérieure et pivots confirmés; pas de point de contrôle tiré de données futures, pas de prétention carnet COMEX; 2) pour l'attribution, origines identiques aux deux lags, groupes et résidu explicites, Shapley R² conserve identité, ne pas confondre R² et gain; 3) RSI simple précédent distingué de Wilder, 5 fixtures puis 4992 dates sur mêmes archives, décision économique inchangée; 4) éviter nouvelles installations sans besoin immédiat, isoler A103/A104; 5) la comparaison économique et prédictive doit rester distincte de l'attribution ex post. Résultats négatifs préservés.
+Prochaine action: basculer du triage à l'exploitation de sous-composantes C/E et B actionnables. Priorité B à potentiel matériel: historiques GC par contrat avec horloge, transactions/volume/OI, options CVOL/skew et chaîne, données produit; chercher d'abord accès public vérifiable, pas d'achat ni import NC. En parallèle enrichir attribution avec variables de flux et positionnement publication-datées, puis interactions causalement disponibles et tests par horizon. Ne pas refaire les mêmes règles isolées négatives sans nouvelle donnée/hypothèse. Tenir à jour les statuts LuxAlgo individuellement; récupérer source exacte et licence via accès officiel ou provenance corroborée, exécuter confirmation/parité avant revendication. Aucun nouveau système de mémoire, changement code, admission ou trading.
