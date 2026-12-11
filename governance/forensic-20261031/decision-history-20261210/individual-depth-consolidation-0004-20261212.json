@@ -1,0 +1,2767 @@
+{
+  "schema": "quant.history.individual-depth/v1",
+  "source_project": "8f473a0142af9a12f9d46c5b5d39c6f28f61bfae",
+  "source_index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "prior_individual_prefix": 1346,
+  "new_individual_prefix": 1506,
+  "source_extracts": [
+    {
+      "path": "patch-extract-02-630-645-20261211.json",
+      "blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-646-661-20261211.json",
+      "blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-662-677-20261211.json",
+      "blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-678-693-20261211.json",
+      "blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-694-709-20261211.json",
+      "blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-710-725-20261211.json",
+      "blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-726-741-20261211.json",
+      "blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-742-757-20261211.json",
+      "blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-758-773-20261211.json",
+      "blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "rows": 16
+    },
+    {
+      "path": "patch-extract-02-774-789-20261211.json",
+      "blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "rows": 16
+    }
+  ],
+  "rows": [
+    {
+      "line": 630,
+      "ordinal": 1347,
+      "sha": "94e90d55e0b8b382344d0d2ff6c5422d7aa95821",
+      "title": "data: feeds 2026-09-30T06:09Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-30T06:09:24+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-09.jsonl",
+        "data/feeds/odds/plans/2026-09.jsonl",
+        "data/feeds/odds/requests/2026-09.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 631,
+      "ordinal": 1348,
+      "sha": "3d18085862f239a81936345989b4e26414cedcf3",
+      "title": "audit(weather_forward): Astra bounded D4 recheck of 24d2342 — BLOCKED (prospective estimand, unsampled tail)",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "R1 bound valid only for realized-window estimand; rare unsampled upside causes prospective false exclusion; MP1 implementation details closed, overall D4 BLOCKED.",
+      "files": [
+        "research/weather_forward/ASTRA_WEATHER_V2_D4_RECHECK_2026-09-30.md",
+        "research/weather_forward/ASTRA_WEATHER_V2_REAUDIT_STATE_2026-09-29.md",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/README.md",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/astra_d4.py",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/check_det.py",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_attacks.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_bnd.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_check_det.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_cov.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_pce.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_search.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_search_top.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/out_super.jsonl",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/run_attacks.py",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/run_core.py",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/run_search.py",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/run_search_top.py",
+        "research/weather_forward/astra_d4_recheck_2026-09-30/run_super.py"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 632,
+      "ordinal": 1349,
+      "sha": "4845d324a91d41762d490e52d9bff8da377998fb",
+      "title": "research(weather_forward): V2 D4-C2 repair R2 — prospective exclusion not identified; R1 bound re-scoped to realised window",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "R2 removes prospective exclusion as not identified and rescopes R1 to realized window; prior blocker remains until independent recheck.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C2_RUN_E_OUTPUT_2026-09-30.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C2_SIM_2026-09-30.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 633,
+      "ordinal": 1350,
+      "sha": "e45d2ce7e2605a4136804d2c1b31efa3aa8120e1",
+      "title": "checkpoint(weather_forward): D4-C2 repair R2 resume ledger; R2 ready for Astra D4-C2 recheck",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Resume records identification theorem and jackpot-date counterexample; prospective exclusion removed, confirmation axis not yet independently cleared.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 634,
+      "ordinal": 1351,
+      "sha": "df4d4e8ef661ffa8363d014082283ded3d506e1f",
+      "title": "data: feeds 2026-09-30T13:13Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 2 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-30T13:13:01+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-09.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 635,
+      "ordinal": 1352,
+      "sha": "92c2f706d2ac75af9ae9710061c60df520234410",
+      "title": "audit(weather_forward): Astra D4-C2 recheck of e45d2ce7 — BLOCKED (prospective confirmation, unsampled loss regime)",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra accepts removal of prospective exclusion and realized bound; rare unsampled high-loss regime breaks prospective confirmation, D4 remains BLOCKED.",
+      "files": [
+        "research/weather_forward/ASTRA_WEATHER_V2_D4_C2_RECHECK_2026-09-30.md",
+        "research/weather_forward/ASTRA_WEATHER_V2_REAUDIT_STATE_2026-09-29.md",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/README.md",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/astra_c2r2.py",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/enumerate_states.py",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/out_c2_r2.jsonl",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/out_confirm_refine.jsonl",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/out_confirm_scan.jsonl",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/out_enumerate_states.json",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/run_c2_r2.py",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/run_confirm_attack.py",
+        "research/weather_forward/astra_d4_c2_recheck_2026-09-30/run_confirm_refine.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 636,
+      "ordinal": 1353,
+      "sha": "08c44d8376a9d0768d42397bff32c524b7aae39a",
+      "title": "data: feeds 2026-09-30T18:35Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-30T18:35:40+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-09.jsonl",
+        "data/feeds/odds/plans/2026-09.jsonl",
+        "data/feeds/odds/requests/2026-09.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 637,
+      "ordinal": 1354,
+      "sha": "3086efb3bb67012ed6159b6d23036e5c3ee33756",
+      "title": "research(weather_forward): V2 D4-C3 transport repair R3 — no unconditional prospective label; cost-mass robustness frontier",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "R3 removes unconditional prospective label and introduces conditional cost-mass transport class with bounded cost share and return floor.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_RUN_F_OUTPUT_2026-09-30.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_SIM_2026-09-30.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 638,
+      "ordinal": 1355,
+      "sha": "341e0b7aede716fdb68e2c9806cc1a09fdd50b82",
+      "title": "checkpoint(weather_forward): D4-C3 transport repair R3 resume ledger; R3 ready for Astra D4-C3 + transportability recheck",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "R3 resume ledger records simulation modes and exact specification propagation; independent source-bound calibration pending.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 639,
+      "ordinal": 1356,
+      "sha": "90458e53fb7b1f18e1ccec5ddecb2dfd641a35b5",
+      "title": "data: feeds 2026-09-30T22:47Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 14 file associations; run receipt excerpt: +{\"report\": {\"crypto_funding\": {\"duplicate\": 6649, \"observation\": 3765, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"s; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_last_probe.json",
+        "data/feeds/_runs.jsonl",
+        "data/feeds/eval/h001_shadow_direct.json",
+        "data/feeds/fred/series/2026-09.jsonl",
+        "data/feeds/funding/rates/2026-09.jsonl",
+        "data/feeds/hyperliquid/universe/2026-09.jsonl",
+        "data/feeds/kalshi/markets/2026-09.jsonl",
+        "data/feeds/kalshi/rules/2026-09.jsonl",
+        "data/feeds/odds/plans/2026-09.jsonl",
+        "data/feeds/odds/requests/2026-09.jsonl",
+        "data/feeds/polymarket/books/2026-09.jsonl",
+        "data/feeds/polymarket/markets/2026-09.jsonl",
+        "data/feeds/polymarket/rules/2026-09.jsonl",
+        "data/feeds/yahoo/daily_bars/2026-09.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 640,
+      "ordinal": 1357,
+      "sha": "28b1fcbf8df664712e09a3f9ab904e42a6225f8e",
+      "title": "data: feeds 2026-09-30T22:48Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 2 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-30T22:48:04+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-09.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 641,
+      "ordinal": 1358,
+      "sha": "d7af93b3066a9a5955485d7abfa58ff9d9677f8a",
+      "title": "data: feeds 2026-10-01T01:36Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 58, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-01T01:36:21+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 642,
+      "ordinal": 1359,
+      "sha": "db1116218c98c4024027024cc6d8af79d3ad82e3",
+      "title": "data: feeds 2026-10-01T07:50Z",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-01T07:50:04+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 643,
+      "ordinal": 1360,
+      "sha": "5bb57eb2adf4cff35378f2c0e53e0316d45a4229",
+      "title": "audit(weather_forward): Astra D4-C3 + transportability recheck of 341e0b7a — BLOCKED (source-bound undercoverage)",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra reports exact cost-mass transport algebra PASS (99,239 fuzz cases, zero violations); conditional claims pass, cross-block source coverage fails.",
+      "files": [
+        "research/weather_forward/ASTRA_WEATHER_V2_D4_C3_TRANSPORT_RECHECK_2026-09-30.md",
+        "research/weather_forward/ASTRA_WEATHER_V2_REAUDIT_STATE_2026-09-29.md",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/README.md",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/astra_c2r2.py",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/astra_lw.py",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/astra_transport_fuzz.py",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/enumerate_states_r3.py",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_architect_runF_c3_rerun.jsonl",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_architect_runF_frontier_rerun.json",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_c3_r3.jsonl",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_enumerate_states_r3.json",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_lw_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_lw_L01_50k.jsonl",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_lw_regime_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_lw_weak_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/out_transport_fuzz.json",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/run_c3_r3.py",
+        "research/weather_forward/astra_d4_c3_recheck_2026-10-01/run_lw.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 644,
+      "ordinal": 1361,
+      "sha": "c47080bc1741d91e0f7e23a41b3752291658b4df",
+      "title": "ledger(weather_forward): D4 convergence loop ledger — cycle 1 Architect repair pending (M1, m8, m9)",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Convergence ledger requires calibrated coverage or explicit claim weakening; minimum 20,000 simulations per cell, not a result.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 645,
+      "ordinal": 1362,
+      "sha": "81929e4764e500d3385467e00d37e7779f0e865b",
+      "title": "repair(weather_forward): D4-C3-M1 source-bound calibration of L_W under cross-block date persistence",
+      "source_extract_blob": "d8593ec4657613e65dbf04495373b4298d503825",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "M1 proposes maximum across 5/10/20/30 date-block SE intervals and states prior undercoverage blocker.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_LW_CAL_SIM_2026-10-01.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_M1_RUN_G_OUTPUT_2026-10-01.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 646,
+      "ordinal": 1363,
+      "sha": "4423c5c3fe36c1d425b832ef87a9a774913377b4",
+      "title": "checkpoint(weather_forward): D4-C3-M1 phase ledger (3d) and authority chain",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "M1 resume records class 156 x 20k and other reported runs; ready for independent challenge, not PASS.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 647,
+      "ordinal": 1364,
+      "sha": "0a088356b84f85f287e471503d4635293c5bd5ff",
+      "title": "ledger(weather_forward): cycle 1 Architect candidate 4423c5c3 recorded; fresh Astra recheck pending",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Records cycle-1 candidate 4423c5c3 and declared multi-block calibration pending Astra.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 648,
+      "ordinal": 1365,
+      "sha": "ac777a870e7f6b09636f06fe7720194d257427eb",
+      "title": "audit(weather_forward): Astra D4-C3-M1 recheck of 4423c5c3 — BLOCKED (source-bound level not attained over declared class; frozen-surface undercoverage)",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Independent M1 recheck reports coverage failure in declared and frozen surfaces; algebra stays PASS.",
+      "files": [
+        "research/weather_forward/ASTRA_WEATHER_V2_D4_C3_M1_RECHECK_2026-10-01.md",
+        "research/weather_forward/ASTRA_WEATHER_V2_REAUDIT_STATE_2026-09-29.md",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/README.md",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/arch_c3_rerun.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/arch_repro_rerun.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/astra_m1_engine.py",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/astra_m1_run.py",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/astra_r3_algebra.py",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/astra_states.py",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_beyond_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_beyond_20k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_class_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_class_20k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_confirm_100k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_confirm_100k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_fav_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_fav_20k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_frozen_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_frozen_20k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_mech_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_mech_20k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_r3_algebra.json",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_repro_20k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_repro_20k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_spec_section_diff.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_states.json",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_worst_100k.jsonl",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/out_worst_100k_summary.txt",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/secdiff.py",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/summarize.py",
+        "research/weather_forward/astra_d4_c3_m1_recheck_2026-10-01/test_engine.py"
+      ],
+      "absent_file_patches": 3,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 649,
+      "ordinal": 1366,
+      "sha": "e3f6cf9ec301ce2f09e6054e34c19066bcf04e8e",
+      "title": "ledger(weather_forward): cycle 1 fresh Astra recheck ac777a87 BLOCKED (M1-R, M2); cycle 2 Architect repair pending",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Records M1-R/M2 blockers including inconsistent loss label vs headline interval; cycle 2 required.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 650,
+      "ordinal": 1367,
+      "sha": "938351781572d41082b09567ee6cbd8bdff1ffe1",
+      "title": "ledger(weather_forward): add resume protocol for interrupted phases (applies from next phase)",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds durable WIP commits at major steps to avoid restart after token/rate-limit interruption.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 651,
+      "ordinal": 1368,
+      "sha": "b00e60fbe22354b51a27f1684dd0c516638fa3fd",
+      "title": "data: feeds 2026-10-01T15:41Z",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 2 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-01T15:41:53+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 652,
+      "ordinal": 1369,
+      "sha": "791083d32ea542075982a3e3e6c1d7e01ab7c4ec",
+      "title": "wip(weather_forward): cycle-2 checkpoint — run H raw output, 100k confirmations, progress file, m10 wording",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Cycle-2 H simulation plans and lambda 1.70/1.60 selection; power cost and outside-class undercoverage explicitly recorded.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE2.md",
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_M2_CAL_SIM_2026-10-01.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_M2_RUN_H_CONFIRM_100K_2026-10-01.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_M2_RUN_H_OUTPUT_2026-10-01.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 653,
+      "ordinal": 1370,
+      "sha": "8feb3b25d5e9bca943e6862325ae41fc0a8ce122",
+      "title": "wip(weather_forward): cycle-2 checkpoint — spec 8.1c (calibrated multi-block bounds over D_P*), 8.1b superseded markers",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds calibrated multi-block bounds over declared D_P* factorial grid; supersedes prior calibration, not independent closure.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE2.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 654,
+      "ordinal": 1371,
+      "sha": "01a5b5d557533940798c1226ca1f9bc631b81de0",
+      "title": "wip(weather_forward): cycle-2 checkpoint — spec propagation of D4-C3-M2 levels (6.x, 8.x, 9, 10, 11.4, 17.3, 17.8, 20, 21, 24, 26, 27, section 2 rows)",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Propagates M2 rules through spec; old independent block unchanged pending recheck.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE2.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 655,
+      "ordinal": 1372,
+      "sha": "d5fc379f13cf0052ee9f9b3fee5e37972441bd76",
+      "title": "wip(weather_forward): cycle-2 checkpoint — manifest (CALIBRATED_BOUNDS, PERSISTENCE_CLASS_DP_STAR, section G), power table 4.9, delta D4-C3-M2",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Updates manifest, nulls/alternatives, power table and delta; trading rule/estimands unchanged.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 656,
+      "ordinal": 1373,
+      "sha": "61f4904f94f8662084fa5245c92b647c061148ae",
+      "title": "repair(weather_forward): D4-C3-M2 cycle-2 calibration — L_W, U_W, T1a, NEG over completely stated class D_P* (READY_FOR_ASTRA_RECHECK)",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "M2 candidate ready; weak confirmation and negative-test power flagged, no change to independent blocker.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE2.md",
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 657,
+      "ordinal": 1374,
+      "sha": "7408c0c58fb0869c9f14ab686cbc7b0074cbf185",
+      "title": "ledger(weather_forward): cycle 2 Architect candidate 61f4904f recorded; fresh Astra recheck pending",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Cycle-2 candidate 61f4904f registered, WIP checkpoints reused after rate-limit interruption.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 658,
+      "ordinal": 1375,
+      "sha": "efd559c41334f1b94fc91d52c5c5920d67354e5b",
+      "title": "wip(weather_forward): astra cycle-2 checkpoint — engine, M1-R/M2 reproduction 20k, R3 rerun, selection re-derivation",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Independent engine and equivalence tests reported PASS; new class/probe/power runs not yet complete.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE2.md",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_m2_engine.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_m2_run.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_r3_algebra.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_states.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_t1b.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/chain1.sh",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_r3_algebra.json",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_repro_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_spec_section_diff.txt",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_states.json",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_verify_arch_selection.txt",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/secdiff2.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/test_m2_engine.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/verify_arch_selection.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 659,
+      "ordinal": 1376,
+      "sha": "d6d6c942e9b980546787ca84042718fc7d4b9e56",
+      "title": "wip(weather_forward): astra cycle-2 checkpoint — 100k reproduction, second-order probe (price concentration finding)",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra rederives lambda from 1,183 raw cells; records resumable partial power run and price-concentration finding.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE2.md",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_m2_run.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/chain2.sh",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_power_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_probe_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_repro100_100000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/power_m2.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/summarize_m2.py"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 660,
+      "ordinal": 1377,
+      "sha": "5a63aac692034efb3db56e61134ebf5bee5b621e",
+      "title": "data: feeds 2026-10-01T20:33Z",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 112, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-01T20:33:14+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 661,
+      "ordinal": 1378,
+      "sha": "cf03e37d14848e07c4a69845cf960eeb1613790c",
+      "title": "wip(weather_forward): astra cycle-2 checkpoint — probe2 price-concentration sweep (partial, deliberate stop)",
+      "source_extract_blob": "ed76b437042999b1526d5fdb7ea6267157f0aa77",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Partial power reproduction: P(T2) .111 at .09, .825 at .18, NEG .116 at -.12; further probes planned.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE2.md",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/cells_probe100.json",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/cells_sample.json",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/chain3.sh",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_probe2_20000.jsonl"
+      ],
+      "absent_file_patches": 2,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 662,
+      "ordinal": 1379,
+      "sha": "b06cd19151a31d64a8b2fa4adfc77e0b057c23fc",
+      "title": "wip(weather_forward): astra cycle-2 checkpoint — 100k confirmations, power plan, oracle benchmark",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Reported complete 52-cell power plan; worst-case-valid non-adaptive oracle has power .008 at target .09 vs unrestricted .795, intrinsic design cost.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE2.md",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_oracle_benchmark.txt",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_power_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_probe100_100000.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 663,
+      "ordinal": 1380,
+      "sha": "5d86006726f1f066077478775978bfcca995275e",
+      "title": "wip(weather_forward): astra cycle-2 checkpoint — class sample, T1b, power2, Architect raw-output reproduction",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds independent engine/reruns, resumable JSONL cell keys and direct Architect reruns; evidence not final verdict yet.",
+      "files": [
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/README.md",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/arch_rerun.sh",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/arch_rerun_astra_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/arch_rerun_cell_class_887_100000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/astra_m2_run.py",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_power2_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_probe2_summary.txt",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_sample_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_sample_summary.txt",
+        "research/weather_forward/astra_d4_c3_m2_recheck_2026-10-01/out_t1b_20000_2000.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 664,
+      "ordinal": 1381,
+      "sha": "8874dc5422eecf432869894cb2098e1fc13fe50f",
+      "title": "audit(weather_forward): Astra cycle-2 D4-C3-M2 recheck of 61f4904f — BLOCKED_D4_M2_GO_GATE_CONTRADICTED_BY_CALIBRATED_POWER_AND_LEVEL_EXCEEDED_AT_FAVOURITE_PRICE_CONCENTRATION",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra blocks calibrated GO rationale and favorite-price concentration; realized-window bound and conditional R3 algebra retained.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE2.md",
+        "research/weather_forward/ASTRA_WEATHER_V2_D4_C3_M2_RECHECK_2026-10-01.md",
+        "research/weather_forward/ASTRA_WEATHER_V2_REAUDIT_STATE_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 665,
+      "ordinal": 1382,
+      "sha": "644a4c1c4d4af1c22272f4fdd588a3cec4b3c015",
+      "title": "ledger(weather_forward): cycle 2 fresh Astra recheck 8874dc54 BLOCKED (P1, M3); cycle 3 Architect repair pending",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Cycle-2 outcome recorded as P1 power gate and M3 price concentration blockers; cycle 3 repair pending.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 666,
+      "ordinal": 1383,
+      "sha": "cc5188163d34b449f4137204fad69f1f1ea57c9f",
+      "title": "data: feeds 2026-10-01T23:06Z",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 15 file associations; run receipt excerpt: +{\"report\": {\"crypto_funding\": {\"duplicate\": 7668, \"observation\": 2758, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"s; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_last_probe.json",
+        "data/feeds/_runs.jsonl",
+        "data/feeds/eval/h001_shadow_direct.json",
+        "data/feeds/fred/series/2026-10.jsonl",
+        "data/feeds/funding/rates/2026-10.jsonl",
+        "data/feeds/hyperliquid/universe/2026-10.jsonl",
+        "data/feeds/kalshi/markets/2026-10.jsonl",
+        "data/feeds/kalshi/rules/2026-10.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/polymarket/books/2026-10.jsonl",
+        "data/feeds/polymarket/markets/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/yahoo/daily_bars/2026-10.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 667,
+      "ordinal": 1384,
+      "sha": "34e2b7f796135faee51275d8d8b4ae636656c397",
+      "title": "data: feeds 2026-10-02T00:15Z",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 110, \"observation\": 59, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-02T00:15:51+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 668,
+      "ordinal": 1385,
+      "sha": "ad84155b1ec9befe941f5d04765e72640ae65e1d",
+      "title": "data: feeds 2026-10-02T06:17Z",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 2 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 108, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-02T06:17:06+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 669,
+      "ordinal": 1386,
+      "sha": "a5f9089f54371a2045b6c6e55cc0feb41280d7dd",
+      "title": "ledger(weather_forward): cycle 3 Architect relaunch on Sonnet per owner instruction",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "First fresh subagent hit session limit before any durable output; relaunch on Sonnet authorized, no work credited to failed attempt.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 670,
+      "ordinal": 1387,
+      "sha": "03640425d6f08844182458321023ee4caabd84d1",
+      "title": "wip(weather_forward): cycle-3 checkpoint — declaration of M3 option (i) and P1 option (a) procedures + script, before any run",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Cycle-3 predeclares enlarged price laws and stricter-only design-gate derivation; GO may be unreachable.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_GATE_SIM_2026-10-02.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 671,
+      "ordinal": 1388,
+      "sha": "7d7d75ae5d7cdd418d17916e5491e10b6cd916e3",
+      "title": "wip(weather_forward): cycle-3 checkpoint — run J M3 raw output (1,282 cells), declared selection lambda_theta 2.15 / lambda_kappa 1.80",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Reported 1,282-cell Run J; prior lambdas fail new class, new 2.15/1.80 selected under declared rule.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_M3_OUTPUT_2026-10-02.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_SUMMARIZE_2026-10-02.py"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 672,
+      "ordinal": 1389,
+      "sha": "b1ca94881b87c52d858bbe97eec99219adb1440f",
+      "title": "wip(weather_forward): cycle-3 checkpoint — 100k confirmations, m3_probe, declared addendum probe m3_probe2 (before its run)",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Worst-cell 100k confirmation and pre-run declaration of adjacent price-law probes; selected lambdas retained.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_GATE_SIM_2026-10-02.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_CONFIRM_100K_2026-10-02.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_M3_OUTPUT_2026-10-02.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_DERIVE_OUTPUT_2026-10-02.jsonl"
+      ],
+      "absent_file_patches": 2,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 673,
+      "ordinal": 1390,
+      "sha": "8cfa099e278651ccfd6e9b01252cbb90c1e3d460",
+      "title": "data: feeds 2026-10-02T13:15Z",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 108, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-02T13:15:31+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 674,
+      "ordinal": 1391,
+      "sha": "525cbd720ffaa972d4ceb2621bd2b043f8ad5dd4",
+      "title": "ledger(weather_forward): add compute-speed protocol (numpy vectorisation with equivalence check, cell slicing, unchanged standards)",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds vectorization/cell slicing with equivalence check and unchanged inference standards; hardware cost choice remains Owner.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 675,
+      "ordinal": 1392,
+      "sha": "898795c3cacac3e32f930f07eda58e3e7cc7704e",
+      "title": "wip(weather_forward): cycle-3 checkpoint — P1 derive partial (p1_hi, p1_neg complete, p1_t2 305/360), viid==0 guard in INFO test, probe2 confirmations",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "P1 derivation interrupted by zero-variance all-win cell; narrowly adds zero-variance guard, resumes 305/360 partial T2.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_GATE_SIM_2026-10-02.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_CONFIRM_100K_2026-10-02.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_DERIVE_OUTPUT_2026-10-02.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 676,
+      "ordinal": 1393,
+      "sha": "aec8cfc25bcdc3644b76d215b11572a1a6a32754",
+      "title": "wip(weather_forward): cycle-3 checkpoint — P1 derive complete (684 cells), derived Z_EFF 7.2 and SE_KAPPA_CEILING 0.005, constants file",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Derivation 684 cells reported, Z_EFF 7.2, SE_KAPPA_CEILING .005; smallest feasible SE approximately .007 under declared cap.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_CONSTANTS_2026-10-02.json",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_DERIVE_OUTPUT_2026-10-02.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_DERIVE_SUMMARY_2026-10-02.txt",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_SUMMARIZE_2026-10-02.py"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 677,
+      "ordinal": 1394,
+      "sha": "1b6f63d5d1b944e9bb264f9c35dd3b10aaa174f3",
+      "title": "wip(weather_forward): cycle-3 checkpoint — p1_go and p1_verify raw output (GO_new = 0 everywhere), declared addendum m3_probe3 before its run",
+      "source_extract_blob": "2dfa64e7bf7516b8fcc374a08a4f27b376ec0844",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Reported 160 OP-only GO cells and 96 verification cells; GO_new zero in declared laws, new probe predeclared.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_GATE_SIM_2026-10-02.py",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_CONFIRM_100K_2026-10-02.jsonl",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_VERIFY_OUTPUT_2026-10-02.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 678,
+      "ordinal": 1395,
+      "sha": "f65c0c89017adff35490781a0026f3a69c7abeb2",
+      "title": "wip(weather_forward): cycle-3 checkpoint — m3_probe3 and 100k verification cells",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds raw 60-date and paused-regime probe3 cells and 100k checks; synthetic only.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_M3_OUTPUT_2026-10-02.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 679,
+      "ordinal": 1396,
+      "sha": "c5e3124d1a77db30cfc926eff2d4b9193e291563",
+      "title": "wip(weather_forward): cycle-3 checkpoint — spec 8.1d, 10.4 and propagation (sections 1, 2, 6, 7, 8, 9, 10, 17, 20, 21, 24, 26, 27)",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Propagates calibrated level and stricter gates; reported confirmation miss .0312 vs old .0568 on first displayed cell.",
+      "files": [
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_CONFIRM_AT_CYCLE2_LAMBDA_2026-10-02.txt",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_CONFIRM_SUMMARY_2026-10-02.txt",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_M3_SUMMARY_2026-10-02.txt",
+        "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_VERIFY_SUMMARY_2026-10-02.txt"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 680,
+      "ordinal": 1397,
+      "sha": "2f204fa2a853ecea7e2d89321a5a814f37f3c569",
+      "title": "wip(weather_forward): cycle-3 checkpoint — manifest section H, delta D4-C3-P1, power table 4.10, architect state, resume checkpoint 3f",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Aligns manifest/delta/power/authority state with cycle-3 design, retains prior independent block.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md",
+        "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 681,
+      "ordinal": 1398,
+      "sha": "f21d48295ccb6acae49807c2b1fdfcff17581669",
+      "title": "ledger(weather_forward): add token-efficiency protocol",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds token efficiency instructions and durable progress commits, not a scientific result.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 682,
+      "ordinal": 1399,
+      "sha": "1a704ffa10c3f961161dfa1ae48d63e68792622a",
+      "title": "plan(weather_forward): V3 ordered work breakdown for Blue (planning only, V2 unchanged)",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "V3 ordered work breakdown only; inference, calibration and source prerequisites remain to qualify.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md",
+        "research/weather_forward/WEATHER_V3_BLUE_WORK_BREAKDOWN_2026-10-02.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 683,
+      "ordinal": 1400,
+      "sha": "0cfdd4d25ef74e8158403ed6037fccc341fb7639",
+      "title": "repair(weather_forward): D4-C3-P1 cycle-3 — stricter-only recalibration of the design gate (Z_EFF 7.2, SE_KAPPA_CEILING 0.005) and enlarged price class with recalibrated lambda (2.15 / 1.80) (READY_FOR_ASTRA_RECHECK)",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Cycle-3 candidate records stricter Z_EFF 7.2, ceiling .005, lambdas 2.15/1.80 and empirical limits; ready for recheck.",
+      "files": [
+        "research/weather_forward/ARCHITECT_PROGRESS_CYCLE3.md",
+        "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 684,
+      "ordinal": 1401,
+      "sha": "b7522b84cfda115a1147b3152e7d3b64300ead24",
+      "title": "ledger(weather_forward): cycle 3 Architect candidate 0cfdd4d2 recorded; fresh Astra recheck pending",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Registers exact candidate 0cfdd4d2, recheck pending and design-gate derivation to reproduce.",
+      "files": [
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 685,
+      "ordinal": 1402,
+      "sha": "f7b9fae0416e2331c5a96c38baee2c51e350895c",
+      "title": "wip(weather_forward): astra cycle-3 checkpoint — own engine (cycle-3 extension), equivalence test, resumable runner, chain launched",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra own engine extension, same-seed equivalence test reported PASS; separate independent work plan launched.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE3.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/astra_c3_engine.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/astra_c3_run.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/chain1.log",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/chain1.sh",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/test_c3_engine.py"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 686,
+      "ordinal": 1403,
+      "sha": "bfe58f3392cf7084b7029d906b29dff1cb80ddc4",
+      "title": "plan(weather_v3): add Blue orchestration, bounded autonomy and NumPy session dispatch",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Blue V3 planning and bounded parallel sessions; scientific-contract PASS is target, not attained by plan.",
+      "files": [
+        "research/weather_forward/v3/BLUE_V3_ORCHESTRATION_2026-10-02.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 687,
+      "ordinal": 1404,
+      "sha": "44d9ce2009ef5400132f84d5002ea0c52f66ed9f",
+      "title": "dispatch(weather_v3): freeze Wave A session briefs for compute, data and capture",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Wave A compute/data/capture briefs frozen; no execution or capital permission inferred.",
+      "files": [
+        "research/weather_forward/v3/V3_WAVE_A_DISPATCH_2026-10-02.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 688,
+      "ordinal": 1405,
+      "sha": "116e86c1664242212aabd52cf3b278db7ae96997",
+      "title": "ledger(weather_forward): coordinator hold (build paused) and session prompt template with auto-relaunch alerts",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Coordinator-only hold: no new Architect/Builder launches, running review may finish; session template explicitly denies trading and t0.",
+      "files": [
+        "research/weather_forward/SESSION_PROMPT_TEMPLATE_2026-10-02.md",
+        "research/weather_forward/WEATHER_V2_D4_CONVERGENCE_LEDGER_2026-10-01.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 689,
+      "ordinal": 1406,
+      "sha": "ea6ebbcb4052751cb2064f52ec8881d0e5649bdf",
+      "title": "coord(weather_v3): session prompts S0 S1 S2 with auto-relaunch heartbeat; scout data inventory input",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Data inventory distinguishes HEAD failures from GET responses; session prompts preserve input SHA, failures, next actions and heartbeat.",
+      "files": [
+        "research/weather_forward/v3_coordination/EXTERNAL_DATA_INVENTORY_2026-10-02.md",
+        "research/weather_forward/v3_coordination/PROMPT_S0_2026-10-02.md",
+        "research/weather_forward/v3_coordination/PROMPT_S1_2026-10-02.md",
+        "research/weather_forward/v3_coordination/PROMPT_S2_2026-10-02.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 690,
+      "ordinal": 1407,
+      "sha": "e7b5ae7b22d0ba63d5e4994404ec0b46957be0d2",
+      "title": "wip(weather_forward): astra cycle-3 checkpoint — P1 reproduction, independent GO table, gate verification, analytic GO-infeasibility check, selection arithmetic",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Independent GO reproduction reports zero over 160 cells and minimum SE .007; derivation/remainder pending; no operational experiment.",
+      "files": [
+        "research/weather_forward/ASTRA_PROGRESS_CYCLE3.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/analytic_go_infeasibility.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/arch_copy/WEATHER_FORWARD_V2_D4_C3_M2_CAL_SIM_2026-10-01.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/arch_copy/WEATHER_FORWARD_V2_D4_C3_P1_CONSTANTS_2026-10-02.json",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/arch_copy/WEATHER_FORWARD_V2_D4_C3_P1_GATE_SIM_2026-10-02.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/arch_repro.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/astra_c3_run.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/chain1.status",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/chain2.sh",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/decl_0364042.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/decl_final.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_analytic_go_infeasibility.txt",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_gorate_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_gorate_summary.txt",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_repro_p1_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_spec_section_diff.txt",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_verify_arch_selection_c3.txt",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_verify_new_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_verify_old_20000.jsonl",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/out_verify_summary.txt",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/secdiff2.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/spec_c1.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/spec_new.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/spec_old.md",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/summarize_c3.py",
+        "research/weather_forward/astra_d4_c3_p1_recheck_2026-10-02/verify_arch_selection_c3.py"
+      ],
+      "absent_file_patches": 5,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 691,
+      "ordinal": 1408,
+      "sha": "b63fa34ce9b5c3e71dab7669709e41aa3aaf9ebf",
+      "title": "coord(weather_v3): wave A launch register (S0 S1 S2 sessions and heartbeats)",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Wave A launch register records S0/S1/S2 sessions; later waves not created, authority flags false.",
+      "files": [
+        "research/weather_forward/v3_coordination/LAUNCH_REGISTER_2026-10-02.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 692,
+      "ordinal": 1409,
+      "sha": "ea7f4a13a3835710de5c99974c6302cf41aec252",
+      "title": "wip(weather_v3 S1): progress file and heartbeat",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S1 progress and heartbeat registered; no candidates or failures yet.",
+      "files": [
+        "research/weather_forward/v3/coordination/S1.HEARTBEAT",
+        "research/weather_forward/v3/coordination/S1_PROGRESS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 693,
+      "ordinal": 1410,
+      "sha": "3cdb3a006f115489864871ec860903607a7d954b",
+      "title": "wip(weather_v3 S2): heartbeat + progress checkpoint",
+      "source_extract_blob": "73c91bf45d7d234c1b7d51aae7f416d7bdab385c",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S2 progress and heartbeat registered; host and DATA_T0 declarer unresolved.",
+      "files": [
+        "research/weather_forward/v3/coordination/S2.HEARTBEAT",
+        "research/weather_forward/v3/coordination/S2_PROGRESS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 694,
+      "ordinal": 1411,
+      "sha": "1ab62b99d247b4574a675305f2e17e21703b457a",
+      "title": "wip(weather_v3 S0): progress file, heartbeat id, scope decisions",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S0 progress and exact read-only input scope recorded.",
+      "files": [
+        "research/weather_forward/v3/coordination/S0.HEARTBEAT",
+        "research/weather_forward/v3/coordination/S0_PROGRESS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 695,
+      "ordinal": 1412,
+      "sha": "4443aa350728b7398df4e176a0940206a7b88bb1",
+      "title": "wip(weather_v3 S2): capture-all architecture design + schema",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S2 capture-all design and envelope schema: provenance fields and DATA_T0 separate from EXPERIMENT_T0.",
+      "files": [
+        "research/weather_forward/v3/data/V3_CAPTURE_ALL_ARCHITECTURE_2026-10-02.md",
+        "research/weather_forward/v3/data/V3_CAPTURE_ALL_SCHEMA_2026-10-02.json"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 696,
+      "ordinal": 1413,
+      "sha": "9751368c90150a71eb88147ff69446f0711c81f2",
+      "title": "wip(weather_v3 S2): S2.DONE",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S2 design complete only; no deploy/t0, host, storage and authority decisions remain.",
+      "files": [
+        "research/weather_forward/v3/coordination/S2.DONE",
+        "research/weather_forward/v3/coordination/S2_PROGRESS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 697,
+      "ordinal": 1414,
+      "sha": "697865d4f8ba5ecfcb23025272b50b5eee2b2f30",
+      "title": "wip(weather_v3 S1): S1.DONE",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S1 completion marker records report complete and prior head; marker is not source validation.",
+      "files": [
+        "research/weather_forward/v3/coordination/S1.DONE"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 698,
+      "ordinal": 1415,
+      "sha": "f91b4e1ef239a6341a8ba8309f9177baf778e86d",
+      "title": "wip(weather_v3 S1): data archaeology report + inventory; S1 done",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S1 data archaeology: failed Open-Meteo/vendor routes, surviving ECMWF/GEFS/NBM/IEM and forward book capture; no outcomes.",
+      "files": [
+        "research/weather_forward/v3/coordination/S1_PROGRESS.md",
+        "research/weather_forward/v3/data/V3_DATA_ARCHAEOLOGY_2026-10-02.md",
+        "research/weather_forward/v3/data/V3_DATA_INVENTORY_2026-10-02.json"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 699,
+      "ordinal": 1416,
+      "sha": "1ae2b9031d3802c380d177d05c527261a67278dd",
+      "title": "wip(weather_v3 S0): NumPy batched engine + layer-A exact kernel equivalence (PASS)",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "S0 NumPy engine built; exact layer-A kernel equivalence reported PASS, not full statistical equivalence.",
+      "files": [
+        "research/weather_forward/v3/compute/EQUIVALENCE_LAYER_A_REPORT.json",
+        "research/weather_forward/v3/compute/wf_engine.py",
+        "research/weather_forward/v3/compute/wf_equiv_kernel.py",
+        "research/weather_forward/v3/coordination/S0_PROGRESS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 700,
+      "ordinal": 1417,
+      "sha": "dabc6ca5124ff9a1b5350940f1ad8a96a87cb05d",
+      "title": "wip(weather_v3 S0): plan registry, slice driver, resume, merge verifier, acceptance tests (PASS)",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Plan registry, deterministic slices/resume/merge guards and acceptance reported PASS; gate constants required.",
+      "files": [
+        "research/weather_forward/v3/compute/ACCEPTANCE_REPORT.json",
+        "research/weather_forward/v3/compute/wf_accept.py",
+        "research/weather_forward/v3/compute/wf_engine.py",
+        "research/weather_forward/v3/compute/wf_merge.py",
+        "research/weather_forward/v3/compute/wf_plans.py",
+        "research/weather_forward/v3/compute/wf_run.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 701,
+      "ordinal": 1418,
+      "sha": "f7a0d7e29f852a9f9c11c2ab2b66973d48629597",
+      "title": "coord(weather_v3): S1 and S2 done, heartbeats disabled, owner decisions logged",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Coordinator records S1/S2 done and heartbeats disabled; owner choices retained.",
+      "files": [
+        "research/weather_forward/v3_coordination/LAUNCH_REGISTER_2026-10-02.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 702,
+      "ordinal": 1419,
+      "sha": "ded49c4de25aac21c9a25cca59489591c6097b4e",
+      "title": "wip(weather_v3 S0): declare layer-B comparison set + tolerances BEFORE the new-engine run; p1_go kind",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Predeclares layer-B statistical comparison set and tolerances before new-engine run.",
+      "files": [
+        "research/weather_forward/v3/compute/COMPARISON_SET.json",
+        "research/weather_forward/v3/compute/wf_engine.py",
+        "research/weather_forward/v3/compute/wf_equiv_stat.py",
+        "research/weather_forward/v3/compute/wf_merge.py",
+        "research/weather_forward/v3/compute/wf_plans.py",
+        "research/weather_forward/v3/compute/wf_run.py",
+        "research/weather_forward/v3/coordination/S0_PROGRESS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 703,
+      "ordinal": 1420,
+      "sha": "1fa81100d3d4f32cd8f8842356c043c3d502910d",
+      "title": "wip(weather_v3 S0): benchmark script, acceptance/layer-A reports",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Benchmark source and reports added; code presence not proof of speedup or layer-B equivalence.",
+      "files": [
+        "research/weather_forward/v3/compute/wf_bench.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 704,
+      "ordinal": 1421,
+      "sha": "313ef5b094fd9fe1a140f83060cf626bf2b1a095",
+      "title": "data: feeds 2026-10-02T18:43Z",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 2 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 108, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-02T18:43:22+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 705,
+      "ordinal": 1422,
+      "sha": "31e69ee47e0fab9a79d0efdedc1eb9ef68e1f088",
+      "title": "dispatch(weather_v3): hand S0 finish and Wave-B research to Codex",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Codex continuation receives S0 finish/Wave B with distinct market/settlement families; no qualification inferred.",
+      "files": [
+        "research/weather_forward/v3/V3_CODEX_CONTINUATION_2026-10-03.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 706,
+      "ordinal": 1423,
+      "sha": "19e8fafbd26c18cd55bbbfe750c2516afe761982",
+      "title": "data: feeds 2026-10-02T22:48Z",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 108, \"observation\": 56, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-02T22:48:47+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 707,
+      "ordinal": 1424,
+      "sha": "021c869987f48e63bb5835557970675530bbfa72",
+      "title": "plan(weather_v3): add Codex-native agent rules with NumPy and token discipline",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Codex agent rules prohibit holdout access, post-hoc lowering, silent estimand change and capital/deploy authorization.",
+      "files": [
+        "research/weather_forward/v3/AGENTS.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 708,
+      "ordinal": 1425,
+      "sha": "007ce5876477086a622add3948a69e2a49c89932",
+      "title": "plan(weather_v3): add compact current state and prune low-value research tails",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Compact current state prunes low-value tails; layer A and mechanical slicing/resume guards reported PASS, further PIT research pending.",
+      "files": [
+        "research/weather_forward/v3/V3_CURRENT.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 709,
+      "ordinal": 1426,
+      "sha": "a1a4bc68aa560559768d30d0b2f60fc576293cd6",
+      "title": "plan(weather_v3): add native Codex task/worktree orchestration",
+      "source_extract_blob": "1e09b4ad9b25f25946d7fc39dc923b86fb6ae315",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Native Codex orchestration prefers information over target PASS; durable result/blocker/next format.",
+      "files": [
+        "research/weather_forward/v3/CODEX_NATIVE_ORCHESTRATOR_2026-10-03.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 710,
+      "ordinal": 1427,
+      "sha": "34f6025cff1dc7d7ccc7f0ece5312a5d042e1470",
+      "title": "data: feeds 2026-10-03T01:28Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 102, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-03T01:28:32+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 711,
+      "ordinal": 1428,
+      "sha": "f3e5f320ff120977a2f5a2bda80012fe2c778199",
+      "title": "data: feeds 2026-10-03T05:48Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 15 file associations; run receipt excerpt: +{\"report\": {\"crypto_funding\": {\"duplicate\": 7220, \"observation\": 3094, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"s; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_last_probe.json",
+        "data/feeds/_runs.jsonl",
+        "data/feeds/eval/h001_shadow_direct.json",
+        "data/feeds/fred/series/2026-10.jsonl",
+        "data/feeds/funding/rates/2026-10.jsonl",
+        "data/feeds/hyperliquid/universe/2026-10.jsonl",
+        "data/feeds/kalshi/markets/2026-10.jsonl",
+        "data/feeds/kalshi/rules/2026-10.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/polymarket/books/2026-10.jsonl",
+        "data/feeds/polymarket/markets/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/yahoo/daily_bars/2026-10.jsonl"
+      ],
+      "absent_file_patches": 2,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 712,
+      "ordinal": 1429,
+      "sha": "8423b4c4b9bbb0cba4c0e788d794d271005f324e",
+      "title": "data: feeds 2026-10-03T07:07Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 2 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 114, \"observation\": 1, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-03T07:07:09+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 713,
+      "ordinal": 1430,
+      "sha": "f28c9018faa3edbb7c49638a51d54e9748962242",
+      "title": "data: feeds 2026-10-03T12:45Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 5 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 114, \"observation\": 9, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-03T12:45:12+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 714,
+      "ordinal": 1431,
+      "sha": "95785f7f979392ccc10636b6c3077829f9401db0",
+      "title": "data: feeds 2026-10-03T16:57Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 88, \"observation\": 111, \"restatement\": 2, \"status\": \"OK\"}}, \"run_at\": \"2026-10-03T16:57:08+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 715,
+      "ordinal": 1432,
+      "sha": "1568a8cf0b8b9bb18bee15938fa1fc7c678595ec",
+      "title": "data: feeds 2026-10-03T19:32Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 72, \"observation\": 89, \"restatement\": 12, \"status\": \"OK\"}}, \"run_at\": \"2026-10-03T19:32:05+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 716,
+      "ordinal": 1433,
+      "sha": "e30e44dac6b9dc17a3a2690449e5b25c6e5191ed",
+      "title": "data: feeds 2026-10-03T22:27Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 6 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 60, \"observation\": 62, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-03T22:27:00+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 717,
+      "ordinal": 1434,
+      "sha": "67690e4029b875f0b285211b3920f7816b8df9c0",
+      "title": "data: feeds 2026-10-04T02:00Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 32, \"observation\": 52, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-04T02:00:18+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 718,
+      "ordinal": 1435,
+      "sha": "5747f11cb87c59bea32d2cb38c9e2c4c06db08ea",
+      "title": "research(weather_v4): preserve edge archaeology gold map before pruning",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Preserves full V4 edge archaeology map before pruning, conditional no-arbitrage formulas and unknown frequency.",
+      "files": [
+        "research/weather_forward/v4/WEATHER_V4_EDGE_ARCHAEOLOGY_GOLD_MAP_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 719,
+      "ordinal": 1436,
+      "sha": "042002f06dd1d146e7a0b9a3e433891bc7352f94",
+      "title": "audit(weather_v4): require research controls and preserve full edge registry",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra flags absent complete variant/exposure ledger, sealed validation and composite estimand; V3 synthesis evidence missing at anchor.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_EDGE_MAP_OVERFIT_AUDIT_2026-10-04.json",
+        "research/weather_forward/v4/audit/ASTRA_V4_EDGE_MAP_OVERFIT_AUDIT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 720,
+      "ordinal": 1437,
+      "sha": "db7007af0b939e5beb41f59121d2557df391bc74",
+      "title": "handoff(weather_v4): record owner cleanliness and authorization requirements for Blue",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner cleanliness/authority addendum distinguishes unresolved authority from readiness for independent contract audit.",
+      "files": [
+        "research/weather_forward/v4/audit/BLUE_RESEARCH_DESIGN_REPAIR_OWNER_ADDENDUM_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 721,
+      "ordinal": 1438,
+      "sha": "bdcb316c3c6763062638ea4f42d55f25d6c79870",
+      "title": "data: feeds 2026-10-04T08:50Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 30, \"observation\": 73, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-04T08:50:28+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 722,
+      "ordinal": 1439,
+      "sha": "d8fada2dee81d36859330a55ec8bc11e4b81886b",
+      "title": "mission(weather_v4): dispatch Blue research-design repair contract",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Blue design-repair dispatch explicitly BLOCKED_BY_UNRESOLVED_AUTHORITY.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_RESEARCH_DESIGN_REPAIR_MISSION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 723,
+      "ordinal": 1440,
+      "sha": "06c0c8cf7e0a16b63940d1b2167642dd9dcf889e",
+      "title": "docs(weather_v4): formalize Blue research design repair and owner decision gates",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Creates exposure custody, hypothesis and repair contract ledgers; decision rules and result evidence unresolved.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_EXPOSURE_CUSTODY_LEDGER_2026-10-04.json",
+        "research/weather_forward/v4/blue/BLUE_V4_HYPOTHESIS_LEDGER_2026-10-04.json",
+        "research/weather_forward/v4/blue/BLUE_V4_REPAIR_CONTRACT_2026-10-04.json",
+        "research/weather_forward/v4/blue/BLUE_V4_REPAIR_INTEGRITY_2026-10-04.json",
+        "research/weather_forward/v4/blue/BLUE_V4_RESEARCH_DESIGN_REPAIR_PLAN_2026-10-04.md"
+      ],
+      "absent_file_patches": 2,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 724,
+      "ordinal": 1441,
+      "sha": "625a4f98c305d632f15d76e45f161ac1c9e2c16f",
+      "title": "data: feeds 2026-10-04T14:59Z",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 32, \"observation\": 74, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-04T14:59:36+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 725,
+      "ordinal": 1442,
+      "sha": "af77165c26308bc085fabf44282e2bacd09bdbb4",
+      "title": "docs(weather_v4): add outcome-blind OD01-OD03 owner decision support",
+      "source_extract_blob": "c07e94983e4a43261919033ecd5d7b936b7e8d73",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Outcome-blind OD01–OD03 memo introduces wealth/drawdown and structural owner decisions; not economic result.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_OD01_OD03_OWNER_DECISION_SUPPORT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 726,
+      "ordinal": 1443,
+      "sha": "377af70116f24f486feac7b4da5d2873107822a2",
+      "title": "decision(weather_v4): ratify owner OD01-OD03 scope",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner ratifies bounded OD01–OD03 scope; economic and composite authority both zero.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_OD01_OD03_DECISION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 727,
+      "ordinal": 1444,
+      "sha": "ce9ee937d25eac0d44cfa345924c7630726f995f",
+      "title": "docs(weather_v4): add OD04-OD12 outcome-blind owner decision support",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "OD04–OD12 outcome-blind structural decision support ready for Owner.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_OD04_OD12_OWNER_DECISION_SUPPORT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 728,
+      "ordinal": 1445,
+      "sha": "9391ce7a3f66cfc5bff2c745ca2dbb1072bba954",
+      "title": "decision(weather_v4): ratify OD04-OD12 structural architecture",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner ratifies structural architecture including conservative calendar/system blocking; pre-op audit only for phase-gate consideration.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_OD04_OD12_STRUCTURAL_DECISION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 729,
+      "ordinal": 1446,
+      "sha": "df39039be0c324198d88a4e982d7a37015948887",
+      "title": "docs(weather_v4): integrate owner structural decisions into pre-op contract",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Blue integrates pre-op structure, block definition still unresolved; ready for independent audit.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_STRUCTURAL_PRE_OPERATIONAL_CONTRACT_2026-10-04.json",
+        "research/weather_forward/v4/blue/BLUE_V4_STRUCTURAL_PRE_OPERATIONAL_CONTRACT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 730,
+      "ordinal": 1447,
+      "sha": "de74c887b5dec9e4bd6f851c3571e69191015f43",
+      "title": "fix(weather_v4): separate pre-op audit state from allowed dispositions",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Separates audit state from allowed dispositions, preserving scoped PASS label.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_STRUCTURAL_PRE_OPERATIONAL_CONTRACT_2026-10-04.json"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 731,
+      "ordinal": 1448,
+      "sha": "926741e7a67cb80bccde0ff428f2837bb200cf19",
+      "title": "docs(weather_v4): persist exact Astra pre-op audit PASS with qualifications",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Records exact Astra pre-op contract PASS for phase-gate consideration and authority-chain finding; not activation.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_PRE_OP_CONTRACT_AUDIT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 732,
+      "ordinal": 1449,
+      "sha": "cc99049722708ce9ae59b1afe0035ba5c23d744f",
+      "title": "data: feeds 2026-10-04T18:48Z",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 5 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 40, \"observation\": 57, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-04T18:48:22+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 733,
+      "ordinal": 1450,
+      "sha": "d669e603b87ac95c85c80861646de859df1b8819",
+      "title": "docs(weather_v4): frame bounded phase-gate owner choices without execution",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Documents bounded phase choices for owner review without execution.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_PHASE_GATE_DECISION_SUPPORT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 734,
+      "ordinal": 1451,
+      "sha": "728cf23e7d69a373306f3c1a3fb5d11240210cda",
+      "title": "decision(weather_v4): authorize bounded A1 documentation phase",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes A1 documentary phase only, exact harness prerequisites otherwise UNKNOWN/STOP.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_PHASE_GATE_A1_DECISION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 735,
+      "ordinal": 1452,
+      "sha": "98b261a4c5221f1cd3bfab5f57019cc16adc4678",
+      "title": "docs(weather_v4): deliver authorized A1 manifests and prerequisite attestation",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "A1 documentation ready with explicit NOT_ATTESTED/UNRESOLVED; A2 execution not implied.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A1_DOCUMENTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 736,
+      "ordinal": 1453,
+      "sha": "0f50e10c68ba6ab6f4f3152f6e06335906d818f0",
+      "title": "decision(weather_v4): authorize read-only A2 harness attestation",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes read-only A2 prerequisite attestation, forbids fixture/endpoint/data access and Builder work.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PREREQUISITE_ATTESTATION_DECISION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 737,
+      "ordinal": 1454,
+      "sha": "f074f04167a872f2865cc654c17c1d3dda45e4e8",
+      "title": "Persist Weather V4 A2 harness attestation finding",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Attestation complete; A2 approval NOT_ATTESTED.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A2_HARNESS_ATTESTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 738,
+      "ordinal": 1455,
+      "sha": "1684cd6b41992a73547b0665400d32d0c124f256",
+      "title": "decision(weather_v4): authorize read-only A2 harness suitability assessment",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes read-only suitability assessment, STOP if execution or expanded access required.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_HARNESS_SUITABILITY_DECISION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 739,
+      "ordinal": 1456,
+      "sha": "9b65151c6840cff9d6cad4b6ba897e329862d292",
+      "title": "Persist Weather V4 A2 harness suitability assessment",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Suitability assessment documents test source/exit contract, not execution.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A2_HARNESS_SUITABILITY_ASSESSMENT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 740,
+      "ordinal": 1457,
+      "sha": "37e3b25f17a7c5d3b3bc8d37df730aa988585b6c",
+      "title": "decision(weather_v4): authorize dedicated A2 harness construction only",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes bounded dedicated harness construction, stop if missing authority.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_DEDICATED_HARNESS_BUILDER_DECISION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 741,
+      "ordinal": 1458,
+      "sha": "e568166318f6db2ef084237a5ee71266e862158e",
+      "title": "build(weather_v4): add dedicated A2 static offline harness",
+      "source_extract_blob": "36d2a4d4fcbfa9b63d8938108c9775ef30b25c2b",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Dedicated offline harness adds cumulative disclosure evaluation; empty ledger unresolved, blocked dominates.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/README.md",
+        "research/weather_forward/v4/a2_harness/__init__.py",
+        "research/weather_forward/v4/a2_harness/contract.py",
+        "research/weather_forward/v4/a2_harness/harness.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 742,
+      "ordinal": 1459,
+      "sha": "71047c8e5eef36b3cb27d36ccd08dde2f6bc2cf3",
+      "title": "fix(weather_v4): bind exact harness version identity",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Enforces exact harness version/commit binding.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/harness.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 743,
+      "ordinal": 1460,
+      "sha": "1425805b2579512d5c9e03421b67e9d04fc1c724",
+      "title": "fix(weather_v4): bind exact manifests and recipient disclosure identity",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Enforces exact manifest identities, resolved recipient identity and no wildcard field permissions.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/README.md",
+        "research/weather_forward/v4/a2_harness/contract.py",
+        "research/weather_forward/v4/a2_harness/harness.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 744,
+      "ordinal": 1461,
+      "sha": "649be59e69d8e0724d61352cc76abcac7f3f588e",
+      "title": "fix(weather_v4): preserve blocked disclosure precedence",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Repairs cumulative BLOCKED precedence over unresolved state.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/contract.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 745,
+      "ordinal": 1462,
+      "sha": "0d212e72aca55960bfab5b61b84f127fbdab3ba5",
+      "title": "data: feeds 2026-10-04T22:32Z",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 6 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 42, \"observation\": 89, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-04T22:32:24+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 746,
+      "ordinal": 1463,
+      "sha": "07405b3c20168014993f1616c19e7d47f5e2a41f",
+      "title": "audit(weather_v4): persist A2 dedicated harness static audit",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra static audit finds authority-root defect despite internal canonicalization PASS; runtime not yet qualified.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_A2_DEDICATED_HARNESS_STATIC_AUDIT_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 747,
+      "ordinal": 1464,
+      "sha": "08b40c41bdadb05b572a88fc1279310c436d32f7",
+      "title": "decision(weather_v4): authorize consolidated A2 static audit repair",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes consolidated D1-D5 static repairs, fail-closed absent execution-policy authority.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_STATIC_AUDIT_REPAIR_DECISION_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 748,
+      "ordinal": 1465,
+      "sha": "fa81d3fbddca2802e43ea0b05fe85e608b98a61d",
+      "title": "repair(weather_v4): close Astra A2 D1-D5 static defects",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Builder implements trusted-root/final state repairs, guarded release blocked; independent recheck still required.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/README.md",
+        "research/weather_forward/v4/a2_harness/__init__.py",
+        "research/weather_forward/v4/a2_harness/contract.py",
+        "research/weather_forward/v4/a2_harness/harness.py",
+        "research/weather_forward/v4/a2_harness/trusted_root.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 749,
+      "ordinal": 1466,
+      "sha": "2602b993a98ef565a164e48bf4c801b0b86a8994",
+      "title": "audit(weather_v4): persist A2 D1-D5 static recheck",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra recheck reports exact input/output manifest binding PASS no material regression; residual D5 still pursued.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_A2_D1_D5_STATIC_RECHECK_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 750,
+      "ordinal": 1467,
+      "sha": "10f5659e3cf597872fa231833c53c27274fc692e",
+      "title": "data: feeds 2026-10-05T01:18Z",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 5 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 42, \"observation\": 61, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-05T01:18:32+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 751,
+      "ordinal": 1468,
+      "sha": "d1447fd515e814a21e34118d0a0b063a44220bbd",
+      "title": "decision(weather_v4): authorize residual A2 D5 final-state invariant repair",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes residual D5 final-state invariant only; D1/D2 recorded closed.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_RESIDUAL_D5_FINAL_STATE_INVARIANT_REPAIR_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 752,
+      "ordinal": 1469,
+      "sha": "5e4b81d2dd3fa13f3a73100b365417a9eb6eba49",
+      "title": "data: feeds 2026-10-05T06:16Z",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 15 file associations; run receipt excerpt: +{\"report\": {\"crypto_funding\": {\"duplicate\": 5461, \"observation\": 4876, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"s; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_last_probe.json",
+        "data/feeds/_runs.jsonl",
+        "data/feeds/eval/h001_shadow_direct.json",
+        "data/feeds/funding/rates/2026-10.jsonl",
+        "data/feeds/hyperliquid/universe/2026-10.jsonl",
+        "data/feeds/kalshi/markets/2026-10.jsonl",
+        "data/feeds/kalshi/rules/2026-10.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/polymarket/books/2026-10.jsonl",
+        "data/feeds/polymarket/markets/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 1,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 753,
+      "ordinal": 1470,
+      "sha": "3ec811452916d136bd64dbc9a4f53e475fe729c2",
+      "title": "repair(weather_v4): guard residual D5 final-state constructors",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds guarded public decision final-state constructors; DENY requires blocked release.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/contract.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 754,
+      "ordinal": 1471,
+      "sha": "12e9e1eec05ac42e75efd7d8400e9dc5ae70c84f",
+      "title": "repair(weather_v4): require exact acknowledged log for final results",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Requires exact acknowledged log before final result, binds trusted authority identity.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/harness.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 755,
+      "ordinal": 1472,
+      "sha": "2bc718711d507b38176981c2b3e55dd607c9547b",
+      "title": "fix(weather_v4): restore resource boundary invariant",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Restores WITHIN_AUTHORITY resource-boundary enum invariant.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/contract.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 756,
+      "ordinal": 1473,
+      "sha": "976da7e0190b899bd9982e9e0565d68fecdddb6d",
+      "title": "audit(weather_v4): persist residual D5 final static recheck",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Independent static recheck records direct HarnessDecision and LoggedActionResult bypasses closed.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_A2_RESIDUAL_D5_FINAL_STATIC_RECHECK_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 757,
+      "ordinal": 1474,
+      "sha": "d99b3e92e9e64f1887c5142af1c264277d341347",
+      "title": "data: feeds 2026-10-05T07:42Z",
+      "source_extract_blob": "6ec6188d70c97a45795e3683534d86fd3a2347e3",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 158, \"observation\": 55, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-05T07:42:44+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 758,
+      "ordinal": 1475,
+      "sha": "c617f94963f641b9593ae589b85538ce76bdf231",
+      "title": "data: feeds 2026-10-05T16:25Z",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 6 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 158, \"observation\": 89, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-05T16:25:00+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 759,
+      "ordinal": 1476,
+      "sha": "45f5c940140788bb96c7b6da8581d9aa7c627dfa",
+      "title": "decision(weather_v4): authorize bounded offline A2 harness testing",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner authorizes bounded offline runtime tests after exact static PASS; no real fixture or production execution.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_BOUNDED_OFFLINE_HARNESS_TEST_AUTHORITY_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 760,
+      "ordinal": 1477,
+      "sha": "13f11dfd425534c58be79355b3ec81c7e45cfaab",
+      "title": "test(weather_v4): preserve bounded initial runtime evidence and regression",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds initial runtime test source/output, preserves regression evidence before repair.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/INITIAL_TEST_OUTPUT_2026-10-05.txt",
+        "research/weather_forward/v4/a2_harness/run_bounded_runtime_tests.py",
+        "research/weather_forward/v4/a2_harness/test_bounded_runtime.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 761,
+      "ordinal": 1478,
+      "sha": "7bbae0bbb085269d63f4da5f356f203d3d5baed5",
+      "title": "fix(weather_v4): preserve global disclosure BLOCKED precedence at runtime",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Repairs global disclosure blocked precedence at runtime; diagnostic and final logs preserved.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/DIAGNOSTIC_TEST_OUTPUT_2026-10-05.txt",
+        "research/weather_forward/v4/a2_harness/FINAL_TEST_OUTPUT_2026-10-05.txt",
+        "research/weather_forward/v4/a2_harness/contract.py",
+        "research/weather_forward/v4/a2_harness/run_bounded_runtime_tests.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 762,
+      "ordinal": 1479,
+      "sha": "a13a15ff41b231628bb55613edc2fef060e35e48",
+      "title": "docs(weather_v4): record bounded runtime pass and complete repair evidence",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Records initial 144/145 FAIL and final 145/145 PASS; historical execution not repeated.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/BOUNDED_RUNTIME_TEST_EVIDENCE_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 763,
+      "ordinal": 1480,
+      "sha": "2776fed7fcfb8a10e0be6ad924c7f2fc8f6c9a26",
+      "title": "audit(weather_v4): verify bounded runtime evidence and authorized repair",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra audit PASS on bounded runtime evidence, notes some denial tests less diagnostically specific.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_A2_BOUNDED_RUNTIME_TEST_EVIDENCE_AUDIT_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 764,
+      "ordinal": 1481,
+      "sha": "d1126ba4f1ed044431633d8338fb5269c2133e06",
+      "title": "test: preserve D5 public state-type failures before production repair",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds D5 public state-type regression runner and failing initial output before code repair.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/D5_TYPE_REPAIR_CONFIRMED_INITIAL_TEST_OUTPUT_2026-10-05.txt",
+        "research/weather_forward/v4/a2_harness/D5_TYPE_REPAIR_INITIAL_TEST_OUTPUT_2026-10-05.txt",
+        "research/weather_forward/v4/a2_harness/run_d5_type_regression_tests.py",
+        "research/weather_forward/v4/a2_harness/test_d5_public_state_types.py"
+      ],
+      "absent_file_patches": 2,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 765,
+      "ordinal": 1482,
+      "sha": "3752458336d349d425c7b9f8395871e31d08e35f",
+      "title": "fix: reject malformed D5 state types before guarded finalization",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Rejects malformed D5 state types before guarded finalization; final output retained.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/D5_TYPE_REPAIR_FINAL_TEST_OUTPUT_2026-10-05.txt",
+        "research/weather_forward/v4/a2_harness/contract.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 766,
+      "ordinal": 1483,
+      "sha": "78d537de681363ed83a6c7787aba4319f3c73c4d",
+      "title": "docs: record D5 type repair lineage and bounded runtime evidence",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "D5 evidence: original 145 tests unchanged, new module 134 distinct tests; prior logging/final-state coverage reported PASS.",
+      "files": [
+        "research/weather_forward/v4/a2_harness/D5_PUBLIC_STATE_TYPE_REPAIR_EVIDENCE_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 767,
+      "ordinal": 1484,
+      "sha": "31215914a7e11daa20ca0189d859bb69827a055c",
+      "title": "audit(weather_v4): verify D5 type closure and consolidated bounded evidence",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra bounded D5 type repair/runtime evidence audit PASS; no actual operation.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_A2_D5_TYPE_REPAIR_RUNTIME_EVIDENCE_AUDIT_2026-10-05.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 768,
+      "ordinal": 1485,
+      "sha": "92088b83dd47799c6d413bb747138c05fdb0e420",
+      "title": "docs(weather_v4): append no-fixture A2 governance integration candidate to A1 dossier",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Appends no-fixture governance integration candidate, exact policy fields, digests pending authorized computation.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A1_DOCUMENTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 769,
+      "ordinal": 1486,
+      "sha": "11b81f0f5de444b43b8f12babb07636ef9fca213",
+      "title": "docs(owner): ratify partial A2 documentary configuration with blockers",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner ratifies partial documentary configuration; exportability/disclosure unresolved, quarantine blocked, digests pending.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PARTIAL_CONFIGURATION_DECISION_2026-10-06.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 770,
+      "ordinal": 1487,
+      "sha": "9c0edb58ece7568bb56a5b67bd03a2e7abd4f29a",
+      "title": "docs(owner): propose concrete A2 documentary configuration values",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Proposes future target version token, not existing commit; digests still pending.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PARTIAL_CONFIGURATION_DECISION_2026-10-06.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 771,
+      "ordinal": 1488,
+      "sha": "92333eb81c05da49f5ef8dd4e09bf80b6ed0ca97",
+      "title": "data: feeds 2026-10-05T22:55Z",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 158, \"observation\": 80, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-05T22:55:50+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 772,
+      "ordinal": 1489,
+      "sha": "0eeb2c0f8a86a329c96e4c5b76f958ffbbf15c61",
+      "title": "data: feeds 2026-10-06T03:21Z",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 160, \"observation\": 61, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-06T03:21:06+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 773,
+      "ordinal": 1490,
+      "sha": "6bba1e2fc4b44d817726187d8aa62182efe1ec3c",
+      "title": "docs(owner): ratify section 8 documentary values with reservations",
+      "source_extract_blob": "e1425fea3e0edb4b5b25e332f7d47f7c5d9ef22a",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner ratifies section-8 documentary values with explicit reservations; quarantine blocked.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PARTIAL_CONFIGURATION_DECISION_2026-10-06.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 774,
+      "ordinal": 1491,
+      "sha": "7ea1aecc7d47b9ceadfc64b3190646c689c9d4fc",
+      "title": "docs(owner): record targeted documentary evidence and unresolved clearance",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Records targeted documentary evidence without asserting clearance; digests pending.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PARTIAL_CONFIGURATION_DECISION_2026-10-06.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 775,
+      "ordinal": 1492,
+      "sha": "08fe3a1d9e0ab27c3e6cdf8fa717dd58ae2a334d",
+      "title": "docs(owner): ratify documentary attestation with unresolved clearance",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Ratifies documentary attestation while clearance unresolved; does not activate trusted root.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PARTIAL_CONFIGURATION_DECISION_2026-10-06.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 776,
+      "ordinal": 1493,
+      "sha": "8d196c215e13a84f3de3ea8562b8a5694e845f75",
+      "title": "data: feeds 2026-10-06T10:48Z",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 6 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 160, \"observation\": 95, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-06T10:48:26+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 777,
+      "ordinal": 1494,
+      "sha": "8ee801a3c8d7f5dc56601ed17f23d1ce8303f6fe",
+      "title": "docs(weather_v4): consolidate ratified A2 preparation and action-scoped packages",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Consolidates action-scoped preparation with evaluator requirements; prior test evidence referenced, not new authorization.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A1_DOCUMENTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 778,
+      "ordinal": 1495,
+      "sha": "9250f18937232d8c054a0694bcf186de7dce7606",
+      "title": "data: feeds 2026-10-06T17:25Z",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 6 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 160, \"observation\": 116, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-06T17:25:42+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 779,
+      "ordinal": 1496,
+      "sha": "dba6135b646d8e8fc14976a7189538705bc958f7",
+      "title": "data: feeds 2026-10-06T21:54Z",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 4 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 160, \"observation\": 61, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-06T21:54:30+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 780,
+      "ordinal": 1497,
+      "sha": "5f129ec1657ce07cc6ae126747560d462cce5220",
+      "title": "docs(weather_v4): complete bounded Owner disclosure inventory with explicit unknown coverage",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Disclosure inventory includes negative attestation, unknown history/coverage; quarantine remains blocked.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A1_DOCUMENTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 781,
+      "ordinal": 1498,
+      "sha": "77766db60eaca40f0cd9b1531cb65df3e080f2e5",
+      "title": "docs(weather_v4): add Owner disclosure scope and action-sequencing clarification",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Clarifies disclosure sequencing and SURF_V2V3_HISTORY UNKNOWN, not complete exposure history.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A1_DOCUMENTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 782,
+      "ordinal": 1499,
+      "sha": "3ed9607add11618862043e707c687053d208dff6",
+      "title": "docs(owner): designate external resource measurement and stop means for A2",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner designates external resource measurement and stop means; does not clear quarantine or freeze digests.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_PARTIAL_CONFIGURATION_DECISION_2026-10-06.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 783,
+      "ordinal": 1500,
+      "sha": "49d3d0033dd5088ebe6ed93937d283b0a5b83a63",
+      "title": "docs(weather_v4): reference Owner resource-control designation in A2 dossier",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Dossier references resource designation; trusted-root activation expressly false.",
+      "files": [
+        "research/weather_forward/v4/blue/BLUE_V4_A1_DOCUMENTATION_2026-10-04.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 784,
+      "ordinal": 1501,
+      "sha": "76fc38887f675503a1fcedadb41c1fa41c5c4af9",
+      "title": "data: feeds 2026-10-07T01:50Z",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 6 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 158, \"observation\": 95, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-10-07T01:50:01+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 785,
+      "ordinal": 1502,
+      "sha": "fdcbee7e8ec7f27c3e64937dc08db181aeb26e76",
+      "title": "data: feeds 2026-10-07T09:21Z",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Recorded feed ingestion, 7 file associations; run receipt excerpt: +{\"report\": {\"odds_api\": {\"duplicate\": 154, \"observation\": 78, \"restatement\": 4, \"status\": \"OK\"}}, \"run_at\": \"2026-10-07T09:20:56+00:00\"}; collection is not economic outcome.",
+      "files": [
+        "data/feeds/_runs.jsonl",
+        "data/feeds/odds/pinnacle_h2h/2026-10.jsonl",
+        "data/feeds/odds/plans/2026-10.jsonl",
+        "data/feeds/odds/requests/2026-10.jsonl",
+        "data/feeds/sports_quotes/kalshi/2026-10.jsonl",
+        "data/feeds/sports_quotes/matches/2026-10.jsonl",
+        "data/feeds/sports_quotes/polymarket/2026-10.jsonl"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 786,
+      "ordinal": 1503,
+      "sha": "276fd995fe494e1734bba13827e6103864ce68da",
+      "title": "docs(owner): finalize Weather V4 A2 lot 2 authorization draft; no grant issued",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Final technical authorization draft includes synthetic calibration and exact denial behavior; no grant issued.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_LOT2_TECHNICAL_AUTHORIZATION_DRAFT_2026-10-07.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 787,
+      "ordinal": 1504,
+      "sha": "ccd4747e4bb9e2a4d93c552ba10e081f254af1e7",
+      "title": "docs(owner): record lot 2 ratification and designated Builder session",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Owner ratifies bounded lot 2 and designated Builder; E separate authority, construction/verification/activation distinct.",
+      "files": [
+        "research/weather_forward/v4/owner/OWNER_V4_A2_LOT2_TECHNICAL_AUTHORIZATION_RATIFICATION_2026-10-07.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 788,
+      "ordinal": 1505,
+      "sha": "112933c5bd2dc511f91bd5500850c5a084eb772e",
+      "title": "feat(weather_v4): add A2 lot-2 tooling draft (identity, operation, qualification)",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Adds A2 lot-2 tooling draft outside production harness, systemd profile arrays only.",
+      "files": [
+        "research/weather_forward/v4/a2_operation/__init__.py",
+        "research/weather_forward/v4/a2_operation/common/__init__.py",
+        "research/weather_forward/v4/a2_operation/common/a2_unit_profile.sh",
+        "research/weather_forward/v4/a2_operation/common/bounded_output.py",
+        "research/weather_forward/v4/a2_operation/identity/FROZEN_CONTENT_FORMAT.md",
+        "research/weather_forward/v4/a2_operation/identity/__init__.py",
+        "research/weather_forward/v4/a2_operation/identity/calibration_test_only_output_manifest.json",
+        "research/weather_forward/v4/a2_operation/identity/identity_stdlib.py",
+        "research/weather_forward/v4/a2_operation/identity/identity_via_harness.py",
+        "research/weather_forward/v4/a2_operation/operation/__init__.py",
+        "research/weather_forward/v4/a2_operation/operation/a2_doc_integration_operation.py",
+        "research/weather_forward/v4/a2_operation/qualification/__init__.py",
+        "research/weather_forward/v4/a2_operation/qualification/host_facts.sh",
+        "research/weather_forward/v4/a2_operation/qualification/qualification_probes.py",
+        "research/weather_forward/v4/a2_operation/qualification/run_qualification.sh",
+        "research/weather_forward/v4/a2_operation/qualification/setup_host.sh",
+        "research/weather_forward/v4/a2_operation/qualification/summarize_qualification.py",
+        "research/weather_forward/v4/a2_operation/verification/__init__.py"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    },
+    {
+      "line": 789,
+      "ordinal": 1506,
+      "sha": "52e5ff27583f3480ea443acdf6b358d3a44242f5",
+      "title": "audit(weather_v4): Astra A2 documentary integration lot 1 review",
+      "source_extract_blob": "f416d5e4ae40173e68d7ba55bd140f57ca5e2a76",
+      "evidence_tier": "SELECTED_RETAINED_PATCH_EXCERPTS_INTERPRETED",
+      "observation": "Astra lot-1 documentary review records exposure history unknown and discovery contamination, diagnostic wording reservations; not lot-2 freeze or operation.",
+      "files": [
+        "research/weather_forward/v4/audit/ASTRA_V4_A2_DOC_INTEGRATION_LOT1_REVIEW_2026-10-07.md"
+      ],
+      "absent_file_patches": 0,
+      "actual_pnl": "UNKNOWN"
+    }
+  ],
+  "metrics": {
+    "rows": 160,
+    "feed_rows": 38,
+    "file_associations": 613,
+    "missing_file_patches": 35
+  },
+  "next": {
+    "ordinal": 1507,
+    "sha": "74f740f760be2b0275f8bded725ac091d8e3b380",
+    "line": 790,
+    "index": "02-20260921-20261010.csv"
+  },
+  "limits": "Model interpreted each retained selected excerpt in four consecutive batches. Missing file patches, historical claims and truncated excerpts are not complete-diff verification; no repeat acquisition or test; no fresh market outcome; financial PNL UNKNOWN. Prior four metadata-only rows retained."
+}
