@@ -1,0 +1,24 @@
+{
+  "graph_commits": 7560,
+  "local_frozen_objects": 5288,
+  "counts": {
+    "UNIQUE_MAXIMAL_ANCESTOR": 4668,
+    "WITH_FIRST_PARENT_MATCH": 4668
+  },
+  "examples": {
+    "UNIQUE_MAXIMAL_ANCESTOR": {
+      "path": "research/weather_forward/v4/owner/OWNER_V4_A2_LOT1_D2_RATIFICATION_AND_PROGRESS_2026-10-07.md",
+      "target": 1510,
+      "sources": [
+        1509
+      ],
+      "maximal": [
+        1509
+      ]
+    }
+  },
+  "seconds": 0.7791,
+  "source_sha256": "6d2e61c26bb6551884cf105e5dcc47f2dcbe4f033e1d66d143f0d6ed6b4f2d7e",
+  "output_sha256": "086999e4bdb52f6171e66705101849e7133205672eee774fbd944b09b9d60911",
+  "method": "Explicit SHA heads + reverse topological git rev-list + exact ancestor bitsets and first-parent bitsets. No causality inferred. Candidates outside the cache or 10 missing objects not resolved."
+}

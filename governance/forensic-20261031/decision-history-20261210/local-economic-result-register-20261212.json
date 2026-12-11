@@ -1,0 +1,1375 @@
+{
+  "schema": "quant.history.structured-result-register/v1",
+  "scope": "Filename-filtered historical result candidates, first-parent cache ordinals 1507–6804 only; does not claim exhaustive trial inventory. Exact original fields, no new market run.",
+  "unique_blobs": 32,
+  "associations": 58,
+  "records": [
+    {
+      "blob": "25f472d4c6c75268a58026072b3a8508fd5d5dd6",
+      "sha256": "3a681fb922dea8b7cbb38a6be6488440105f3d2d481bce852c65321374f79462",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1591,
+          "commit": "edabb859a16aa1aeb9f39c9a4c65d594d37735cf",
+          "path": "research/sector_xrev_b2/results/b2_result_2026-10-08.json"
+        }
+      ],
+      "fields": {},
+      "top_level_keys": [
+        "DISCOVERY_CLAIM",
+        "LESSON",
+        "NEXT_ACTION",
+        "PRIORITY_UPDATE",
+        "REAL_CAPITAL_AUTHORIZED",
+        "SHADOW_READ",
+        "TRADABLE_STRATEGY",
+        "VALIDATION_CLAIM",
+        "benchmark",
+        "command",
+        "cost_bps",
+        "filesystem_delta_before_result_write",
+        "git_commit",
+        "limits",
+        "preregistration_sha256",
+        "problems",
+        "python",
+        "raw_bytes_hashed_for_fingerprint_only",
+        "result",
+        "return_code",
+        "run",
+        "self_rel_tol",
+        "tolerance"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "31642be53db9baf4754461ec7fa79ad602060e4f",
+      "sha256": "ece0cfedcb8abf58ae26131a142503c1394b82bb06281d7818961211643e29c3",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1602,
+          "commit": "4a2139a1a63992459c64d604ce98a478013fc1ec",
+          "path": "research/time_series_macro_b4/results/b4_result_2026-10-08.json"
+        }
+      ],
+      "fields": {},
+      "top_level_keys": [
+        "DISCOVERY_CLAIM",
+        "INDEPENDENT_VALIDATION_CLAIM",
+        "LESSON",
+        "NEXT_ACTION",
+        "PRIORITY_UPDATE",
+        "REAL_CAPITAL_AUTHORIZED",
+        "RESULT",
+        "SHADOW_BAR_ANALYSED",
+        "TRADABLE_STRATEGY",
+        "command",
+        "costs",
+        "erratum_1_sha256",
+        "filesystem_delta_before_result_write",
+        "git_commit",
+        "limits",
+        "preregistration_sha256",
+        "problems",
+        "python",
+        "raw_bytes_hashed_for_fingerprint_only",
+        "return_code",
+        "run"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "1de4657ca84bf6ba0aa71b24eb9430e03934dec4",
+      "sha256": "a703355d912aa126dc2d9e80a6b9e09115fb01f5a315cf7dea49b46814b4330c",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1666,
+          "commit": "89ae85e49b9b7699db14cf8fa2be23d820c52cc3",
+          "path": "research/edge_search/scouts/polymarket_neg_risk/results/summary_2026-10-08.json"
+        }
+      ],
+      "fields": {
+        "decision": "KILL",
+        "real_capital_authorized": false,
+        "live_trading_authorized": false
+      },
+      "top_level_keys": [
+        "best_route",
+        "blocker",
+        "data_contract_blocker",
+        "decision",
+        "events_eligible",
+        "events_sampled",
+        "events_with_exceedance",
+        "live_trading_authorized",
+        "persistent_routes",
+        "preflight",
+        "primary_state",
+        "real_capital_authorized",
+        "routes_evaluated",
+        "run_finished_utc",
+        "snapshot_rounds_valid",
+        "snapshots_requested",
+        "structural_violation",
+        "threshold_exceedances",
+        "valid_event_snapshots",
+        "invalid_event_snapshots_timestamp_skew_gt_1000ms",
+        "sole_valid_event_id",
+        "manifest_sha256",
+        "source_summary_sha256",
+        "snapshot_audit_jsonl_sha256"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "09664076ce702941fa14f294d3bc949c942bfd3f",
+      "sha256": "9a3267a6e77dd0e542d38fa0620a8207c42de66eb31395d3e9537a9614dc977d",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1673,
+          "commit": "2b66b1937257651b3a941bba6d7a1e5e45c01137",
+          "path": "research/edge_search/scouts/polymarket_neg_risk/results/summary_rerun_validated_2026-10-08.json"
+        }
+      ],
+      "fields": {
+        "economic_verdict": "KILL",
+        "real_capital_authorized": false,
+        "live_trading_authorized": false
+      },
+      "top_level_keys": [
+        "prior_kill_verdict",
+        "timestamp_root_cause",
+        "measurement_correction",
+        "economic_spec_changed",
+        "exact_entrypoint_smoke",
+        "runtime_gate",
+        "data_quality_gate",
+        "scientific_execution_gate",
+        "same_frozen_test_reexecutable",
+        "source_run_id",
+        "rerun_id",
+        "rerun_status",
+        "rerun_artifact_id",
+        "rerun_artifact_digest",
+        "events_eligible",
+        "events_sampled",
+        "snapshots_requested",
+        "snapshot_rounds_valid",
+        "valid_event_snapshots",
+        "invalid_event_snapshots",
+        "routes_evaluated",
+        "primary_statistic_computable",
+        "threshold_exceedances",
+        "persistent_routes",
+        "structural_violation",
+        "best_net_gap",
+        "best_net_gap_bps",
+        "economic_verdict",
+        "terminal_state",
+        "batch_acquisition_span_ms",
+        "rerun_manifest_sha256",
+        "rerun_preflight_sha256",
+        "rerun_summary_sha256",
+        "rerun_snapshot_audit_sha256",
+        "human_intervention_required",
+        "next_single_action",
+        "real_capital_authorized",
+        "live_trading_authorized"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "677d463fb7d2b3bec05dfbb09be9693cb3bd05e2",
+      "sha256": "554988d5c136caf43387d5338e0db226516e4a8b9e9a7ddf42c290aac6dbab03",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1693,
+          "commit": "5cfdddbd49fda9f0083b3cff2d2dfa558af38700",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.json"
+        },
+        {
+          "ordinal": 1694,
+          "commit": "0b0f5b416f7c958b763216450d5889feea692cc3",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.json"
+        },
+        {
+          "ordinal": 1695,
+          "commit": "55c7ce3010626097871e4ef1cce0dac1efee5ac5",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.json"
+        },
+        {
+          "ordinal": 1696,
+          "commit": "e3760a3f3e4c793cb89ebf27147e5d3c314b0c65",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.json"
+        }
+      ],
+      "fields": {
+        "stage": "STAGE_A"
+      },
+      "top_level_keys": [
+        "cells",
+        "harness_sha256",
+        "n_symbols",
+        "selected_theta",
+        "stage"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "40268f65efe30d8cd9c3d0e1eb90e32c5cb3bb8a",
+      "sha256": "be74c9524258fb4de48f7c2e8db630101ebe34e3696985e7d0c41d7b14fd52b0",
+      "type": "RESULT_METADATA",
+      "associations": [
+        {
+          "ordinal": 1693,
+          "commit": "5cfdddbd49fda9f0083b3cff2d2dfa558af38700",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.meta.json"
+        },
+        {
+          "ordinal": 1694,
+          "commit": "0b0f5b416f7c958b763216450d5889feea692cc3",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.meta.json"
+        },
+        {
+          "ordinal": 1695,
+          "commit": "55c7ce3010626097871e4ef1cce0dac1efee5ac5",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.meta.json"
+        },
+        {
+          "ordinal": 1696,
+          "commit": "e3760a3f3e4c793cb89ebf27147e5d3c314b0c65",
+          "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.meta.json"
+        }
+      ],
+      "fields": {
+        "stage": "STAGE_A"
+      },
+      "top_level_keys": [
+        "artifact_id",
+        "confirmatory_claim_authorized",
+        "execution_commit",
+        "execution_run_id",
+        "exposure_record",
+        "harness_sha256",
+        "license",
+        "license_url",
+        "live_use_authorized",
+        "primary_terms_sha256",
+        "result_sha256",
+        "role",
+        "source",
+        "stage"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "623cfc0fa1db330a8f587fd5401639ee2956dc85",
+      "sha256": "bcf2d7e8c75c42c9ea870eb30e553a39a2726471b588c4b54071bb2e621e16d3",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1704,
+          "commit": "d4332b8748968832b3fed08a0bb8ebef939d42ec",
+          "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.json"
+        },
+        {
+          "ordinal": 1705,
+          "commit": "ea9d2d0e0e057199bb168249c963acbc88e89de5",
+          "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.json"
+        },
+        {
+          "ordinal": 1706,
+          "commit": "9b9c4bdfdd3187e457cdbfcf0287a68d5b1a658a",
+          "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.json"
+        }
+      ],
+      "fields": {
+        "stage": "STAGE_B"
+      },
+      "top_level_keys": [
+        "cells",
+        "harness_sha256",
+        "n_symbols",
+        "selected_theta",
+        "stage"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "d23a3b38d6b55122c3e9fe2e7759cf3e328936d0",
+      "sha256": "1ed74ece6e22d4ebab31a58bb420391bd0a3f22a31edb13c7da37eaf49d7ce40",
+      "type": "RESULT_METADATA",
+      "associations": [
+        {
+          "ordinal": 1704,
+          "commit": "d4332b8748968832b3fed08a0bb8ebef939d42ec",
+          "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.meta.json"
+        },
+        {
+          "ordinal": 1705,
+          "commit": "ea9d2d0e0e057199bb168249c963acbc88e89de5",
+          "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.meta.json"
+        },
+        {
+          "ordinal": 1706,
+          "commit": "9b9c4bdfdd3187e457cdbfcf0287a68d5b1a658a",
+          "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.meta.json"
+        }
+      ],
+      "fields": {
+        "stage": "STAGE_B",
+        "registered_lineage_status": "UNVERIFIED_LEGACY_HISTORY"
+      },
+      "top_level_keys": [
+        "capture_run_attempt",
+        "capture_run_id",
+        "capture_verification",
+        "confirmatory_claim_authorized",
+        "execution_commit",
+        "execution_run_attempt",
+        "execution_run_id",
+        "exposure_record",
+        "harness_sha256",
+        "license",
+        "license_url",
+        "live_use_authorized",
+        "prior_legacy_stage_b_outcome",
+        "registered_lineage_status",
+        "result_sha256",
+        "selected_theta",
+        "source",
+        "stage",
+        "stage_a_result_sha256"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "404a0a520403454d80cedc5fd30e6259f6620ef5",
+      "sha256": "4835bf1b7fa1927ede4851790527665502858f5d2de7bcf13754f55dc0eecad2",
+      "type": "SCHEMA_OR_PROTOCOL",
+      "associations": [
+        {
+          "ordinal": 1719,
+          "commit": "e42d4924a33efa78bab97939d654424cc1501fb8",
+          "path": "research/edge_search/eurusd_range_grid/result_schema.json"
+        },
+        {
+          "ordinal": 1720,
+          "commit": "d4fa5afa493c878b84471e44705fbd4af3790e11",
+          "path": "research/edge_search/eurusd_range_grid/result_schema.json"
+        }
+      ],
+      "fields": {},
+      "top_level_keys": [
+        "schema",
+        "candidate",
+        "required_top_level",
+        "verdict_fields",
+        "path_keys",
+        "paired_central_keys",
+        "result_file",
+        "partial_file_policy",
+        "allowed_results",
+        "claim_scope"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "cb1d295f2bf6b1384c19c98320a38e8c52435cb6",
+      "sha256": "f68ec1d4f456300b33e296baf93a6035f258da8fe1fdf8a5d62f64af3abc5626",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1843,
+          "commit": "8e820f454f018a5c7bc7b61bf8002797b4a813d8",
+          "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v0.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v0.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-cfe-vix-term-premium-l1-v0",
+        "decision": "PARK",
+        "economics_computed": false
+      },
+      "top_level_keys": [
+        "experiment_id",
+        "label",
+        "decision",
+        "subtype",
+        "predeclaration_commit",
+        "completed_at",
+        "planned_contracts",
+        "files_usable_http200",
+        "requests_attempted",
+        "first_failed_file",
+        "economics_computed",
+        "raw_cache_private",
+        "receipts",
+        "verdict",
+        "observable_cost"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "33ca4a6b31352b9d94b84781b42166f9cd6b06ff",
+      "sha256": "86a3dbedd336e0f4e0f0dcafb8ed64a9a9290cee0a0a404a2e3c8708b4591456",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1843,
+          "commit": "8e820f454f018a5c7bc7b61bf8002797b4a813d8",
+          "path": "research/edge_lab/discovery/experiments/disc-sec-form4-eod-l1-v0.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-sec-form4-eod-l1-v0.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-sec-form4-eod-l1-v0",
+        "decision": "PARK",
+        "economic_test_count": 0,
+        "outcome_access": false
+      },
+      "top_level_keys": [
+        "experiment_id",
+        "decision",
+        "subtype",
+        "label",
+        "at",
+        "public_source_head",
+        "evidence",
+        "outcome_access",
+        "economic_test_count",
+        "paid_usd",
+        "verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "5eb8efe8452a7a4a47491f1948b4947c2d92ecac",
+      "sha256": "501b7a635045ef13908d892359fe5892599bc95678bd873e4ff6aca1fb8f7bc4",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1844,
+          "commit": "6b9daadaf6a5bf10b3b7356c2740080961add095",
+          "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v0.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v0.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-france-oat-bund-l1-v0",
+        "decision": "PARK",
+        "economic_test_completed": false
+      },
+      "top_level_keys": [
+        "experiment_id",
+        "label",
+        "decision",
+        "subtype",
+        "predeclaration_commit",
+        "completed_at",
+        "receipts",
+        "economic_test_completed",
+        "verdict",
+        "observable_cost"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "a28ff8775ffb9233a788f79d7a487ba4631d3f92",
+      "sha256": "8845cf3ab3ce20efd3d20acb87b9176b1411fc56ee5552d4bdbd0de5f879ab65",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1845,
+          "commit": "54412b6108804f02e5d502e37c3ef5ed42f9927c",
+          "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-crypto-book-pressure-prospective-l1-v0.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-crypto-book-pressure-prospective-l1-v0",
+        "decision": "PARK",
+        "economic_test_completed": false,
+        "reason": "predeclared quote/sample adequacy failed",
+        "adequacy_passed": false
+      },
+      "top_level_keys": [
+        "experiment_id",
+        "label",
+        "decision",
+        "completed_at",
+        "predeclaration_commit",
+        "receipts",
+        "quote_count",
+        "valid_trades",
+        "planned_trades",
+        "quote_span_seconds",
+        "quote_quality",
+        "intervals",
+        "adequacy_passed",
+        "economic_test_completed",
+        "statistics",
+        "reason",
+        "raw_cache_private",
+        "capture_cost",
+        "compute_cost",
+        "verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "de5812f29f6de130f796199f43c88e416d38f56f",
+      "sha256": "f12afd2ecb67fecb59afe335ce67eb526377ca749dac3fffb627802a47e04c02",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1852,
+          "commit": "c4b5dbd23ab757cc512b3aeccf7211b52e6b50a8",
+          "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-cfe-vix-term-premium-l1-v1",
+        "decision": "PARK_DATA",
+        "typed_verdict": "PARK_DATA",
+        "claim_ceiling": "PROMOTE_EXPRESSION",
+        "economics_computed": false,
+        "adequacy_passed": false
+      },
+      "top_level_keys": [
+        "acquisition",
+        "adequacy_passed",
+        "claim_ceiling",
+        "claim_commit",
+        "contract_sha256",
+        "decision",
+        "economics_computed",
+        "experiment_id",
+        "failed_criteria",
+        "invocation_id",
+        "label",
+        "manifest_sha256",
+        "observable_cost",
+        "predeclaration_commit",
+        "prior_exposures",
+        "red_team",
+        "source_manifest_sha256",
+        "typed_verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "44a792e222f5cd763dcf1becdab9a6eb4d728286",
+      "sha256": "1c6abdf76a5b3901b2819b5e4bafaa355851c4dad14de464cc0b6a0437537fff",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1856,
+          "commit": "534386b4ac30723a45a580dc800569a98594a656",
+          "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v2-reader.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-cfe-vix-term-premium-l1-v2-reader.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-cfe-vix-term-premium-l1-v2-reader",
+        "decision": "PROMOTE_EXPRESSION",
+        "typed_verdict": "PROMOTE_EXPRESSION",
+        "claim_ceiling": "PROMOTE_EXPRESSION",
+        "economics_computed": true,
+        "observations": {
+          "calendar_year_clusters": 9,
+          "trades": 36
+        },
+        "adequacy_passed": true
+      },
+      "top_level_keys": [
+        "acquisition",
+        "adequacy_passed",
+        "adversary",
+        "claim_ceiling",
+        "claim_commit",
+        "contract_sha256",
+        "decision",
+        "economics_computed",
+        "experiment_id",
+        "fixed_block_central_mean_points",
+        "invocation_id",
+        "label",
+        "limits",
+        "manifest_sha256",
+        "observable_cost",
+        "observations",
+        "predeclaration_commit",
+        "primary_decision",
+        "prior_exposures",
+        "red_team",
+        "source_manifest_sha256",
+        "summary",
+        "trades",
+        "typed_verdict",
+        "uncertainty",
+        "unit_economics"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "91c4aa4c55828aaaa6ce7f68e4264c3453ed8917",
+      "sha256": "cd9a7bf36d9cc545decc682265a8064754774f9c1bd95f07fc43dc4f732644e1",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1888,
+          "commit": "b9b83bd96b429d1dcc07793463d69c0114cbe311",
+          "path": "research/edge_lab/discovery/experiments/disc-zf-auction-pressure-daily-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-zf-auction-pressure-daily-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-zf-auction-pressure-daily-l1-v1",
+        "decision": "PARK_DATA",
+        "typed_verdict": "PARK_DATA",
+        "claim_ceiling": "PROMOTE_EXPRESSION",
+        "economics_computed": false,
+        "edge_validated": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "reason": "The claim was validly published before 5Y market-outcome access, but the exact frozen FiscalData auctions_query population was not retrievable as a complete mechanical rowset in the current runtime. Some official 5Y rate observations became accessible after the claim. Because event-source substitution or manual reconstruction after outcome access would violate the frozen design, no join, statistics, hurdle decision, or placebo was computed."
+      },
+      "top_level_keys": [
+        "experiment_id",
+        "invocation_id",
+        "typed_verdict",
+        "decision",
+        "economics_computed",
+        "edge_validated",
+        "claim_ceiling",
+        "attempt",
+        "replay_allowed",
+        "predeclaration_commit",
+        "claim_path",
+        "frozen_event_source",
+        "frozen_market_source",
+        "source_access",
+        "failed_criteria",
+        "reason",
+        "inference",
+        "outcome_access_note",
+        "next",
+        "paid_usd",
+        "real_capital_authorized",
+        "live_trading_authorized"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "fe77e8bcd8bde4a682859468ca4484e0e05238e0",
+      "sha256": "99c4285c50de7b345c3bd0e0923c9d6f6e4fd06660f8a6deff91811c37f630ec",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1896,
+          "commit": "7279fea766607ca358feb4a612cbd99cba21a93e",
+          "path": "research/edge_lab/discovery/experiments/disc-binance-extreme-funding-reversal-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-binance-extreme-funding-reversal-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-binance-extreme-funding-reversal-l1-v1",
+        "decision": "PARK_DATA",
+        "typed_verdict": "PARK_DATA",
+        "economics_computed": false,
+        "edge_validated": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "reason": "Frozen official Binance funding source could not be retrieved in the one-shot execution; no threshold or source substitution is allowed."
+      },
+      "top_level_keys": [
+        "attempt",
+        "claim_commit",
+        "decision",
+        "economics_computed",
+        "edge_validated",
+        "error",
+        "experiment_id",
+        "frozen",
+        "invocation_id",
+        "label",
+        "live_trading_authorized",
+        "paid_usd",
+        "predeclaration_commit",
+        "real_capital_authorized",
+        "reason",
+        "replay_allowed",
+        "source_access",
+        "typed_verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "03c0176a3363d1980050d43f44712dd42752b551",
+      "sha256": "0e0f52ec62e1f760c548cbba7caa2d21d0d3d8e28cffe0ec7f29dc34a7191e40",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1904,
+          "commit": "e197614089b4c9dfdff9e65cead77c0ee06aa8ed",
+          "path": "research/edge_lab/discovery/experiments/disc-sector-relative-shock-reversal-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-sector-relative-shock-reversal-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-sector-relative-shock-reversal-l1-v1",
+        "decision": "KILL_EXPRESSION",
+        "typed_verdict": "KILL_EXPRESSION",
+        "claim_ceiling": "PROMOTE_EXPRESSION",
+        "economics_computed": true,
+        "edge_validated": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false
+      },
+      "top_level_keys": [
+        "adequacy",
+        "attempt",
+        "claim_ceiling",
+        "claim_commit",
+        "dataset_proof",
+        "decision",
+        "economics_computed",
+        "edge_validated",
+        "event_population_sha256",
+        "experiment_id",
+        "frozen",
+        "invocation_id",
+        "label",
+        "limits",
+        "live_trading_authorized",
+        "paid_usd",
+        "predeclaration_commit",
+        "primary",
+        "real_capital_authorized",
+        "red_team",
+        "replay_allowed",
+        "schema_checks",
+        "typed_verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "cb7805a102bcfc35d32a60932e560b6298c767ef",
+      "sha256": "c16122951989075ac301da93d017d261e43b6e732c74b19299d47d6c25ced50f",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1912,
+          "commit": "c2fc21ccb5654d47630a63040dd12860f4cbb945",
+          "path": "research/edge_lab/discovery/experiments/disc-monthend-pension-rebalance-spytlt-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-monthend-pension-rebalance-spytlt-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-monthend-pension-rebalance-spytlt-l1-v1",
+        "decision": "PARK_DATA",
+        "typed_verdict": "PARK_DATA",
+        "claim_ceiling": "PROMOTE_EXPRESSION",
+        "economics_computed": false,
+        "edge_validated": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "reason": "Frozen adequacy gate failed; no signal threshold, window, cost or instrument change is allowed."
+      },
+      "top_level_keys": [
+        "adequacy",
+        "attempt",
+        "claim_ceiling",
+        "claim_commit",
+        "dataset_proof",
+        "decision",
+        "details",
+        "economics_computed",
+        "edge_validated",
+        "experiment_id",
+        "frozen",
+        "invocation_id",
+        "label",
+        "live_trading_authorized",
+        "paid_usd",
+        "predeclaration_commit",
+        "real_capital_authorized",
+        "reason",
+        "replay_allowed",
+        "schema_checks",
+        "typed_verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "b4b0460483e1c978d2cc3202df788c0f6a7e5368",
+      "sha256": "ba601d5b8f2bf35782af0521b810453d1d444c031d22490951f38a72ac6ada40",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 1920,
+          "commit": "c373dc1a8751fb61d4483c37e4e249d52dcd6e74",
+          "path": "research/edge_lab/discovery/experiments/disc-stockbond-joint-stress-rebound-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-stockbond-joint-stress-rebound-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-stockbond-joint-stress-rebound-l1-v1",
+        "decision": "KILL_EXPRESSION",
+        "typed_verdict": "KILL_EXPRESSION",
+        "claim_ceiling": "PROMOTE_EXPRESSION",
+        "economics_computed": true,
+        "edge_validated": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false
+      },
+      "top_level_keys": [
+        "adequacy",
+        "attempt",
+        "claim_ceiling",
+        "claim_commit",
+        "dataset_proof",
+        "decision",
+        "economics_computed",
+        "edge_validated",
+        "event_population_sha256",
+        "experiment_id",
+        "frozen",
+        "invocation_id",
+        "label",
+        "limits",
+        "live_trading_authorized",
+        "paid_usd",
+        "predeclaration_commit",
+        "primary",
+        "real_capital_authorized",
+        "red_team",
+        "replay_allowed",
+        "schema_checks",
+        "typed_verdict"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "1d5722b472261b0b828b4009a435d2ea3b291be3",
+      "sha256": "f15c804eb1c73165264926b28269a2c2e0fc0cf46a3d5e5652bbf9e2f48df5a6",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 2070,
+          "commit": "b3bb38630f0d34590c190f8dd871af26dc59819e",
+          "path": "research/edge_lab/discovery/experiments/disc-treasury-5y-auction-concession-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-treasury-5y-auction-concession-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-treasury-5y-auction-concession-l1-v1",
+        "typed_verdict": "PARK_DATA",
+        "economic_verdict": null,
+        "decision_eligible": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "reason": "The frozen contract requires the U.S. Treasury Fiscal Data auctions_query route to mechanically establish exactly 24 eligible regular nominal 5-Year Note auctions in 2024-2025. In this execution environment the official Fiscal Data API endpoint could not be read. TreasuryDirect press releases independently support a provisional monthly date list, but the contract forbids silently replacing the frozen population source. Therefore no economic verdict is admissible.",
+        "first_broken_transition": "FROZEN_POPULATION_SOURCE_ADEQUACY_NOT_PROVEN"
+      },
+      "top_level_keys": [
+        "schema",
+        "experiment_id",
+        "contract_commit",
+        "completed_at_utc",
+        "typed_verdict",
+        "economic_verdict",
+        "decision_eligible",
+        "real_capital_authorized",
+        "live_trading_authorized",
+        "paid_usd_total",
+        "first_broken_transition",
+        "reason",
+        "source_attempts",
+        "exposure_accounting",
+        "provisional_population_dates_not_contract_admissible",
+        "quarantined_daily_proxy_rows",
+        "quarantined_diagnostics_not_decision_eligible",
+        "adversarial_check",
+        "next_action",
+        "inference_ceiling"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "9f64f51a144087b2aeae2b56d9ac0ce176c8a57f",
+      "sha256": "5621877ea80238ac6ed985f90f1d33f8937f1375139c1268abc84b29fa8bf7a0",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 2072,
+          "commit": "9811a063783b4d119df412dd3ac74f899560ddf6",
+          "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v1-public-daily-route.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-france-oat-bund-l1-v1-public-daily-route.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-france-oat-bund-l1-v1-public-daily-route",
+        "typed_verdict": "PARK_DATA",
+        "economic_verdict": null,
+        "economic_look_opened": false,
+        "decision_eligible": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "decision_reason": "The linked L1 explicitly froze the Banque de France Webstat route and forbade silent source substitution. Because that exact historical route requires authenticated API access not available in the current research environment, adequacy fails before any economic outcome access. Therefore PARK_DATA is mandatory and no directional/economic inference is admissible.",
+        "first_broken_transition": "FROZEN_FRANCE_HISTORICAL_SOURCE_REQUIRES_ACCOUNT_API_KEY"
+      },
+      "top_level_keys": [
+        "schema",
+        "experiment_id",
+        "typed_verdict",
+        "economic_verdict",
+        "decision_eligible",
+        "economic_look_opened",
+        "completed_at_date",
+        "real_capital_authorized",
+        "live_trading_authorized",
+        "paid_usd_total",
+        "first_broken_transition",
+        "observed_fact",
+        "source_status",
+        "exposure_accounting",
+        "decision_reason",
+        "next_action",
+        "inference_ceiling"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "4008cd576a29da0d776522c0835d37ae55ed4644",
+      "sha256": "9ad1d5f3756625070a09499709d98af93e928a6b7535efb2930530962f4f49f2",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 2078,
+          "commit": "bba1cff1f44c420af46b9890c55f51ea2ec19852",
+          "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-cftc-es-leveraged-extremes-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-cftc-es-leveraged-extremes-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-market-sentiment-cftc-es-leveraged-extremes-l1-v1",
+        "typed_verdict": "PARK_DATA",
+        "economic_verdict": null,
+        "economic_look_opened": false,
+        "decision_eligible": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "decision_reason": "The contract forbids substituting another positioning source or rebuilding the signal from a different report family. The exact CFTC source is conceptually public but not bulk-retrievable within the present bounded runtime. Adequacy therefore fails before economics and PARK_DATA is mandatory.",
+        "first_broken_transition": "BOUNDED_HISTORICAL_TFF_SAMPLE_NOT_RETRIEVABLE_FROM_FROZEN_CFTC_ROUTE"
+      },
+      "top_level_keys": [
+        "schema",
+        "experiment_id",
+        "contract_commit",
+        "completed_at_date",
+        "typed_verdict",
+        "economic_verdict",
+        "decision_eligible",
+        "economic_look_opened",
+        "real_capital_authorized",
+        "live_trading_authorized",
+        "paid_usd_total",
+        "first_broken_transition",
+        "observed_fact",
+        "source_status",
+        "exposure_accounting",
+        "decision_reason",
+        "next_action",
+        "inference_ceiling"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "0e84ce4620a3d423b9712023a1ea91caa986c2e7",
+      "sha256": "4062efdd7a3497a1469b75b90530fc69b77b0f81ff95e18e5f73dd5254a26135",
+      "type": "SCHEMA_OR_PROTOCOL",
+      "associations": [
+        {
+          "ordinal": 2145,
+          "commit": "852852802af0bf20fd3291103ab6c8bd00ee7226",
+          "path": "research/research_os/contracts/experiment-result.schema.json"
+        }
+      ],
+      "fields": {},
+      "top_level_keys": [
+        "$schema",
+        "$id",
+        "title",
+        "type",
+        "additionalProperties",
+        "required",
+        "properties"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "e1acdc550fc1b66fd9fd44f3ebe23750062ea5af",
+      "sha256": "1dabf30f95ef2c8dc1e0175c425bd61f0f3af8acd17b0588df623dfc657db232",
+      "type": "SCHEMA_OR_PROTOCOL",
+      "associations": [
+        {
+          "ordinal": 2160,
+          "commit": "b2a8522b336b534922584d4f398d761d26614d50",
+          "path": "research/research_os/contracts/decision-record.schema.json"
+        }
+      ],
+      "fields": {},
+      "top_level_keys": [
+        "$schema",
+        "title",
+        "type",
+        "required",
+        "properties",
+        "additionalProperties"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "d1f1d5e5f7803dbc5e3890fda8d95c27850c1b7e",
+      "sha256": "618bd5910517aa5185d11b02a726de7c74ab191ec8f149d5c2941c73588b60ab",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 2342,
+          "commit": "51164624fccb5776ef7f4cc6dc6b0faffe7e02ad",
+          "path": "research/research_os/artifacts/PROD-LEGACY-001/recovery-result.json"
+        }
+      ],
+      "fields": {
+        "decision": "RECOVERY_EXHAUSTED_WITHIN_AUTHORIZED_REPOSITORY_SURFACES_RESULT_REMAINS_UNKNOWN"
+      },
+      "top_level_keys": [
+        "artifact_type",
+        "task_id",
+        "lineage_id",
+        "recovered_at",
+        "authority",
+        "legacy_source_commit",
+        "targets",
+        "historical_result_immutability",
+        "economic_experiment_run",
+        "prospective_observation_run",
+        "real_capital_action",
+        "live_trading_action",
+        "decision"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "06e9e5f6bdcaff00099f1c8f87884c8e0a592c31",
+      "sha256": "faee01d06a55d80c00014f8a4ed9330110620bff2fd70d080f05726b6ac248f0",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 2377,
+          "commit": "5858d518727f179d506f77cfafaf90a651db91a0",
+          "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-vix-fear-spike-reversal-l1-v1.result.json"
+        },
+        {
+          "ordinal": 6133,
+          "commit": "fac556b52ff048255d987bed6a6755eab4766fd5",
+          "path": "research/edge_lab/discovery/experiments/disc-market-sentiment-vix-fear-spike-reversal-l1-v1.result.json"
+        }
+      ],
+      "fields": {
+        "experiment_id": "disc-market-sentiment-vix-fear-spike-reversal-l1-v1",
+        "typed_verdict": "PARK_DATA",
+        "economic_verdict": null,
+        "economic_payoffs_computed": false,
+        "economic_look_opened": true,
+        "decision_eligible": false,
+        "real_capital_authorized": false,
+        "live_trading_authorized": false,
+        "decision_reason": "The frozen expression requires exact rolling-252 linear q95 thresholds, first-entry trigger logic, non-overlap and exact FRED SP500 close joins. Manual reconstruction from browser table snippets is not an acceptable substitute for reproducible bulk acquisition. The protocol forbids alternate volatility/index sources, ETFs, futures or third-party market-data providers. PARK_DATA is therefore mandatory before any economic verdict.",
+        "first_broken_transition": "FROZEN_FRED_SERIES_TO_REPRODUCIBLE_BULK_MACHINE_SAMPLE_IN_CURRENT_RUNTIME"
+      },
+      "top_level_keys": [
+        "schema",
+        "experiment_id",
+        "claim",
+        "completed_at_date",
+        "typed_verdict",
+        "economic_verdict",
+        "decision_eligible",
+        "economic_look_opened",
+        "economic_payoffs_computed",
+        "real_capital_authorized",
+        "live_trading_authorized",
+        "paid_usd_total",
+        "first_broken_transition",
+        "observed_fact",
+        "source_status",
+        "exposure_accounting",
+        "decision_reason",
+        "failed_criteria",
+        "continuation_rule",
+        "next_action",
+        "inference_ceiling"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "2a7aac0c11135ed6794725ae95e0b48c6034edd4",
+      "sha256": "994632afbe1441e0f30b7a59761ed23d8633ca19891f763cdc8bbdcddecb78ee",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 2651,
+          "commit": "9faba4fe0639e6835ae2b9d43f81f37252f86e3d",
+          "path": "research/research_os/experiments/results/FORM144_SUPPLY_001_RESULT.json"
+        }
+      ],
+      "fields": {
+        "candidate_id": "QUANT-FORM144-SUPPLY-001",
+        "protocol_id": "EXP-QUANT-FORM144-SUPPLY-001-G1-E1",
+        "classification_scope": "PARK_DATA_NOT_ECONOMIC_REJECTION",
+        "economic_attempt_count": 0,
+        "infrastructure_attempt_count": 2,
+        "economic_outcome_accessed": false
+      },
+      "top_level_keys": [
+        "schema",
+        "protocol_id",
+        "candidate_id",
+        "generation_id",
+        "kind",
+        "classification_scope",
+        "lesson",
+        "decision_map_applied",
+        "economic_outcome_accessed",
+        "real_capital_used",
+        "live_trading_used",
+        "protocol_freeze_commit",
+        "runner_commit",
+        "admission_revision_commit",
+        "execution_evidence",
+        "frozen_parameters_changed_after_outcome",
+        "economic_attempt_count",
+        "infrastructure_attempt_count",
+        "next_action"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "86069a57da75b6cf34fada9373b92704b9d0fff2",
+      "sha256": "8f11a6a8b4041889a8e0098f7a17c1ad2a9237bb94bc9d7325bc1dbe3f4af234",
+      "type": "SCHEMA_OR_PROTOCOL",
+      "associations": [
+        {
+          "ordinal": 2736,
+          "commit": "7b843ddd551c6770c0ff5941cf5cb1ffb74b8452",
+          "path": "research/research_os/artifacts/FLOW-UST-PRIMARY-DEALER-AUCTION-001/frozen-economic-screen-v1.json"
+        }
+      ],
+      "fields": {
+        "protocol_id": "FLOW-UST-PRIMARY-DEALER-AUCTION-001-G1-ECON-SCREEN-V1",
+        "outcome_accessed": false,
+        "economic_result": "NOT_OBSERVED"
+      },
+      "top_level_keys": [
+        "protocol_id",
+        "hypothesis_id",
+        "generation_id",
+        "hypothesis_blob_sha",
+        "freeze_status",
+        "freeze_marker",
+        "objective",
+        "sample",
+        "predeclared_sources",
+        "transform",
+        "primary_endpoint",
+        "secondary_endpoints",
+        "multiplicity",
+        "claim_boundary",
+        "cost_capacity",
+        "owner_authorization",
+        "outcome_accessed",
+        "economic_result"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "d57b7e5ec571a6c206fecd5a371e2c2eb7c74cea",
+      "sha256": "38d7ea7ca3ff10c8f114bfb6dd9a651249bf339eaa388626897bc751834240eb",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 6693,
+          "commit": "102855a260b4dec70de13945c06607e09972d335",
+          "path": "research/edge_lab/discovery/experiments/qt-open-macro-crossasset-20261122-result.json"
+        }
+      ],
+      "fields": {
+        "trial_id": "QT_OPEN_MACRO_CROSSASSET_20261122_V1_INPUTS",
+        "result_status": "NEGATIVE_FOR_COMBINED_AGAINST_MIXED_AND_SIMPLE_ABLATIONS",
+        "evidence_level": "HISTORICAL_EXPLORATORY_PRE_TAX_NOT_STRICT_PIT_NOT_OOS",
+        "real_orders": 0,
+        "observations": 44
+      },
+      "top_level_keys": [
+        "trial_id",
+        "admission",
+        "protocol",
+        "result_status",
+        "evidence_level",
+        "not_a_proof_of_ai_skill",
+        "real_orders",
+        "fees_bps_assumed",
+        "source_blobs",
+        "CPI",
+        "observations",
+        "signals",
+        "portfolio_metrics",
+        "pairwise_real",
+        "replay_note",
+        "limitations"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "3f3d8aee8f6a4dc8f03287e9775a4e21656ea69b",
+      "sha256": "e8c402a31200eed4f7951c1818bd241e62f924da198e1dc9afc69604ab5198e4",
+      "type": "REPORTED_RESULT_OR_DECISION",
+      "associations": [
+        {
+          "ordinal": 6699,
+          "commit": "d20e1cc0838214a87dcd57142ad10787454e9aa5",
+          "path": "research/edge_lab/discovery/experiments/qt-open-cpi-energy-industry-20261122-result.json"
+        }
+      ],
+      "fields": {
+        "trial_id": "QT_OPEN_CPI_ENERGY_INDUSTRY_20261122_V1",
+        "status": "NO_MULTISOURCE_INCREMENTAL_ADVANTAGE_DEMONSTRATED",
+        "observations": 104,
+        "not_prospective_OOS": true,
+        "versioned_PIT_inputs_NOT_PROVEN": true,
+        "economic_interpretation": "Combined beats static mixed by a small historical amount but loses to each simple ablation; the inflation source has no established positive marginal value given the price signal at similar monthly volatility and drawdown. Macro-only wins wealth but has substantially more volatility and drawdown; not risk-matched."
+      },
+      "top_level_keys": [
+        "trial_id",
+        "admission",
+        "protocol",
+        "amendment",
+        "inputs",
+        "status",
+        "test_type",
+        "not_prospective_OOS",
+        "versioned_PIT_inputs_NOT_PROVEN",
+        "observations",
+        "period",
+        "data_sources",
+        "CPI",
+        "macro_missing_months",
+        "flags",
+        "cost_bps_per_traded_notional",
+        "outcomes",
+        "rounded_pairwise_real",
+        "economic_interpretation",
+        "execution_receipt",
+        "limitations"
+      ],
+      "realized_pnl": "UNKNOWN"
+    },
+    {
+      "blob": "152b24829ae1599c24e7e1d49f10a19c32187178",
+      "sha256": "0f85126253c8fae0a1e56ee34b558916cd747bea331bbeda940f5dbd0ae7f9fa",
+      "type": "STRUCTURAL_STUDY",
+      "associations": [
+        {
+          "ordinal": 6705,
+          "commit": "3b8f8dc70a46ff8ae92a9f66ba64500407bbe089",
+          "path": "research/edge_lab/discovery/qualifications/qt-five-reports-structural-results-2026-11-22.json"
+        }
+      ],
+      "fields": {
+        "study_id": "QT_H2_5REPORTS_20261122_STRUCTURAL_MECHANISMS_FULL_COVERAGE_V1",
+        "code_vs_market_boundary": "No new historical market payoff simulation, no PIT/OOS, no trading, no proof of actual investment profitability",
+        "count_executed_assertions": 93,
+        "all_pass": true
+      },
+      "top_level_keys": [
+        "study_id",
+        "as_of",
+        "class",
+        "count_executed_assertions",
+        "all_pass",
+        "assertion_labels",
+        "code_vs_market_boundary",
+        "documented_inputs",
+        "tests",
+        "permissions",
+        "future_next_witness"
+      ],
+      "realized_pnl": "UNKNOWN"
+    }
+  ]
+}

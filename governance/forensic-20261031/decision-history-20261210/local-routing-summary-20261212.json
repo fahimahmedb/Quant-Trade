@@ -1,0 +1,32 @@
+{
+  "schema": "quant.history.local-routing/v1",
+  "rows": 5298,
+  "routes": {
+    "DOCUMENT_OR_STATE": 3290,
+    "QUALIFICATION_OR_REPAIR": 875,
+    "DATA_ONLY_CANDIDATE": 246,
+    "OTHER_CODE_OR_MIXED": 398,
+    "RUNTIME_OR_INTEGRATION": 212,
+    "ECONOMIC_OR_SCIENTIFIC_CLAIM": 149,
+    "STRUCTURED_RESULT_REVIEW": 34,
+    "NO_FIRST_PARENT_CHANGE": 20,
+    "SCIENTIFIC_CONTINUITY": 64,
+    "MISSING_OBJECT": 10
+  },
+  "exact_version_link_records": 4668,
+  "linked_target_commits": 1859,
+  "ambiguous_multi_source_edges": 160,
+  "result_candidates": 32,
+  "result_associations": 58,
+  "elapsed_seconds": 2.9495,
+  "semantic_prefix_unchanged": 1346,
+  "source_raw_sha256": "1cec2c14acaf9ead873ac726a6d99d3d0f6a570a51cca8a0b6981e8262155f89",
+  "source_text_sha256": "e01492538916080e7161a3e1236af01118af31205b033c2fc78edb5253da5851",
+  "files": {
+    "decision-routing-20261212.py": "487efa5ad579fe35323d9c3914ade904a7e676a5c0584c6d1820712fef283084",
+    "local-decision-routing-20261212.csv": "66039cb6745082a355e562e33f20975e201a0ca304c6c4f6b3197b260e896fb9",
+    "local-economic-result-register-20261212.json": "73e29efdf0173396f2534722e9af3116c1c751c07e438c92bb3a0e5d02ab8c3d",
+    "local-exact-version-edges-20261212.jsonl.gz": "6d2e61c26bb6551884cf105e5dcc47f2dcbe4f033e1d66d143f0d6ed6b4f2d7e"
+  },
+  "limits": "Routing, structured field extraction and exact version links are mechanical. All row decisions require evidence review; no change to individual interpreted prefix. Same-path blob matches not causal proof. Missing objects remain missing."
+}
