@@ -1,0 +1,2163 @@
+{
+  "schema_version": 1,
+  "status": "HISTORICAL_INDIVIDUAL_EXCERPT_CHECKPOINT_NON_AUTHORITATIVE_FOR_CURRENT_IMPLEMENTATION",
+  "date": "2026-12-11",
+  "source_project_head": "a079f324a5f045e683c31e505d578531468bad26",
+  "source_code_head": "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415",
+  "previous_readme_blob": "63ecc7a53031b5ca9da2461cacb9178dc4ec382e",
+  "source_index": "02-20260921-20261010.csv",
+  "source_index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "scope": "Continuation of individual excerpt backlog, not new chronological inventory or project current-state qualification. Every recorded SHA fetched individually and selected patch excerpts inspected, not exhaustive full diff verification. No current authority or code mutation; no fresh mission admission or authoritative handoff.",
+  "rows": [
+    {
+      "ordinal": 776,
+      "index_line": 59,
+      "sha": "c6e8d2b7b2000f190d34c4bd85cd4ef042fcd538",
+      "utc": "2026-09-21T00:48:02Z",
+      "parents": [
+        "119c6c833d6a6fa3475443b775a0397ddc78d119"
+      ],
+      "title": "governance: refresh branch authority registry for hybrid frontier",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Branch registry records 45 live branches, 34 prior deletions not resurrected, five new qualification branches; no cleanup authorized while restart proof open.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 777,
+      "index_line": 60,
+      "sha": "8bf0d432a169f072097baa524845407eca92d1fe",
+      "utc": "2026-09-21T00:48:04Z",
+      "parents": [
+        "c6e8d2b7b2000f190d34c4bd85cd4ef042fcd538"
+      ],
+      "title": "governance: audit context and repository hygiene on current frontier",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Context/hygiene audit records stale README and router, frozen V4 repository PASS but one missing restart proof; zero new deletion actions.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 778,
+      "index_line": 61,
+      "sha": "4881b8f30715bd6d9a06b72a66496a48c5ee40d3",
+      "utc": "2026-09-21T00:48:16Z",
+      "parents": [
+        "8bf0d432a169f072097baa524845407eca92d1fe"
+      ],
+      "title": "handoff: establish current context reacquisition checkpoint",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Restart checkpoint supersedes Sep20 context and binds frozen V4, fixed P14D still current; independent literal 5 and three required falsifiers.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 779,
+      "index_line": 62,
+      "sha": "42bf27d8ec6ba7544d7ea201069070574d3613af",
+      "utc": "2026-09-21T00:48:34Z",
+      "parents": [
+        "4881b8f30715bd6d9a06b72a66496a48c5ee40d3"
+      ],
+      "title": "docs: refresh current restart surface",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "README routes agents via new context/hygiene checkpoint; default branch alone not mission authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 780,
+      "index_line": 63,
+      "sha": "35ba34162a22a08713c8484f88cf630035a47902",
+      "utc": "2026-09-21T00:48:37Z",
+      "parents": [
+        "42bf27d8ec6ba7544d7ea201069070574d3613af"
+      ],
+      "title": "docs: route agents through 2026-09-21 context authority",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "AGENTS read order includes exact branch authority map; STATE snapshot explicitly not governance authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 781,
+      "index_line": 64,
+      "sha": "a3c3ba3b3077a1d8135597814fe8c3e3c27d56da",
+      "utc": "2026-09-21T00:48:39Z",
+      "parents": [
+        "35ba34162a22a08713c8484f88cf630035a47902"
+      ],
+      "title": "docs: refresh current mission router",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "NEXT_BUILD_MISSION becomes router, not frozen mission; restart_burst_limit retained as unresolved.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 782,
+      "index_line": 65,
+      "sha": "cecc3fc077ebff5f21e00134e9d8cabf8d167e98",
+      "utc": "2026-09-21T00:48:59Z",
+      "parents": [
+        "a3c3ba3b3077a1d8135597814fe8c3e3c27d56da"
+      ],
+      "title": "governance: refresh current routing after context hygiene audit",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Governance state override records V4 repository PASS, missing proof, Gate B not executed.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 783,
+      "index_line": 66,
+      "sha": "7aad4d12a60a155636e714ae92a228e7173f32f3",
+      "utc": "2026-09-21T00:49:02Z",
+      "parents": [
+        "cecc3fc077ebff5f21e00134e9d8cabf8d167e98"
+      ],
+      "title": "handoff: record current context and hygiene reacquisition",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue handoff mirrors context/hygiene state, records 45 branches and no protection/rulesets historically.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 784,
+      "index_line": 67,
+      "sha": "d14000d21a7b9b843fc473c6c758e57133604e06",
+      "utc": "2026-09-21T00:49:30Z",
+      "parents": [
+        "7aad4d12a60a155636e714ae92a228e7173f32f3"
+      ],
+      "title": "handoff: mark provisional Astra PASS as superseded",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Provisional Astra PASS at 441d4ecc explicitly superseded by c6be804e missing proof; two digest precision limitations retained.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 785,
+      "index_line": 68,
+      "sha": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+      "utc": "2026-09-21T00:51:29Z",
+      "parents": [
+        "6f0ca1d858d6937dc8199cc1690dce049ddb79a6"
+      ],
+      "title": "Repair restart burst proof oracle",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder repair adds independent literal 5, changes harness and fault matrix; no production code change; M1/M2/M3 reported RED.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 786,
+      "index_line": 69,
+      "sha": "33c1e1bc560ea5bb94ac79cc88ceb2e56ec2ab63",
+      "utc": "2026-09-21T00:57:38Z",
+      "parents": [
+        "d14000d21a7b9b843fc473c6c758e57133604e06"
+      ],
+      "title": "handoff: receive restart-burst proof repair pending CI",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue receives Builder repair preliminary PASS pending exact-head CI and targeted Astra recheck.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 787,
+      "index_line": 70,
+      "sha": "6a2e7e39daad86450c62ffa1b93c77fae1f0289e",
+      "utc": "2026-09-21T00:58:03Z",
+      "parents": [
+        "33c1e1bc560ea5bb94ac79cc88ceb2e56ec2ab63"
+      ],
+      "title": "governance: record restart-burst Builder delivery pending CI",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Governance records Builder proof-only delivery; 19 rows, 15 existing, 4 new, 0 missing and 0 real defects reported.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 788,
+      "index_line": 71,
+      "sha": "7799b3364c4b6c1775db9b6fdbd24a459881b70f",
+      "utc": "2026-09-21T00:58:07Z",
+      "parents": [
+        "6a2e7e39daad86450c62ffa1b93c77fae1f0289e"
+      ],
+      "title": "handoff: record restart-burst Builder delivery pending CI",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Master handoff records same delivery and matrix counts; not yet authority to promote.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 789,
+      "index_line": 72,
+      "sha": "f8dc533c653174b2b95b8bf3b564d1573c01cf0d",
+      "utc": "2026-09-21T00:58:33Z",
+      "parents": [
+        "7799b3364c4b6c1775db9b6fdbd24a459881b70f"
+      ],
+      "title": "governance: bind targeted Astra recheck to Builder delivery",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra spec binds exact Builder delivery and requires completed successful exact-head CI before authoritative review.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 790,
+      "index_line": 73,
+      "sha": "0d5299c59d0add44f65377cde1b5322e9e30edfc",
+      "utc": "2026-09-21T00:59:15Z",
+      "parents": [
+        "f8dc533c653174b2b95b8bf3b564d1573c01cf0d"
+      ],
+      "title": "handoff: add independent restart-burst artifact recount",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue artifact recount independently reported 15+4 discriminating rows; this session also opened exact 19-row artifact.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 791,
+      "index_line": 74,
+      "sha": "c8934149ecfabde198c332f1674213aa33b6abb0",
+      "utc": "2026-09-21T01:00:55Z",
+      "parents": [
+        "0d5299c59d0add44f65377cde1b5322e9e30edfc"
+      ],
+      "title": "governance: allow reversible Astra prestaging before Builder CI",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Owner permits reversible prestaging before CI, explicitly forbids authoritative audit/promotion.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 792,
+      "index_line": 75,
+      "sha": "b922a108ddf906ff9a2a0c6f3c9800b76b754631",
+      "utc": "2026-09-21T01:00:59Z",
+      "parents": [
+        "1fa82a75485661bf9bbb3de10b925126397dfec5"
+      ],
+      "title": "astra: prestage targeted restart-burst proof recheck",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra prestage mission only; fails closed if Builder head changes or CI fails.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 793,
+      "index_line": 76,
+      "sha": "643f24218284c5335b0eb7e8b143bb64f142d3a6",
+      "utc": "2026-09-21T01:01:16Z",
+      "parents": [
+        "c8934149ecfabde198c332f1674213aa33b6abb0"
+      ],
+      "title": "governance: record conditional Astra prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Governance records conditional prestage, no PASS authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 794,
+      "index_line": 77,
+      "sha": "ccb8708686fc5ee273b60cf6737a1d607b66d6ff",
+      "utc": "2026-09-21T01:01:19Z",
+      "parents": [
+        "643f24218284c5335b0eb7e8b143bb64f142d3a6"
+      ],
+      "title": "handoff: record conditional Astra prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Master handoff mirrors reversible prestage, discard/rebase if exact conditions fail.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 795,
+      "index_line": 78,
+      "sha": "7d42b11fb391a6a88257a2109d38d240119085ba",
+      "utc": "2026-09-21T01:03:44Z",
+      "parents": [
+        "ccb8708686fc5ee273b60cf6737a1d607b66d6ff"
+      ],
+      "title": "governance: harden Astra recheck provenance and CI semantics",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Spec distinguishes immutable contract blob from mutable branch provenance; three distinct CI roles.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 796,
+      "index_line": 79,
+      "sha": "232c7b871fa25f8746bddcf4fc1566072147c00d",
+      "utc": "2026-09-21T01:03:47Z",
+      "parents": [
+        "7d42b11fb391a6a88257a2109d38d240119085ba"
+      ],
+      "title": "handoff: harden restart-burst reception provenance and CI roles",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Reception distinguishes authoritative Builder run from supplemental same-SHA and mission-only runs.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 797,
+      "index_line": 80,
+      "sha": "5f9b65d61d69ca32ddfab117502f264e2a72b2d8",
+      "utc": "2026-09-21T01:03:50Z",
+      "parents": [
+        "b922a108ddf906ff9a2a0c6f3c9800b76b754631"
+      ],
+      "title": "astra: harden contract provenance and CI interpretation",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra mission binds literal 5 contract and CI interpretation, contradictory same-SHA failure blocks.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 798,
+      "index_line": 81,
+      "sha": "9b06f83bd54f972855b97744c4ecbd18d93381f1",
+      "utc": "2026-09-21T01:05:40Z",
+      "parents": [
+        "232c7b871fa25f8746bddcf4fc1566072147c00d"
+      ],
+      "title": "governance: bind V4 fingerprint and 2026 EDGAR calendar authority",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "V4 fingerprint and SEC 2026 calendar bound in governance; does not establish target-host or economic proof.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 799,
+      "index_line": 82,
+      "sha": "d88096d6d8ecda21cac4ba63064d46d1038238d0",
+      "utc": "2026-09-21T01:05:53Z",
+      "parents": [
+        "9b06f83bd54f972855b97744c4ecbd18d93381f1"
+      ],
+      "title": "governance: close fingerprint and calendar binding checklist items",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Checklist marks fingerprint and calendar authority bound to exact lineage.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 800,
+      "index_line": 83,
+      "sha": "7fdf4f8633403b0fc01f688c0e48577909a46a68",
+      "utc": "2026-09-21T01:06:11Z",
+      "parents": [
+        "d88096d6d8ecda21cac4ba63064d46d1038238d0"
+      ],
+      "title": "governance: close prepared surveillance and reopen semantics",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Checklist records rollback/reopen semantics; later defects may reopen without historical rewriting.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 801,
+      "index_line": 84,
+      "sha": "3c2ab3e0c9c30aa6c3dcbc269ea22e0aee5396d9",
+      "utc": "2026-09-21T01:07:03Z",
+      "parents": [
+        "7fdf4f8633403b0fc01f688c0e48577909a46a68"
+      ],
+      "title": "governance: make hybrid promotion cover complete Gate B authority pack",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Promotion plan requires coherent complete authority pack; promotion of procedure not execution authorization.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 802,
+      "index_line": 85,
+      "sha": "a7e6fccc95c18478e1000f409d4f9808222e5653",
+      "utc": "2026-09-21T01:07:54Z",
+      "parents": [
+        "3c2ab3e0c9c30aa6c3dcbc269ea22e0aee5396d9"
+      ],
+      "title": "governance: prepare atomic hybrid promotion dry run",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Atomic promotion dry-run prepared, authority change NONE.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 803,
+      "index_line": 86,
+      "sha": "d1f2cedc5ce0d5d6e1f840649042d75539d97835",
+      "utc": "2026-09-21T01:15:30Z",
+      "parents": [
+        "a7e6fccc95c18478e1000f409d4f9808222e5653"
+      ],
+      "title": "governance: reconcile hybrid method against 19-row fault matrix",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "19-row property coverage reconciliation PASS at content level only pending Astra; physical host residuals retained.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 804,
+      "index_line": 87,
+      "sha": "721b40a97a1e617b9383c66ae3d2238b35c109d8",
+      "utc": "2026-09-21T01:15:43Z",
+      "parents": [
+        "d1f2cedc5ce0d5d6e1f840649042d75539d97835"
+      ],
+      "title": "governance: close independent hybrid promotion prep items",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Checklist records mapping of all 19 properties; no omission reported, not final independent proof.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 805,
+      "index_line": 88,
+      "sha": "eadff1c1fe896ead82029483b0bee50d0201b0aa",
+      "utc": "2026-09-21T01:16:12Z",
+      "parents": [
+        "721b40a97a1e617b9383c66ae3d2238b35c109d8"
+      ],
+      "title": "handoff: prepare final Astra restart-burst reception template",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Final reception template prepared, explicitly not a decision; empty final identities.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 806,
+      "index_line": 89,
+      "sha": "2ef82cbdb5df77dcf4188608c1448e9c1c22c59b",
+      "utc": "2026-09-21T01:16:16Z",
+      "parents": [
+        "eadff1c1fe896ead82029483b0bee50d0201b0aa"
+      ],
+      "title": "governance: prepare non-authorizing Gate B activation presealing",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Gate B activation preseal prepared, pending final independent input and amendment.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 807,
+      "index_line": 90,
+      "sha": "61facacdcdc499bd3e6680644c75c97fcff22656",
+      "utc": "2026-09-21T01:29:43Z",
+      "parents": [
+        "5f9b65d61d69ca32ddfab117502f264e2a72b2d8"
+      ],
+      "title": "astra: pass targeted restart-burst proof recheck",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra reports targeted repository PASS after independent oracle and three mutations, production unchanged; host enforcement outside scope.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 808,
+      "index_line": 91,
+      "sha": "9bbb374c9d027cbf6d114f50e3a64f2699de9d93",
+      "utc": "2026-09-21T01:33:00Z",
+      "parents": [
+        "2ef82cbdb5df77dcf4188608c1448e9c1c22c59b"
+      ],
+      "title": "handoff: receive Astra restart-burst PASS pending exact-head CI",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue substantive reception PASS pending final Astra exact-head CI; hybrid promotion not yet executed.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 809,
+      "index_line": 92,
+      "sha": "72f0a65efd621b78c43d2095d2c5c90f500dda2b",
+      "utc": "2026-09-21T01:37:27Z",
+      "parents": [
+        "9bbb374c9d027cbf6d114f50e3a64f2699de9d93"
+      ],
+      "title": "governance: organize post-Astra-green P0 closure phase",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Post-green P0 control plan defines future sequence; no authority change merely by plan.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 810,
+      "index_line": 93,
+      "sha": "6e7f8b3628120c4d44578bf96fefc3aabc8dfbb7",
+      "utc": "2026-09-21T01:37:58Z",
+      "parents": [
+        "72f0a65efd621b78c43d2095d2c5c90f500dda2b"
+      ],
+      "title": "governance: prestage post-P0 vertical economic shadow loop",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Economic vertical shadow-loop prestage prepared while Product integration paused; no economic claim.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 811,
+      "index_line": 94,
+      "sha": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+      "utc": "2026-09-21T01:41:35Z",
+      "parents": [
+        "6e7f8b3628120c4d44578bf96fefc3aabc8dfbb7"
+      ],
+      "title": "governance: allocate work from pre-green through economic loop",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Work allocation splits critical P0 path from read-only economic preparation to avoid idle calendar time.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 812,
+      "index_line": 95,
+      "sha": "c4ad15e505a3c3554571bf0d8bed345a455baaac",
+      "utc": "2026-09-21T01:43:24Z",
+      "parents": [
+        "cbf30c1bb38dd69c11fb64c523c3aec694116b9c"
+      ],
+      "title": "handoff: dispatch post-P0 vertical interface map mission",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Dispatches post-P0 interface map with pinned Economic subject and no P0/capital mutation.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 813,
+      "index_line": 96,
+      "sha": "8d40af1f2333474d8f26509b61cb257d96f8772d",
+      "utc": "2026-09-21T01:52:37Z",
+      "parents": [
+        "c4ad15e505a3c3554571bf0d8bed345a455baaac"
+      ],
+      "title": "handoff: map post-P0 vertical interfaces",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Interface map notes Forward/Economic diverged from Blue, warns against wholesale merge; existing mechanisms reusable, integration seams remain.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 814,
+      "index_line": 97,
+      "sha": "0f4d6227c129a53793fb186db6a618d2a453e3ee",
+      "utc": "2026-09-21T01:58:57Z",
+      "parents": [
+        "cbf30c1bb38dd69c11fb64c523c3aec694116b9c"
+      ],
+      "title": "handoff: finalize Astra restart-burst reception",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue closes repository missing-proof blocker after exact Astra CI; promotion still separate.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 815,
+      "index_line": 98,
+      "sha": "e89d5dc53d2ea77e91c99b08ab8a8aeb090e2878",
+      "utc": "2026-09-21T01:59:32Z",
+      "parents": [
+        "0f4d6227c129a53793fb186db6a618d2a453e3ee"
+      ],
+      "title": "governance: finalize hybrid promotion consistency check",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Final consistency precheck PASS references Builder and Astra exact runs, zero unresolved repository missing proof.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 816,
+      "index_line": 99,
+      "sha": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "utc": "2026-09-21T02:02:45Z",
+      "parents": [
+        "e89d5dc53d2ea77e91c99b08ab8a8aeb090e2878"
+      ],
+      "title": "governance: atomically promote hybrid P0 qualification and Gate B authority pack",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Atomic promotion of hybrid method and complete Gate B procedure; mutation authority remains false, Gate B NOT_STARTED.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 817,
+      "index_line": 100,
+      "sha": "25b3d08f19e716332cae7445ef57329c577f9e91",
+      "utc": "2026-09-21T08:07:08Z",
+      "parents": [
+        "4c855dca152d237d2b8d86419ebc5e3a59acde42"
+      ],
+      "title": "handoff: dispatch Gate B read-only target-host preflight",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Dispatch read-only target-host preflight; lifecycle mutation prohibited.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 818,
+      "index_line": 101,
+      "sha": "44285788fce3d5d048b037dd8d1089e1f08f43e9",
+      "utc": "2026-09-21T08:17:54Z",
+      "parents": [
+        "25b3d08f19e716332cae7445ef57329c577f9e91"
+      ],
+      "title": "operator: record Gate B read-only preflight",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Operator report identifies missing V4 release, service view on rejected V3, evidence root unbound; restricted raw snapshot not opened here.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 819,
+      "index_line": 102,
+      "sha": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "utc": "2026-09-21T08:20:21Z",
+      "parents": [
+        "4c855dca152d237d2b8d86419ebc5e3a59acde42"
+      ],
+      "title": "governance: authorize bounded parallel Gate B preparation lanes",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Owner-authorized temporary parallel preparation lanes, Gate B remains not started.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 820,
+      "index_line": 103,
+      "sha": "09dcf60e754a9d0d4e733b7582bb81350567fc5b",
+      "utc": "2026-09-21T08:21:08Z",
+      "parents": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c"
+      ],
+      "title": "handoff: dispatch Gate B V4 materialization activation prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "V4 materialization/activation prestage dispatched with exact blockers and mutation capability boundary.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 821,
+      "index_line": 104,
+      "sha": "6937732ce55c18a7674d2929864e8405af4fef75",
+      "utc": "2026-09-21T08:21:24Z",
+      "parents": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c"
+      ],
+      "title": "handoff: dispatch independent Gate B preactivation review",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Independent Astra preactivation review dispatched; must not rely on Builder, targets schema false pass and t0 bypass.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 822,
+      "index_line": 105,
+      "sha": "71e2b3855179cabb57fb8ead538dd40f034fbada",
+      "utc": "2026-09-21T08:21:31Z",
+      "parents": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c"
+      ],
+      "title": "handoff: dispatch Gate B evidence reception prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Reception-prestage mission: mandatory UNKNOWN/FAIL blocks; no cross-run cherry-picking by default.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 823,
+      "index_line": 106,
+      "sha": "621b319d34918dbbef486e372c89379a58f1adc5",
+      "utc": "2026-09-21T08:21:37Z",
+      "parents": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c"
+      ],
+      "title": "handoff: dispatch Gate C prospective event-plan prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Gate C event-plan prestage dispatched; elapsed days alone insufficient.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 824,
+      "index_line": 107,
+      "sha": "aff6b7a2ca6355f518578c0ddbcac72fb49a356c",
+      "utc": "2026-09-21T08:32:34Z",
+      "parents": [
+        "6937732ce55c18a7674d2929864e8405af4fef75"
+      ],
+      "title": "audit: independent Gate B preactivation blockers and schema falsifiers",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra preactivation BLOCKED schema false pass and unsealed operational proof; no fixes in review.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 825,
+      "index_line": 108,
+      "sha": "4c8312582e28ce16a3f12ed5bace78c39a151230",
+      "utc": "2026-09-21T08:34:52Z",
+      "parents": [
+        "621b319d34918dbbef486e372c89379a58f1adc5"
+      ],
+      "title": "handoff: prestage prospective Gate C event plan",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Gate C prospective event plan ready for Blue review, not observations or acceptance.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 826,
+      "index_line": 109,
+      "sha": "f5721d62bd025b70f141cee8cf0b4dd8ba8e35a1",
+      "utc": "2026-09-21T08:35:20Z",
+      "parents": [
+        "71e2b3855179cabb57fb8ead538dd40f034fbada"
+      ],
+      "title": "handoff: prestage Blue Gate B evidence reception",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Gate B evidence reception proposed, no activation or economic eligibility.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 827,
+      "index_line": 110,
+      "sha": "9500256c1bed1b93ca593994d5e186c6ec303b5e",
+      "utc": "2026-09-21T08:37:14Z",
+      "parents": [
+        "09dcf60e754a9d0d4e733b7582bb81350567fc5b"
+      ],
+      "title": "docs: checkpoint Gate B V4 prestage progress",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "V4 prestage intermediate checkpoint BLOCKED plan not yet prepared; inherited host facts not freshly checked.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 828,
+      "index_line": 111,
+      "sha": "fb843314510a048953292774c8b963872dffa771",
+      "utc": "2026-09-21T08:38:43Z",
+      "parents": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c"
+      ],
+      "title": "handoff: converge Gate B parallel preparation lanes",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Parallel convergence PARTIAL / activation blocked; release and service view blockers retained.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 829,
+      "index_line": 112,
+      "sha": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "utc": "2026-09-21T08:38:47Z",
+      "parents": [
+        "fb843314510a048953292774c8b963872dffa771"
+      ],
+      "title": "governance: specify Gate B evidence schema false-pass repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "F1 repair spec identifies actual evidence-schema false PASS, review and sub-artifact conditions insufficient.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 830,
+      "index_line": 113,
+      "sha": "8d87f7ae1dde6ab0e8fa9cd249b33756e86f6315",
+      "utc": "2026-09-21T08:39:14Z",
+      "parents": [
+        "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651"
+      ],
+      "title": "handoff: dispatch Gate B evidence schema false-pass repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder dispatched narrowly for schema repair, other operational gaps excluded.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 831,
+      "index_line": 114,
+      "sha": "a5abb3792cd7e3a69e4bd157bd36c921478c22b5",
+      "utc": "2026-09-21T08:43:47Z",
+      "parents": [
+        "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651"
+      ],
+      "title": "handoff: dispatch Gate B run authority and retention prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Run authority/retention prestage dispatched: unique run ID, default deny, scoped authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 832,
+      "index_line": 115,
+      "sha": "b790dd574a48963ea981645ffdb18650f45d76b3",
+      "utc": "2026-09-21T08:43:56Z",
+      "parents": [
+        "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651"
+      ],
+      "title": "handoff: dispatch Gate B offline lifecycle sanitization prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Offline lifecycle/sanitization prestage dispatched, real host semantics to be proven later.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 833,
+      "index_line": 116,
+      "sha": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "utc": "2026-09-21T08:49:16Z",
+      "parents": [
+        "8d87f7ae1dde6ab0e8fa9cd249b33756e86f6315"
+      ],
+      "title": "governance: fail-close Gate B evidence schema PASS",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder v3 schema hardens PASS conditions and adds synthetic fixture/runner, ready for independent recheck only.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 834,
+      "index_line": 117,
+      "sha": "6693b1e91febe907151e69f27807373c10eb40da",
+      "utc": "2026-09-21T08:49:54Z",
+      "parents": [
+        "b790dd574a48963ea981645ffdb18650f45d76b3"
+      ],
+      "title": "docs: prestage Gate-B offline lifecycle sanitization",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Offline lifecycle prestage blocked on missing mechanism, no host mutation.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 835,
+      "index_line": 118,
+      "sha": "51a2b9074340bacfc2c337e57cb68a7d344b4b04",
+      "utc": "2026-09-21T08:52:00Z",
+      "parents": [
+        "a5abb3792cd7e3a69e4bd157bd36c921478c22b5"
+      ],
+      "title": "docs: prestage Gate-B run authority and retention",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Run authority/retention design ready for review, not proof of target-host property.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 836,
+      "index_line": 119,
+      "sha": "7e1c05dfbac7131136553b1837468e372a6db868",
+      "utc": "2026-09-21T08:55:03Z",
+      "parents": [
+        "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651"
+      ],
+      "title": "governance: specify Gate B run authority mechanisms",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "M1 append-only registry, M2 consumption, revocation and evidence mechanism specified, not implemented by spec.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 837,
+      "index_line": 120,
+      "sha": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "utc": "2026-09-21T08:55:07Z",
+      "parents": [
+        "7e1c05dfbac7131136553b1837468e372a6db868"
+      ],
+      "title": "governance: specify Gate B F5 Route-1 host feasibility",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "F5 Route1 feasibility spec asks whether future host isolation/sanitization possible without production change.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 838,
+      "index_line": 121,
+      "sha": "cf420ee05542e22917b23d712a0de304dd4b4969",
+      "utc": "2026-09-21T08:55:41Z",
+      "parents": [
+        "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab"
+      ],
+      "title": "handoff: dispatch Gate B run authority mechanisms implementation",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder run authority implementation/discriminant mission dispatched; no Gate B/t0 declaration.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 839,
+      "index_line": 122,
+      "sha": "5e88625bc10a30f3e0d2dcc4b43d57322b2ee147",
+      "utc": "2026-09-21T08:55:50Z",
+      "parents": [
+        "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab"
+      ],
+      "title": "handoff: dispatch F5 Route-1 host feasibility",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Operator F5 Route1 read-only feasibility mission dispatched.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 840,
+      "index_line": 123,
+      "sha": "b73d8a012af643027b4931cff10232dd685b1353",
+      "utc": "2026-09-21T08:55:58Z",
+      "parents": [
+        "12a666fde821d80f7323f527c64c96ff1c290058"
+      ],
+      "title": "handoff: prestage Gate B schema false-pass recheck",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra targeted F1 recheck prestaged, exact Builder CI required, independent challenge mandatory.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 841,
+      "index_line": 124,
+      "sha": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "utc": "2026-09-21T09:04:41Z",
+      "parents": [
+        "b73d8a012af643027b4931cff10232dd685b1353"
+      ],
+      "title": "audit: recheck Gate B evidence schema false-pass repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra reports schema repair PASS on bounded repository evidence; does not close operational proof.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 842,
+      "index_line": 125,
+      "sha": "a5493f052c458e1bbf76e00cbc4943dca8632e71",
+      "utc": "2026-09-21T09:06:38Z",
+      "parents": [
+        "5e88625bc10a30f3e0d2dcc4b43d57322b2ee147"
+      ],
+      "title": "operator: record Gate B F5 Route-1 host feasibility",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Operator Route1 feasibility review performed; read-only scope, missing host proof carried to next spec.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 843,
+      "index_line": 126,
+      "sha": "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+      "utc": "2026-09-21T09:09:25Z",
+      "parents": [
+        "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab"
+      ],
+      "title": "governance: specify F5 Route-1 host evidence closure",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue specifies closure for firewall/mount host evidence, separates feasible and blocked.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 844,
+      "index_line": 127,
+      "sha": "6c9706b9d18f59a6d27a34ca2db230392ec5ba3f",
+      "utc": "2026-09-21T09:09:35Z",
+      "parents": [
+        "f0c4e25300e8ad0536461f3ed5136d5e215c12c3"
+      ],
+      "title": "handoff: dispatch F5 Route-1 host evidence closure",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Operator evidence closure dispatched with explicit N1/N2 host proof requirements.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 845,
+      "index_line": 128,
+      "sha": "478735d5924df8bc79777b837e710c9083817512",
+      "utc": "2026-09-21T09:10:03Z",
+      "parents": [
+        "9500256c1bed1b93ca593994d5e186c6ec303b5e"
+      ],
+      "title": "docs: complete Gate B V4 activation prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "V4 materialization/activation prestage delivered READY_FOR_BLUE_REVIEW; not execution authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 846,
+      "index_line": 129,
+      "sha": "ec44c85b919570e70a0d562905b35e226260c93f",
+      "utc": "2026-09-21T09:19:00Z",
+      "parents": [
+        "6c9706b9d18f59a6d27a34ca2db230392ec5ba3f"
+      ],
+      "title": "operator: record F5 Route-1 host evidence closure",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Operator evidence closure remains BLOCKED_ROUTE1_NOT_PROVEN due missing actual host evidence, not hard infeasibility.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 847,
+      "index_line": 130,
+      "sha": "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34",
+      "utc": "2026-09-21T09:25:36Z",
+      "parents": [
+        "f0c4e25300e8ad0536461f3ed5136d5e215c12c3"
+      ],
+      "title": "governance: promote independently rechecked Gate B evidence schema v3",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Schema v3 promoted into Blue branch; exact blob equals qualified Builder artifact.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 848,
+      "index_line": 131,
+      "sha": "d58b5ab12a91ff040a7738918b02a46afc017e7f",
+      "utc": "2026-09-21T09:26:02Z",
+      "parents": [
+        "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34"
+      ],
+      "title": "governance: promote validated Gate B schema artifact run_gate_b_evidence_schema_discriminants_2026-09-21.py",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Promotes schema discriminant runner; synthetic structural tests only.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 849,
+      "index_line": 132,
+      "sha": "5915b01770a9dd9808ab872841e5dbf38a5ee5d4",
+      "utc": "2026-09-21T09:26:09Z",
+      "parents": [
+        "d58b5ab12a91ff040a7738918b02a46afc017e7f"
+      ],
+      "title": "governance: promote validated Gate B schema artifact gate_b_evidence_schema_positive_pass_2026-09-21.json",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Promotes synthetic positive fixture, not real Gate B evidence.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 850,
+      "index_line": 133,
+      "sha": "133ce93fcc52b8ce5a711a79abe1e5f61ce87542",
+      "utc": "2026-09-21T09:26:15Z",
+      "parents": [
+        "5915b01770a9dd9808ab872841e5dbf38a5ee5d4"
+      ],
+      "title": "governance: promote validated Gate B schema artifact BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_2026-09-21.md",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Promotes Builder schema repair handoff without broader authorization.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 851,
+      "index_line": 134,
+      "sha": "de05c7754b6f0fb5b46b1417aa1fe82118e50215",
+      "utc": "2026-09-21T09:26:21Z",
+      "parents": [
+        "133ce93fcc52b8ce5a711a79abe1e5f61ce87542"
+      ],
+      "title": "handoff: receive Astra Gate B schema recheck PASS",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Receives Astra independent F1 schema recheck report; scoped PASS only.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 852,
+      "index_line": 135,
+      "sha": "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f",
+      "utc": "2026-09-21T09:26:31Z",
+      "parents": [
+        "de05c7754b6f0fb5b46b1417aa1fe82118e50215"
+      ],
+      "title": "governance: receive F1 closure and Lane A prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue closes F1 on reviewed bytes, receives Lane A prestage, other operational blockers remain.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 853,
+      "index_line": 136,
+      "sha": "2eb2717dbc2d8d45d0a74d3ac93b481b5c348ae2",
+      "utc": "2026-09-21T09:30:17Z",
+      "parents": [
+        "ec44c85b919570e70a0d562905b35e226260c93f"
+      ],
+      "title": "operator: record resumed F5 host evidence closure attempt",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Resumed operator attempt still lacks actual-host evidence; absence of proof not absence of capability.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 854,
+      "index_line": 137,
+      "sha": "45da8756fbd01c0339acd2b4fb16d995355e038b",
+      "utc": "2026-09-21T09:37:58Z",
+      "parents": [
+        "cf420ee05542e22917b23d712a0de304dd4b4969"
+      ],
+      "title": "gate-b: add run authority registry and consumer",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Runctl M1-M3 implementation added: registry, consumption receipt, evidence binding, digests.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 855,
+      "index_line": 138,
+      "sha": "c2aff0418545dcf838414f6545bdd1d3dfc7e665",
+      "utc": "2026-09-21T09:39:00Z",
+      "parents": [
+        "45da8756fbd01c0339acd2b4fb16d995355e038b"
+      ],
+      "title": "gate-b: add index-independent deployed-byte verifier",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Index-independent deployed-byte verifier added, expected tree authority rather than Git index.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 856,
+      "index_line": 139,
+      "sha": "df29e0c82a4de1264c52d853aaf08c3e1bfaf07c",
+      "utc": "2026-09-21T09:39:51Z",
+      "parents": [
+        "c2aff0418545dcf838414f6545bdd1d3dfc7e665"
+      ],
+      "title": "test: add Gate-B run authority discriminants",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Run authority discriminant tests added; implementation/test presence not execution.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 857,
+      "index_line": 140,
+      "sha": "609e724ab44d93c8340641a796debb9b30164f9e",
+      "utc": "2026-09-21T09:40:29Z",
+      "parents": [
+        "df29e0c82a4de1264c52d853aaf08c3e1bfaf07c"
+      ],
+      "title": "docs: hand off Gate-B run authority mechanisms",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder hands off M1-M4 ready for independent review; no activation.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 858,
+      "index_line": 141,
+      "sha": "17d692beaa8013101670c0c0164c9bb204f471d9",
+      "utc": "2026-09-21T09:48:10Z",
+      "parents": [
+        "2eb2717dbc2d8d45d0a74d3ac93b481b5c348ae2"
+      ],
+      "title": "handoff: close F5 Route-1 host feasibility from target-host evidence",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Operator later reports Route1 feasible with host-specific facts to be reobserved/hash-bound at activation; no Gate B PASS.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 859,
+      "index_line": 142,
+      "sha": "284095cacf23d0f52fca0a3132ea7580d0e915ce",
+      "utc": "2026-09-21T09:48:37Z",
+      "parents": [
+        "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f"
+      ],
+      "title": "governance: receive F5 Route-1 feasibility closure",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue accepts preferred Route1 composition but still requires sealed concrete activation and other mechanisms.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 860,
+      "index_line": 143,
+      "sha": "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+      "utc": "2026-09-21T09:51:22Z",
+      "parents": [
+        "609e724ab44d93c8340641a796debb9b30164f9e"
+      ],
+      "title": "status: refresh proof inventory for Gate B authority tests",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "STATE proof inventory 392 discovered tests/35 assertions, not a run result.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 861,
+      "index_line": 144,
+      "sha": "ddb8b4bf330969b1e69ea2147fd862f88585e8c5",
+      "utc": "2026-09-21T10:00:40Z",
+      "parents": [
+        "845dfa3609a9bbb2f81b76cd4375189a30ec2232"
+      ],
+      "title": "handoff: prestage independent Gate B run-authority review",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra independent review dispatched only after exact Builder CI.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 862,
+      "index_line": 145,
+      "sha": "02432fae0ceb6440d2aec2182d06756f7151c648",
+      "utc": "2026-09-21T10:20:04Z",
+      "parents": [
+        "ddb8b4bf330969b1e69ea2147fd862f88585e8c5"
+      ],
+      "title": "audit: block Gate B run authority mechanisms on independent defects",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra finds seven real defects: short write, missing directory durability, pre-lock freshness, future issue time, evidence/activation mismatch, foreign object-store and replace-ref authority; additional missing proof/TOCTOU.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 863,
+      "index_line": 146,
+      "sha": "c00031cec9897083f662b180e47744d629b90326",
+      "utc": "2026-09-21T11:04:54Z",
+      "parents": [
+        "845dfa3609a9bbb2f81b76cd4375189a30ec2232"
+      ],
+      "title": "governance: specify Gate B run-authority repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue accepts exact review and specifies bounded repairs without reopening closed F1/F5.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 864,
+      "index_line": 147,
+      "sha": "aa5f0dfad24e88c2ed945d7e5699874b8a48136a",
+      "utc": "2026-09-21T11:05:23Z",
+      "parents": [
+        "c00031cec9897083f662b180e47744d629b90326"
+      ],
+      "title": "governance: dispatch Gate B M1-M3 repair lane",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "M1-M3 repair mission dispatched from shared exact parent, authority lineage pinned.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 865,
+      "index_line": 148,
+      "sha": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "utc": "2026-09-21T11:05:50Z",
+      "parents": [
+        "aa5f0dfad24e88c2ed945d7e5699874b8a48136a"
+      ],
+      "title": "governance: dispatch Gate B M4 verifier repair lane",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "M4 deployed-byte verifier repair mission dispatched as separate seam.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 866,
+      "index_line": 149,
+      "sha": "ff327a7cf30d91b9eabff973b6ad2d05de1b969d",
+      "utc": "2026-09-21T11:06:36Z",
+      "parents": [
+        "284095cacf23d0f52fca0a3132ea7580d0e915ce"
+      ],
+      "title": "governance: receive Astra run-authority blockers and dispatch repairs",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue receives Astra blockers without dilution; candidate not activation authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 867,
+      "index_line": 150,
+      "sha": "4a5005bd7b95a799bedc520a4a437ea36748647d",
+      "utc": "2026-09-21T11:18:55Z",
+      "parents": [
+        "58b559767ddbb965c1ab6448dd7ec89dc46ec821"
+      ],
+      "title": "repair: harden Gate B M1-M3 authority semantics",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Runctl implementation replaced in M1-M3 repair lane; further behavior proven only by tests/review.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 868,
+      "index_line": 151,
+      "sha": "561b93c8dd2076bea5c0f88b1771346604cb07bc",
+      "utc": "2026-09-21T11:19:43Z",
+      "parents": [
+        "4a5005bd7b95a799bedc520a4a437ea36748647d"
+      ],
+      "title": "test: add Gate B M1-M3 adversarial repair controls",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Adds M1-M3 repair tests against new implementation.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 869,
+      "index_line": 152,
+      "sha": "14278db0700c52202790b026f71b2d063b6de88f",
+      "utc": "2026-09-21T11:19:53Z",
+      "parents": [
+        "561b93c8dd2076bea5c0f88b1771346604cb07bc"
+      ],
+      "title": "state: refresh proof inventory for Gate B R1 tests",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "STATE proof inventory 418 discovered, not run result.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 870,
+      "index_line": 153,
+      "sha": "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a",
+      "utc": "2026-09-21T11:30:11Z",
+      "parents": [
+        "14278db0700c52202790b026f71b2d063b6de88f"
+      ],
+      "title": "handoff: Gate B M1-M3 repair ready for independent review",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder M1-M3 repair handoff ready for independent review only.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 871,
+      "index_line": 154,
+      "sha": "804035304af0125f4ed2d1b0416b0bcd39f405a9",
+      "utc": "2026-09-21T11:33:42Z",
+      "parents": [
+        "58b559767ddbb965c1ab6448dd7ec89dc46ec821"
+      ],
+      "title": "gate-b: harden M4 deployed-byte verifier",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "M4 verifier v2 starts hardening Git environment and path authority; verification-to-mutation window remains.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 872,
+      "index_line": 155,
+      "sha": "afed5badea606ba2733d37cbde47274c4d507770",
+      "utc": "2026-09-21T11:34:23Z",
+      "parents": [
+        "804035304af0125f4ed2d1b0416b0bcd39f405a9"
+      ],
+      "title": "test: add Gate-B M4 repair discriminants",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "M4 dedicated repair tests introduced.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 873,
+      "index_line": 156,
+      "sha": "2311b855c9692d82dfe463d5f7d004e67b08d3b6",
+      "utc": "2026-09-21T11:35:16Z",
+      "parents": [
+        "afed5badea606ba2733d37cbde47274c4d507770"
+      ],
+      "title": "status: refresh proof inventory for M4 verifier tests",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "STATE inventory 415 discovered, not test result.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 874,
+      "index_line": 157,
+      "sha": "82b65663c92211af215b28daaf850c99498cf284",
+      "utc": "2026-09-21T11:39:11Z",
+      "parents": [
+        "2311b855c9692d82dfe463d5f7d004e67b08d3b6"
+      ],
+      "title": "security: close remaining M4 authority bypasses",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "M4 rejects extra allowlist overlap with execution-critical paths and filesystem changes during verification.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 875,
+      "index_line": 158,
+      "sha": "9db73932b8ae0c2b803091ca26d311bef1729e38",
+      "utc": "2026-09-21T11:39:15Z",
+      "parents": [
+        "82b65663c92211af215b28daaf850c99498cf284"
+      ],
+      "title": "test: cover M4 critical allowlist and env bypasses",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Adds negative control for critical untracked bytes hidden by allowed prefix.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 876,
+      "index_line": 159,
+      "sha": "1ba1c2aae570812e43ba677f6e7a30eba06d948c",
+      "utc": "2026-09-21T11:40:35Z",
+      "parents": [
+        "9db73932b8ae0c2b803091ca26d311bef1729e38"
+      ],
+      "title": "fix: harden Gate B deployed-byte verifier object authority",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Verifier rewrite requires O_NOFOLLOW/O_DIRECTORY and dir_fd capabilities; separates object/worktree authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 877,
+      "index_line": 160,
+      "sha": "a17cf59854dfec3589930e5b968dc4f7429192f4",
+      "utc": "2026-09-21T11:40:36Z",
+      "parents": [
+        "1ba1c2aae570812e43ba677f6e7a30eba06d948c"
+      ],
+      "title": "status: refresh proof inventory for final M4 hardening",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "STATE refresh to 416 discovered tests, not run result.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 878,
+      "index_line": 161,
+      "sha": "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c",
+      "utc": "2026-09-21T11:42:16Z",
+      "parents": [
+        "a17cf59854dfec3589930e5b968dc4f7429192f4"
+      ],
+      "title": "fix: preserve M4 authority guards after verifier rewrite",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Restores M4 guard for allowed extras and filesystem traversal after rewrite.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 879,
+      "index_line": 162,
+      "sha": "6d2b428694b197e6c6f69bca800c80b45ccaefba",
+      "utc": "2026-09-21T11:42:30Z",
+      "parents": [
+        "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c"
+      ],
+      "title": "test: align M4 race control with fail-closed report semantics",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Aligns race control to RED report and tracked mismatch, not necessarily exception.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 880,
+      "index_line": 163,
+      "sha": "c2af0c93d35e63b59b99787f5d63e221f4dd3273",
+      "utc": "2026-09-21T11:43:33Z",
+      "parents": [
+        "6d2b428694b197e6c6f69bca800c80b45ccaefba"
+      ],
+      "title": "security: recheck M4 filesystem and Git authority at verification end",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "End-of-verification rechecks expected tree, HEAD, object authority and filesystem entry set.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 881,
+      "index_line": 164,
+      "sha": "20243fba245190b8042d6e5ddc321b03d597a6b4",
+      "utc": "2026-09-21T11:44:10Z",
+      "parents": [
+        "c2af0c93d35e63b59b99787f5d63e221f4dd3273"
+      ],
+      "title": "fix: reconcile M4 type controls and canonical report",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Reconciles tracked path type change and report semantics.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 882,
+      "index_line": 165,
+      "sha": "d37eee87976fb76fb5fffa2a86065d61dece4392",
+      "utc": "2026-09-21T11:45:11Z",
+      "parents": [
+        "20243fba245190b8042d6e5ddc321b03d597a6b4"
+      ],
+      "title": "fix: reject empty Git overrides and symlinked release ancestry",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Rejects empty Git override presence and symlinked release ancestry; tests added.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 883,
+      "index_line": 166,
+      "sha": "6c99c0fafd1d446b4b748304fe235573a614cbfc",
+      "utc": "2026-09-21T11:46:57Z",
+      "parents": [
+        "d37eee87976fb76fb5fffa2a86065d61dece4392"
+      ],
+      "title": "docs: hand off Gate-B M4 verifier repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Builder hands off M4 repair for independent rerun/challenge; no Gate B authorization.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 884,
+      "index_line": 167,
+      "sha": "81b82f47516704d640f2b59eadf219ae3079f4a4",
+      "utc": "2026-09-21T11:47:34Z",
+      "parents": [
+        "6c99c0fafd1d446b4b748304fe235573a614cbfc"
+      ],
+      "title": "status: refresh proof inventory after final M4 hardening",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "STATE inventory 418 discovered tests, not run result.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 885,
+      "index_line": 168,
+      "sha": "e19f45709b9e0c2a6d6d22c4d666b701a5bced86",
+      "utc": "2026-09-21T11:56:31Z",
+      "parents": [
+        "81b82f47516704d640f2b59eadf219ae3079f4a4"
+      ],
+      "title": "docs: reconcile final Gate-B M4 repair handoff",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Final M4 handoff reconciles additional controls, 26 dedicated tests reported.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 886,
+      "index_line": 169,
+      "sha": "1d41bf1d916b0aaa581536746733d223d4fd3cc1",
+      "utc": "2026-09-21T12:09:24Z",
+      "parents": [
+        "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+        "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a"
+      ],
+      "title": "merge: integrate Gate-B run-authority M1-M3 repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Merge integrates M1-M3 repair and tests into shared repair candidate; merge not qualification.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 887,
+      "index_line": 170,
+      "sha": "3fe528d5a7afeb12bcfd88ba02382fc758c65cd4",
+      "utc": "2026-09-21T12:09:42Z",
+      "parents": [
+        "1d41bf1d916b0aaa581536746733d223d4fd3cc1",
+        "e19f45709b9e0c2a6d6d22c4d666b701a5bced86"
+      ],
+      "title": "merge: integrate Gate-B deployed-byte verifier M4 repair",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Merge integrates M4 repair and tests; exact integrated subject still requires independent recheck.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 888,
+      "index_line": 171,
+      "sha": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "utc": "2026-09-21T12:11:10Z",
+      "parents": [
+        "3fe528d5a7afeb12bcfd88ba02382fc758c65cd4"
+      ],
+      "title": "chore: refresh integrated Gate-B proof inventory",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Integrated STATE inventory 444 discovered, 35 demo assertions; exact candidate run checked separately.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 889,
+      "index_line": 172,
+      "sha": "018ca4cacd8047fb746cf90740b271a663678f2a",
+      "utc": "2026-09-21T12:21:08Z",
+      "parents": [
+        "ff327a7cf30d91b9eabff973b6ad2d05de1b969d"
+      ],
+      "title": "governance: define auxiliary AI build and review policy",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Auxiliary AI policy distinguishes auxiliary adversarial input from governance/independent gate authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 890,
+      "index_line": 173,
+      "sha": "2c816dd30d2ceb3c713f43941f2351c9edc5e0b2",
+      "utc": "2026-09-21T12:21:22Z",
+      "parents": [
+        "018ca4cacd8047fb746cf90740b271a663678f2a"
+      ],
+      "title": "handoff: dispatch Antigravity auxiliary adversarial precheck",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Antigravity auxiliary read-only precheck dispatch, non-authoritative.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 891,
+      "index_line": 174,
+      "sha": "7d9e8aaa6cc2bf8c1d61b8ac734dfe8bc72da28e",
+      "utc": "2026-09-21T12:21:35Z",
+      "parents": [
+        "2c816dd30d2ceb3c713f43941f2351c9edc5e0b2"
+      ],
+      "title": "governance: receive integrated Gate-B run-authority repair candidate",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue receives integrated repair candidate, not independent correctness or activation authority.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 892,
+      "index_line": 175,
+      "sha": "11476ddedd54aa04c492ba70fd2582dd1a6cea1e",
+      "utc": "2026-09-21T12:22:30Z",
+      "parents": [
+        "644da76eb0227be275b8e3448118dac0cc7096ca"
+      ],
+      "title": "handoff: dispatch Astra Gate-B run-authority mechanisms recheck",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra independent recheck mission demands attacks against exact integrated object, no mutation of audited subject.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 893,
+      "index_line": 176,
+      "sha": "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+      "utc": "2026-09-21T12:24:04Z",
+      "parents": [
+        "7d9e8aaa6cc2bf8c1d61b8ac734dfe8bc72da28e"
+      ],
+      "title": "governance: allocate Antigravity to high-value Product prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Antigravity redirected to higher expected-value Product prestage rather than duplicate Astra.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 894,
+      "index_line": 177,
+      "sha": "0455ae9955fc1e74c9d83ab625a99a619e676817",
+      "utc": "2026-09-21T12:24:48Z",
+      "parents": [
+        "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1"
+      ],
+      "title": "handoff: dispatch Antigravity high-value vertical-loop prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Antigravity vertical-loop design mission pins Research/Economic sources, no activation.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 895,
+      "index_line": 178,
+      "sha": "cadf9d71090dee27798c5fd61677aa728faafb16",
+      "utc": "2026-09-21T12:25:07Z",
+      "parents": [
+        "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1"
+      ],
+      "title": "handoff: move Antigravity to high-value Product prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Allocation update marks old auxiliary lane non-authoritative, moves to Research→Economic and SHADOW ordering.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 896,
+      "index_line": 179,
+      "sha": "ab8126814f606ba1eff8c845d5c01b6d38d8a0a9",
+      "utc": "2026-09-21T12:51:51Z",
+      "parents": [
+        "11476ddedd54aa04c492ba70fd2582dd1a6cea1e"
+      ],
+      "title": "test(audit): add temporary Astra Gate-B adversarial recheck probe",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra adds temporary isolated adversarial probe on audit branch.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 897,
+      "index_line": 180,
+      "sha": "be5301debbcf0a2f205a065ec2fbf259570b4f9d",
+      "utc": "2026-09-21T12:52:07Z",
+      "parents": [
+        "ab8126814f606ba1eff8c845d5c01b6d38d8a0a9"
+      ],
+      "title": "test(audit): correct temporary Astra probe setup",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Removes redundant invalid temporary harness setup before actual probe.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 898,
+      "index_line": 181,
+      "sha": "7be92eb101c32113e85a31df91a22ae1e04771cd",
+      "utc": "2026-09-21T12:52:12Z",
+      "parents": [
+        "be5301debbcf0a2f205a065ec2fbf259570b4f9d"
+      ],
+      "title": "chore(audit): account for temporary Astra probe",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "STATE audit inventory 445 discovered, not test success.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 899,
+      "index_line": 182,
+      "sha": "568eea1e028302e14f96a06eb2515bb89aa73ad4",
+      "utc": "2026-09-21T12:54:24Z",
+      "parents": [
+        "0455ae9955fc1e74c9d83ab625a99a619e676817"
+      ],
+      "title": "handoff: ANTIGRAVITY_POST_P0_VERTICAL_SHADOW_LOOP_DESIGN_2026-09-21",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Antigravity reports missing explicit Research→EffectEstimate mapping, direct VALIDATED→SHADOW promotion as defect; proposes bounded fail-closed bridge, not implementation.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 900,
+      "index_line": 183,
+      "sha": "1a1dc659fd5fb2bcb9dc6618860e715a56fd9b21",
+      "utc": "2026-09-21T12:58:35Z",
+      "parents": [
+        "7be92eb101c32113e85a31df91a22ae1e04771cd"
+      ],
+      "title": "test(audit): complete Astra Gate-B recheck matrix",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Expands adversarial matrix: EINTR/zero/partial writes, receipt integrity and fsync failure controls.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 901,
+      "index_line": 184,
+      "sha": "64457e10ea7294e1796a47ee85abf4d47629862a",
+      "utc": "2026-09-21T12:59:02Z",
+      "parents": [
+        "1a1dc659fd5fb2bcb9dc6618860e715a56fd9b21"
+      ],
+      "title": "test(audit): fix independent recheck fixtures",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Corrects independent fixtures with distinct run identities.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 902,
+      "index_line": 185,
+      "sha": "51981f490a4d51b969ab5694c9480a417c7f0418",
+      "utc": "2026-09-21T13:03:15Z",
+      "parents": [
+        "cadf9d71090dee27798c5fd61677aa728faafb16"
+      ],
+      "title": "governance: checkpoint Astra recheck and Antigravity prestage",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Blue governance checkpoint records both repair deliveries and Antigravity prestage, Gate B false/not started.",
+      "economic_pnl": "UNKNOWN"
+    },
+    {
+      "ordinal": 903,
+      "index_line": 186,
+      "sha": "41c3f291f46b7b5849bdb702c09ccefbeecde691",
+      "utc": "2026-09-21T13:03:37Z",
+      "parents": [
+        "64457e10ea7294e1796a47ee85abf4d47629862a"
+      ],
+      "title": "handoff: report Astra Gate-B recheck blocker",
+      "evidence_tier": "INDIVIDUAL_COMMIT_PATCH_EXCERPT",
+      "observation": "Astra reports original A1-A10 green but F11 lock pathname identity breaks serialization; candidate run green, audit run failed, repository PASS denied.",
+      "economic_pnl": "UNKNOWN"
+    }
+  ],
+  "metrics": {
+    "previous_individual_prefix": 775,
+    "new_individual_prefix": 903,
+    "individual_rows_added": 128,
+    "mixed_inventory_unchanged": 6804,
+    "source_docs_unchanged": 172,
+    "full_diff_certification_added": 0,
+    "run_metadata_reads": 12,
+    "run_success": 11,
+    "run_failure": 1,
+    "synthetic_schema_cases": 20,
+    "expected_replications": 16,
+    "new_accepted_variants": 4
+  },
+  "next": {
+    "index": "02-20260921-20261010.csv",
+    "line": 187,
+    "ordinal": 904,
+    "sha": "e129ef61099d7d427012f610c70384e86517c5d4"
+  },
+  "verified_historical_runs": [
+    {
+      "id": 35549017908,
+      "head_sha": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35549509130,
+      "head_sha": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35551073229,
+      "head_sha": "61facacdcdc499bd3e6680644c75c97fcff22656",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35536353538,
+      "head_sha": "4d06bdbf8ed008af5c9d4ab9469e61f34c3ba072",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35579909353,
+      "head_sha": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35581258391,
+      "head_sha": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35580474881,
+      "head_sha": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35581739682,
+      "head_sha": "478735d5924df8bc79777b837e710c9083817512",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35585585066,
+      "head_sha": "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35588182384,
+      "head_sha": "02432fae0ceb6440d2aec2182d06756f7151c648",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35598077120,
+      "head_sha": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "conclusion": "success",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    },
+    {
+      "id": 35602729254,
+      "head_sha": "64457e10ea7294e1796a47ee85abf4d47629862a",
+      "conclusion": "failure",
+      "status": "completed",
+      "scope": "hosted historical run metadata; no rerun"
+    }
+  ],
+  "primary_blobs": [
+    {
+      "sha": "d5571c564801e71058af7258d9cd7b9b003ef669",
+      "ref": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+      "path": "tools/p0_qualification/evidence/gate_a/fault_matrix.json",
+      "fact": "19 FACT records, restart row literal 5, all three mutations recorded RED; physical enforcement residual"
+    },
+    {
+      "sha": "85d989fa3b8d5c7c6bbf4ef0b70361fe608e2124",
+      "ref": "61facacdcdc499bd3e6680644c75c97fcff22656",
+      "path": "handoff/ASTRA_P0_RESTART_BURST_PROOF_RECHECK_2026-09-21.md"
+    },
+    {
+      "sha": "48dfd849095362b924412f474a641010addd3406",
+      "ref": "44285788fce3d5d048b037dd8d1089e1f08f43e9",
+      "path": "handoff/OPERATOR_GATE_B_READ_ONLY_PREFLIGHT_2026-09-21.md"
+    },
+    {
+      "sha": "649cb5093930651c0fbdc810563f491084cab896",
+      "ref": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "path": "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json"
+    },
+    {
+      "sha": "993279ed89bffd19cec514b84dea7e5b44a15389",
+      "ref": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "path": "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json",
+      "identical_at": [
+        "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34",
+        "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415"
+      ]
+    },
+    {
+      "sha": "0e56a647d67361ebeb0497c3787c633d83c649d2",
+      "ref": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "path": "governance/fixtures/gate_b_evidence_schema_positive_pass_2026-09-21.json"
+    },
+    {
+      "sha": "8646f69481b698677e161d96c979e282ac204d5c",
+      "ref": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "path": "governance/run_gate_b_evidence_schema_discriminants_2026-09-21.py",
+      "identical_at": [
+        "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415"
+      ]
+    },
+    {
+      "sha": "60d4ef0b13dfc843057fa62164da9f3de45b0cc6",
+      "ref": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "path": "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md"
+    },
+    {
+      "sha": "1ac75aa8bd0d6890c155a229eec3106e77f34c71",
+      "ref": "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f",
+      "path": "governance/BLUE_GATE_B_F1_LANEA_RECEPTION_2026-09-21.md"
+    },
+    {
+      "sha": "51d81e122caadcb9e137f64923e4761195dc1081",
+      "ref": "ec44c85b919570e70a0d562905b35e226260c93f",
+      "path": "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md"
+    },
+    {
+      "sha": "8cc67e3f67e57d5c5acd5829a293a0322b156a0b",
+      "ref": "02432fae0ceb6440d2aec2182d06756f7151c648",
+      "path": "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_INDEPENDENT_REVIEW_2026-09-21.md"
+    },
+    {
+      "sha": "0416fd2fe2743e83745a7ba9e686b422109bb739",
+      "ref": "41c3f291f46b7b5849bdb702c09ccefbeecde691",
+      "path": "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_2026-09-21.md"
+    }
+  ],
+  "decision_edges": [
+    {
+      "lines": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "cause": "stale routing and provisional PASS superseded by missing proof",
+      "effect": "fresh routing, no new branch deletion"
+    },
+    {
+      "lines": [
+        67,
+        68,
+        69,
+        72,
+        74,
+        75,
+        78,
+        90,
+        91,
+        97,
+        98,
+        99
+      ],
+      "cause": "circular restart oracle",
+      "effect": "independent 5 and 3 adversarial cases, exact historical CI, later atomic hybrid promotion; no runtime claim"
+    },
+    {
+      "lines": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        99
+      ],
+      "cause": "must avoid mixed-authority procedure pack",
+      "effect": "bound fingerprint/calendar/rollback, coherent template/promotion, not activation"
+    },
+    {
+      "lines": [
+        93,
+        94,
+        95,
+        96,
+        176,
+        177,
+        178,
+        182
+      ],
+      "cause": "P0 wait and diverged Research/Economic sources",
+      "effect": "bounded Product prestage, proposed bridge with no-trade fallback and ordering; no integration proof"
+    },
+    {
+      "lines": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        110,
+        111
+      ],
+      "cause": "repository promotion not host readiness",
+      "effect": "V4 absent/rejected V3 view and schema/operational blockers"
+    },
+    {
+      "lines": [
+        107,
+        112,
+        113,
+        116,
+        123,
+        124,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "cause": "v2 schema accepts invalid PASS",
+      "effect": "v3 targeted structural repair and independent recheck, not real Gate B"
+    },
+    {
+      "lines": [
+        115,
+        117,
+        120,
+        122,
+        125,
+        126,
+        127,
+        129,
+        136,
+        141,
+        142
+      ],
+      "cause": "missing host proof for Route1",
+      "effect": "subsequent feasibility report, not destructive execution"
+    },
+    {
+      "lines": [
+        114,
+        118,
+        119,
+        121,
+        137,
+        138,
+        139,
+        140,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "cause": "M1-M4 green candidate still admits seven defects",
+      "effect": "separate repairs, exact independent review"
+    },
+    {
+      "lines": [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        174,
+        175,
+        179,
+        180,
+        181,
+        183,
+        184,
+        186
+      ],
+      "cause": "known attacks repaired and integrated",
+      "effect": "new F11 lock identity counterexample; prior candidate run SUCCESS but audit run FAILURE, historical PASS denied"
+    }
+  ],
+  "new_executed_schema_replay": {
+    "method": "Custom independent JS evaluator of exact Draft 2020-12 keyword subset used by both schemas; local schema references, types, const/enum, required/properties/additionalProperties, minItems/uniqueItems/items, minLength/minimum/pattern, allOf/if/then/else, date-time sanity. Old baseline adapts schema_version only. Unsupported keyword would throw. Not official Python jsonschema or a full standard implementation; no actual host/economic operation.",
+    "old_schema_blob": "649cb5093930651c0fbdc810563f491084cab896",
+    "new_schema_blob": "993279ed89bffd19cec514b84dea7e5b44a15389",
+    "fixture_blob": "0e56a647d67361ebeb0497c3787c633d83c649d2",
+    "results": [
+      {
+        "case": "P1 complete synthetic fixture",
+        "old": "ACCEPT",
+        "new": "ACCEPT"
+      },
+      {
+        "case": "D1 review FAIL",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "D2 missing review CI",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "D3 sub-artifact UNKNOWN",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "D4 sub-artifact REAL_DEFECT",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "D5 sub-artifact MISSING_PROOF",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "D6 missing restricted reference",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "D7 exact duplicate",
+        "old": "ACCEPT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C1 mandatory FAIL",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C2 mandatory MISSING_PROOF",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C3 missing mandatory domain",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C4 real SEC request 1",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C5 t0 true",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C6 wrong candidate SHA",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C7 wrong tree",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "C8 wrong input-tree digest",
+        "old": "REJECT",
+        "new": "REJECT"
+      },
+      {
+        "case": "same logical sub-artifact with changed detail",
+        "old": "ACCEPT",
+        "new": "ACCEPT",
+        "expected": "EXPLORATORY_NOT_PRECOMMITTED"
+      },
+      {
+        "case": "mandatory time_authority classification UNKNOWN while verdict PASS",
+        "old": "ACCEPT",
+        "new": "ACCEPT",
+        "expected": "EXPLORATORY_NOT_PRECOMMITTED"
+      },
+      {
+        "case": "same CI run IDs in independent_review and repository_ci_runs",
+        "old": "ACCEPT",
+        "new": "ACCEPT",
+        "expected": "EXPLORATORY_NOT_PRECOMMITTED"
+      },
+      {
+        "case": "whitespace-only artifact name",
+        "old": "ACCEPT",
+        "new": "ACCEPT",
+        "expected": "EXPLORATORY_NOT_PRECOMMITTED"
+      }
+    ],
+    "interpretation": "16/16 historical expected outcomes replicated; four exploratory variants accepted. Duplicate full-object equality does not enforce logical identity uniqueness; mandatory domain classification can remain UNKNOWN; schema alone cannot certify reviewer independence/real runs, or meaningful names. These are accepted structural inputs, not evidence that the actual operational receiver would accept or that a historical/current real false PASS occurred.",
+    "current_check": {
+      "code_head": "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415",
+      "schema_blob_identical": true,
+      "runner_blob_identical": true,
+      "legacy_expected_paths_404": [
+        "scripts/quant_gate_b_runctl.py",
+        "scripts/verify_gate_b_deployed_bytes.py",
+        "tests/test_gate_b_run_authority.py"
+      ],
+      "search": "GitHub code search returned 0 and incomplete_results=true for schema filename and runctl filename; cannot establish absence of other consumers.",
+      "disposition": "PARK legacy schema runtime impact until actual current consumer/authority is identified. No code change."
+    }
+  },
+  "c0_continuity": {
+    "prior_receipt_blob": "80c9d37bf834d3085b9aabc408c742c7055e45f7",
+    "current_adapter_blob": "7ca2c4ae464421196844a4c43a78cb38f725deb0",
+    "current_kernel_blob": "3f0e1b7bae53e9513f0061cabcfae2505a6795f3",
+    "same_source_as_prior": true,
+    "python_current_repro": "NOT_RUN",
+    "scope": "Previous scoped NR remains outstanding; no new conclusion or admission, no implementation in history-only pass."
+  },
+  "limitations": "Historical documents are evidence of recorded decisions, not automatically independent actual host snapshots. No new economic backtest, realized PNL UNKNOWN. No new authoritative current decision, production or code mutation. Source document coverage unchanged. Chronology sorted by frozen index, edges are scoped thematic decision links not all causal parent edges."
+}
