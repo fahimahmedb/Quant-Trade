@@ -1,0 +1,3889 @@
+{
+  "schema_version": 2,
+  "status": "INCOMPLETE_GROUP_COLLECTION",
+  "source_head": "74cda87fa912f189e5791557e4e08f1019b087c4",
+  "source_index": "02-20260921-20261010.csv",
+  "source_index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "previous_receipt_blob": "566a1551cabd9fdd69b73b8f7f7bea274da77fed",
+  "planned_count": 151,
+  "prior_cursor": 816,
+  "rows": [
+    {
+      "ordinal": 817,
+      "index_line": 100,
+      "sha": "25b3d08f19e716332cae7445ef57329c577f9e91",
+      "utc": "2026-09-21T08:07:08Z",
+      "parents": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "title": "handoff: dispatch Gate B read-only target-host preflight",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_READ_ONLY_PREFLIGHT_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 818,
+      "index_line": 101,
+      "sha": "44285788fce3d5d048b037dd8d1089e1f08f43e9",
+      "utc": "2026-09-21T08:17:54Z",
+      "parents": "25b3d08f19e716332cae7445ef57329c577f9e91",
+      "title": "operator: record Gate B read-only preflight",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_READ_ONLY_PREFLIGHT_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 819,
+      "index_line": 102,
+      "sha": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "utc": "2026-09-21T08:20:21Z",
+      "parents": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "title": "governance: authorize bounded parallel Gate B preparation lanes",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_PARALLEL_PREPARATION_DISPATCH_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35577379469:success:1|35577439352:success:1|35577459130:success:1|35577472810:success:1|35577484571:success:1"
+    },
+    {
+      "ordinal": 820,
+      "index_line": 103,
+      "sha": "09dcf60e754a9d0d4e733b7582bb81350567fc5b",
+      "utc": "2026-09-21T08:21:08Z",
+      "parents": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "title": "handoff: dispatch Gate B V4 materialization activation prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_V4_MATERIALIZATION_ACTIVATION_PRESTAGE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35577446201:success:1"
+    },
+    {
+      "ordinal": 821,
+      "index_line": 104,
+      "sha": "6937732ce55c18a7674d2929864e8405af4fef75",
+      "utc": "2026-09-21T08:21:24Z",
+      "parents": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "title": "handoff: dispatch independent Gate B preactivation review",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_V4_TRANSITION_PREACTIVATION_REVIEW_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35577469922:success:1"
+    },
+    {
+      "ordinal": 822,
+      "index_line": 105,
+      "sha": "71e2b3855179cabb57fb8ead538dd40f034fbada",
+      "utc": "2026-09-21T08:21:31Z",
+      "parents": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "title": "handoff: dispatch Gate B evidence reception prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_EVIDENCE_RECEPTION_PRESTAGE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35577479266:success:1"
+    },
+    {
+      "ordinal": 823,
+      "index_line": 106,
+      "sha": "621b319d34918dbbef486e372c89379a58f1adc5",
+      "utc": "2026-09-21T08:21:37Z",
+      "parents": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "title": "handoff: dispatch Gate C prospective event-plan prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_C_PROSPECTIVE_EVENT_PLAN_PRESTAGE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35577488476:success:1"
+    },
+    {
+      "ordinal": 824,
+      "index_line": 107,
+      "sha": "aff6b7a2ca6355f518578c0ddbcac72fb49a356c",
+      "utc": "2026-09-21T08:32:34Z",
+      "parents": "6937732ce55c18a7674d2929864e8405af4fef75",
+      "title": "audit: independent Gate B preactivation blockers and schema falsifiers",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_V4_TRANSITION_PREACTIVATION_REVIEW_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35578459014:success:1"
+    },
+    {
+      "ordinal": 825,
+      "index_line": 108,
+      "sha": "4c8312582e28ce16a3f12ed5bace78c39a151230",
+      "utc": "2026-09-21T08:34:52Z",
+      "parents": "621b319d34918dbbef486e372c89379a58f1adc5",
+      "title": "handoff: prestage prospective Gate C event plan",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_C_PROSPECTIVE_EVENT_PLAN_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35578663832:success:1"
+    },
+    {
+      "ordinal": 826,
+      "index_line": 109,
+      "sha": "f5721d62bd025b70f141cee8cf0b4dd8ba8e35a1",
+      "utc": "2026-09-21T08:35:20Z",
+      "parents": "71e2b3855179cabb57fb8ead538dd40f034fbada",
+      "title": "handoff: prestage Blue Gate B evidence reception",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_EVIDENCE_RECEPTION_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35578693764:success:1"
+    },
+    {
+      "ordinal": 827,
+      "index_line": 110,
+      "sha": "9500256c1bed1b93ca593994d5e186c6ec303b5e",
+      "utc": "2026-09-21T08:37:14Z",
+      "parents": "09dcf60e754a9d0d4e733b7582bb81350567fc5b",
+      "title": "docs: checkpoint Gate B V4 prestage progress",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_V4_MATERIALIZATION_ACTIVATION_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35578863651:success:1"
+    },
+    {
+      "ordinal": 828,
+      "index_line": 111,
+      "sha": "fb843314510a048953292774c8b963872dffa771",
+      "utc": "2026-09-21T08:38:43Z",
+      "parents": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "title": "handoff: converge Gate B parallel preparation lanes",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_GATE_B_PARALLEL_PREPARATION_CONVERGENCE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35578978630:success:1"
+    },
+    {
+      "ordinal": 829,
+      "index_line": 112,
+      "sha": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "utc": "2026-09-21T08:38:47Z",
+      "parents": "fb843314510a048953292774c8b963872dffa771",
+      "title": "governance: specify Gate B evidence schema false-pass repair",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_REPAIR_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35578985238:success:1|35579011710:success:1|35579418489:success:1|35579425425:success:1"
+    },
+    {
+      "ordinal": 830,
+      "index_line": 113,
+      "sha": "8d87f7ae1dde6ab0e8fa9cd249b33756e86f6315",
+      "utc": "2026-09-21T08:39:14Z",
+      "parents": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "title": "handoff: dispatch Gate B evidence schema false-pass repair",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35579026110:success:1"
+    },
+    {
+      "ordinal": 831,
+      "index_line": 114,
+      "sha": "a5abb3792cd7e3a69e4bd157bd36c921478c22b5",
+      "utc": "2026-09-21T08:43:47Z",
+      "parents": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "title": "handoff: dispatch Gate B run authority and retention prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_RETENTION_PRESTAGE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35579422131:success:1"
+    },
+    {
+      "ordinal": 832,
+      "index_line": 115,
+      "sha": "b790dd574a48963ea981645ffdb18650f45d76b3",
+      "utc": "2026-09-21T08:43:56Z",
+      "parents": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "title": "handoff: dispatch Gate B offline lifecycle sanitization prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_OFFLINE_LIFECYCLE_SANITIZATION_PRESTAGE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35579436663:success:1"
+    },
+    {
+      "ordinal": 833,
+      "index_line": 116,
+      "sha": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "utc": "2026-09-21T08:49:16Z",
+      "parents": "8d87f7ae1dde6ab0e8fa9cd249b33756e86f6315",
+      "title": "governance: fail-close Gate B evidence schema PASS",
+      "refs": "project",
+      "paths": [
+        "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json",
+        "governance/fixtures/gate_b_evidence_schema_positive_pass_2026-09-21.json",
+        "governance/run_gate_b_evidence_schema_discriminants_2026-09-21.py",
+        "handoff/BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35579909353:success:1|35580474881:success:1"
+    },
+    {
+      "ordinal": 834,
+      "index_line": 117,
+      "sha": "6693b1e91febe907151e69f27807373c10eb40da",
+      "utc": "2026-09-21T08:49:54Z",
+      "parents": "b790dd574a48963ea981645ffdb18650f45d76b3",
+      "title": "docs: prestage Gate-B offline lifecycle sanitization",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_OFFLINE_LIFECYCLE_SANITIZATION_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35579952613:success:1"
+    },
+    {
+      "ordinal": 835,
+      "index_line": 118,
+      "sha": "51a2b9074340bacfc2c337e57cb68a7d344b4b04",
+      "utc": "2026-09-21T08:52:00Z",
+      "parents": "a5abb3792cd7e3a69e4bd157bd36c921478c22b5",
+      "title": "docs: prestage Gate-B run authority and retention",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_RETENTION_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35580135801:success:1"
+    },
+    {
+      "ordinal": 836,
+      "index_line": 119,
+      "sha": "7e1c05dfbac7131136553b1837468e372a6db868",
+      "utc": "2026-09-21T08:55:03Z",
+      "parents": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "title": "governance: specify Gate B run authority mechanisms",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_RUN_AUTHORITY_MECHANISMS_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35580399149:success:1"
+    },
+    {
+      "ordinal": 837,
+      "index_line": 120,
+      "sha": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "utc": "2026-09-21T08:55:07Z",
+      "parents": "7e1c05dfbac7131136553b1837468e372a6db868",
+      "title": "governance: specify Gate B F5 Route-1 host feasibility",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_F5_ROUTE1_HOST_FEASIBILITY_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35580404893:success:1|35580447129:success:1"
+    },
+    {
+      "ordinal": 838,
+      "index_line": 121,
+      "sha": "cf420ee05542e22917b23d712a0de304dd4b4969",
+      "utc": "2026-09-21T08:55:41Z",
+      "parents": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "title": "handoff: dispatch Gate B run authority mechanisms implementation",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_MECHANISMS_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35580454851:success:1"
+    },
+    {
+      "ordinal": 839,
+      "index_line": 122,
+      "sha": "5e88625bc10a30f3e0d2dcc4b43d57322b2ee147",
+      "utc": "2026-09-21T08:55:50Z",
+      "parents": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "title": "handoff: dispatch F5 Route-1 host feasibility",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_FEASIBILITY_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 840,
+      "index_line": 123,
+      "sha": "b73d8a012af643027b4931cff10232dd685b1353",
+      "utc": "2026-09-21T08:55:58Z",
+      "parents": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "title": "handoff: prestage Gate B schema false-pass recheck",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35580480323:success:1"
+    },
+    {
+      "ordinal": 841,
+      "index_line": 124,
+      "sha": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "utc": "2026-09-21T09:04:41Z",
+      "parents": "b73d8a012af643027b4931cff10232dd685b1353",
+      "title": "audit: recheck Gate B evidence schema false-pass repair",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35581258391:success:1"
+    },
+    {
+      "ordinal": 842,
+      "index_line": 125,
+      "sha": "a5493f052c458e1bbf76e00cbc4943dca8632e71",
+      "utc": "2026-09-21T09:06:38Z",
+      "parents": "5e88625bc10a30f3e0d2dcc4b43d57322b2ee147",
+      "title": "operator: record Gate B F5 Route-1 host feasibility",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_FEASIBILITY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 843,
+      "index_line": 126,
+      "sha": "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+      "utc": "2026-09-21T09:09:25Z",
+      "parents": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "title": "governance: specify F5 Route-1 host evidence closure",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35581684101:success:1"
+    },
+    {
+      "ordinal": 844,
+      "index_line": 127,
+      "sha": "6c9706b9d18f59a6d27a34ca2db230392ec5ba3f",
+      "utc": "2026-09-21T09:09:35Z",
+      "parents": "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+      "title": "handoff: dispatch F5 Route-1 host evidence closure",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 845,
+      "index_line": 128,
+      "sha": "478735d5924df8bc79777b837e710c9083817512",
+      "utc": "2026-09-21T09:10:03Z",
+      "parents": "9500256c1bed1b93ca593994d5e186c6ec303b5e",
+      "title": "docs: complete Gate B V4 activation prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_V4_MATERIALIZATION_ACTIVATION_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35581739682:success:1"
+    },
+    {
+      "ordinal": 846,
+      "index_line": 129,
+      "sha": "ec44c85b919570e70a0d562905b35e226260c93f",
+      "utc": "2026-09-21T09:19:00Z",
+      "parents": "6c9706b9d18f59a6d27a34ca2db230392ec5ba3f",
+      "title": "operator: record F5 Route-1 host evidence closure",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 847,
+      "index_line": 130,
+      "sha": "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34",
+      "utc": "2026-09-21T09:25:36Z",
+      "parents": "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+      "title": "governance: promote independently rechecked Gate B evidence schema v3",
+      "refs": "code project",
+      "paths": [
+        "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35583213501:success:1"
+    },
+    {
+      "ordinal": 848,
+      "index_line": 131,
+      "sha": "d58b5ab12a91ff040a7738918b02a46afc017e7f",
+      "utc": "2026-09-21T09:26:02Z",
+      "parents": "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34",
+      "title": "governance: promote validated Gate B schema artifact run_gate_b_evidence_schema_discriminants_2026-09-21.py",
+      "refs": "code project",
+      "paths": [
+        "governance/run_gate_b_evidence_schema_discriminants_2026-09-21.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35583255391:success:1"
+    },
+    {
+      "ordinal": 849,
+      "index_line": 132,
+      "sha": "5915b01770a9dd9808ab872841e5dbf38a5ee5d4",
+      "utc": "2026-09-21T09:26:09Z",
+      "parents": "d58b5ab12a91ff040a7738918b02a46afc017e7f",
+      "title": "governance: promote validated Gate B schema artifact gate_b_evidence_schema_positive_pass_2026-09-21.json",
+      "refs": "code project",
+      "paths": [
+        "governance/fixtures/gate_b_evidence_schema_positive_pass_2026-09-21.json"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35583266665:success:1"
+    },
+    {
+      "ordinal": 850,
+      "index_line": 133,
+      "sha": "133ce93fcc52b8ce5a711a79abe1e5f61ce87542",
+      "utc": "2026-09-21T09:26:15Z",
+      "parents": "5915b01770a9dd9808ab872841e5dbf38a5ee5d4",
+      "title": "governance: promote validated Gate B schema artifact BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_2026-09-21.md",
+      "refs": "code project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35583276906:success:1"
+    },
+    {
+      "ordinal": 851,
+      "index_line": 134,
+      "sha": "de05c7754b6f0fb5b46b1417aa1fe82118e50215",
+      "utc": "2026-09-21T09:26:21Z",
+      "parents": "133ce93fcc52b8ce5a711a79abe1e5f61ce87542",
+      "title": "handoff: receive Astra Gate B schema recheck PASS",
+      "refs": "code project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35583287189:success:1"
+    },
+    {
+      "ordinal": 852,
+      "index_line": 135,
+      "sha": "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f",
+      "utc": "2026-09-21T09:26:31Z",
+      "parents": "de05c7754b6f0fb5b46b1417aa1fe82118e50215",
+      "title": "governance: receive F1 closure and Lane A prestage",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_F1_LANEA_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35583302765:success:1"
+    },
+    {
+      "ordinal": 853,
+      "index_line": 136,
+      "sha": "2eb2717dbc2d8d45d0a74d3ac93b481b5c348ae2",
+      "utc": "2026-09-21T09:30:17Z",
+      "parents": "ec44c85b919570e70a0d562905b35e226260c93f",
+      "title": "operator: record resumed F5 host evidence closure attempt",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 854,
+      "index_line": 137,
+      "sha": "45da8756fbd01c0339acd2b4fb16d995355e038b",
+      "utc": "2026-09-21T09:37:58Z",
+      "parents": "cf420ee05542e22917b23d712a0de304dd4b4969",
+      "title": "gate-b: add run authority registry and consumer",
+      "refs": "project",
+      "paths": [
+        "scripts/quant_gate_b_runctl.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35584382491:success:1"
+    },
+    {
+      "ordinal": 855,
+      "index_line": 138,
+      "sha": "c2aff0418545dcf838414f6545bdd1d3dfc7e665",
+      "utc": "2026-09-21T09:39:00Z",
+      "parents": "45da8756fbd01c0339acd2b4fb16d995355e038b",
+      "title": "gate-b: add index-independent deployed-byte verifier",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35584472795:success:1"
+    },
+    {
+      "ordinal": 856,
+      "index_line": 139,
+      "sha": "df29e0c82a4de1264c52d853aaf08c3e1bfaf07c",
+      "utc": "2026-09-21T09:39:51Z",
+      "parents": "c2aff0418545dcf838414f6545bdd1d3dfc7e665",
+      "title": "test: add Gate-B run authority discriminants",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_run_authority.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35584546269:failure:1"
+    },
+    {
+      "ordinal": 857,
+      "index_line": 140,
+      "sha": "609e724ab44d93c8340641a796debb9b30164f9e",
+      "utc": "2026-09-21T09:40:29Z",
+      "parents": "df29e0c82a4de1264c52d853aaf08c3e1bfaf07c",
+      "title": "docs: hand off Gate-B run authority mechanisms",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_MECHANISMS_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35584606912:failure:1"
+    },
+    {
+      "ordinal": 858,
+      "index_line": 141,
+      "sha": "17d692beaa8013101670c0c0164c9bb204f471d9",
+      "utc": "2026-09-21T09:48:10Z",
+      "parents": "2eb2717dbc2d8d45d0a74d3ac93b481b5c348ae2",
+      "title": "handoff: close F5 Route-1 host feasibility from target-host evidence",
+      "refs": "project",
+      "paths": [
+        "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 859,
+      "index_line": 142,
+      "sha": "284095cacf23d0f52fca0a3132ea7580d0e915ce",
+      "utc": "2026-09-21T09:48:37Z",
+      "parents": "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f",
+      "title": "governance: receive F5 Route-1 feasibility closure",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_F5_ROUTE1_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35585340322:success:1"
+    },
+    {
+      "ordinal": 860,
+      "index_line": 143,
+      "sha": "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+      "utc": "2026-09-21T09:51:22Z",
+      "parents": "609e724ab44d93c8340641a796debb9b30164f9e",
+      "title": "status: refresh proof inventory for Gate B authority tests",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35585585066:success:1|35586389102:success:1|35592046151:success:1"
+    },
+    {
+      "ordinal": 861,
+      "index_line": 144,
+      "sha": "ddb8b4bf330969b1e69ea2147fd862f88585e8c5",
+      "utc": "2026-09-21T10:00:40Z",
+      "parents": "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+      "title": "handoff: prestage independent Gate B run-authority review",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_INDEPENDENT_REVIEW_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35586406165:success:1"
+    },
+    {
+      "ordinal": 862,
+      "index_line": 145,
+      "sha": "02432fae0ceb6440d2aec2182d06756f7151c648",
+      "utc": "2026-09-21T10:20:04Z",
+      "parents": "ddb8b4bf330969b1e69ea2147fd862f88585e8c5",
+      "title": "audit: block Gate B run authority mechanisms on independent defects",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_INDEPENDENT_REVIEW_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35588182384:success:1"
+    },
+    {
+      "ordinal": 863,
+      "index_line": 146,
+      "sha": "c00031cec9897083f662b180e47744d629b90326",
+      "utc": "2026-09-21T11:04:54Z",
+      "parents": "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+      "title": "governance: specify Gate B run-authority repair",
+      "refs": "project",
+      "paths": [
+        "governance/BLUE_GATE_B_RUN_AUTHORITY_REPAIR_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35592137051:success:1"
+    },
+    {
+      "ordinal": 864,
+      "index_line": 147,
+      "sha": "aa5f0dfad24e88c2ed945d7e5699874b8a48136a",
+      "utc": "2026-09-21T11:05:23Z",
+      "parents": "c00031cec9897083f662b180e47744d629b90326",
+      "title": "governance: dispatch Gate B M1-M3 repair lane",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35592182941:success:1"
+    },
+    {
+      "ordinal": 865,
+      "index_line": 148,
+      "sha": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "utc": "2026-09-21T11:05:50Z",
+      "parents": "aa5f0dfad24e88c2ed945d7e5699874b8a48136a",
+      "title": "governance: dispatch Gate B M4 verifier repair lane",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35592223780:success:1|35592244077:success:1|35592247923:success:1|35597894100:success:1"
+    },
+    {
+      "ordinal": 866,
+      "index_line": 149,
+      "sha": "ff327a7cf30d91b9eabff973b6ad2d05de1b969d",
+      "utc": "2026-09-21T11:06:36Z",
+      "parents": "284095cacf23d0f52fca0a3132ea7580d0e915ce",
+      "title": "governance: receive Astra run-authority blockers and dispatch repairs",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_GATE_B_RUN_AUTHORITY_ASTRA_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35592293147:success:1"
+    },
+    {
+      "ordinal": 867,
+      "index_line": 150,
+      "sha": "4a5005bd7b95a799bedc520a4a437ea36748647d",
+      "utc": "2026-09-21T11:18:55Z",
+      "parents": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "title": "repair: harden Gate B M1-M3 authority semantics",
+      "refs": "project",
+      "paths": [
+        "scripts/quant_gate_b_runctl.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35593399776:success:1"
+    },
+    {
+      "ordinal": 868,
+      "index_line": 151,
+      "sha": "561b93c8dd2076bea5c0f88b1771346604cb07bc",
+      "utc": "2026-09-21T11:19:43Z",
+      "parents": "4a5005bd7b95a799bedc520a4a437ea36748647d",
+      "title": "test: add Gate B M1-M3 adversarial repair controls",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_run_authority_m1_m3_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35593466858:failure:1"
+    },
+    {
+      "ordinal": 869,
+      "index_line": 152,
+      "sha": "14278db0700c52202790b026f71b2d063b6de88f",
+      "utc": "2026-09-21T11:19:53Z",
+      "parents": "561b93c8dd2076bea5c0f88b1771346604cb07bc",
+      "title": "state: refresh proof inventory for Gate B R1 tests",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35593480573:success:1"
+    },
+    {
+      "ordinal": 870,
+      "index_line": 153,
+      "sha": "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a",
+      "utc": "2026-09-21T11:30:11Z",
+      "parents": "14278db0700c52202790b026f71b2d063b6de88f",
+      "title": "handoff: Gate B M1-M3 repair ready for independent review",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35594389110:success:1"
+    },
+    {
+      "ordinal": 871,
+      "index_line": 154,
+      "sha": "804035304af0125f4ed2d1b0416b0bcd39f405a9",
+      "utc": "2026-09-21T11:33:42Z",
+      "parents": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "title": "gate-b: harden M4 deployed-byte verifier",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35594710390:success:1"
+    },
+    {
+      "ordinal": 872,
+      "index_line": 155,
+      "sha": "afed5badea606ba2733d37cbde47274c4d507770",
+      "utc": "2026-09-21T11:34:23Z",
+      "parents": "804035304af0125f4ed2d1b0416b0bcd39f405a9",
+      "title": "test: add Gate-B M4 repair discriminants",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_deployed_byte_verifier_m4_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35594767848:failure:1"
+    },
+    {
+      "ordinal": 873,
+      "index_line": 156,
+      "sha": "2311b855c9692d82dfe463d5f7d004e67b08d3b6",
+      "utc": "2026-09-21T11:35:16Z",
+      "parents": "afed5badea606ba2733d37cbde47274c4d507770",
+      "title": "status: refresh proof inventory for M4 verifier tests",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35594848962:success:1"
+    },
+    {
+      "ordinal": 874,
+      "index_line": 157,
+      "sha": "82b65663c92211af215b28daaf850c99498cf284",
+      "utc": "2026-09-21T11:39:11Z",
+      "parents": "2311b855c9692d82dfe463d5f7d004e67b08d3b6",
+      "title": "security: close remaining M4 authority bypasses",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595203015:success:1"
+    },
+    {
+      "ordinal": 875,
+      "index_line": 158,
+      "sha": "9db73932b8ae0c2b803091ca26d311bef1729e38",
+      "utc": "2026-09-21T11:39:15Z",
+      "parents": "82b65663c92211af215b28daaf850c99498cf284",
+      "title": "test: cover M4 critical allowlist and env bypasses",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_deployed_byte_verifier_m4_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595208661:failure:1"
+    },
+    {
+      "ordinal": 876,
+      "index_line": 159,
+      "sha": "1ba1c2aae570812e43ba677f6e7a30eba06d948c",
+      "utc": "2026-09-21T11:40:35Z",
+      "parents": "9db73932b8ae0c2b803091ca26d311bef1729e38",
+      "title": "fix: harden Gate B deployed-byte verifier object authority",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595329192:failure:1"
+    },
+    {
+      "ordinal": 877,
+      "index_line": 160,
+      "sha": "a17cf59854dfec3589930e5b968dc4f7429192f4",
+      "utc": "2026-09-21T11:40:36Z",
+      "parents": "1ba1c2aae570812e43ba677f6e7a30eba06d948c",
+      "title": "status: refresh proof inventory for final M4 hardening",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595330106:failure:1"
+    },
+    {
+      "ordinal": 878,
+      "index_line": 161,
+      "sha": "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c",
+      "utc": "2026-09-21T11:42:16Z",
+      "parents": "a17cf59854dfec3589930e5b968dc4f7429192f4",
+      "title": "fix: preserve M4 authority guards after verifier rewrite",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595478852:failure:1"
+    },
+    {
+      "ordinal": 879,
+      "index_line": 162,
+      "sha": "6d2b428694b197e6c6f69bca800c80b45ccaefba",
+      "utc": "2026-09-21T11:42:30Z",
+      "parents": "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c",
+      "title": "test: align M4 race control with fail-closed report semantics",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_deployed_byte_verifier_m4_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595501015:failure:1"
+    },
+    {
+      "ordinal": 880,
+      "index_line": 163,
+      "sha": "c2af0c93d35e63b59b99787f5d63e221f4dd3273",
+      "utc": "2026-09-21T11:43:33Z",
+      "parents": "6d2b428694b197e6c6f69bca800c80b45ccaefba",
+      "title": "security: recheck M4 filesystem and Git authority at verification end",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595594556:failure:1"
+    },
+    {
+      "ordinal": 881,
+      "index_line": 164,
+      "sha": "20243fba245190b8042d6e5ddc321b03d597a6b4",
+      "utc": "2026-09-21T11:44:10Z",
+      "parents": "c2af0c93d35e63b59b99787f5d63e221f4dd3273",
+      "title": "fix: reconcile M4 type controls and canonical report",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595650769:success:1"
+    },
+    {
+      "ordinal": 882,
+      "index_line": 165,
+      "sha": "d37eee87976fb76fb5fffa2a86065d61dece4392",
+      "utc": "2026-09-21T11:45:11Z",
+      "parents": "20243fba245190b8042d6e5ddc321b03d597a6b4",
+      "title": "fix: reject empty Git overrides and symlinked release ancestry",
+      "refs": "project",
+      "paths": [
+        "scripts/verify_gate_b_deployed_bytes.py",
+        "tests/test_gate_b_deployed_byte_verifier_m4_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595746717:failure:1"
+    },
+    {
+      "ordinal": 883,
+      "index_line": 166,
+      "sha": "6c99c0fafd1d446b4b748304fe235573a614cbfc",
+      "utc": "2026-09-21T11:46:57Z",
+      "parents": "d37eee87976fb76fb5fffa2a86065d61dece4392",
+      "title": "docs: hand off Gate-B M4 verifier repair",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595899206:failure:1"
+    },
+    {
+      "ordinal": 884,
+      "index_line": 167,
+      "sha": "81b82f47516704d640f2b59eadf219ae3079f4a4",
+      "utc": "2026-09-21T11:47:34Z",
+      "parents": "6c99c0fafd1d446b4b748304fe235573a614cbfc",
+      "title": "status: refresh proof inventory after final M4 hardening",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35595954070:success:1"
+    },
+    {
+      "ordinal": 885,
+      "index_line": 168,
+      "sha": "e19f45709b9e0c2a6d6d22c4d666b701a5bced86",
+      "utc": "2026-09-21T11:56:31Z",
+      "parents": "81b82f47516704d640f2b59eadf219ae3079f4a4",
+      "title": "docs: reconcile final Gate-B M4 repair handoff",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35596726936:success:1"
+    },
+    {
+      "ordinal": 886,
+      "index_line": 169,
+      "sha": "1d41bf1d916b0aaa581536746733d223d4fd3cc1",
+      "utc": "2026-09-21T12:09:24Z",
+      "parents": "58b559767ddbb965c1ab6448dd7ec89dc46ec821 2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a",
+      "title": "merge: integrate Gate-B run-authority M1-M3 repair",
+      "refs": "project",
+      "paths": [
+        "STATE.md",
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_2026-09-21.md",
+        "scripts/quant_gate_b_runctl.py",
+        "tests/test_gate_b_run_authority_m1_m3_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35597907606:success:1"
+    },
+    {
+      "ordinal": 887,
+      "index_line": 170,
+      "sha": "3fe528d5a7afeb12bcfd88ba02382fc758c65cd4",
+      "utc": "2026-09-21T12:09:42Z",
+      "parents": "1d41bf1d916b0aaa581536746733d223d4fd3cc1 e19f45709b9e0c2a6d6d22c4d666b701a5bced86",
+      "title": "merge: integrate Gate-B deployed-byte verifier M4 repair",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_2026-09-21.md",
+        "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_2026-09-21.md",
+        "scripts/quant_gate_b_runctl.py",
+        "scripts/verify_gate_b_deployed_bytes.py",
+        "tests/test_gate_b_deployed_byte_verifier_m4_repair.py",
+        "tests/test_gate_b_run_authority_m1_m3_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35597937290:failure:1"
+    },
+    {
+      "ordinal": 888,
+      "index_line": 171,
+      "sha": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "utc": "2026-09-21T12:11:10Z",
+      "parents": "3fe528d5a7afeb12bcfd88ba02382fc758c65cd4",
+      "title": "chore: refresh integrated Gate-B proof inventory",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35598077120:success:1|35598816973:success:1|35599096671:success:1|35605819020:success:1|35608473931:success:1"
+    },
+    {
+      "ordinal": 889,
+      "index_line": 172,
+      "sha": "018ca4cacd8047fb746cf90740b271a663678f2a",
+      "utc": "2026-09-21T12:21:08Z",
+      "parents": "ff327a7cf30d91b9eabff973b6ad2d05de1b969d",
+      "title": "governance: define auxiliary AI build and review policy",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_AUXILIARY_AI_BUILD_REVIEW_POLICY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35599038190:success:1"
+    },
+    {
+      "ordinal": 890,
+      "index_line": 173,
+      "sha": "2c816dd30d2ceb3c713f43941f2351c9edc5e0b2",
+      "utc": "2026-09-21T12:21:22Z",
+      "parents": "018ca4cacd8047fb746cf90740b271a663678f2a",
+      "title": "handoff: dispatch Antigravity auxiliary adversarial precheck",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_ANTIGRAVITY_AUXILIARY_PRECHECK_DISPATCH_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35599060570:success:1"
+    },
+    {
+      "ordinal": 891,
+      "index_line": 174,
+      "sha": "7d9e8aaa6cc2bf8c1d61b8ac734dfe8bc72da28e",
+      "utc": "2026-09-21T12:21:35Z",
+      "parents": "2c816dd30d2ceb3c713f43941f2351c9edc5e0b2",
+      "title": "governance: receive integrated Gate-B run-authority repair candidate",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_GATE_B_RUN_AUTHORITY_REPAIR_INTEGRATION_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35599080176:success:1"
+    },
+    {
+      "ordinal": 892,
+      "index_line": 175,
+      "sha": "11476ddedd54aa04c492ba70fd2582dd1a6cea1e",
+      "utc": "2026-09-21T12:22:30Z",
+      "parents": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "title": "handoff: dispatch Astra Gate-B run-authority mechanisms recheck",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35599166175:success:1"
+    },
+    {
+      "ordinal": 893,
+      "index_line": 176,
+      "sha": "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+      "utc": "2026-09-21T12:24:04Z",
+      "parents": "7d9e8aaa6cc2bf8c1d61b8ac734dfe8bc72da28e",
+      "title": "governance: allocate Antigravity to high-value Product prestage",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_ANTIGRAVITY_HIGH_VALUE_PRODUCT_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35599316174:success:1"
+    },
+    {
+      "ordinal": 894,
+      "index_line": 177,
+      "sha": "0455ae9955fc1e74c9d83ab625a99a619e676817",
+      "utc": "2026-09-21T12:24:48Z",
+      "parents": "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+      "title": "handoff: dispatch Antigravity high-value vertical-loop prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/ANTIGRAVITY_POST_P0_VERTICAL_SHADOW_LOOP_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 895,
+      "index_line": 178,
+      "sha": "cadf9d71090dee27798c5fd61677aa728faafb16",
+      "utc": "2026-09-21T12:25:07Z",
+      "parents": "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+      "title": "handoff: move Antigravity to high-value Product prestage",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_ANTIGRAVITY_ALLOCATION_UPDATE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35599420283:success:1"
+    },
+    {
+      "ordinal": 896,
+      "index_line": 179,
+      "sha": "ab8126814f606ba1eff8c845d5c01b6d38d8a0a9",
+      "utc": "2026-09-21T12:51:51Z",
+      "parents": "11476ddedd54aa04c492ba70fd2582dd1a6cea1e",
+      "title": "test(audit): add temporary Astra Gate-B adversarial recheck probe",
+      "refs": "project",
+      "paths": [
+        "tests/test_astra_gate_b_run_authority_recheck_probe.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35602017157:failure:1"
+    },
+    {
+      "ordinal": 897,
+      "index_line": 180,
+      "sha": "be5301debbcf0a2f205a065ec2fbf259570b4f9d",
+      "utc": "2026-09-21T12:52:07Z",
+      "parents": "ab8126814f606ba1eff8c845d5c01b6d38d8a0a9",
+      "title": "test(audit): correct temporary Astra probe setup",
+      "refs": "project",
+      "paths": [
+        "tests/test_astra_gate_b_run_authority_recheck_probe.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35602044321:failure:1"
+    },
+    {
+      "ordinal": 898,
+      "index_line": 181,
+      "sha": "7be92eb101c32113e85a31df91a22ae1e04771cd",
+      "utc": "2026-09-21T12:52:12Z",
+      "parents": "be5301debbcf0a2f205a065ec2fbf259570b4f9d",
+      "title": "chore(audit): account for temporary Astra probe",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35602051120:failure:1"
+    },
+    {
+      "ordinal": 899,
+      "index_line": 182,
+      "sha": "568eea1e028302e14f96a06eb2515bb89aa73ad4",
+      "utc": "2026-09-21T12:54:24Z",
+      "parents": "0455ae9955fc1e74c9d83ab625a99a619e676817",
+      "title": "handoff: ANTIGRAVITY_POST_P0_VERTICAL_SHADOW_LOOP_DESIGN_2026-09-21",
+      "refs": "project",
+      "paths": [
+        "handoff/ANTIGRAVITY_POST_P0_VERTICAL_SHADOW_LOOP_DESIGN_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 900,
+      "index_line": 183,
+      "sha": "1a1dc659fd5fb2bcb9dc6618860e715a56fd9b21",
+      "utc": "2026-09-21T12:58:35Z",
+      "parents": "7be92eb101c32113e85a31df91a22ae1e04771cd",
+      "title": "test(audit): complete Astra Gate-B recheck matrix",
+      "refs": "project",
+      "paths": [
+        "tests/test_astra_gate_b_run_authority_recheck_probe.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35602684740:failure:1"
+    },
+    {
+      "ordinal": 901,
+      "index_line": 184,
+      "sha": "64457e10ea7294e1796a47ee85abf4d47629862a",
+      "utc": "2026-09-21T12:59:02Z",
+      "parents": "1a1dc659fd5fb2bcb9dc6618860e715a56fd9b21",
+      "title": "test(audit): fix independent recheck fixtures",
+      "refs": "project",
+      "paths": [
+        "tests/test_astra_gate_b_run_authority_recheck_probe.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35602729254:failure:1"
+    },
+    {
+      "ordinal": 902,
+      "index_line": 185,
+      "sha": "51981f490a4d51b969ab5694c9480a417c7f0418",
+      "utc": "2026-09-21T13:03:15Z",
+      "parents": "cadf9d71090dee27798c5fd61677aa728faafb16",
+      "title": "governance: checkpoint Astra recheck and Antigravity prestage",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_PROJECT_GOVERNANCE_CHECKPOINT_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35603155680:success:1"
+    },
+    {
+      "ordinal": 903,
+      "index_line": 186,
+      "sha": "41c3f291f46b7b5849bdb702c09ccefbeecde691",
+      "utc": "2026-09-21T13:03:37Z",
+      "parents": "64457e10ea7294e1796a47ee85abf4d47629862a",
+      "title": "handoff: report Astra Gate-B recheck blocker",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35603191803:failure:1"
+    },
+    {
+      "ordinal": 904,
+      "index_line": 187,
+      "sha": "e129ef61099d7d427012f610c70384e86517c5d4",
+      "utc": "2026-09-21T13:42:52Z",
+      "parents": "51981f490a4d51b969ab5694c9480a417c7f0418",
+      "title": "handoff: establish F11 current-context reacquisition",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607380259:success:1"
+    },
+    {
+      "ordinal": 905,
+      "index_line": 188,
+      "sha": "7abca593330a298f5035bb487df6edc81efc7d14",
+      "utc": "2026-09-21T13:43:22Z",
+      "parents": "e129ef61099d7d427012f610c70384e86517c5d4",
+      "title": "governance: route current state to F11 frontier",
+      "refs": "code project",
+      "paths": [
+        "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607433844:success:1"
+    },
+    {
+      "ordinal": 906,
+      "index_line": 189,
+      "sha": "b2480656a8dd02667359442d0e2749daeb83c6e4",
+      "utc": "2026-09-21T13:43:25Z",
+      "parents": "7abca593330a298f5035bb487df6edc81efc7d14",
+      "title": "handoff: align Blue master state with F11 frontier",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607438789:success:1"
+    },
+    {
+      "ordinal": 907,
+      "index_line": 190,
+      "sha": "c9e0333def5a28a1b4e08cb123215ce02b958ff1",
+      "utc": "2026-09-21T13:44:03Z",
+      "parents": "b2480656a8dd02667359442d0e2749daeb83c6e4",
+      "title": "governance: route next build mission to F11 repair",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607507647:success:1"
+    },
+    {
+      "ordinal": 908,
+      "index_line": 191,
+      "sha": "19019e09ccfbc3ea429261b7df45ee4977fd8151",
+      "utc": "2026-09-21T13:44:08Z",
+      "parents": "c9e0333def5a28a1b4e08cb123215ce02b958ff1",
+      "title": "docs: route README through F11 reacquisition",
+      "refs": "code project",
+      "paths": [
+        "README.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607516253:success:1"
+    },
+    {
+      "ordinal": 909,
+      "index_line": 192,
+      "sha": "92f7e94bb2e8d18e3759b68a4f56767ef69d6e77",
+      "utc": "2026-09-21T13:44:11Z",
+      "parents": "19019e09ccfbc3ea429261b7df45ee4977fd8151",
+      "title": "governance: route agents through current F11 context",
+      "refs": "code project",
+      "paths": [
+        "AGENTS.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607522343:success:1"
+    },
+    {
+      "ordinal": 910,
+      "index_line": 193,
+      "sha": "b779da29f32cf8f387eb3909bf8d57a3cc000a23",
+      "utc": "2026-09-21T13:44:27Z",
+      "parents": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "title": "fix: bind Gate-B lock to stable inode authority",
+      "refs": "project",
+      "paths": [
+        "scripts/quant_gate_b_runctl.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607549703:failure:1"
+    },
+    {
+      "ordinal": 911,
+      "index_line": 194,
+      "sha": "2e031fe4e809a47deff9848d966941e4c7707938",
+      "utc": "2026-09-21T13:44:51Z",
+      "parents": "92f7e94bb2e8d18e3759b68a4f56767ef69d6e77",
+      "title": "handoff: finalize governance checkpoint on F11 frontier",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_PROJECT_GOVERNANCE_CHECKPOINT_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607593685:success:1"
+    },
+    {
+      "ordinal": 912,
+      "index_line": 195,
+      "sha": "6d95176f4c8d2053d961af4ad16145fc43cbb524",
+      "utc": "2026-09-21T13:44:57Z",
+      "parents": "2e031fe4e809a47deff9848d966941e4c7707938",
+      "title": "governance: align branch authority registry with F11 frontier",
+      "refs": "code project",
+      "paths": [
+        "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607604206:success:1"
+    },
+    {
+      "ordinal": 913,
+      "index_line": 196,
+      "sha": "72a8614cb5099550de457f00cf9b8f3ce6f343d4",
+      "utc": "2026-09-21T13:45:02Z",
+      "parents": "b779da29f32cf8f387eb3909bf8d57a3cc000a23",
+      "title": "test: cover Gate-B lock path identity repair",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_lock_path_identity_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607613740:failure:1"
+    },
+    {
+      "ordinal": 914,
+      "index_line": 197,
+      "sha": "c2dd41ed75b99eb54c02e9576eff653542ed9408",
+      "utc": "2026-09-21T13:45:14Z",
+      "parents": "72a8614cb5099550de457f00cf9b8f3ce6f343d4",
+      "title": "chore: refresh F11 repair proof inventory",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607637071:failure:1"
+    },
+    {
+      "ordinal": 915,
+      "index_line": 198,
+      "sha": "7d056ca7102c7514cce700c7393560c38279620a",
+      "utc": "2026-09-21T13:48:18Z",
+      "parents": "c2dd41ed75b99eb54c02e9576eff653542ed9408",
+      "title": "test: tighten F11 replacement race discriminants",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_lock_path_identity_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607967245:failure:1"
+    },
+    {
+      "ordinal": 916,
+      "index_line": 199,
+      "sha": "d4b6aa6d4eb10dd3a86aa23c6b585fe2b2a1e307",
+      "utc": "2026-09-21T13:48:34Z",
+      "parents": "7d056ca7102c7514cce700c7393560c38279620a",
+      "title": "test: preserve A2 fsync injection under F11 anchor bootstrap",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_run_authority_m1_m3_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35607994057:failure:1"
+    },
+    {
+      "ordinal": 917,
+      "index_line": 200,
+      "sha": "e39ce9f670995219743b724450e390d4d5dcc4af",
+      "utc": "2026-09-21T13:48:46Z",
+      "parents": "d4b6aa6d4eb10dd3a86aa23c6b585fe2b2a1e307",
+      "title": "chore: refresh F11 proof inventory after race test",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608016063:success:1"
+    },
+    {
+      "ordinal": 918,
+      "index_line": 201,
+      "sha": "97308d1d47791cea10fb7d2019727e7bf2827c7c",
+      "utc": "2026-09-21T13:52:44Z",
+      "parents": "6d95176f4c8d2053d961af4ad16145fc43cbb524",
+      "title": "governance: specify bounded Gate-B F11 lock-identity repair",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_F11_LOCK_IDENTITY_REPAIR_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608431005:success:1"
+    },
+    {
+      "ordinal": 919,
+      "index_line": 202,
+      "sha": "fa886cfcf627a866a651e076bcb133649b3a16f6",
+      "utc": "2026-09-21T13:53:06Z",
+      "parents": "e39ce9f670995219743b724450e390d4d5dcc4af",
+      "title": "fix: serialize F11 authority replacement through parent lock",
+      "refs": "project",
+      "paths": [
+        "scripts/quant_gate_b_runctl.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608469032:success:1"
+    },
+    {
+      "ordinal": 920,
+      "index_line": 203,
+      "sha": "113e60cb6ae9a56ffb4adb83c13a797e3563369e",
+      "utc": "2026-09-21T13:53:18Z",
+      "parents": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "title": "governance: attach Blue F11 repair spec to Builder mission",
+      "refs": "project",
+      "paths": [
+        "governance/BLUE_GATE_B_F11_LOCK_IDENTITY_REPAIR_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608489889:success:1"
+    },
+    {
+      "ordinal": 921,
+      "index_line": 204,
+      "sha": "d4dee9b8fb66ecd5875c91efe144521126acdfa9",
+      "utc": "2026-09-21T13:53:34Z",
+      "parents": "fa886cfcf627a866a651e076bcb133649b3a16f6",
+      "title": "test: close coordinated F11 replacement domain",
+      "refs": "project",
+      "paths": [
+        "tests/test_gate_b_lock_path_identity_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608519002:failure:1"
+    },
+    {
+      "ordinal": 922,
+      "index_line": 205,
+      "sha": "8a30bd385f6f6c04c085bb72cb0c853c5de3c3b8",
+      "utc": "2026-09-21T13:53:40Z",
+      "parents": "113e60cb6ae9a56ffb4adb83c13a797e3563369e",
+      "title": "handoff: dispatch bounded Builder F11 lock-identity repair",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_F11_LOCK_IDENTITY_REPAIR_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608527966:success:1"
+    },
+    {
+      "ordinal": 923,
+      "index_line": 206,
+      "sha": "ed51cc4251f556482eca18e396cc1c0d932879fb",
+      "utc": "2026-09-21T13:53:46Z",
+      "parents": "d4dee9b8fb66ecd5875c91efe144521126acdfa9",
+      "title": "chore: refresh F11 proof inventory for parent-lock tests",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608538693:success:1"
+    },
+    {
+      "ordinal": 924,
+      "index_line": 207,
+      "sha": "2473cfca2d87f0a4b83b6e73ca9af6ce8b7a8c3a",
+      "utc": "2026-09-21T13:54:18Z",
+      "parents": "97308d1d47791cea10fb7d2019727e7bf2827c7c",
+      "title": "governance: route active F11 Builder dispatch",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608593890:success:1"
+    },
+    {
+      "ordinal": 925,
+      "index_line": 208,
+      "sha": "23cba12f0a0eefec17863f2377f5d88a96a75d34",
+      "utc": "2026-09-21T13:54:21Z",
+      "parents": "2473cfca2d87f0a4b83b6e73ca9af6ce8b7a8c3a",
+      "title": "governance: register active F11 Builder repair",
+      "refs": "code project",
+      "paths": [
+        "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35608601301:success:1"
+    },
+    {
+      "ordinal": 926,
+      "index_line": 209,
+      "sha": "8f9e87f6ad034bffeaf23ba275a1ff60e5f121dd",
+      "utc": "2026-09-21T14:02:36Z",
+      "parents": "23cba12f0a0eefec17863f2377f5d88a96a75d34",
+      "title": "governance: reconcile F11 Builder branch and challenge parent-path identity",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_F11_BRANCH_RECONCILIATION_PARENT_PATH_CHALLENGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35609487496:success:1|35609549212:success:1"
+    },
+    {
+      "ordinal": 927,
+      "index_line": 210,
+      "sha": "345a99fc9c14d5f60c7c8d13253b592fe8be072b",
+      "utc": "2026-09-21T14:02:57Z",
+      "parents": "8f9e87f6ad034bffeaf23ba275a1ff60e5f121dd",
+      "title": "governance: route F11 parent-path challenge to active Builder",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35609525656:success:1"
+    },
+    {
+      "ordinal": 928,
+      "index_line": 211,
+      "sha": "cd15ac39ece93b0cdfea042d5760aaf9288af007",
+      "utc": "2026-09-21T14:03:05Z",
+      "parents": "345a99fc9c14d5f60c7c8d13253b592fe8be072b",
+      "title": "governance: reconcile active F11 Builder branch",
+      "refs": "code project",
+      "paths": [
+        "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35609539788:success:1"
+    },
+    {
+      "ordinal": 929,
+      "index_line": 212,
+      "sha": "6ec12cd73de24b4a789d6abe9e292d8b616e3da1",
+      "utc": "2026-09-21T14:07:31Z",
+      "parents": "ed51cc4251f556482eca18e396cc1c0d932879fb",
+      "title": "handoff: deliver Gate-B F11 lock identity repair",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_LOCK_PATH_IDENTITY_REPAIR_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610033532:success:1"
+    },
+    {
+      "ordinal": 930,
+      "index_line": 213,
+      "sha": "ec3c5735cab1320dd701364599edf8da401a831a",
+      "utc": "2026-09-21T14:13:33Z",
+      "parents": "cd15ac39ece93b0cdfea042d5760aaf9288af007",
+      "title": "handoff: receive F11 Builder pending parent-path closure",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_F11_BUILDER_RECEPTION_PENDING_PARENT_PATH_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610716612:success:1"
+    },
+    {
+      "ordinal": 931,
+      "index_line": 214,
+      "sha": "fdf86de5a4758cd1a614dabd6d5054a4cdf67835",
+      "utc": "2026-09-21T14:13:55Z",
+      "parents": "ec3c5735cab1320dd701364599edf8da401a831a",
+      "title": "handoff: update F11 reacquisition with Builder reception gate",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610756991:success:1"
+    },
+    {
+      "ordinal": 932,
+      "index_line": 215,
+      "sha": "4b82f61bc4b17b4355b18c48727e352d4a8c2962",
+      "utc": "2026-09-21T14:13:59Z",
+      "parents": "fdf86de5a4758cd1a614dabd6d5054a4cdf67835",
+      "title": "governance: record F11 Builder reception pending parent-path closure",
+      "refs": "code project",
+      "paths": [
+        "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610765518:success:1"
+    },
+    {
+      "ordinal": 933,
+      "index_line": 216,
+      "sha": "e1f4797337af4712482857df235bf1bf607b1434",
+      "utc": "2026-09-21T14:14:04Z",
+      "parents": "4b82f61bc4b17b4355b18c48727e352d4a8c2962",
+      "title": "handoff: update Blue master with F11 parent-path gate",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610774660:success:1"
+    },
+    {
+      "ordinal": 934,
+      "index_line": 217,
+      "sha": "d23bbb996ed4c54276616bb1d2c27440c02b2337",
+      "utc": "2026-09-21T14:14:19Z",
+      "parents": "e1f4797337af4712482857df235bf1bf607b1434",
+      "title": "governance: keep F11 routing on parent-path closure",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610801396:success:1"
+    },
+    {
+      "ordinal": 935,
+      "index_line": 218,
+      "sha": "6318cb3066bc1bda3a871a91e3874c6abeec3453",
+      "utc": "2026-09-21T14:14:22Z",
+      "parents": "d23bbb996ed4c54276616bb1d2c27440c02b2337",
+      "title": "governance: register F11 Builder handoff pending closure",
+      "refs": "code project",
+      "paths": [
+        "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35610808197:success:1"
+    },
+    {
+      "ordinal": 936,
+      "index_line": 219,
+      "sha": "7f0236bae526c528a687c0e0b0f3cbc7f87b0704",
+      "utc": "2026-09-21T14:19:25Z",
+      "parents": "6318cb3066bc1bda3a871a91e3874c6abeec3453",
+      "title": "governance: prepare final Gate-B activation convergence pack",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35611378115:success:1"
+    },
+    {
+      "ordinal": 937,
+      "index_line": 220,
+      "sha": "2fbfcbb93819046ecce2aba8f67c0eddc5096070",
+      "utc": "2026-09-21T14:19:37Z",
+      "parents": "7f0236bae526c528a687c0e0b0f3cbc7f87b0704",
+      "title": "governance: register prepared post-Astra Gate-B activation pack",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35611397304:success:1"
+    },
+    {
+      "ordinal": 938,
+      "index_line": 221,
+      "sha": "c62f63219068373e759cb63c095d62084da584f3",
+      "utc": "2026-09-21T14:44:47Z",
+      "parents": "2fbfcbb93819046ecce2aba8f67c0eddc5096070",
+      "title": "governance: authorize Claude vertical economic build prep",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_CLAUDE_POST_P0_VERTICAL_BUILD_PREP_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35614222156:success:1"
+    },
+    {
+      "ordinal": 939,
+      "index_line": 222,
+      "sha": "674971836b4b4e118877905a70540dc48e3f2749",
+      "utc": "2026-09-21T14:45:50Z",
+      "parents": "c62f63219068373e759cb63c095d62084da584f3",
+      "title": "mission: dispatch Claude vertical economic build prep",
+      "refs": "project",
+      "paths": [
+        "handoff/CLAUDE_POST_P0_VERTICAL_BUILD_PREP_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 940,
+      "index_line": 223,
+      "sha": "e1c229011feb2c114c8dd0ef35ff57c627defd7e",
+      "utc": "2026-09-21T14:46:07Z",
+      "parents": "c62f63219068373e759cb63c095d62084da584f3",
+      "title": "governance: route parallel Claude economic prep lane",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35614382327:success:1"
+    },
+    {
+      "ordinal": 941,
+      "index_line": 224,
+      "sha": "8a4c9a4c60aa196146b233b90460e3d740257c27",
+      "utc": "2026-09-21T14:55:02Z",
+      "parents": "e1c229011feb2c114c8dd0ef35ff57c627defd7e",
+      "title": "governance: record F11 handoff CI green, parent-path still open",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_F11_BUILDER_RECEPTION_PENDING_PARENT_PATH_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35615384313:success:1"
+    },
+    {
+      "ordinal": 942,
+      "index_line": 225,
+      "sha": "f9d2c3772cb9f360a483e8bd936f56b2981388dd",
+      "utc": "2026-09-21T14:55:13Z",
+      "parents": "8a4c9a4c60aa196146b233b90460e3d740257c27",
+      "title": "governance: keep F11 parent-path closure ahead of Astra",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35615407050:success:1"
+    },
+    {
+      "ordinal": 943,
+      "index_line": 226,
+      "sha": "ce8b1ffe1e09d58162d96f52bea3b10aac1fb6ec",
+      "utc": "2026-09-21T14:56:32Z",
+      "parents": "674971836b4b4e118877905a70540dc48e3f2749",
+      "title": "handoff: post-P0 vertical economic build prep (read-only)",
+      "refs": "project",
+      "paths": [
+        "handoff/CLAUDE_POST_P0_VERTICAL_BUILD_PREP_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 944,
+      "index_line": 227,
+      "sha": "c5943e16b8cc67559e923a6c6c2b0a2e6d3ca338",
+      "utc": "2026-09-21T14:57:03Z",
+      "parents": "6ec12cd73de24b4a789d6abe9e292d8b616e3da1",
+      "title": "fix: close F11 whole-parent-directory replacement (F11-P1/P2/P3)",
+      "refs": "project",
+      "paths": [
+        "scripts/quant_gate_b_runctl.py",
+        "tests/test_gate_b_lock_path_identity_repair.py"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 945,
+      "index_line": 228,
+      "sha": "88a2154b02e236d27e95ee0bf443f5b04a44a2f0",
+      "utc": "2026-09-21T14:57:07Z",
+      "parents": "c5943e16b8cc67559e923a6c6c2b0a2e6d3ca338",
+      "title": "chore: refresh proof inventory for F11 parent-path tests",
+      "refs": "project",
+      "paths": [
+        "STATE.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 946,
+      "index_line": 229,
+      "sha": "54a7dd6ebf8e81d6dec06bd82d150dd7faef44e4",
+      "utc": "2026-09-21T14:58:13Z",
+      "parents": "88a2154b02e236d27e95ee0bf443f5b04a44a2f0",
+      "title": "handoff: record F11-P1/P2/P3 parent-path closure",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_LOCK_PATH_IDENTITY_REPAIR_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35615746802:success:1"
+    },
+    {
+      "ordinal": 947,
+      "index_line": 230,
+      "sha": "8979917eb8d329d27b719d91dec5448b898b3699",
+      "utc": "2026-09-21T14:59:50Z",
+      "parents": "f9d2c3772cb9f360a483e8bd936f56b2981388dd",
+      "title": "governance: receive Claude vertical economic build prep",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_CLAUDE_POST_P0_VERTICAL_BUILD_PREP_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35615915230:success:1"
+    },
+    {
+      "ordinal": 948,
+      "index_line": 231,
+      "sha": "8b71f9524fa131b34faba30746972073fca7fb9a",
+      "utc": "2026-09-21T15:00:02Z",
+      "parents": "8979917eb8d329d27b719d91dec5448b898b3699",
+      "title": "governance: route next economic scientific prestage after Claude return",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35615934416:success:1"
+    },
+    {
+      "ordinal": 949,
+      "index_line": 232,
+      "sha": "e600295b2aa7056e8176e0286f9d67f5c65b1c11",
+      "utc": "2026-09-21T15:11:30Z",
+      "parents": "54a7dd6ebf8e81d6dec06bd82d150dd7faef44e4",
+      "title": "handoff: record exact-head CI result 35615746802",
+      "refs": "project",
+      "paths": [
+        "handoff/BUILDER_GATE_B_LOCK_PATH_IDENTITY_REPAIR_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35617257622:success:1|35619505884:success:1"
+    },
+    {
+      "ordinal": 950,
+      "index_line": 233,
+      "sha": "9e6431dedaa621d58218f6ffb09ed1300de1bd1b",
+      "utc": "2026-09-21T15:22:32Z",
+      "parents": "8b71f9524fa131b34faba30746972073fca7fb9a",
+      "title": "adversarial: challenge post-P0 vertical build prep before big-build freeze",
+      "refs": "project",
+      "paths": [
+        "handoff/CLAUDE_POST_P0_VERTICAL_ADVERSARIAL_CHALLENGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 951,
+      "index_line": 234,
+      "sha": "02e5a00464aaf9cc66a44103812a58bac3d75ac4",
+      "utc": "2026-09-21T15:28:34Z",
+      "parents": "8b71f9524fa131b34faba30746972073fca7fb9a",
+      "title": "governance: consolidate vertical adversarial pre-build corrections",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_POST_P0_VERTICAL_PREBIGBUILD_CORRECTION_SPEC_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35619190743:success:1"
+    },
+    {
+      "ordinal": 952,
+      "index_line": 235,
+      "sha": "78e0a1be8b12f4daa57813204e1b9fc4f0d63efe",
+      "utc": "2026-09-21T15:28:48Z",
+      "parents": "02e5a00464aaf9cc66a44103812a58bac3d75ac4",
+      "title": "governance: route vertical challenge corrections before one big build",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35619214961:success:1"
+    },
+    {
+      "ordinal": 953,
+      "index_line": 236,
+      "sha": "4f26c1f015efb8c3530aeba8b3f87a81b0361a3f",
+      "utc": "2026-09-21T15:31:41Z",
+      "parents": "e600295b2aa7056e8176e0286f9d67f5c65b1c11",
+      "title": "governance: create final F11 integration candidate",
+      "refs": "project",
+      "paths": [
+        "handoff/BLUE_GATE_B_F11_FINAL_INTEGRATION_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35619545254:success:1|35620795432:success:1|35637016014:success:1"
+    },
+    {
+      "ordinal": 954,
+      "index_line": 237,
+      "sha": "43cde7057c71bc9fc4ee7e4e6b3a3d2babf43ac9",
+      "utc": "2026-09-21T15:32:18Z",
+      "parents": "78e0a1be8b12f4daa57813204e1b9fc4f0d63efe",
+      "title": "governance: authorize frozen effect-estimate scientific prestage",
+      "refs": "code project",
+      "paths": [
+        "governance/BLUE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35619613737:success:1"
+    },
+    {
+      "ordinal": 955,
+      "index_line": 238,
+      "sha": "866e6c1e96ab7460a7cd6464ead922e710ce7b0b",
+      "utc": "2026-09-21T15:32:35Z",
+      "parents": "43cde7057c71bc9fc4ee7e4e6b3a3d2babf43ac9",
+      "title": "mission: dispatch frozen effect-estimate scientific prestage",
+      "refs": "project",
+      "paths": [
+        "handoff/CLAUDE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 956,
+      "index_line": 239,
+      "sha": "1226427082e55e7b3c51f96c5f091b90a6278447",
+      "utc": "2026-09-21T15:39:07Z",
+      "parents": "866e6c1e96ab7460a7cd6464ead922e710ce7b0b",
+      "title": "handoff: research -> frozen EffectEstimate scientific prestage result",
+      "refs": "project",
+      "paths": [
+        "handoff/CLAUDE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": ""
+    },
+    {
+      "ordinal": 957,
+      "index_line": 240,
+      "sha": "c248f23cae8d579261a3f43c6aca78463eccae92",
+      "utc": "2026-09-21T15:40:18Z",
+      "parents": "43cde7057c71bc9fc4ee7e4e6b3a3d2babf43ac9",
+      "title": "governance: publish current project reacquisition checkpoint",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620519379:success:1"
+    },
+    {
+      "ordinal": 958,
+      "index_line": 241,
+      "sha": "c8264c4db82125d97b35647819723bcd0138b4c1",
+      "utc": "2026-09-21T15:41:15Z",
+      "parents": "c248f23cae8d579261a3f43c6aca78463eccae92",
+      "title": "governance: align current two-rail routing in CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+      "refs": "code project",
+      "paths": [
+        "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620626089:success:1"
+    },
+    {
+      "ordinal": 959,
+      "index_line": 242,
+      "sha": "7a7d3b98c0a16086648e1bc52b93ef72dbc92761",
+      "utc": "2026-09-21T15:41:32Z",
+      "parents": "c8264c4db82125d97b35647819723bcd0138b4c1",
+      "title": "governance: align current two-rail routing in BLUE_MASTER_V2_STATE_2026-09-20.md",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620658145:success:1"
+    },
+    {
+      "ordinal": 960,
+      "index_line": 243,
+      "sha": "19231d44938e3bfd0bf3c11cfa5c6d757cdb35b9",
+      "utc": "2026-09-21T15:41:35Z",
+      "parents": "7a7d3b98c0a16086648e1bc52b93ef72dbc92761",
+      "title": "governance: align current two-rail routing in BLUE_PROJECT_GOVERNANCE_CHECKPOINT_2026-09-21.md",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_PROJECT_GOVERNANCE_CHECKPOINT_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620664218:success:1"
+    },
+    {
+      "ordinal": 961,
+      "index_line": 244,
+      "sha": "4d2e0b5b7a09a4d52dc7d02adb1f00a5798267d9",
+      "utc": "2026-09-21T15:41:38Z",
+      "parents": "19231d44938e3bfd0bf3c11cfa5c6d757cdb35b9",
+      "title": "governance: align current two-rail routing in BRANCH_AUTHORITY_REGISTRY_2026-09-21.md",
+      "refs": "code project",
+      "paths": [
+        "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620668560:success:1"
+    },
+    {
+      "ordinal": 962,
+      "index_line": 245,
+      "sha": "3722beac9a33b03bada56fc00b40ffc4e6e69f70",
+      "utc": "2026-09-21T15:41:41Z",
+      "parents": "4d2e0b5b7a09a4d52dc7d02adb1f00a5798267d9",
+      "title": "governance: align current two-rail routing in NEXT_BUILD_MISSION.md",
+      "refs": "code project",
+      "paths": [
+        "NEXT_BUILD_MISSION.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620675165:success:1"
+    },
+    {
+      "ordinal": 963,
+      "index_line": 246,
+      "sha": "c334b769675e18da3ceead019df1144d8299b8a2",
+      "utc": "2026-09-21T15:42:40Z",
+      "parents": "3722beac9a33b03bada56fc00b40ffc4e6e69f70",
+      "title": "governance: authorize independent Astra F11 recheck",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_GATE_B_F11_PASS_FOR_INDEPENDENT_ASTRA_RECHECK_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620786809:success:1"
+    },
+    {
+      "ordinal": 964,
+      "index_line": 247,
+      "sha": "15ef2ca7df87f2c8a48ebee6010238a55d9ea2b9",
+      "utc": "2026-09-21T15:43:10Z",
+      "parents": "4f26c1f015efb8c3530aeba8b3f87a81b0361a3f",
+      "title": "mission: dispatch targeted Astra F11 recheck",
+      "refs": "project",
+      "paths": [
+        "handoff/ASTRA_GATE_B_F11_LOCK_IDENTITY_RECHECK_MISSION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620840766:success:1"
+    },
+    {
+      "ordinal": 965,
+      "index_line": 248,
+      "sha": "b6c8e5100003080e6c93f195b2d88c558cc4e9a8",
+      "utc": "2026-09-21T15:43:20Z",
+      "parents": "c334b769675e18da3ceead019df1144d8299b8a2",
+      "title": "governance: bind final Astra F11 mission head",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_GATE_B_F11_PASS_FOR_INDEPENDENT_ASTRA_RECHECK_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620858717:success:1"
+    },
+    {
+      "ordinal": 966,
+      "index_line": 249,
+      "sha": "d870ae621ed3e3937f84c8410a483ab1da85247f",
+      "utc": "2026-09-21T15:43:45Z",
+      "parents": "b6c8e5100003080e6c93f195b2d88c558cc4e9a8",
+      "title": "governance: receive frozen effect-estimate prestage blocker",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_RECEPTION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620908262:success:1"
+    },
+    {
+      "ordinal": 967,
+      "index_line": 250,
+      "sha": "58c660ea2c2aec9af2a6fe49458f8464bfd1ddcf",
+      "utc": "2026-09-21T15:44:07Z",
+      "parents": "d870ae621ed3e3937f84c8410a483ab1da85247f",
+      "title": "governance: refresh reacquisition after Astra dispatch and science blocker",
+      "refs": "code project",
+      "paths": [
+        "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md"
+      ],
+      "raw_index_present": true,
+      "archive_runs": "35620949498:success:1"
+    }
+  ],
+  "next": {
+    "ordinal": 968,
+    "index_line": 251,
+    "sha": "9e2b91951fbeefdba6b945e319c3cfeff52724cf",
+    "utc": "2026-09-21T15:44:31Z",
+    "parents": "58c660ea2c2aec9af2a6fe49458f8464bfd1ddcf",
+    "title": "governance: refresh final live routing in CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+    "refs": "code project",
+    "paths": [
+      "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+    ],
+    "raw_index_present": true,
+    "archive_runs": "35620994083:success:1"
+  },
+  "group_plan": [
+    {
+      "id": 1,
+      "base": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "head": "58c660ea2c2aec9af2a6fe49458f8464bfd1ddcf",
+      "expected_sha": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+        "fb843314510a048953292774c8b963872dffa771",
+        "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+        "7e1c05dfbac7131136553b1837468e372a6db868",
+        "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+        "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+        "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34",
+        "d58b5ab12a91ff040a7738918b02a46afc017e7f",
+        "5915b01770a9dd9808ab872841e5dbf38a5ee5d4",
+        "133ce93fcc52b8ce5a711a79abe1e5f61ce87542",
+        "de05c7754b6f0fb5b46b1417aa1fe82118e50215",
+        "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f",
+        "284095cacf23d0f52fca0a3132ea7580d0e915ce",
+        "ff327a7cf30d91b9eabff973b6ad2d05de1b969d",
+        "018ca4cacd8047fb746cf90740b271a663678f2a",
+        "2c816dd30d2ceb3c713f43941f2351c9edc5e0b2",
+        "7d9e8aaa6cc2bf8c1d61b8ac734dfe8bc72da28e",
+        "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+        "cadf9d71090dee27798c5fd61677aa728faafb16",
+        "51981f490a4d51b969ab5694c9480a417c7f0418",
+        "e129ef61099d7d427012f610c70384e86517c5d4",
+        "7abca593330a298f5035bb487df6edc81efc7d14",
+        "b2480656a8dd02667359442d0e2749daeb83c6e4",
+        "c9e0333def5a28a1b4e08cb123215ce02b958ff1",
+        "19019e09ccfbc3ea429261b7df45ee4977fd8151",
+        "92f7e94bb2e8d18e3759b68a4f56767ef69d6e77",
+        "2e031fe4e809a47deff9848d966941e4c7707938",
+        "6d95176f4c8d2053d961af4ad16145fc43cbb524",
+        "97308d1d47791cea10fb7d2019727e7bf2827c7c",
+        "2473cfca2d87f0a4b83b6e73ca9af6ce8b7a8c3a",
+        "23cba12f0a0eefec17863f2377f5d88a96a75d34",
+        "8f9e87f6ad034bffeaf23ba275a1ff60e5f121dd",
+        "345a99fc9c14d5f60c7c8d13253b592fe8be072b",
+        "cd15ac39ece93b0cdfea042d5760aaf9288af007",
+        "ec3c5735cab1320dd701364599edf8da401a831a",
+        "fdf86de5a4758cd1a614dabd6d5054a4cdf67835",
+        "4b82f61bc4b17b4355b18c48727e352d4a8c2962",
+        "e1f4797337af4712482857df235bf1bf607b1434",
+        "d23bbb996ed4c54276616bb1d2c27440c02b2337",
+        "6318cb3066bc1bda3a871a91e3874c6abeec3453",
+        "7f0236bae526c528a687c0e0b0f3cbc7f87b0704",
+        "2fbfcbb93819046ecce2aba8f67c0eddc5096070",
+        "c62f63219068373e759cb63c095d62084da584f3",
+        "e1c229011feb2c114c8dd0ef35ff57c627defd7e",
+        "8a4c9a4c60aa196146b233b90460e3d740257c27",
+        "f9d2c3772cb9f360a483e8bd936f56b2981388dd",
+        "8979917eb8d329d27b719d91dec5448b898b3699",
+        "8b71f9524fa131b34faba30746972073fca7fb9a",
+        "02e5a00464aaf9cc66a44103812a58bac3d75ac4",
+        "78e0a1be8b12f4daa57813204e1b9fc4f0d63efe",
+        "43cde7057c71bc9fc4ee7e4e6b3a3d2babf43ac9",
+        "c248f23cae8d579261a3f43c6aca78463eccae92",
+        "c8264c4db82125d97b35647819723bcd0138b4c1",
+        "7a7d3b98c0a16086648e1bc52b93ef72dbc92761",
+        "19231d44938e3bfd0bf3c11cfa5c6d757cdb35b9",
+        "4d2e0b5b7a09a4d52dc7d02adb1f00a5798267d9",
+        "3722beac9a33b03bada56fc00b40ffc4e6e69f70",
+        "c334b769675e18da3ceead019df1144d8299b8a2",
+        "b6c8e5100003080e6c93f195b2d88c558cc4e9a8",
+        "d870ae621ed3e3937f84c8410a483ab1da85247f",
+        "58c660ea2c2aec9af2a6fe49458f8464bfd1ddcf"
+      ]
+    },
+    {
+      "id": 2,
+      "base": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "head": "15ef2ca7df87f2c8a48ebee6010238a55d9ea2b9",
+      "expected_sha": [
+        "cf420ee05542e22917b23d712a0de304dd4b4969",
+        "45da8756fbd01c0339acd2b4fb16d995355e038b",
+        "c2aff0418545dcf838414f6545bdd1d3dfc7e665",
+        "df29e0c82a4de1264c52d853aaf08c3e1bfaf07c",
+        "609e724ab44d93c8340641a796debb9b30164f9e",
+        "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+        "c00031cec9897083f662b180e47744d629b90326",
+        "aa5f0dfad24e88c2ed945d7e5699874b8a48136a",
+        "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+        "1d41bf1d916b0aaa581536746733d223d4fd3cc1",
+        "3fe528d5a7afeb12bcfd88ba02382fc758c65cd4",
+        "644da76eb0227be275b8e3448118dac0cc7096ca",
+        "b779da29f32cf8f387eb3909bf8d57a3cc000a23",
+        "72a8614cb5099550de457f00cf9b8f3ce6f343d4",
+        "c2dd41ed75b99eb54c02e9576eff653542ed9408",
+        "7d056ca7102c7514cce700c7393560c38279620a",
+        "d4b6aa6d4eb10dd3a86aa23c6b585fe2b2a1e307",
+        "e39ce9f670995219743b724450e390d4d5dcc4af",
+        "fa886cfcf627a866a651e076bcb133649b3a16f6",
+        "d4dee9b8fb66ecd5875c91efe144521126acdfa9",
+        "ed51cc4251f556482eca18e396cc1c0d932879fb",
+        "6ec12cd73de24b4a789d6abe9e292d8b616e3da1",
+        "c5943e16b8cc67559e923a6c6c2b0a2e6d3ca338",
+        "88a2154b02e236d27e95ee0bf443f5b04a44a2f0",
+        "54a7dd6ebf8e81d6dec06bd82d150dd7faef44e4",
+        "e600295b2aa7056e8176e0286f9d67f5c65b1c11",
+        "4f26c1f015efb8c3530aeba8b3f87a81b0361a3f",
+        "15ef2ca7df87f2c8a48ebee6010238a55d9ea2b9"
+      ]
+    },
+    {
+      "id": 3,
+      "base": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "head": "e19f45709b9e0c2a6d6d22c4d666b701a5bced86",
+      "expected_sha": [
+        "804035304af0125f4ed2d1b0416b0bcd39f405a9",
+        "afed5badea606ba2733d37cbde47274c4d507770",
+        "2311b855c9692d82dfe463d5f7d004e67b08d3b6",
+        "82b65663c92211af215b28daaf850c99498cf284",
+        "9db73932b8ae0c2b803091ca26d311bef1729e38",
+        "1ba1c2aae570812e43ba677f6e7a30eba06d948c",
+        "a17cf59854dfec3589930e5b968dc4f7429192f4",
+        "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c",
+        "6d2b428694b197e6c6f69bca800c80b45ccaefba",
+        "c2af0c93d35e63b59b99787f5d63e221f4dd3273",
+        "20243fba245190b8042d6e5ddc321b03d597a6b4",
+        "d37eee87976fb76fb5fffa2a86065d61dece4392",
+        "6c99c0fafd1d446b4b748304fe235573a614cbfc",
+        "81b82f47516704d640f2b59eadf219ae3079f4a4",
+        "e19f45709b9e0c2a6d6d22c4d666b701a5bced86"
+      ]
+    },
+    {
+      "id": 4,
+      "base": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "head": "41c3f291f46b7b5849bdb702c09ccefbeecde691",
+      "expected_sha": [
+        "11476ddedd54aa04c492ba70fd2582dd1a6cea1e",
+        "ab8126814f606ba1eff8c845d5c01b6d38d8a0a9",
+        "be5301debbcf0a2f205a065ec2fbf259570b4f9d",
+        "7be92eb101c32113e85a31df91a22ae1e04771cd",
+        "1a1dc659fd5fb2bcb9dc6618860e715a56fd9b21",
+        "64457e10ea7294e1796a47ee85abf4d47629862a",
+        "41c3f291f46b7b5849bdb702c09ccefbeecde691"
+      ]
+    },
+    {
+      "id": 5,
+      "base": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "head": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "expected_sha": [
+        "8d87f7ae1dde6ab0e8fa9cd249b33756e86f6315",
+        "12a666fde821d80f7323f527c64c96ff1c290058",
+        "b73d8a012af643027b4931cff10232dd685b1353",
+        "65e05aa86d54aa354a7e2a911ab3366ea96f01a0"
+      ]
+    },
+    {
+      "id": 6,
+      "base": "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+      "head": "17d692beaa8013101670c0c0164c9bb204f471d9",
+      "expected_sha": [
+        "6c9706b9d18f59a6d27a34ca2db230392ec5ba3f",
+        "ec44c85b919570e70a0d562905b35e226260c93f",
+        "2eb2717dbc2d8d45d0a74d3ac93b481b5c348ae2",
+        "17d692beaa8013101670c0c0164c9bb204f471d9"
+      ]
+    },
+    {
+      "id": 7,
+      "base": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "head": "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a",
+      "expected_sha": [
+        "4a5005bd7b95a799bedc520a4a437ea36748647d",
+        "561b93c8dd2076bea5c0f88b1771346604cb07bc",
+        "14278db0700c52202790b026f71b2d063b6de88f",
+        "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a"
+      ]
+    },
+    {
+      "id": 8,
+      "base": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "head": "478735d5924df8bc79777b837e710c9083817512",
+      "expected_sha": [
+        "09dcf60e754a9d0d4e733b7582bb81350567fc5b",
+        "9500256c1bed1b93ca593994d5e186c6ec303b5e",
+        "478735d5924df8bc79777b837e710c9083817512"
+      ]
+    },
+    {
+      "id": 9,
+      "base": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "head": "44285788fce3d5d048b037dd8d1089e1f08f43e9",
+      "expected_sha": [
+        "25b3d08f19e716332cae7445ef57329c577f9e91",
+        "44285788fce3d5d048b037dd8d1089e1f08f43e9"
+      ]
+    },
+    {
+      "id": 10,
+      "base": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "head": "aff6b7a2ca6355f518578c0ddbcac72fb49a356c",
+      "expected_sha": [
+        "6937732ce55c18a7674d2929864e8405af4fef75",
+        "aff6b7a2ca6355f518578c0ddbcac72fb49a356c"
+      ]
+    },
+    {
+      "id": 11,
+      "base": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "head": "4c8312582e28ce16a3f12ed5bace78c39a151230",
+      "expected_sha": [
+        "621b319d34918dbbef486e372c89379a58f1adc5",
+        "4c8312582e28ce16a3f12ed5bace78c39a151230"
+      ]
+    },
+    {
+      "id": 12,
+      "base": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "head": "f5721d62bd025b70f141cee8cf0b4dd8ba8e35a1",
+      "expected_sha": [
+        "71e2b3855179cabb57fb8ead538dd40f034fbada",
+        "f5721d62bd025b70f141cee8cf0b4dd8ba8e35a1"
+      ]
+    },
+    {
+      "id": 13,
+      "base": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "head": "6693b1e91febe907151e69f27807373c10eb40da",
+      "expected_sha": [
+        "b790dd574a48963ea981645ffdb18650f45d76b3",
+        "6693b1e91febe907151e69f27807373c10eb40da"
+      ]
+    },
+    {
+      "id": 14,
+      "base": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "head": "51a2b9074340bacfc2c337e57cb68a7d344b4b04",
+      "expected_sha": [
+        "a5abb3792cd7e3a69e4bd157bd36c921478c22b5",
+        "51a2b9074340bacfc2c337e57cb68a7d344b4b04"
+      ]
+    },
+    {
+      "id": 15,
+      "base": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "head": "a5493f052c458e1bbf76e00cbc4943dca8632e71",
+      "expected_sha": [
+        "5e88625bc10a30f3e0d2dcc4b43d57322b2ee147",
+        "a5493f052c458e1bbf76e00cbc4943dca8632e71"
+      ]
+    },
+    {
+      "id": 16,
+      "base": "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+      "head": "02432fae0ceb6440d2aec2182d06756f7151c648",
+      "expected_sha": [
+        "ddb8b4bf330969b1e69ea2147fd862f88585e8c5",
+        "02432fae0ceb6440d2aec2182d06756f7151c648"
+      ]
+    },
+    {
+      "id": 17,
+      "base": "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+      "head": "568eea1e028302e14f96a06eb2515bb89aa73ad4",
+      "expected_sha": [
+        "0455ae9955fc1e74c9d83ab625a99a619e676817",
+        "568eea1e028302e14f96a06eb2515bb89aa73ad4"
+      ]
+    },
+    {
+      "id": 18,
+      "base": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "head": "8a30bd385f6f6c04c085bb72cb0c853c5de3c3b8",
+      "expected_sha": [
+        "113e60cb6ae9a56ffb4adb83c13a797e3563369e",
+        "8a30bd385f6f6c04c085bb72cb0c853c5de3c3b8"
+      ]
+    },
+    {
+      "id": 19,
+      "base": "c62f63219068373e759cb63c095d62084da584f3",
+      "head": "ce8b1ffe1e09d58162d96f52bea3b10aac1fb6ec",
+      "expected_sha": [
+        "674971836b4b4e118877905a70540dc48e3f2749",
+        "ce8b1ffe1e09d58162d96f52bea3b10aac1fb6ec"
+      ]
+    },
+    {
+      "id": 20,
+      "base": "43cde7057c71bc9fc4ee7e4e6b3a3d2babf43ac9",
+      "head": "1226427082e55e7b3c51f96c5f091b90a6278447",
+      "expected_sha": [
+        "866e6c1e96ab7460a7cd6464ead922e710ce7b0b",
+        "1226427082e55e7b3c51f96c5f091b90a6278447"
+      ]
+    },
+    {
+      "id": 21,
+      "base": "8b71f9524fa131b34faba30746972073fca7fb9a",
+      "head": "9e6431dedaa621d58218f6ffb09ed1300de1bd1b",
+      "expected_sha": [
+        "9e6431dedaa621d58218f6ffb09ed1300de1bd1b"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "base": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "head": "58c660ea2c2aec9af2a6fe49458f8464bfd1ddcf",
+      "expected_sha": [
+        "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+        "fb843314510a048953292774c8b963872dffa771",
+        "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+        "7e1c05dfbac7131136553b1837468e372a6db868",
+        "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+        "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+        "cab5bd82a4c7d25a037238ca7a295d4a6d4c2c34",
+        "d58b5ab12a91ff040a7738918b02a46afc017e7f",
+        "5915b01770a9dd9808ab872841e5dbf38a5ee5d4",
+        "133ce93fcc52b8ce5a711a79abe1e5f61ce87542",
+        "de05c7754b6f0fb5b46b1417aa1fe82118e50215",
+        "98e0d202a2393fc8c449f72ee3dc4e0dcf28bc8f",
+        "284095cacf23d0f52fca0a3132ea7580d0e915ce",
+        "ff327a7cf30d91b9eabff973b6ad2d05de1b969d",
+        "018ca4cacd8047fb746cf90740b271a663678f2a",
+        "2c816dd30d2ceb3c713f43941f2351c9edc5e0b2",
+        "7d9e8aaa6cc2bf8c1d61b8ac734dfe8bc72da28e",
+        "b90dc5a2a4311d5f88cb9fad1ab1f22e9ed5b2f1",
+        "cadf9d71090dee27798c5fd61677aa728faafb16",
+        "51981f490a4d51b969ab5694c9480a417c7f0418",
+        "e129ef61099d7d427012f610c70384e86517c5d4",
+        "7abca593330a298f5035bb487df6edc81efc7d14",
+        "b2480656a8dd02667359442d0e2749daeb83c6e4",
+        "c9e0333def5a28a1b4e08cb123215ce02b958ff1",
+        "19019e09ccfbc3ea429261b7df45ee4977fd8151",
+        "92f7e94bb2e8d18e3759b68a4f56767ef69d6e77",
+        "2e031fe4e809a47deff9848d966941e4c7707938",
+        "6d95176f4c8d2053d961af4ad16145fc43cbb524",
+        "97308d1d47791cea10fb7d2019727e7bf2827c7c",
+        "2473cfca2d87f0a4b83b6e73ca9af6ce8b7a8c3a",
+        "23cba12f0a0eefec17863f2377f5d88a96a75d34",
+        "8f9e87f6ad034bffeaf23ba275a1ff60e5f121dd",
+        "345a99fc9c14d5f60c7c8d13253b592fe8be072b",
+        "cd15ac39ece93b0cdfea042d5760aaf9288af007",
+        "ec3c5735cab1320dd701364599edf8da401a831a",
+        "fdf86de5a4758cd1a614dabd6d5054a4cdf67835",
+        "4b82f61bc4b17b4355b18c48727e352d4a8c2962",
+        "e1f4797337af4712482857df235bf1bf607b1434",
+        "d23bbb996ed4c54276616bb1d2c27440c02b2337",
+        "6318cb3066bc1bda3a871a91e3874c6abeec3453",
+        "7f0236bae526c528a687c0e0b0f3cbc7f87b0704",
+        "2fbfcbb93819046ecce2aba8f67c0eddc5096070",
+        "c62f63219068373e759cb63c095d62084da584f3",
+        "e1c229011feb2c114c8dd0ef35ff57c627defd7e",
+        "8a4c9a4c60aa196146b233b90460e3d740257c27",
+        "f9d2c3772cb9f360a483e8bd936f56b2981388dd",
+        "8979917eb8d329d27b719d91dec5448b898b3699",
+        "8b71f9524fa131b34faba30746972073fca7fb9a",
+        "02e5a00464aaf9cc66a44103812a58bac3d75ac4",
+        "78e0a1be8b12f4daa57813204e1b9fc4f0d63efe",
+        "43cde7057c71bc9fc4ee7e4e6b3a3d2babf43ac9",
+        "c248f23cae8d579261a3f43c6aca78463eccae92",
+        "c8264c4db82125d97b35647819723bcd0138b4c1",
+        "7a7d3b98c0a16086648e1bc52b93ef72dbc92761",
+        "19231d44938e3bfd0bf3c11cfa5c6d757cdb35b9",
+        "4d2e0b5b7a09a4d52dc7d02adb1f00a5798267d9",
+        "3722beac9a33b03bada56fc00b40ffc4e6e69f70",
+        "c334b769675e18da3ceead019df1144d8299b8a2",
+        "b6c8e5100003080e6c93f195b2d88c558cc4e9a8",
+        "d870ae621ed3e3937f84c8410a483ab1da85247f",
+        "58c660ea2c2aec9af2a6fe49458f8464bfd1ddcf"
+      ],
+      "returned_count": 61,
+      "total_commits": 61,
+      "ahead": 61,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "status": "modified",
+          "additions": 10,
+          "deletions": 11,
+          "patch_present": true,
+          "excerpt": [
+            "+2. `handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md` — latest compact current route",
+            "+3. `governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md` — current project routing/authority",
+            "+6. the exact mission handoff/checkpoint for the branch being worked on",
+            "+11. `STATE.md` — runtime/research snapshot, **not** current governance authority"
+          ]
+        },
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "status": "modified",
+          "additions": 470,
+          "deletions": 50,
+          "patch_present": true,
+          "excerpt": [
+            "+2. `handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md`",
+            "+5. `handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_2026-09-21.md`",
+            "+Gate-B run-authority integrated candidate:",
+            "+`blue/gate-b-run-authority-repair-integration-2026-09-21@644da76eb0227be275b8e3448118dac0cc7096ca`",
+            "+`astra/gate-b-run-authority-mechanisms-recheck-2026-09-21@41c3f291f46b7b5849bdb702c09ccefbeecde691`",
+            "+Final verdict:"
+          ]
+        },
+        {
+          "path": "README.md",
+          "status": "modified",
+          "additions": 5,
+          "deletions": 6,
+          "patch_present": true,
+          "excerpt": [
+            "+1. `handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md` — latest compact restart surface"
+          ]
+        },
+        {
+          "path": "governance/BLUE_ANTIGRAVITY_HIGH_VALUE_PRODUCT_PRESTAGE_2026-09-21.md",
+          "status": "added",
+          "additions": 245,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+Architectural authority:",
+            "+The formal Gate-B run-authority recheck remains an Astra responsibility.",
+            "+advance without contaminating the P0/Gate-B/t0 critical path.",
+            "+P0_RUNTIME_MUTATION = FALSE",
+            "+REAL_CAPITAL_AUTHORIZED = FALSE",
+            "+t0 = NOT_DECLARED"
+          ]
+        },
+        {
+          "path": "governance/BLUE_AUXILIARY_AI_BUILD_REVIEW_POLICY_2026-09-21.md",
+          "status": "added",
+          "additions": 150,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+Architectural authority remains `QUANT_NORTH_STAR.md`.",
+            "+## 1. Authority hierarchy",
+            "+An auxiliary agent may discover a defect that blocks progression.",
+            "+It may not promote a candidate, waive a blocker, authorize Gate B, declare Gate B PASS, or declare t0.",
+            "+- bounded Builder on a Blue-dispatched implementation branch;",
+            "+- test/fuzz author on its own bounded Builder branch;"
+          ]
+        },
+        {
+          "path": "governance/BLUE_CLAUDE_POST_P0_VERTICAL_BUILD_PREP_2026-09-21.md",
+          "status": "added",
+          "additions": 256,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+`P0_RUNTIME_MUTATION = FALSE`",
+            "+`REAL_CAPITAL_AUTHORIZED = FALSE`",
+            "+This authority opens one parallel Product/Economic workstream while the P0/Gate-B",
+            "+mutation, or capital activity.",
+            "+The concurrency policy remains two substantial rails only:",
+            "+2. Rail B — one isolated Product/Economic preparation lane."
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_REPAIR_SPEC_2026-09-21.md",
+          "status": "added",
+          "additions": 163,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B EVIDENCE SCHEMA FALSE-PASS REPAIR SPEC — 2026-09-21",
+            "+- `tests/` except schema-specific governance validation tests if an already",
+            "+  established governance-test location exists and Blue explicitly accepts it;",
+            "+- runtime release/state;",
+            "+`GATE_B_EVIDENCE_SCHEMA_FALSE_PASS = REAL_DEFECT`",
+            "+The current PASS conditional does not constrain:"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_F11_BRANCH_RECONCILIATION_PARENT_PATH_CHALLENGE_2026-09-21.md",
+          "status": "added",
+          "additions": 247,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B F11 BRANCH RECONCILIATION + PARENT-PATH IDENTITY CHALLENGE — 2026-09-21",
+            "+This checkpoint resolves a live branch-authority collision discovered while Blue was receiving the in-progress F11 Builder work, and adds one bounded adversarial challenge before any Builder handoff may be accepted.",
+            "+No Gate-B, target-host, t0, Product, or real-capital authority is created here.",
+            "+Final Astra blocker:",
+            "+`astra/gate-b-run-authority-mechanisms-recheck-2026-09-21@41c3f291f46b7b5849bdb702c09ccefbeecde691`",
+            "+`F11 = REAL_DEFECT / LOCK_PATH_IDENTITY`"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_F11_LOCK_IDENTITY_REPAIR_SPEC_2026-09-21.md",
+          "status": "added",
+          "additions": 213,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B F11 LOCK-IDENTITY REPAIR SPEC — 2026-09-21",
+            "+## 0. Authority and exact repair object",
+            "+Authority: BLUE / Mission Control.",
+            "+This is a bounded repair specification for the sole repository blocker established by the final independent Astra recheck of the integrated Gate-B run-authority candidate.",
+            "+`blue/gate-b-run-authority-repair-integration-2026-09-21@644da76eb0227be275b8e3448118dac0cc7096ca`",
+            "+`astra/gate-b-run-authority-mechanisms-recheck-2026-09-21@41c3f291f46b7b5849bdb702c09ccefbeecde691`"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_F1_LANEA_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 68,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B F1 + LANE A RECEPTION — 2026-09-21",
+            "+(additional exact-head run `35580474881 = COMPLETED / SUCCESS`)",
+            "+Independent verdict:",
+            "+`ASTRA_GATE_B_SCHEMA_RECHECK = PASS_REPOSITORY_EVIDENCE`",
+            "+`GATE_B_EVIDENCE_SCHEMA_F1 = CLOSED_REPOSITORY_EVIDENCE`",
+            "+run-authority, F5, Gate B, or t0 proof."
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md",
+          "status": "added",
+          "additions": 91,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B F5 ROUTE-1 HOST EVIDENCE CLOSURE — 2026-09-21",
+            "+## 1. Missing proofs to close",
+            "+- ExecStart;",
+            "+- whether service traffic can bypass the mechanism;",
+            "+- preserved future qualifying reservoir is not writable by the campaign;",
+            "+`F5_ROUTE1_HOST_EVIDENCE = PASS_ROUTE1_FEASIBLE`"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_F5_ROUTE1_HOST_FEASIBILITY_SPEC_2026-09-21.md",
+          "status": "added",
+          "additions": 58,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B F5 ROUTE-1 HOST FEASIBILITY SPEC — 2026-09-21",
+            "+Determine whether Gate-B lifecycle/sanitization finding F5 can be closed WITHOUT",
+            "+- keep identical loaded unit / ExecStart / WorkingDirectory / code/interpreter;",
+            "+- preserve the future qualifying reservoir untouched;",
+            "+- preserve lifecycle/evidence provenance;",
+            "+- then rebind the preserved future reservoir for later t0/Gate C;"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_F5_ROUTE1_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 48,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B F5 ROUTE-1 RECEPTION — 2026-09-21",
+            "+`F5_ROUTE1_HOST_EVIDENCE = PASS_ROUTE1_FEASIBLE`",
+            "+`ROUTE2_PRODUCTION_TESTABILITY_WORK_REQUIRED = NOT_YET_PROVEN_REQUIRED`",
+            "+`F5_ROUTE1_FEASIBILITY = CLOSED`",
+            "+select a persistent synthetic state reservoir while preserving the exact",
+            "+temporary synthetic mount authority, rollback bytes, host observations and"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md",
+          "status": "added",
+          "additions": 599,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B FINAL ACTIVATION / CONVERGENCE PACK — 2026-09-21",
+            "+`BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK = PREPARED / WAITING_FOR_FINAL_F11_ASTRA_PASS`",
+            "+`t0 = NOT_DECLARED`",
+            "+Gate-B governance, V4 materialization plan, Route-1 host feasibility and run-authority",
+            "+mechanisms into one concrete Gate-B activation after the remaining F11 repository",
+            "+proof is independently closed."
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_PARALLEL_PREPARATION_DISPATCH_2026-09-21.md",
+          "status": "added",
+          "additions": 163,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B PARALLEL PREPARATION DISPATCH — 2026-09-21",
+            "+This supersedes the earlier concurrency cap of two substantial workstreams ONLY",
+            "+Runtime mutation concurrency remains exactly:",
+            "+No two agents may mutate the qualifying host/runtime concurrently.",
+            "+## 1. Exact current authority",
+            "+Blue authority before this dispatch:"
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_RUN_AUTHORITY_MECHANISMS_SPEC_2026-09-21.md",
+          "status": "added",
+          "additions": 105,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B RUN AUTHORITY MECHANISMS SPEC — 2026-09-21",
+            "+`handoff/BUILDER_GATE_B_RUN_AUTHORITY_RETENTION_PRESTAGE_2026-09-21.md`.",
+            "+- F2 run identity / anti-laundering;",
+            "+### M1 — append-only Gate-B run registry",
+            "+- reserve a globally unique run ID;",
+            "+- use an exclusive lock;"
+          ]
+        },
+        {
+          "path": "governance/BLUE_POST_P0_VERTICAL_PREBIGBUILD_CORRECTION_SPEC_2026-09-21.md",
+          "status": "added",
+          "additions": 463,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+Advisory verdict:",
+            "+`VERTICAL_CHALLENGE = PASS_WITH_REQUIRED_PREBUILD_CORRECTIONS`",
+            "+P0_RUNTIME_MUTATION = FALSE",
+            "+t0 = NOT_DECLARED",
+            "+REAL_CAPITAL_AUTHORIZED = FALSE",
+            "+The challenger wrote one handoff only and did not modify Product code, tests,"
+          ]
+        },
+        {
+          "path": "governance/BLUE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_2026-09-21.md",
+          "status": "added",
+          "additions": 215,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+## 0. Authority",
+            "+close the final non-code prerequisite before the first large Product/Economic vertical build:",
+            "+Current consolidated pre-big-build correction authority:",
+            "+truthfully expose without changing its scientific claim, the exact frozen Economic",
+            "+`src/quant/economics/decision.py :: EffectEstimate`",
+            "+- `sample_provenance`;"
+          ]
+        },
+        {
+          "path": "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md",
+          "status": "modified",
+          "additions": 210,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+## 4. LATEST AUTHORITY OVERRIDE — F11 FRONTIER",
+            "+This section supersedes stale active-branch classifications above.",
+            "+Current Blue authority:",
+            "+Latest compact restart surface:",
+            "+`handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md`",
+            "+`blue/gate-b-run-authority-repair-integration-2026-09-21@644da76eb0227be275b8e3448118dac0cc7096ca`"
+          ]
+        },
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "status": "modified",
+          "additions": 212,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+## 20. LATEST ROUTING OVERRIDE — F11 FRONTIER — 2026-09-21",
+            "+Latest durable restart surface:",
+            "+`handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md`",
+            "+Gate-B run-authority integrated candidate:",
+            "+`blue/gate-b-run-authority-repair-integration-2026-09-21@644da76eb0227be275b8e3448118dac0cc7096ca`",
+            "+`astra/gate-b-run-authority-mechanisms-recheck-2026-09-21@41c3f291f46b7b5849bdb702c09ccefbeecde691`"
+          ]
+        },
+        {
+          "path": "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json",
+          "status": "modified",
+          "additions": 56,
+          "deletions": 3,
+          "patch_present": true,
+          "excerpt": [
+            "+  \"title\": \"Quant Target-Host Gate B Evidence Artifact v3\",",
+            "+              \"verdict\": {",
+            "+                \"const\": \"PASS\"",
+            "+              \"ci_runs\": {",
+            "+              \"verdict\",",
+            "+              \"ci_runs\""
+          ]
+        },
+        {
+          "path": "governance/fixtures/gate_b_evidence_schema_positive_pass_2026-09-21.json",
+          "status": "added",
+          "additions": 122,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+  \"gate_b_run_id\": \"synthetic-gate-b-schema-pass-0001\",",
+            "+  \"verified_input_tree_digest\": \"sha256:ceaa2a1801e96a51dc8c86ea087a3a113d15aa757fbed0b7415129c157c231f2\",",
+            "+  \"activation_digest\": \"sha256:1111111111111111111111111111111111111111111111111111111111111111\",",
+            "+  \"contract_digest\": \"sha256:2222222222222222222222222222222222222222222222222222222222222222\",",
+            "+  \"runbook_reference\": \"governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md\",",
+            "+  \"runbook_digest\": \"sha256:3333333333333333333333333333333333333333333333333333333333333333\","
+          ]
+        },
+        {
+          "path": "governance/run_gate_b_evidence_schema_discriminants_2026-09-21.py",
+          "status": "added",
+          "additions": 187,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+These fixtures are schema tests only. They are not Gate-B evidence and do not prove",
+            "+external digest retrievability, global run uniqueness/history, or target-host facts.",
+            "+    raise SystemExit(",
+            "+        \"jsonschema is required to run Gate-B evidence-schema discriminants\"",
+            "+    / \"gate_b_evidence_schema_positive_pass_2026-09-21.json\"",
+            "+            \"D1_PASS_REVIEW_FAIL\","
+          ]
+        },
+        {
+          "path": "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md",
+          "status": "added",
+          "additions": 268,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# ASTRA — GATE B EVIDENCE SCHEMA FALSE-PASS RECHECK — 2026-09-21",
+            "+`ASTRA_GATE_B_SCHEMA_RECHECK = PASS_REPOSITORY_EVIDENCE`",
+            "+false-PASS repair only. It does **not** declare Gate B PASS, authorize target-host",
+            "+mutation, close target-host/operational proof items, or declare t0.",
+            "+Assigned Astra branch:",
+            "+`astra/gate-b-evidence-schema-false-pass-recheck-2026-09-21`"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_ANTIGRAVITY_ALLOCATION_UPDATE_2026-09-21.md",
+          "status": "added",
+          "additions": 86,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+`parallel/antigravity-gate-b-run-authority-adversarial-precheck-2026-09-21`",
+            "+- formal independent Gate-B run-authority review belongs to Astra;",
+            "+The old auxiliary precheck branch remains non-authoritative and must not be used as Gate evidence.",
+            "+Governance authority:",
+            "+Mission branch:",
+            "+1. Research -> Economic semantic mapping;"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_ANTIGRAVITY_AUXILIARY_PRECHECK_DISPATCH_2026-09-21.md",
+          "status": "added",
+          "additions": 85,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+Policy authority:",
+            "+`builder/gate-b-run-authority-m1-m3-repair-2026-09-21@2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a`",
+            "+`blue/gate-b-run-authority-repair-integration-2026-09-21@644da76eb0227be275b8e3448118dac0cc7096ca`",
+            "+At dispatch time the integration CI is still running. Full unit, SEC P0 lane and V1 end-to-end regression have passed; exact-head verification artifact generation is still completing.",
+            "+`parallel/antigravity-gate-b-run-authority-adversarial-precheck-2026-09-21`",
+            "+The branch is based on the exact integrated candidate above and contains only Antigravity mission/audit material above that candidate."
+          ]
+        },
+        {
+          "path": "handoff/BLUE_CLAUDE_POST_P0_VERTICAL_BUILD_PREP_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 323,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+orders or capital.",
+            "+P0_RUNTIME_MUTATION = FALSE",
+            "+t0 = NOT_DECLARED",
+            "+REAL_CAPITAL_AUTHORIZED = FALSE",
+            "+Mission branch start:",
+            "+No Product source, tests, scripts, schemas, workflows, P0 runtime or target-host state"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md",
+          "status": "added",
+          "additions": 336,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — CONTEXT REACQUISITION — F11 FRONTIER — 2026-09-21",
+            "+This is the latest compact restart surface for Quant after the completed Gate-B run-authority repair integration, the independent Astra recheck, and the Antigravity Product prestage.",
+            "+## 1. Highest authority and current owner",
+            "+Highest architecture authority:",
+            "+Blue remains the project-level governance/integration authority.",
+            "+P0_CONTINUITY_QUALIFICATION = HYBRID_EVENT_BASED_V1"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_F11_BUILDER_RECEPTION_PENDING_PARENT_PATH_2026-09-21.md",
+          "status": "added",
+          "additions": 216,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — F11 BUILDER RECEPTION / PARENT-PATH CLOSURE GATE — 2026-09-21",
+            "+This checkpoint receives the current Builder F11 handoff without yet authorizing Astra recheck.",
+            "+The Builder has completed a materially stronger lock-path repair, but one Blue-mandated repository-level parent-path identity discriminant remains unclosed.",
+            "+PASS_REPOSITORY_EVIDENCE = FALSE",
+            "+ASTRA_F11_RECHECK_AUTHORIZED = FALSE",
+            "+GATE_B_PASS_DECLARED = FALSE"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_GATE_B_F11_PASS_FOR_INDEPENDENT_ASTRA_RECHECK_2026-09-21.md",
+          "status": "added",
+          "additions": 131,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B F11 PASS FOR INDEPENDENT ASTRA RECHECK — 2026-09-21",
+            "+Blue has received the final F11 integration candidate:",
+            "+`blue/gate-b-f11-final-integration-2026-09-21@4f26c1f015efb8c3530aeba8b3f87a81b0361a3f`",
+            "+`builder/gate-b-lock-path-identity-repair-2026-09-21@e600295b2aa7056e8176e0286f9d67f5c65b1c11`",
+            "+F11_P1 = RECEIVED_GREEN_FROM_BUILDER",
+            "+F11_P2 = RECEIVED_GREEN_FROM_BUILDER"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_GATE_B_PARALLEL_PREPARATION_CONVERGENCE_2026-09-21.md",
+          "status": "added",
+          "additions": 194,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B PARALLEL PREPARATION CONVERGENCE — 2026-09-21",
+            "+`BLUE_GATE_B_PARALLEL_CONVERGENCE = PARTIAL / ACTIVATION_BLOCKED`",
+            "+Architectural authority:",
+            "+Parallel-dispatch authority:",
+            "+`GATE_B_ACTIVATION_PREP = BLOCKED_EXPECTED_V4_RELEASE_ABSENT_AND_SERVICE_VIEW_ON_REJECTED_V3`",
+            "+- service failed/disabled;"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_AUTHORITY_ASTRA_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 209,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B RUN AUTHORITY ASTRA RECEPTION — 2026-09-21",
+            "+Blue receives the independent Astra review of the Gate-B run-authority mechanisms and accepts its blocker classifications without dilution.",
+            "+`builder/gate-b-run-authority-mechanisms-2026-09-21@845dfa3609a9bbb2f81b76cd4375189a30ec2232`",
+            "+`astra/gate-b-run-authority-mechanisms-independent-review-2026-09-21@02432fae0ceb6440d2aec2182d06756f7151c648`",
+            "+Astra verdict:",
+            "+`ASTRA_GATE_B_RUN_AUTHORITY_REVIEW = BLOCKED_REAL_DEFECTS_M1_DURABILITY_M2_FRESHNESS_BINDING_M4_GIT_INDIRECTION`"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_AUTHORITY_REPAIR_INTEGRATION_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 168,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B RUN-AUTHORITY REPAIR INTEGRATION RECEPTION — 2026-09-21",
+            "+INTEGRATION_ACCEPTED_AS_GATE_B_AUTHORITY = FALSE",
+            "+t0 = NOT_DECLARED",
+            "+Only a fresh independent Astra recheck may state `PASS_REPOSITORY_EVIDENCE`, and only if no repository defect or blocker remains.",
+            "+`blue/gate-b-run-authority-repair-dispatch-2026-09-21@58b559767ddbb965c1ab6448dd7ec89dc46ec821`",
+            "+### R1 — M1/M2/M3 run authority"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md",
+          "status": "modified",
+          "additions": 164,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+## Z. CURRENT FRONTIER OVERRIDE — F11 — 2026-09-21",
+            "+Latest context reacquisition:",
+            "+`handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md`",
+            "+Astra final recheck is complete, not running:",
+            "+`astra/gate-b-run-authority-mechanisms-recheck-2026-09-21@41c3f291f46b7b5849bdb702c09ccefbeecde691`",
+            "+`BLOCKED_REAL_DEFECT_LOCK_PATH_IDENTITY`"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_PROJECT_GOVERNANCE_CHECKPOINT_2026-09-21.md",
+          "status": "added",
+          "additions": 300,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+- current F11 blocker identification.",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+t0 = NOT_DECLARED",
+            "+REAL_CAPITAL_AUTHORIZED = FALSE",
+            "+## 1. Current Blue authority",
+            "+Current Blue branch:"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "status": "added",
+          "additions": 660,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+It is a routing/current-state authority, not a replacement for:",
+            "+latest Blue routing override until superseded by a later committed Blue checkpoint.",
+            "+Always re-resolve live branch HEADs and CI before taking a state-changing action.",
+            "+`long-run real wealth growth after real frictions`.",
+            "+- point-in-time provenance;",
+            "+- `NO_TRADE` as a valid economically optimal outcome;"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 146,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+`SCIENCE_EFFECT_ESTIMATE_CONTRACT = BLOCKED_MISSING_SCIENTIFIC_ESTIMATOR`",
+            "+`SCIENCE_EFFECT_ESTIMATE_CONTRACT = RECEIVED / BLOCKED_MISSING_SCIENTIFIC_ESTIMATOR`",
+            "+into the frozen Economic effect coordinate and then produces a complete",
+            "+`EffectEstimate`.",
+            "+Those outputs must not be relabeled as frozen Economic `delta`.",
+            "+- `src/quant/economics/timeline.py :: aggregate_allocation_weighted`"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_2026-09-21.md",
+          "status": "added",
+          "additions": 157,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B EVIDENCE SCHEMA FALSE-PASS FIX — 2026-09-21",
+            "+declare Gate B PASS, authorize target-host mutation, or declare t0.",
+            "+## 1. Provenance and scope",
+            "+Authorized branch:",
+            "+`builder/gate-b-evidence-schema-false-pass-fix-2026-09-21`",
+            "+Normative repair authority:"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "base": "366d9b5ccb2a0ce7dfae3a923d3e93beceb93aab",
+      "head": "15ef2ca7df87f2c8a48ebee6010238a55d9ea2b9",
+      "expected_sha": [
+        "cf420ee05542e22917b23d712a0de304dd4b4969",
+        "45da8756fbd01c0339acd2b4fb16d995355e038b",
+        "c2aff0418545dcf838414f6545bdd1d3dfc7e665",
+        "df29e0c82a4de1264c52d853aaf08c3e1bfaf07c",
+        "609e724ab44d93c8340641a796debb9b30164f9e",
+        "845dfa3609a9bbb2f81b76cd4375189a30ec2232",
+        "c00031cec9897083f662b180e47744d629b90326",
+        "aa5f0dfad24e88c2ed945d7e5699874b8a48136a",
+        "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+        "1d41bf1d916b0aaa581536746733d223d4fd3cc1",
+        "3fe528d5a7afeb12bcfd88ba02382fc758c65cd4",
+        "644da76eb0227be275b8e3448118dac0cc7096ca",
+        "b779da29f32cf8f387eb3909bf8d57a3cc000a23",
+        "72a8614cb5099550de457f00cf9b8f3ce6f343d4",
+        "c2dd41ed75b99eb54c02e9576eff653542ed9408",
+        "7d056ca7102c7514cce700c7393560c38279620a",
+        "d4b6aa6d4eb10dd3a86aa23c6b585fe2b2a1e307",
+        "e39ce9f670995219743b724450e390d4d5dcc4af",
+        "fa886cfcf627a866a651e076bcb133649b3a16f6",
+        "d4dee9b8fb66ecd5875c91efe144521126acdfa9",
+        "ed51cc4251f556482eca18e396cc1c0d932879fb",
+        "6ec12cd73de24b4a789d6abe9e292d8b616e3da1",
+        "c5943e16b8cc67559e923a6c6c2b0a2e6d3ca338",
+        "88a2154b02e236d27e95ee0bf443f5b04a44a2f0",
+        "54a7dd6ebf8e81d6dec06bd82d150dd7faef44e4",
+        "e600295b2aa7056e8176e0286f9d67f5c65b1c11",
+        "4f26c1f015efb8c3530aeba8b3f87a81b0361a3f",
+        "15ef2ca7df87f2c8a48ebee6010238a55d9ea2b9"
+      ],
+      "returned_count": 47,
+      "total_commits": 47,
+      "ahead": 47,
+      "behind": 0,
+      "extra": [
+        "4a5005bd7b95a799bedc520a4a437ea36748647d",
+        "561b93c8dd2076bea5c0f88b1771346604cb07bc",
+        "14278db0700c52202790b026f71b2d063b6de88f",
+        "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a",
+        "804035304af0125f4ed2d1b0416b0bcd39f405a9",
+        "afed5badea606ba2733d37cbde47274c4d507770",
+        "2311b855c9692d82dfe463d5f7d004e67b08d3b6",
+        "82b65663c92211af215b28daaf850c99498cf284",
+        "9db73932b8ae0c2b803091ca26d311bef1729e38",
+        "1ba1c2aae570812e43ba677f6e7a30eba06d948c",
+        "a17cf59854dfec3589930e5b968dc4f7429192f4",
+        "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c",
+        "6d2b428694b197e6c6f69bca800c80b45ccaefba",
+        "c2af0c93d35e63b59b99787f5d63e221f4dd3273",
+        "20243fba245190b8042d6e5ddc321b03d597a6b4",
+        "d37eee87976fb76fb5fffa2a86065d61dece4392",
+        "6c99c0fafd1d446b4b748304fe235573a614cbfc",
+        "81b82f47516704d640f2b59eadf219ae3079f4a4",
+        "e19f45709b9e0c2a6d6d22c4d666b701a5bced86"
+      ],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "STATE.md",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1,
+          "patch_present": true,
+          "excerpt": [
+            "+- Proof inventory: **460 unit tests discovered**; **35 end-to-end demo assertions**."
+          ]
+        },
+        {
+          "path": "governance/BLUE_GATE_B_RUN_AUTHORITY_REPAIR_SPEC_2026-09-21.md",
+          "status": "added",
+          "additions": 521,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B RUN AUTHORITY REPAIR SPEC — 2026-09-21",
+            "+## 0. Authority, scope and status",
+            "+- Builder delivery: `builder/gate-b-run-authority-mechanisms-2026-09-21@845dfa3609a9bbb2f81b76cd4375189a30ec2232`",
+            "+- Astra review: `astra/gate-b-run-authority-mechanisms-independent-review-2026-09-21@02432fae0ceb6440d2aec2182d06756f7151c648`",
+            "+- Astra verdict: `ASTRA_GATE_B_RUN_AUTHORITY_REVIEW = BLOCKED_REAL_DEFECTS_M1_DURABILITY_M2_FRESHNESS_BINDING_M4_GIT_INDIRECTION`",
+            "+t0 = NOT_DECLARED"
+          ]
+        },
+        {
+          "path": "handoff/ASTRA_GATE_B_F11_LOCK_IDENTITY_RECHECK_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 247,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# ASTRA — GATE-B F11 FINAL TARGETED RECHECK MISSION — 2026-09-21",
+            "+`astra/gate-b-f11-lock-identity-recheck-2026-09-21`",
+            "+AUDITED_INTEGRATION_BRANCH:",
+            "+`blue/gate-b-f11-final-integration-2026-09-21`",
+            "+`handoff/BLUE_GATE_B_F11_PASS_FOR_INDEPENDENT_ASTRA_RECHECK_2026-09-21.md`",
+            "+Do NOT create another branch."
+          ]
+        },
+        {
+          "path": "handoff/BLUE_GATE_B_F11_FINAL_INTEGRATION_RECEPTION_2026-09-21.md",
+          "status": "added",
+          "additions": 117,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B F11 FINAL INTEGRATION RECEPTION — 2026-09-21",
+            "+This branch is the Blue integration candidate for the final F11 repair, including the",
+            "+whole-parent-path closure F11-P1/P2/P3.",
+            "+`builder/gate-b-lock-path-identity-repair-2026-09-21@e600295b2aa7056e8176e0286f9d67f5c65b1c11`",
+            "+- `scripts/quant_gate_b_runctl.py`",
+            "+- `tests/test_gate_b_lock_path_identity_repair.py`"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_2026-09-21.md",
+          "status": "added",
+          "additions": 346,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B DEPLOYED-BYTE VERIFIER M4 REPAIR — 2026-09-21",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+t0 = NOT_DECLARED",
+            "+No claim of independent closure is made. Astra must independently re-run the repaired attacks and search for new bypasses.",
+            "+## 1. Authority verified before implementation",
+            "+Assigned branch:"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 295,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER MISSION — GATE B DEPLOYED-BYTE VERIFIER M4 REPAIR — 2026-09-21",
+            "+Do not create another branch.",
+            "+`blue/gate-b-run-authority-repair-dispatch-2026-09-21`",
+            "+The exact shared Builder starting SHA is the immutable dispatch commit from which Blue creates both repair branches after this mission file and its R1 sibling are present. Because a Git commit cannot literally contain its own SHA, do not accept a stale hard-coded self-reference: at mission start resolve the assigned Builder branch, verify the sibling R1 Builder branch was created from the same parent if it exists, and verify the Blue reception record names the same exact dispatch SHA.",
+            "+Astra defect authority:",
+            "+`astra/gate-b-run-authority-mechanisms-independent-review-2026-09-21@02432fae0ceb6440d2aec2182d06756f7151c648`"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_LOCK_PATH_IDENTITY_REPAIR_2026-09-21.md",
+          "status": "added",
+          "additions": 333,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B F11 LOCK-PATH IDENTITY REPAIR — 2026-09-21",
+            "+`GATE_B_LOCK_PATH_IDENTITY_REPAIR = READY_FOR_INDEPENDENT_REVIEW`",
+            "+This is a bounded Builder repair of Astra finding F11, now including closure",
+            "+(`governance/BLUE_GATE_B_F11_BRANCH_RECONCILIATION_PARENT_PATH_CHALLENGE_2026-09-21.md`,",
+            "+F11-P1/P2/P3). No further scope was added.",
+            "+`PASS_REPOSITORY_EVIDENCE` is not declared here. Independent closure of F11"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_2026-09-21.md",
+          "status": "added",
+          "additions": 361,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B RUN-AUTHORITY M1/M2/M3 REPAIR — 2026-09-21",
+            "+`GATE_B_RUN_AUTHORITY_M1_M3_REPAIR = READY_FOR_INDEPENDENT_REVIEW`",
+            "+This is a bounded repository-only M1/M2/M3 defect repair. It is not an independent PASS, does not authorize Gate B mutation, does not touch the target host, and does not declare t0.",
+            "+## 1. Authority and exact scope",
+            "+Builder branch:",
+            "+`builder/gate-b-run-authority-m1-m3-repair-2026-09-21`"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 245,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER MISSION — GATE B RUN AUTHORITY M1/M2/M3 REPAIR — 2026-09-21",
+            "+`builder/gate-b-run-authority-m1-m3-repair-2026-09-21`",
+            "+Do not create another branch.",
+            "+`blue/gate-b-run-authority-repair-dispatch-2026-09-21`",
+            "+The exact shared Builder starting SHA is the immutable dispatch commit from which Blue creates both repair branches after this mission file and its M4 sibling are present. Because a Git commit cannot literally contain its own SHA, do not accept a stale hard-coded self-reference: at mission start resolve the assigned Builder branch, verify the sibling M4 Builder branch was created from the same parent if it exists, and verify the Blue reception record names the same exact dispatch SHA.",
+            "+Astra defect authority:"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_RUN_AUTHORITY_MECHANISMS_2026-09-21.md",
+          "status": "added",
+          "additions": 281,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B RUN AUTHORITY MECHANISMS — 2026-09-21",
+            "+`GATE_B_RUN_AUTHORITY_MECHANISMS = READY_FOR_INDEPENDENT_REVIEW`",
+            "+Mission branch:",
+            "+`builder/gate-b-run-authority-mechanisms-2026-09-21`",
+            "+Verified mission authority at implementation start:",
+            "+The branch resolved exactly to that commit before implementation. This delivery changes"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_RUN_AUTHORITY_MECHANISMS_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 32,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B RUN AUTHORITY MECHANISMS — 2026-09-21",
+            "+MISSION_TYPE = IMPLEMENTATION + TESTS + HANDOFF",
+            "+2. governance/BLUE_GATE_B_RUN_AUTHORITY_MECHANISMS_SPEC_2026-09-21.md",
+            "+3. handoff/BUILDER_GATE_B_RUN_AUTHORITY_RETENTION_PRESTAGE_2026-09-21.md",
+            "+- append-only run registry;",
+            "+- authority consumer;"
+          ]
+        },
+        {
+          "path": "scripts/quant_gate_b_runctl.py",
+          "status": "added",
+          "additions": 1162,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Fail-closed Gate-B run registry / activation consumer (M1-M3).\"\"\"",
+            "+REGISTRY_SCHEMA = \"quant-gate-b-run-registry/v1\"",
+            "+TERMINAL = {\"RUN_COMPLETED\", \"RUN_BLOCKED_TERMINAL\", \"FAILED_TERMINAL\"}",
+            "+class AuthorityError(RuntimeError):",
+            "+    pass",
+            "+def sha256_digest(b: bytes) -> str:"
+          ]
+        },
+        {
+          "path": "scripts/verify_gate_b_deployed_bytes.py",
+          "status": "added",
+          "additions": 773,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+The verifier treats Git object authority and worktree bytes as separate trust",
+            "+plus a SHA-256 digest.",
+            "+    \"verification-to-first-mutation authority window\"",
+            "+class VerifyError(RuntimeError):",
+            "+    pass",
+            "+def sha256_digest(data: bytes) -> str:"
+          ]
+        },
+        {
+          "path": "tests/test_gate_b_deployed_byte_verifier_m4_repair.py",
+          "status": "added",
+          "additions": 371,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+from unittest import mock",
+            "+    assert spec and spec.loader",
+            "+class SyntheticVerifierTests(unittest.TestCase):",
+            "+        self.git(\"config\", \"user.name\", \"GateB M4 Test\")",
+            "+        (self.repo / \"deploy\" / \"unit.service\").write_text(\"[Service]\\nExecStart=/bin/true\\n\")"
+          ]
+        },
+        {
+          "path": "tests/test_gate_b_lock_path_identity_repair.py",
+          "status": "added",
+          "additions": 485,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+    assert spec and spec.loader",
+            "+runctl = load_module(",
+            "+    \"quant_gate_b_runctl_f11\",",
+            "+    ROOT / \"scripts\" / \"quant_gate_b_runctl.py\",",
+            "+class LockHarness:"
+          ]
+        },
+        {
+          "path": "tests/test_gate_b_run_authority.py",
+          "status": "added",
+          "additions": 384,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+    assert spec and spec.loader",
+            "+runctl = load_module(\"quant_gate_b_runctl\", ROOT / \"scripts\" / \"quant_gate_b_runctl.py\")",
+            "+RUN1 = \"gate-b-11111111-1111-4111-8111-111111111111\"",
+            "+RUN2 = \"gate-b-22222222-2222-4222-8222-222222222222\"",
+            "+class AuthorityHarness:"
+          ]
+        },
+        {
+          "path": "tests/test_gate_b_run_authority_m1_m3_repair.py",
+          "status": "added",
+          "additions": 553,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+from unittest import mock",
+            "+    assert spec and spec.loader",
+            "+runctl = load_module(\"quant_gate_b_runctl_r1\", ROOT / \"scripts\" / \"quant_gate_b_runctl.py\")",
+            "+RUN1 = \"gate-b-11111111-1111-4111-8111-111111111111\"",
+            "+RUN2 = \"gate-b-22222222-2222-4222-8222-222222222222\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "base": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "head": "e19f45709b9e0c2a6d6d22c4d666b701a5bced86",
+      "expected_sha": [
+        "804035304af0125f4ed2d1b0416b0bcd39f405a9",
+        "afed5badea606ba2733d37cbde47274c4d507770",
+        "2311b855c9692d82dfe463d5f7d004e67b08d3b6",
+        "82b65663c92211af215b28daaf850c99498cf284",
+        "9db73932b8ae0c2b803091ca26d311bef1729e38",
+        "1ba1c2aae570812e43ba677f6e7a30eba06d948c",
+        "a17cf59854dfec3589930e5b968dc4f7429192f4",
+        "2ea3d5dcf0146ab1501b5c7da3dd4d63528f2a7c",
+        "6d2b428694b197e6c6f69bca800c80b45ccaefba",
+        "c2af0c93d35e63b59b99787f5d63e221f4dd3273",
+        "20243fba245190b8042d6e5ddc321b03d597a6b4",
+        "d37eee87976fb76fb5fffa2a86065d61dece4392",
+        "6c99c0fafd1d446b4b748304fe235573a614cbfc",
+        "81b82f47516704d640f2b59eadf219ae3079f4a4",
+        "e19f45709b9e0c2a6d6d22c4d666b701a5bced86"
+      ],
+      "returned_count": 15,
+      "total_commits": 15,
+      "ahead": 15,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "STATE.md",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1,
+          "patch_present": true,
+          "excerpt": [
+            "+- Proof inventory: **418 unit tests discovered**; **35 end-to-end demo assertions**."
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_DEPLOYED_BYTE_VERIFIER_M4_REPAIR_2026-09-21.md",
+          "status": "added",
+          "additions": 346,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B DEPLOYED-BYTE VERIFIER M4 REPAIR — 2026-09-21",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+t0 = NOT_DECLARED",
+            "+No claim of independent closure is made. Astra must independently re-run the repaired attacks and search for new bypasses.",
+            "+## 1. Authority verified before implementation",
+            "+Assigned branch:"
+          ]
+        },
+        {
+          "path": "scripts/verify_gate_b_deployed_bytes.py",
+          "status": "modified",
+          "additions": 547,
+          "deletions": 127,
+          "patch_present": true,
+          "excerpt": [
+            "+The verifier treats Git object authority and worktree bytes as separate trust",
+            "+plus a SHA-256 digest.",
+            "+    \"verification-to-first-mutation authority window\"",
+            "+        raise VerifyError(\"platform lacks required O_NOFOLLOW/O_DIRECTORY primitives\")",
+            "+        raise VerifyError(\"platform os.open lacks dir_fd support\")",
+            "+        raise VerifyError(\"platform os.stat lacks dir_fd support\")"
+          ]
+        },
+        {
+          "path": "tests/test_gate_b_deployed_byte_verifier_m4_repair.py",
+          "status": "added",
+          "additions": 371,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+from unittest import mock",
+            "+    assert spec and spec.loader",
+            "+class SyntheticVerifierTests(unittest.TestCase):",
+            "+        self.git(\"config\", \"user.name\", \"GateB M4 Test\")",
+            "+        (self.repo / \"deploy\" / \"unit.service\").write_text(\"[Service]\\nExecStart=/bin/true\\n\")"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "base": "644da76eb0227be275b8e3448118dac0cc7096ca",
+      "head": "41c3f291f46b7b5849bdb702c09ccefbeecde691",
+      "expected_sha": [
+        "11476ddedd54aa04c492ba70fd2582dd1a6cea1e",
+        "ab8126814f606ba1eff8c845d5c01b6d38d8a0a9",
+        "be5301debbcf0a2f205a065ec2fbf259570b4f9d",
+        "7be92eb101c32113e85a31df91a22ae1e04771cd",
+        "1a1dc659fd5fb2bcb9dc6618860e715a56fd9b21",
+        "64457e10ea7294e1796a47ee85abf4d47629862a",
+        "41c3f291f46b7b5849bdb702c09ccefbeecde691"
+      ],
+      "returned_count": 7,
+      "total_commits": 7,
+      "ahead": 7,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "STATE.md",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1,
+          "patch_present": true,
+          "excerpt": [
+            "+- Proof inventory: **445 unit tests discovered**; **35 end-to-end demo assertions**."
+          ]
+        },
+        {
+          "path": "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_2026-09-21.md",
+          "status": "added",
+          "additions": 518,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# ASTRA — GATE B RUN-AUTHORITY MECHANISMS INDEPENDENT RECHECK — 2026-09-21",
+            "+`ASTRA_GATE_B_RUN_AUTHORITY_REVIEW = BLOCKED_REAL_DEFECT_LOCK_PATH_IDENTITY`",
+            "+`PASS_REPOSITORY_EVIDENCE = NOT_ESTABLISHED`",
+            "+The repaired A1-A10 matrix is independently GREEN at repository level, but Astra found a new repository-local atomicity defect outside the known repair matrix: replacement of the registry lock pathname can create a second independently lockable inode while another process still holds the original inode. That breaks the single-lock-domain invariant used by every registry mutation.",
+            "+## 1. Exact audit object and authority",
+            "+Assigned Astra branch:"
+          ]
+        },
+        {
+          "path": "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 312,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# ASTRA — GATE B RUN-AUTHORITY MECHANISMS RECHECK MISSION — 2026-09-21",
+            "+## 0. Role and authority",
+            "+You are Astra, the independent adversarial reviewer for the repaired Quant Gate-B run-authority mechanisms.",
+            "+Do not accept Builder conclusions, Blue reception language, or green CI as proof of correctness. Reproduce the attacks independently against the exact integrated object below and actively search for bypasses that the repair lanes did not anticipate.",
+            "+`astra/gate-b-run-authority-mechanisms-recheck-2026-09-21`",
+            "+The branch was created directly from this exact integrated candidate:"
+          ]
+        },
+        {
+          "path": "tests/test_astra_gate_b_run_authority_recheck_probe.py",
+          "status": "added",
+          "additions": 848,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+from unittest import mock",
+            "+    assert spec and spec.loader",
+            "+runctl = load_module(\"astra_recheck_runctl\", ROOT / \"scripts\" / \"quant_gate_b_runctl.py\")",
+            "+class RunHarness:",
+            "+        self.registry = runctl.Registry(self.registry_path, ROOT)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "base": "2ee9e1d2d84b7c0ded400a56f64ad7d9e2a60651",
+      "head": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "expected_sha": [
+        "8d87f7ae1dde6ab0e8fa9cd249b33756e86f6315",
+        "12a666fde821d80f7323f527c64c96ff1c290058",
+        "b73d8a012af643027b4931cff10232dd685b1353",
+        "65e05aa86d54aa354a7e2a911ab3366ea96f01a0"
+      ],
+      "returned_count": 4,
+      "total_commits": 4,
+      "ahead": 4,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json",
+          "status": "modified",
+          "additions": 56,
+          "deletions": 3,
+          "patch_present": true,
+          "excerpt": [
+            "+  \"title\": \"Quant Target-Host Gate B Evidence Artifact v3\",",
+            "+              \"verdict\": {",
+            "+                \"const\": \"PASS\"",
+            "+              \"ci_runs\": {",
+            "+              \"verdict\",",
+            "+              \"ci_runs\""
+          ]
+        },
+        {
+          "path": "governance/fixtures/gate_b_evidence_schema_positive_pass_2026-09-21.json",
+          "status": "added",
+          "additions": 122,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+  \"gate_b_run_id\": \"synthetic-gate-b-schema-pass-0001\",",
+            "+  \"verified_input_tree_digest\": \"sha256:ceaa2a1801e96a51dc8c86ea087a3a113d15aa757fbed0b7415129c157c231f2\",",
+            "+  \"activation_digest\": \"sha256:1111111111111111111111111111111111111111111111111111111111111111\",",
+            "+  \"contract_digest\": \"sha256:2222222222222222222222222222222222222222222222222222222222222222\",",
+            "+  \"runbook_reference\": \"governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md\",",
+            "+  \"runbook_digest\": \"sha256:3333333333333333333333333333333333333333333333333333333333333333\","
+          ]
+        },
+        {
+          "path": "governance/run_gate_b_evidence_schema_discriminants_2026-09-21.py",
+          "status": "added",
+          "additions": 187,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+These fixtures are schema tests only. They are not Gate-B evidence and do not prove",
+            "+external digest retrievability, global run uniqueness/history, or target-host facts.",
+            "+    raise SystemExit(",
+            "+        \"jsonschema is required to run Gate-B evidence-schema discriminants\"",
+            "+    / \"gate_b_evidence_schema_positive_pass_2026-09-21.json\"",
+            "+            \"D1_PASS_REVIEW_FAIL\","
+          ]
+        },
+        {
+          "path": "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md",
+          "status": "added",
+          "additions": 268,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# ASTRA — GATE B EVIDENCE SCHEMA FALSE-PASS RECHECK — 2026-09-21",
+            "+`ASTRA_GATE_B_SCHEMA_RECHECK = PASS_REPOSITORY_EVIDENCE`",
+            "+false-PASS repair only. It does **not** declare Gate B PASS, authorize target-host",
+            "+mutation, close target-host/operational proof items, or declare t0.",
+            "+Assigned Astra branch:",
+            "+`astra/gate-b-evidence-schema-false-pass-recheck-2026-09-21`"
+          ]
+        },
+        {
+          "path": "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 35,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# ASTRA — GATE B EVIDENCE SCHEMA FALSE-PASS RECHECK — 2026-09-21",
+            "+Builder exact-head CI 35579909353 MUST be COMPLETED / SUCCESS and Builder branch",
+            "+PRESTAGED_ONLY / DO_NOT_ISSUE_VERDICT.",
+            "+2. governance/BLUE_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_REPAIR_SPEC_2026-09-21.md",
+            "+Do not accept Builder's conclusion as proof.",
+            "+handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_2026-09-21.md",
+          "status": "added",
+          "additions": 157,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B EVIDENCE SCHEMA FALSE-PASS FIX — 2026-09-21",
+            "+declare Gate B PASS, authorize target-host mutation, or declare t0.",
+            "+## 1. Provenance and scope",
+            "+Authorized branch:",
+            "+`builder/gate-b-evidence-schema-false-pass-fix-2026-09-21`",
+            "+Normative repair authority:"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_FIX_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 66,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B EVIDENCE SCHEMA FALSE-PASS FIX — 2026-09-21",
+            "+`builder/gate-b-evidence-schema-false-pass-fix-2026-09-21`",
+            "+## Authority",
+            "+3. `governance/BLUE_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_REPAIR_SPEC_2026-09-21.md`",
+            "+Do NOT treat Astra as implementation authority; Blue repair spec is normative.",
+            "+Fix only the authoritative Gate-B evidence-schema false-PASS defect and provide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "base": "f0c4e25300e8ad0536461f3ed5136d5e215c12c3",
+      "head": "17d692beaa8013101670c0c0164c9bb204f471d9",
+      "expected_sha": [
+        "6c9706b9d18f59a6d27a34ca2db230392ec5ba3f",
+        "ec44c85b919570e70a0d562905b35e226260c93f",
+        "2eb2717dbc2d8d45d0a74d3ac93b481b5c348ae2",
+        "17d692beaa8013101670c0c0164c9bb204f471d9"
+      ],
+      "returned_count": 4,
+      "total_commits": 4,
+      "ahead": 4,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md",
+          "status": "added",
+          "additions": 286,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# OPERATOR — GATE B F5 ROUTE-1 HOST EVIDENCE CLOSURE — FINAL — 2026-09-21",
+            "+`F5_ROUTE1_HOST_EVIDENCE = PASS_ROUTE1_FEASIBLE`",
+            "+`ROUTE2_PRODUCTION_TESTABILITY_WORK_REQUIRED = NOT_YET_PROVEN_REQUIRED`",
+            "+declare Gate B PASS or t0.",
+            "+SYSTEMD_LIFECYCLE_MUTATION_PERFORMED = FALSE",
+            "+RESERVOIR_CREATED_OR_DELETED = FALSE"
+          ]
+        },
+        {
+          "path": "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 34,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# OPERATOR — GATE B F5 ROUTE-1 HOST EVIDENCE CLOSURE — 2026-09-21",
+            "+5. governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md",
+            "+F5_ROUTE1_HOST_EVIDENCE = PASS_ROUTE1_FEASIBLE",
+            "+F5_ROUTE1_HOST_EVIDENCE = BLOCKED_ROUTE1_NOT_PROVEN",
+            "+ROUTE2_PRODUCTION_TESTABILITY_WORK_REQUIRED = TRUE",
+            "+ROUTE2_PRODUCTION_TESTABILITY_WORK_REQUIRED = NOT_YET_PROVEN_REQUIRED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "base": "58b559767ddbb965c1ab6448dd7ec89dc46ec821",
+      "head": "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a",
+      "expected_sha": [
+        "4a5005bd7b95a799bedc520a4a437ea36748647d",
+        "561b93c8dd2076bea5c0f88b1771346604cb07bc",
+        "14278db0700c52202790b026f71b2d063b6de88f",
+        "2d2ff4e32f239fb7ef41d9e44745005f5f5fb44a"
+      ],
+      "returned_count": 4,
+      "total_commits": 4,
+      "ahead": 4,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "STATE.md",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1,
+          "patch_present": true,
+          "excerpt": [
+            "+- Proof inventory: **418 unit tests discovered**; **35 end-to-end demo assertions**."
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_RUN_AUTHORITY_M1_M3_REPAIR_2026-09-21.md",
+          "status": "added",
+          "additions": 361,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B RUN-AUTHORITY M1/M2/M3 REPAIR — 2026-09-21",
+            "+`GATE_B_RUN_AUTHORITY_M1_M3_REPAIR = READY_FOR_INDEPENDENT_REVIEW`",
+            "+This is a bounded repository-only M1/M2/M3 defect repair. It is not an independent PASS, does not authorize Gate B mutation, does not touch the target host, and does not declare t0.",
+            "+## 1. Authority and exact scope",
+            "+Builder branch:",
+            "+`builder/gate-b-run-authority-m1-m3-repair-2026-09-21`"
+          ]
+        },
+        {
+          "path": "scripts/quant_gate_b_runctl.py",
+          "status": "modified",
+          "additions": 842,
+          "deletions": 176,
+          "patch_present": true,
+          "excerpt": [
+            "+REGISTRY_SCHEMA = \"quant-gate-b-run-registry/v1\"",
+            "+TERMINAL = {\"RUN_COMPLETED\", \"RUN_BLOCKED_TERMINAL\", \"FAILED_TERMINAL\"}",
+            "+class AuthorityError(RuntimeError):",
+            "+    pass",
+            "+def sha256_digest(b: bytes) -> str:",
+            "+    return \"sha256:\" + hashlib.sha256(b).hexdigest()"
+          ]
+        },
+        {
+          "path": "tests/test_gate_b_run_authority_m1_m3_repair.py",
+          "status": "added",
+          "additions": 540,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+from unittest import mock",
+            "+    assert spec and spec.loader",
+            "+runctl = load_module(\"quant_gate_b_runctl_r1\", ROOT / \"scripts\" / \"quant_gate_b_runctl.py\")",
+            "+RUN1 = \"gate-b-11111111-1111-4111-8111-111111111111\"",
+            "+RUN2 = \"gate-b-22222222-2222-4222-8222-222222222222\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "base": "ba510bd5e3077c7e29b35aef9cf45c98a5fd128c",
+      "head": "478735d5924df8bc79777b837e710c9083817512",
+      "expected_sha": [
+        "09dcf60e754a9d0d4e733b7582bb81350567fc5b",
+        "9500256c1bed1b93ca593994d5e186c6ec303b5e",
+        "478735d5924df8bc79777b837e710c9083817512"
+      ],
+      "returned_count": 3,
+      "total_commits": 3,
+      "ahead": 3,
+      "behind": 0,
+      "extra": [],
+      "missing": [],
+      "hidden_paths": [],
+      "missing_patches": [],
+      "archive_missing": [],
+      "files": [
+        {
+          "path": "handoff/BUILDER_GATE_B_V4_MATERIALIZATION_ACTIVATION_PRESTAGE_2026-09-21.md",
+          "status": "added",
+          "additions": 987,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+Current mission branch before this final replacement:",
+            "+    GATE_B = PASS",
+            "+    t0 = DECLARED",
+            "+and does not authorize real capital.",
+            "+3. governance/P0_HYBRID_EVENT_BASED_QUALIFICATION_AMENDMENT_2026-09-21.md",
+            "+5. governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_V4_MATERIALIZATION_ACTIVATION_PRESTAGE_MISSION_2026-09-21.md",
+          "status": "added",
+          "additions": 61,
+          "deletions": 0,
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE B V4 MATERIALIZATION / ACTIVATION PRESTAGE — 2026-09-21",
+            "+3. governance/P0_HYBRID_EVENT_BASED_QUALIFICATION_AMENDMENT_2026-09-21.md",
+            "+5. governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md",
+            "+- service failed/disabled;",
+            "+Prepare the exact mutation/activation plan needed to resolve ONLY those blockers and enter Gate B safely.",
+            "+- exact source/object authority for release materialization;"
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": "Partial collection only. No cursor advancement until all expected SHA are verified. No individual semantic adjudication claim."
+}
