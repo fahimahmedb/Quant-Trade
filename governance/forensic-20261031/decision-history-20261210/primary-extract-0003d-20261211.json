@@ -1,0 +1,786 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 326,
+      "ordinal": 1043,
+      "sha": "e470e3d2e9c85492f56b4413e00a495b88ad2518",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "src/quant/science/effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"\\nCONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\"\\n",
+            "-        for existing in payload.get(\"cohorts\", []):",
+            "-            if existing.get(\"cohort_id\") == cohort.cohort_id:",
+            "-                    raise ProtocolConflict(\"COHORT_ID_REUSED_WITH_DIFFERENT_PAYLOAD\")",
+            "+        stored_cohorts = list(payload.get(\"cohorts\", []))",
+            "+        for index, existing in enumerate(stored_cohorts):",
+            "+            if existing.get(\"cohort_id\") != cohort.cohort_id:",
+            "+                \"cohort_id\", \"ordinal\", \"first_entry_session\",",
+            "+                and cohort.matured",
+            "+                problems.extend(cohort_geometry_violations(cohort, calendar, config))",
+            "+                    raise ProtocolConflict(\";\".join(sorted(set(problems))))",
+            "+                stored_cohorts[index] = normalized"
+          ]
+        },
+        {
+          "path": "tests/test_first_vertical_science_effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    CONFIRMATORY_LOOK_ALREADY_CONSUMED,",
+            "+    def test_activated_cohort_can_mature_without_rewriting_frozen_identity(self):",
+            "+            store = CohortProtocolStore(Path(directory) / \"protocol.json\")",
+            "+            active = self._cohort(1, matured=False)",
+            "+            store.register_cohort(self.config, active, self.calendar)",
+            "+            self.assertFalse(store.cohorts()[0].matured)",
+            "+            matured = self._cohort(1, matured=True)",
+            "+            store.register_cohort(self.config, matured, self.calendar)",
+            "+            self.assertTrue(store.cohorts()[0].matured)",
+            "+            self.assertEqual(store.document()[\"protocol_hash\"], self.config.protocol_hash)",
+            "+    def test_zero_allocation_unresolved_d19_still_blocks_before_outcomes(self):",
+            "+        cohorts = list(self._eligible_cohorts())"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 327,
+      "ordinal": 1044,
+      "sha": "4a503eed81df6656d6aec856f8440b66c5c39943",
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21 (RESULT)",
+            "+# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21 (FINAL)",
+            "+PRIOR ACCESS-BLOCKED CHECKPOINT:",
+            "-## Repository convergence authority (as supplied by Blue, not independently re-derived)",
+            "+The prior blocked checkpoint is preserved in Git history. It established only that",
+            "+## 0. Repository authority",
+            "+`POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+BRANCH = operator/gate-b-target-host-read-only-rebind-2026-09-21",
+            "+`R1_HOST_TIME = PASS_FOR_RUN_RESERVATION_BINDING`",
+            "-Disposition inherited from Blue: `POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+`R2_RUNTIME = PASS_FOR_RUN_RESERVATION_BINDING`",
+            "+## 4. R3 — loaded systemd authority"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 328,
+      "ordinal": 1045,
+      "sha": "68e72392d8ee3db5cd099da43ef6c60a3ad8bd68",
+      "files": [
+        {
+          "path": "handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21`",
+            "+`handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_2026-09-21.md`",
+            "+`TARGET_HOST_READ_ONLY_REBIND = READY_FOR_BLUE_RUN_RESERVATION`",
+            "+Blue accepts the read-only rebind for the next authority step.",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = SATISFIED_FOR_CURRENT_HOST_REBIND",
+            "+TARGET_HOST_READ_ONLY_REBIND = PASS_FOR_RUN_RESERVATION",
+            "+TARGET_HOST_READY_FOR_RUN_RESERVATION = TRUE",
+            "+GATE_B_RUN_RESERVED = FALSE",
+            "+GATE_B_MUTATION_AUTHORIZED = FALSE",
+            "+GATE_B = NOT_STARTED",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+This is not Gate-B PASS and does not authorize target-host mutation."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 329,
+      "ordinal": 1046,
+      "sha": "590011ffb6aa79e01635a3137ce61d54705bc918",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## M2 — Research -> Economic admission boundary (2026-09-21)",
+            "+`M2_RESEARCH_ECONOMIC_BOUNDARY = GREEN`",
+            "+M1 (`src/quant/science/effect.py`, cohort protocol, method qualification) was",
+            "+already done and green (396 tests) at the start of this checkpoint; M1's status",
+            "+concurrent M1-hardening commit (`e470e3d`, \"harden M1 one-look and cohort",
+            "+maturation authority\", rebased onto during this checkpoint) raised the base",
+            "+`src/quant/science/effect.py` (`CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"...\"\\n",
+            "+CONFIRMATORY_LOOK_AUTHORITY_MISSING = \"...\"\\n` as one physical source line)",
+            "+that made the module fail to import (`SyntaxError: unexpected character after",
+            "+(split into two real lines; no semantic change) since it blocked the whole",
+            "+  `.transition()` calls). A passing lane now only reaches `VALIDATED`;",
+            "+  `protocol_id`/`protocol_hash`, `sample_id`/`cohort_ids`, the *sorted*"
+          ]
+        },
+        {
+          "path": "src/quant/factory/workers.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                # VALIDATED never auto-promotes to SHADOW here. The Research -> Economic",
+            "+                # after a durable CONTINUE + capital-order-eligible economic verdict."
+          ]
+        },
+        {
+          "path": "src/quant/integration/__init__.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The Research -> Economic admission boundary.",
+            "+that identity through ``quant.economics.decision.economic_gate`` and the durable",
+            "+``quant.economics.journal.EconomicAssessmentJournal``, and is the only place",
+            "+This package does not create a second scheduler, sizing authority, execution",
+            "+authority or ticket family; it only sits between ``quant.factory.workers`` and",
+            "+from .econ_bridge import ADMITTED, REFUSED, AdmissionOutcome, assess_and_admit",
+            "+from .forward_adapter import ForwardEvidenceIdentity, classify_effect_refusal"
+          ]
+        },
+        {
+          "path": "src/quant/integration/econ_bridge.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The Research -> Economic admission boundary, executable.",
+            "+    ScientificEffectArtifact (scientific effect authority)",
+            "+    -> economic_gate(...)                       (scientific effect -> verdict)",
+            "+    -> EconomicAssessmentJournal.record(...)     (durable, idempotent, conflict-fails-closed)",
+            "+authority, execution authority or ticket family, and it does not touch",
+            "+from __future__ import annotations",
+            "+from dataclasses import dataclass",
+            "+from typing import Any",
+            "+from ..economics.capacity import CapacityOutcome",
+            "+from ..economics.consistency import ResearchExecutionConsistency",
+            "+from ..economics.decision import EconomicVerdict, PortfolioInteraction, economic_gate",
+            "+from ..economics.journal import (AssessmentRecord, EconomicAssessmentJournal,"
+          ]
+        },
+        {
+          "path": "src/quant/integration/forward_adapter.py",
+          "patch_present": true,
+          "excerpt": [
+            "+The Economic admission boundary must not key its durable assessment identity",
+            "+dataset fingerprint, a growing ledger digest, or a caller-asserted boolean.",
+            "+``quant.science.effect.ScientificEffectArtifact`` already carries the exact",
+            "+scoped facts a scientific producer consumed: the frozen protocol/cohort",
+            "+``quant.science.effect.ForwardConfirmationReceipt``) the session seal and",
+            "+authority.",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+from dataclasses import asdict, dataclass",
+            "+from typing import Any",
+            "+from ..economics.fingerprint import canonical_json",
+            "+from ..economics.states import DELTA_COORDINATE_MISMATCH, DELTA_COORDINATE_UNRESOLVED"
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def economic_assessments(self) -> Path:",
+            "+        \"\"\"Durable Research -> Economic admission boundary journal.",
+            "+        ``quant.economics.journal.EconomicAssessmentJournal`` record; see",
+            "+        return self.var / \"economic_assessments.jsonl\""
+          ]
+        },
+        {
+          "path": "src/quant/science/effect.py",
+          "patch_present": true,
+          "excerpt": [
+            "-CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"\\nCONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\"\\n",
+            "+CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"",
+            "+CONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\""
+          ]
+        },
+        {
+          "path": "tests/test_m2_research_economic_boundary.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"M2: the Research -> Economic admission boundary.",
+            "+Covers the frozen topology's explicit pre-Desk gate",
+            "+NO_TRADE, and every assessment is idempotent-by-id and conflict-detecting.",
+            "+from __future__ import annotations",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.economics.consistency import ExecutionCostModel, ResearchExecutionConsistency",
+            "+from quant.economics.decision import EffectEstimate, PortfolioInteraction",
+            "+from quant.economics.journal import AssessmentConflict, EconomicAssessmentJournal",
+            "+from quant.economics.recipe import MEUEResult",
+            "+from quant.economics.states import ("
+          ]
+        }
+      ]
+    },
+    {
+      "line": 330,
+      "ordinal": 1047,
+      "sha": "5041df45da2d586c22deef4d8e5fab2487509ac9",
+      "files": [
+        {
+          "path": "handoff/SUPERSEDED_GATE_B_RUN_RESERVATION_BRANCH_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+That tree contains the latest Blue target-host reception authority but does NOT contain",
+            "+the accepted final F11/run-authority implementation bytes",
+            "+(`scripts/quant_gate_b_runctl.py`).",
+            "+Therefore this branch MUST NOT be used for Gate-B run reservation or activation",
+            "+authority execution.",
+            "+`blue/gate-b-run-reservation-host-relay-preseal-2026-09-21`",
+            "+No Gate-B run was reserved on this superseded branch.",
+            "+No authority registry was modified.",
+            "+No activation was sealed or consumed."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 331,
+      "ordinal": 1048,
+      "sha": "5f4efaf842410b16094f7aa65bfb11a61b681cc4",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B RUN RESERVATION / HOST-RELAY PRESEAL MISSION — 2026-09-21",
+            "+`blue/gate-b-run-reservation-host-relay-preseal-2026-09-21`",
+            "+`blue/gate-b-f11-final-integration-2026-09-21@4f26c1f015efb8c3530aeba8b3f87a81b0361a3f`",
+            "+This base is intentional because it contains the accepted final F11/run-authority",
+            "+Latest target-host read-only evidence remains external immutable authority and MUST be",
+            "+`operator/gate-b-target-host-read-only-rebind-2026-09-21@4a503eed81df6656d6aec856f8440b66c5c39943`",
+            "+V4_ACTIVATION_PRESTAGE = READY",
+            "+TARGET_HOST_READ_ONLY_REBIND = READY_FOR_BLUE_RUN_RESERVATION",
+            "+GATE_B_RUN_RESERVED = FALSE",
+            "+ACTIVATION_SEALED = FALSE",
+            "+GATE_B_MUTATION_AUTHORIZED = FALSE",
+            "+GATE_B = NOT_STARTED"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 332,
+      "ordinal": 1049,
+      "sha": "e117ddda2b20669f98419761e09490f30885d59e",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+When the cloud preparation is complete and all required exact-head CI gates are green,",
+            "+`handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_2026-09-21.md`",
+            "+Do NOT add a new production executable or alternate run-authority implementation merely to",
+            "+terminal blocker. Return:",
+            "+`GATE_B_RUN_RESERVATION_PRESEAL = WAITING_FOR_EXACT_HEAD_CI`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 333,
+      "ordinal": 1050,
+      "sha": "e8b9ff266c677b43fff3c5a6a0d0e1a4229512db",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  FILLS -> BOOK authority (`run_lane_entry`/`run_lane_scheduled_exit`),",
+            "+  mechanics for both); an unrecognised phase raises `UnknownExecutionPhase`",
+            "+  `LaneSizeResult`: `FINAL_SIZE = min(economic_margin_notional,",
+            "+`src/quant/economics/journal.py::AssessmentRecord` gained two fields:",
+            "+`margin_of_safety` directly from `EconomicVerdict.margin_of_safety` -- the",
+            "+exact number `econ_bridge.assess_and_admit` already computes at its",
+            "+paths in `econ_bridge.py` now pass `strategy_id`). Added",
+            "+`EconomicAssessmentJournal.latest_for_strategy(strategy_id)` (most recent",
+            "+`assessment_id`, not by strategy. `desk.economic_size.LaneEconomicAdmission.",
+            "+to `book/ledger.py` only, mirroring `economics.journal.AssessmentConflict`.**",
+            "+already applied, compares it: matching fingerprint stays the existing",
+            "+idempotent no-op, mismatched fingerprint raises the new `FillConflict`"
+          ]
+        },
+        {
+          "path": "schemas/book_state.schema.json",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"operation_fingerprints\": {",
+            "+      \"additionalProperties\": {",
+            "+        \"type\": \"string\"",
+            "+      },",
+            "+      \"type\": \"object\"",
+            "+    },"
+          ]
+        },
+        {
+          "path": "src/quant/book/ledger.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import hashlib",
+            "+    Mirrors ``quant.economics.journal.AssessmentConflict``: two different",
+            "+    fill arriving under an id already applied is a conflict, not a silent",
+            "+    def __init__(self, operation_id: str, existing_fingerprint: str, new_fingerprint: str):",
+            "+            \"under an operation id already recorded\")",
+            "+def _fill_fingerprint(symbol: str, quantity: float, price: float, cost: float,",
+            "+    \"\"\"A deterministic semantic fingerprint of one fill's economic content.",
+            "+    the same economic event if this fingerprint also matches; a mismatch",
+            "+        (symbol/quantity/price/cost/date/strategy) raises :class:`FillConflict`",
+            "+                raise FillConflict(operation_id, existing_fingerprint, fingerprint)"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from ..economics.consistency import AdvReference",
+            "+from ..economics.journal import EconomicAssessmentJournal",
+            "+from ..economics.sizing import MarginSizingRule, compute_final_size",
+            "-from .execution import ExecutionModel",
+            "+from .economic_size import (OUTCOME_BOOKED, LaneEconomicAdmission,",
+            "+from .execution import RESEARCH_ONE_WAY_COST_BPS, ExecutionModel",
+            "+                 assessment_journal: EconomicAssessmentJournal | None = None,",
+            "+        # --- M3 SIZE splice onto the M2 Research -> Economic boundary -------",
+            "+        # The Economic-admitted, durable ``AssessmentRecord`` for a strategy",
+            "+        # to size that strategy's lane; see ``economic_size.py``'s M2",
+            "+        # one constructed directly by a test or demo without ever passing",
+            "+        self.assessment_journal = assessment_journal or EconomicAssessmentJournal("
+          ]
+        },
+        {
+          "path": "src/quant/desk/economic_size.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"M3 — Economic SIZE -> independent RISK -> FILLS -> BOOK.",
+            "+    Economic-admitted SHADOW opportunity",
+            "+    -> Economic SIZE            (economics.sizing.compute_final_size)",
+            "+    -> pre-size cost check       (economics.consistency.verify_research_cost_consistency)",
+            "+    -> post-size/pre-fill check  (economics.consistency.verify_post_size_participation_consistency)",
+            "+    -> ExecutionModel.fill       (desk.execution.ExecutionModel, sole fill authority)",
+            "+``quant.economics.journal``) has landed on this branch. Its durable output is",
+            "+an ``economics.journal.AssessmentRecord``, and the record now carries both",
+            "+``EconomicAssessmentJournal.latest_for_strategy``).",
+            "+:class:`LaneEconomicAdmission` is built from that real durable record via",
+            "+:meth:`LaneEconomicAdmission.from_assessment_record` (``desk.desk.CapitalDesk``",
+            "+themselves and never call ``economic_gate``/the journal directly — that"
+          ]
+        },
+        {
+          "path": "src/quant/desk/execution.py",
+          "patch_present": true,
+          "excerpt": [
+            "+#: Execution phases this one authority supports. Both are the same model,",
+            "+#: open under the causal timeline already documented above. ``SCHEDULED_EXIT``",
+            "+#: already determined must close, at that predetermined session's open. This",
+            "+            raise UnknownExecutionPhase("
+          ]
+        },
+        {
+          "path": "src/quant/economics/consistency.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    ``economics.capacity`` already applies to the SIZE-time liquidity",
+            "+    def violations(self) -> list[str]:",
+            "+    def valid(self) -> bool:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+    #: already reflecting rounding/minimum-order transforms if any were",
+            "+    def adv_valid(self) -> bool:",
+            "+    def implied_participation(self) -> float:",
+            "+    def ceiling(self) -> float:",
+            "+    def violations(self) -> list[str]:",
+            "+    def consistent(self) -> bool:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+def verify_post_size_participation_consistency("
+          ]
+        },
+        {
+          "path": "src/quant/economics/journal.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    #: consumers (M3 SIZE) can look up \"the durable assessment for strategy",
+            "+    #: ``EconomicVerdict.margin_of_safety`` at the moment of assessment, so",
+            "+    #: M3 SIZE can size a lane from the same number Economic already computed",
+            "+    #: when the verdict itself carried no margin (gate stopped before it was",
+            "+    def latest_for_strategy(self, strategy_id: str) -> dict[str, Any] | None:",
+            "+        re-deriving admission from a live ``EconomicVerdict`` (which SIZE",
+            "+        never sees directly), it reads the durable record M2 already wrote."
+          ]
+        },
+        {
+          "path": "src/quant/economics/sizing.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"\"\"M3 SIZE authority — the one place ``FINAL_SIZE`` is computed.",
+            "+        economic_margin_notional = MarginSizingRule(...)",
+            "+        FINAL_SIZE = min(economic_margin_notional, desk_lifecycle_cap_notional)",
+            "+    Economic owns opportunity sizing; the lifecycle capital fraction is only a",
+            "+    ``[0, max_fraction]``, ``economic_margin_notional`` is never negative, so",
+            "+    size the economic margin did not authorize: a zero economic margin makes",
+            "+    economic_fraction: float",
+            "+    economic_margin_notional: float",
+            "+    def zero_size(self) -> bool:",
+            "+    def lifecycle_cap_binding(self) -> bool:",
+            "+        \"\"\"True when the lifecycle ceiling, not the economic margin, decided size.\"\"\"",
+            "+        return self.desk_lifecycle_cap_notional < self.economic_margin_notional"
+          ]
+        },
+        {
+          "path": "src/quant/integration/econ_bridge.py",
+          "patch_present": true,
+          "excerpt": [
+            "-            code_sha=code_sha)",
+            "+            code_sha=code_sha, strategy_id=strategy_id)",
+            "-        code_sha=code_sha)",
+            "+        code_sha=code_sha, strategy_id=strategy_id)"
+          ]
+        },
+        {
+          "path": "tests/test_m3_size_risk_fills_book.py",
+          "patch_present": true,
+          "excerpt": [
+            "+``quant.economics.journal``). Most tests here still build a",
+            "+``LaneEconomicAdmission`` by hand (the standalone ``economic_size`` module",
+            "+from __future__ import annotations",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.book.ledger import FillConflict, Ledger",
+            "+from quant.dataplane.panel import PricePanel",
+            "+from quant.desk.economic_size import (LaneEconomicAdmission, OUTCOME_BOOKED,",
+            "+                                      OUTCOME_NO_TRADE, OUTCOME_VETOED,",
+            "+from quant.desk.execution import ExecutionModel, PHASE_ENTRY, PHASE_SCHEDULED_EXIT",
+            "+from quant.desk.risk import RiskLimits"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 334,
+      "ordinal": 1051,
+      "sha": "233758d7dceb34d6dbbeae8140d9eec3a9a11dcc",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B RUN RESERVATION / HOST-RELAY PRESEAL — 2026-09-21",
+            "+Branch: `blue/gate-b-run-reservation-host-relay-preseal-2026-09-21`",
+            "+Mission-head CI: `35637245376` on `SEC P0 pre-t0 gate` — **status observed: `in_progress`** at last check.",
+            "+`GATE_B_RUN_RESERVATION_PRESEAL = WAITING_FOR_EXACT_HEAD_CI`",
+            "+This is NOT a Gate-B defect, host defect, or F11 reopen. All read-only preparation below",
+            "+## 1. External authority chain (verified)",
+            "+`scripts/quant_gate_b_runctl.py` (1162 lines) at mission HEAD provides the accepted",
+            "+  attempt number, or any other non-terminal run already mutating the same host.",
+            "+  activation JSON matches schema `quant-gate-b-activation/v1` and the reservation exactly,",
+            "+  then appends `ACTIVATION_SEALED`. **Not called in this mission.**",
+            "+## 3. Authority-storage binding (candidate, host-relay-verified before use)",
+            "+RUN_AUTHORITY_PARENT   = /var/lib/quant-p0-qualification/gate-b-authority"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 335,
+      "ordinal": 1052,
+      "sha": "26d8bb0f6e4840cd6976175888071b4623cb8f8c",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Mission-head CI: `35637245376` on `SEC P0 pre-t0 gate` — **status observed: `in_progress`** at last check.",
+            "+Mission-head CI: `35637245376` on `SEC P0 pre-t0 gate`, head_sha `e117ddda2b20669f98419761e09490f30885d59e` — **status: `completed` / conclusion: `success`** (confirmed on recheck).",
+            "-`GATE_B_RUN_RESERVATION_PRESEAL = WAITING_FOR_EXACT_HEAD_CI`",
+            "-This is NOT a Gate-B defect, host defect, or F11 reopen. All read-only preparation below",
+            "+All read-only preparation below is complete. The host-relay command block in section 4 is",
+            "-`GATE_B_RUN_RESERVATION_PRESEAL = WAITING_FOR_EXACT_HEAD_CI`",
+            "-and the owner may run the section 4 command block on the actual target host. If CI resolves",
+            "-`GATE_B_RUN_RESERVATION_PRESEAL = BLOCKED_MISSION_EXACT_HEAD_CI_FAILURE` and the host relay",
+            "+The owner may now run the section 4 command block on the actual target host. All fields in",
+            "+reservation output from the host relay; this mission does not seal or consume any"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 336,
+      "ordinal": 1053,
+      "sha": "5ea73f3ff3b29242c56073ca2cf4e7bde645c143",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B RUN RESERVATION RECEPTION — 2026-09-21",
+            "+## 0. Received authoritative host reservation",
+            "+accepted executable authority checkout:",
+            "+No alternate Gate-B authority history was reported by the pre-check.",
+            "+## 1. Revocation authority initialization",
+            "+gate-b-host-relay-preseal-2026-09-21-initial-epoch",
+            "+## 2. Exact reservation",
+            "+The accepted append-only registry then created exactly one reservation:",
+            "+GATE_B_RUN_ID =",
+            "+gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+GATE_B_ATTEMPT_NUMBER = 1",
+            "+RUN_RESERVATION_DIGEST ="
+          ]
+        }
+      ]
+    },
+    {
+      "line": 337,
+      "ordinal": 1054,
+      "sha": "698bfaef347477bbfac154cfd7752ea4fdfe3da4",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B ACTIVATION SEAL / HOST-RELAY MISSION — 2026-09-21",
+            "+`blue/gate-b-activation-seal-host-relay-2026-09-21`",
+            "+`blue/gate-b-run-reservation-host-relay-preseal-2026-09-21@5ea73f3ff3b29242c56073ca2cf4e7bde645c143`",
+            "+This mission begins AFTER the one real append-only Gate-B reservation already exists.",
+            "+## 1. Exact reserved run authority",
+            "+The ONLY current Gate-B run is:",
+            "+GATE_B_RUN_ID =",
+            "+gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+GATE_B_ATTEMPT_NUMBER = 1",
+            "+RUN_RESERVATION_DIGEST =",
+            "+gate-b-host-relay-preseal-2026-09-21-initial-epoch",
+            "+Authority storage:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 338,
+      "ordinal": 1055,
+      "sha": "1624b534866b798dcfa05198f348af46b7d81941",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## M4 — durable Learning processed-id/payload-digest authority, wired end to end (2026-09-21)",
+            "+  `KILL` kind, since `economic_gate`'s `KILL` verdict is a real M2 outcome",
+            "+  replay with a different digest raises `LearningConflict` and leaves the",
+            "+  outcome, keyed by the same identity the boundary already computed",
+            "+  `DELTA_COORDINATE_UNRESOLVED`/`_MISMATCH`) -> `ECONOMIC_ASSESSMENT`;",
+            "+  resolved `NO_TRADE` -> `NO_TRADE`; resolved `KILL` -> `KILL`; resolved",
+            "+  `CONTINUE` (eligible or development-signal-only) -> `ECONOMIC_ASSESSMENT`.",
+            "+  `LaneDecisionCard` (`OUTCOME_NO_TRADE` -> `NO_TRADE`, `OUTCOME_VETOED` ->",
+            "+  `INSUFFICIENT_CLUSTER_INFORMATION` in `quant.science.effect`) is recorded",
+            "+  literal `INSUFFICIENT` action, so `economic_size.py` only ever emits",
+            "+  `NO_TRADE`/`RISK_VETO`/`BOOKED`.",
+            "+  below, the same deferral already on record for M3)."
+          ]
+        },
+        {
+          "path": "src/quant/clock.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from .learning.durable import RESEARCH_RESULT, DurableOutcomeStore  # noqa: E402",
+            "+        # M4: the durable Learning processed-id/payload-digest authority,",
+            "+            # The durable authority backs this specific Research terminal",
+            "+            # cap. ``ticket_id`` is the scientific identity already scoped to",
+            "+            # the frozen research cohort (``workers.run_lane``), so replaying"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from ..learning.durable import DurableOutcomeStore",
+            "+        # M4: the durable Learning processed-id/payload-digest authority for"
+          ]
+        },
+        {
+          "path": "src/quant/desk/economic_size.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from ..learning.durable import BOOKED as LEARNING_BOOKED",
+            "+from ..learning.durable import DurableOutcomeStore",
+            "+from ..learning.durable import NO_TRADE as LEARNING_NO_TRADE",
+            "+from ..learning.durable import RISK_VETO as LEARNING_RISK_VETO",
+            "+#: The science-side ``INSUFFICIENT_CLUSTER_INFORMATION`` outcome is recorded",
+            "+    OUTCOME_NO_TRADE: LEARNING_NO_TRADE, OUTCOME_VETOED: LEARNING_RISK_VETO,",
+            "+def _record_lane_outcome(learning: DurableOutcomeStore | None, card: \"LaneDecisionCard\",",
+            "+def _terminal(card: \"LaneDecisionCard\", learning: DurableOutcomeStore | None, phase: str,",
+            "-        return card.stop(OUTCOME_NO_TRADE, \"ECONOMIC_ADMISSION_NOT_CAPITAL_ORDER_ELIGIBLE\",",
+            "+        return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE, \"ECONOMIC_ADMISSION_NOT_CAPITAL_ORDER_ELIGIBLE\",",
+            "-        return card.stop(OUTCOME_NO_TRADE, *size.reason_codes)",
+            "+        return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE, *size.reason_codes)"
+          ]
+        },
+        {
+          "path": "src/quant/integration/econ_bridge.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from ..economics.states import CONTINUE, ORDER_ELIGIBILITY_PORTFOLIO_CONSIDERATION_ELIGIBLE",
+            "+from ..economics.states import (CONTINUE, KILL, NO_TRADE,",
+            "-from ..science.effect import ForwardConfirmationReceipt, ScientificEffectArtifact",
+            "+from ..learning.durable import DurableOutcomeStore",
+            "+from ..learning.durable import ECONOMIC_ASSESSMENT as LEARNING_ECONOMIC_ASSESSMENT",
+            "+from ..learning.durable import INSUFFICIENT as LEARNING_INSUFFICIENT",
+            "+from ..learning.durable import KILL as LEARNING_KILL",
+            "+from ..learning.durable import NO_TRADE as LEARNING_NO_TRADE",
+            "+from ..science.effect import (STRUCTURAL_INSUFFICIENT, ForwardConfirmationReceipt,",
+            "+def _record_admission_outcome(learning: DurableOutcomeStore | None, *, assessment_id: str,",
+            "+    ``processed_id`` is the assessment/refusal identity the boundary already",
+            "+        # (\"INSUFFICIENT_CLUSTER_INFORMATION\" in ``quant.science.effect``) --"
+          ]
+        },
+        {
+          "path": "src/quant/learning/__init__.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from .durable import (BOOKED, ECONOMIC_ASSESSMENT, INSUFFICIENT, KILL, KINDS,",
+            "+                      NO_TRADE, REJECTION_COUNTERFACTUAL, RESEARCH_RESULT,",
+            "+          \"payload_digest\", \"KINDS\", \"RESEARCH_RESULT\", \"ECONOMIC_ASSESSMENT\",",
+            "+          \"NO_TRADE\", \"KILL\", \"RISK_VETO\", \"BOOKED\", \"INSUFFICIENT\", \"SHADOW_EXECUTION_FACT\","
+          ]
+        },
+        {
+          "path": "src/quant/learning/durable.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"The durable Learning processed-id / payload-digest idempotence authority.",
+            "+authority: once 200 later lessons have been appended, replaying an old",
+            "+This module is the general permanent authority for every other Learning",
+            "+outcome the frozen M4 milestone names: Research results, Economic/Desk",
+            "+terminal outcomes (``NO_TRADE``, ``RISK_VETO``, ``BOOKED``, ``INSUFFICIENT``),",
+            "+linkage. It follows the same operation-id replay guard shape already used by",
+            "+primitives every other durable store in the repository already uses.",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+import json",
+            "+from dataclasses import dataclass, field",
+            "+from pathlib import Path"
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def learning_outcomes(self) -> Path:",
+            "+        \"\"\"Durable Learning processed-id/payload-digest idempotence authority.",
+            "+        ``lessons`` unsuitable as an idempotence authority on its own: a"
+          ]
+        },
+        {
+          "path": "tests/test_learning_durable.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"M4: durable Learning processed-id / payload-digest idempotence authority.",
+            "+outcomes (NO_TRADE, VETO, BOOKED, INSUFFICIENT) surviving >200 later entries",
+            "+M2 (Economic assessment persistence) and M3 (fills/Book) are assumed to exist",
+            "+shapes already in the repository (``OpportunityTicket.stage_trace`` entries,",
+            "+from __future__ import annotations",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.book.ledger import Ledger",
+            "+from quant.dataplane.panel import PricePanel",
+            "+from quant.desk.economic_size import (LaneEconomicAdmission, OUTCOME_BOOKED,",
+            "+from quant.desk.execution import ExecutionModel"
+          ]
+        },
+        {
+          "path": "tests/test_vertical_e2e.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    -> economic_size.run_lane_entry (M3: SIZE -> RISK -> FILLS -> BOOK)",
+            "+scheduler; the last class in this file asserts that no such second authority",
+            "+tests can make a real network request or claim real-capital authority.",
+            "+from __future__ import annotations",
+            "+import ast",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.book.ledger import Ledger",
+            "+from quant.dataplane.panel import PricePanel",
+            "+from quant.desk.economic_size import (LaneEconomicAdmission, OUTCOME_BOOKED,",
+            "+                                      OUTCOME_NO_TRADE, OUTCOME_VETOED, run_lane_entry)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 339,
+      "ordinal": 1056,
+      "sha": "5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df",
+      "files": [
+        {
+          "path": "handoff/BUILDER_POST_P0_FIRST_VERTICAL_SHADOW_LOOP_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+SELECTIVE_IMPORT_MANIFEST_VERIFIED = TRUE",
+            "+  files in governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md §2-4",
+            "+  import cleanly -- committed/pushed at 2bc80e4, restated in STATE.md's",
+            "+IMPORTED_SOURCE_SHA_FORWARD  = 83521dbfdd90027c90d04adfb7d814593c2355c5",
+            "+IMPORTED_SOURCE_SHA_ECONOMIC = 35dff27b8fac53618da434ee6d31febbddcc0e69",
+            "+  (parallel/claude-economic-v2-2026-09-20)",
+            "+IMPORTED_FILE_BLOB_MAP = governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md",
+            "+  forward_recorder + the full science/ package from IMPORTED_SOURCE_SHA_FORWARD;",
+            "+  the full economics/ package, 19 files, from IMPORTED_SOURCE_SHA_ECONOMIC).",
+            "+  (src/quant/science/effect.py: assemble_form4_effect, cohort accumulation/",
+            "+  registration, one-look quarantine, component construction, G/concentration",
+            "+  except for the import this checkpoint added -- STRUCTURAL_INSUFFICIENT is"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 340,
+      "ordinal": 1057,
+      "sha": "3f063b7af053b788e66bde4bea27e0848ddf55ea",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B ACTIVATION SEAL / HOST-RELAY — 2026-09-21",
+            "+Branch: `blue/gate-b-activation-seal-host-relay-2026-09-21`",
+            "+Mission-head CI: `35639080368` on `SEC P0 pre-t0 gate`, head_sha `698bfaef347477bbfac154cfd7752ea4fdfe3da4` —",
+            "+`GATE_B_ACTIVATION_SEAL_PREP = WAITING_FOR_EXACT_HEAD_CI`",
+            "+Not a Gate-B defect, host defect, or reservation reopen. All read-only preparation below is",
+            "+## 1. Exact reserved run authority (verified, not re-reserved)",
+            "+GATE_B_RUN_ID = gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+GATE_B_ATTEMPT_NUMBER = 1",
+            "+RUN_RESERVATION_DIGEST = sha256:97dac3e09e453dae189111c6f6d014aa2b426dea532bae6ae51de016c37ed8bc",
+            "+REVOCATION_REFERENCE = gate-b-host-relay-preseal-2026-09-21-initial-epoch",
+            "+Authority storage:",
+            "+/var/lib/quant-p0-qualification/gate-b-authority"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 341,
+      "ordinal": 1058,
+      "sha": "be7b0ed33b79bcb2ebb9b7cbe5d86d6e8ef233c4",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-`GATE_B_ACTIVATION_SEAL_PREP = WAITING_FOR_EXACT_HEAD_CI`",
+            "-Not a Gate-B defect, host defect, or reservation reopen. All read-only preparation below is",
+            "+All read-only preparation is complete and the host-seal relay in section 8 is cleared to",
+            "-`GATE_B_ACTIVATION_SEAL_PREP = WAITING_FOR_EXACT_HEAD_CI`",
+            "-broader Blue envelope, host-seal relay script) is complete and durable. Once CI 35639080368",
+            "+The owner may now run the section 8 command block on the actual target host. It will abort",
+            "+authority-storage identity, registry head, reservation, revocation epoch) has drifted."
+          ]
+        }
+      ]
+    }
+  ]
+}
