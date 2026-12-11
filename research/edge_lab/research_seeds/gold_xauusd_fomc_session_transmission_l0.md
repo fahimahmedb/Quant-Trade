@@ -186,4 +186,27 @@ L’objectif de ce point est de juger la couverture des connaissances et des sou
 
 Les traces GitHub disponibles sont [l’examen des ressources académiques](https://github.com/fahimahmedb/Quant-Trade/commit/eae8dd6e823cff1a13e3409039739b823f74ca88) à 01 h 09 et [la cartographie par horizon](https://github.com/fahimahmedb/Quant-Trade/commit/f492ea969fc40dbea8eb01d0214ac056089e4697) à 01 h 19, heure de Paris. L’inventaire contient déjà macroéconomie, taux, change, volatilité, options, marchés à terme et physique, microstructure, flux, positionnement, banques centrales, géopolitique et méthodes quantitatives. Les observations et limites figurent dans les sections précédentes.
 
-Verdict provisoire. Cette couverture suffit pour orienter une recherche. La pertinence d’une ressource précise dépend de la décision, de l’horizon, de l’information indépendante qu’elle apporte et du moment où elle devient disponible. La question ouverte porte notamment sur les règles de livraison et d’importation, la datation des observations et les stratégies académiques effectivement transposables à l’or.
+L’[inventaire des ressources pour l’or et XAU/USD](./gold_xauusd_inventaire_ressources.md) rassemble **117 entrées dans 13 rubriques**, avec 152 liens distincts dans les fiches. Chaque entrée précise l’horizon, l’usage sur l’or et l’accès à une source, une méthode ou un outil. Cette couverture suffit pour retrouver les ressources des douze usages ci-dessous, de la séance au régime de long terme. L’examen du journal antérieur au commit `f492ea969fc40dbea8eb01d0214ac056089e4697` montre concrètement ce qui manquait dans sa cartographie. Les termes VWAP, Footprint, Volume Profile et Bollinger y étaient absents et disposent maintenant chacun d’une fiche.
+
+### Vérification de l’inventaire publié
+
+Les douze questions de consultation ont été choisies avant la rédaction des fiches. Sur la révision GitHub `2edb293249bf1870a1f930727ef90fc81ef3a637`, le contrôle a retrouvé pour chacune les liens attendus dans les rubriques appropriées, avec un horizon et un usage explicites. Le comptage du Markdown redonne 117 titres distincts, 13 rubriques et 152 adresses distinctes dans les fiches. Les liens vers un guide ou un catalogue désignent le point d’accès public du fournisseur. Un historique sous licence doit être obtenu auprès de ce fournisseur.
+
+| Question de consultation | Ressources retrouvées |
+| --- | --- |
+| Prix d’une once à Londres et à New York | LBMA Gold Price AM/PM et spécifications GC |
+| Prix et calendrier d’un future or à Shanghai | Contrat AU et calendrier SHFE |
+| Surprise CPI et taux anticipés avant la Fed | BLS CPI, consensus Reuters, CME FedWatch |
+| Taux réel, devise de cotation et comparaison en euros | DFII10, DXY et références de change BCE |
+| Comparer risque or à 30 jours et échéances courtes | Cboe GVZ, CME Gold CVOL et options hebdomadaires |
+| Lire la tendance, une cassure et l’amplitude | Tendance, canaux de Donchian, ATR et bandes de Bollinger |
+| Localiser prix et volumes autour d’une annonce | VWAP ancré, profil de volume et profondeur COMEX |
+| Distinguer pression exécutée et liquidité affichée | Transactions par niveau dans Sierra Chart et liquidité affichée dans Bookmap |
+| Retrouver flux d’ETF et positions déclarées | World Gold Council et rapport CFTC désagrégé |
+| Relier terme, stocks livrables et demande officielle | Guide LBMA, stocks et livraisons CME, réserves officielles WGC |
+| Retrouver supports de formation et réplication | MIT Sloan, Duke ECON 883 et programmes de réplication NYU |
+| Rejouer les prix et les barrières du produit | Rejeu événementiel, documents émetteur HSBC et mesures du journal OR |
+
+Cinq vérifications supplémentaires portent sur le contenu des fiches. GVZ et Gold CVOL visent chacun 30 jours et sont rattachés respectivement aux options sur GLD et aux options sur futures or. La fiche COT donne le mardi comme date habituelle de position et le vendredi comme date habituelle de diffusion. Les fiches de carnet séparent transactions exécutées et liquidité affichée. La fiche de rejeu distingue la référence de désactivation et le prix observable du turbo. Ces contrôles évaluent le répertoire. La valeur prédictive d’une source se mesure dans une étude distincte.
+
+Pour la rédaction, le [guide officiel de GPT‑6.2](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra) recommande de spécifier le livrable et d’en vérifier l’achèvement. OpenAI publie une progression de 6,2 points de GPT‑6.2 Astra face à GPT‑6 Astra sur [GDPval v2](https://openai.com/index/introducing-gpt-6-2-astra-sol/), un benchmark interne de travaux professionnels. [FinSearchComp, ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d42358702dff82e1436550a05ade260-Abstract-Conference.html) évalue la recherche financière sur 635 questions élaborées avec 70 experts. Le choix de vérifier les fiches sur des usages concrets de l’or est propre à ce projet.
