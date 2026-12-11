@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "status": "GROUP_COLLECTION_COMPLETE_SEMANTIC_REVIEW_PENDING",
+  "status": "GROUP_DECISION_REVIEW_COMPLETE_SELECTED_PRIMARY_EVIDENCE",
   "source_head": "74cda87fa912f189e5791557e4e08f1019b087c4",
   "source_index": "02-20260921-20261010.csv",
   "source_index_blob": "d7055642d4e720d21956899c9248186b5a692160",
@@ -648,7 +648,9 @@
             "+Normative repair authority:"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_GOVERNANCE",
+      "semantic_observation": "Hybrid authority does not imply host authorization; parallel Gate B preparation; F1 schema repair promotion, F5 host feasibility only; F11 and economic/science blockers routed; auxiliary AI policy and stale routing repairs are governance, not independent code/test proof."
     },
     {
       "id": 2,
@@ -964,7 +966,9 @@
             "+RUN2 = \"gate-b-22222222-2222-4222-8222-222222222222\""
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+      "semantic_observation": "Runctl and deployed-byte verifier construction, merge of M1–M3 and M4, exact freshness failure after merge then refreshed green. Subsequent F11 lock-path defect, bounded repair and parent-path closure candidate, independent review dispatched only."
     },
     {
       "id": 3,
@@ -1052,7 +1056,9 @@
             "+        (self.repo / \"deploy\" / \"unit.service\").write_text(\"[Service]\\nExecStart=/bin/true\\n\")"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_M4_REPAIR",
+      "semantic_observation": "M4 deployed-byte verifier iterations address symlink/object-store/replace-ref and environment authority; several archived failures; final handoff green does not supersede independent candidate scope."
     },
     {
       "id": 4,
@@ -1132,7 +1138,9 @@
             "+        self.registry = runctl.Registry(self.registry_path, ROOT)"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+      "semantic_observation": "A1–A10 repaired matrix reported green, but new F11 object-identity flaw independently reproduced; repository BLOCK, no target activation."
     },
     {
       "id": 5,
@@ -1259,7 +1267,9 @@
             "+Fix only the authoritative Gate-B evidence-schema false-PASS defect and provide"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_SCHEMA_REPAIR",
+      "semantic_observation": "F1 false-PASS schema repaired, positive fixture and discriminants; independent report confirms D1–D7 rejected and retained controls. Structural correctness does not verify actual evidence bytes or host state."
     },
     {
       "id": 6,
@@ -1311,7 +1321,9 @@
             "+ROUTE2_PRODUCTION_TESTABILITY_WORK_REQUIRED = NOT_YET_PROVEN_REQUIRED"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_F5_HOST_FEASIBILITY",
+      "semantic_observation": "Reported target-host read-only feasibility closes route selection only; earlier attempts blocked; raw restricted evidence not recovered here; no firewall/service change or Gate B execution."
     },
     {
       "id": 7,
@@ -1388,7 +1400,9 @@
             "+RUN2 = \"gate-b-22222222-2222-4222-8222-222222222222\""
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_M1_M3_REPAIR",
+      "semantic_observation": "Durable full writes, post-lock freshness and exact run/activation binding; negative controls and handoff. No proof transferable until integration/recheck."
     },
     {
       "id": 8,
@@ -1439,7 +1453,9 @@
             "+- exact source/object authority for release materialization;"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_PRESTAGE",
+      "semantic_observation": "V4 materialization activation preparation only; no target mutation."
     },
     {
       "id": 9,
@@ -1489,7 +1505,9 @@
             "+2. `governance/P0_HYBRID_EVENT_BASED_QUALIFICATION_AMENDMENT_2026-09-21.md`"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_READ_ONLY_HOST_PREFLIGHT",
+      "semantic_observation": "Historical report: V4 absent, V3 failed/disabled; no independently recovered host bytes or current host inference."
     },
     {
       "id": 10,
@@ -1539,7 +1557,9 @@
             "+- schema path allowing false PASS;"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_PREACTIVATION_AUDIT",
+      "semantic_observation": "Independent F1 false-PASS reproduction: overall PASS could coexist with independent FAIL, missing CI and UNKNOWN/REAL_DEFECT artifacts; operational evidence remains unsealed."
     },
     {
       "id": 11,
@@ -1589,7 +1609,9 @@
             "+7. governance/BLUE_P0_FINGERPRINT_AND_SOURCE_CALENDAR_BINDING_2026-09-21.md"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_GATE_C_PRESTAGE",
+      "semantic_observation": "Prospective event plan only, no t0 or live interval."
     },
     {
       "id": 12,
@@ -1639,7 +1661,9 @@
             "+- terminal-failure / retry contamination checks;"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_RECEPTION_PRESTAGE",
+      "semantic_observation": "Prepare evidence reception, not acceptance."
     },
     {
       "id": 13,
@@ -1689,7 +1713,9 @@
             "+reproducible Gate-B lifecycle campaign that:"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_SANITIZATION_PRESTAGE",
+      "semantic_observation": "Offline lifecycle sanitization preparation; no target lifecycle test."
     },
     {
       "id": 14,
@@ -1739,7 +1765,9 @@
             "+- globally unique GATE_B_RUN_ID allocation rule;"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_AUTHORITY_PRESTAGE",
+      "semantic_observation": "Define run authority and evidence retention; no implementation implied."
     },
     {
       "id": 15,
@@ -1788,7 +1816,9 @@
             "+- systemctl lifecycle changes;"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_F5_PRELIMINARY",
+      "semantic_observation": "Initial host feasibility report; later evidence closure separate."
     },
     {
       "id": 16,
@@ -1838,7 +1868,9 @@
             "+3. `handoff/BUILDER_GATE_B_RUN_AUTHORITY_RETENTION_PRESTAGE_2026-09-21.md`"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_INDEPENDENT_AUTHORITY_BLOCK",
+      "semantic_observation": "Independent review identifies M1 partial write, M2/M3 stale pre-lock time/binding and M4 Git indirection; archived CI success cannot overturn technical BLOCK."
     },
     {
       "id": 17,
@@ -1888,7 +1920,9 @@
             "+Economic:"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_PRODUCT_DESIGN",
+      "semantic_observation": "Antigravity parallel shadow-loop design, not implementation; reuse existing Desk/Book rather than second execution engine."
     },
     {
       "id": 18,
@@ -1938,7 +1972,9 @@
             "+Blue dispatch spec commit already present on this branch:"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_F11_MANDATE",
+      "semantic_observation": "Bounded F11 repair spec/dispatch; no solution assumed."
     },
     {
       "id": 19,
@@ -1988,7 +2024,9 @@
             "+git fetch origin --prune"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_ECONOMIC_PREP",
+      "semantic_observation": "Canonical Economic and Forward leaves not integrated; positive effect and sizing bridge planned; subsequent adversarial challenge shows zero-cap circularity."
     },
     {
       "id": 20,
@@ -2038,7 +2076,9 @@
             "+identity, clustering, sample provenance and allocation-before-outcome semantics?"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_SCIENCE_BLOCK",
+      "semantic_observation": "Frozen EffectEstimate producer not available on the correct coordinate; real Research→Economic remains fail-closed NO_TRADE. Synthetic positive fixture cannot replace scientific qualification."
     },
     {
       "id": 21,
@@ -2072,10 +2112,12 @@
             "+- `handoff/CLAUDE_POST_P0_VERTICAL_BUILD_PREP_2026-09-21.md` (@ branch"
           ]
         }
-      ]
+      ],
+      "semantic_disposition": "GROUP_ECONOMIC_CHALLENGE",
+      "semantic_observation": "C1 zero-cap circularity, coordinate binding, forward identity, two-stage costs, durable learning and E2E gaps; Blue correction spec chooses economic admission before SHADOW then lifecycle cap, no implementation claim."
     }
   ],
-  "limits": "Group cumulative net change not per-commit patch. No new tests or runtime actions. Historical run conclusions not job logs. Semantic exceptions and decision-level review remain pending. 967 is mixed chronological evidence coverage, not 967 individual adjudications.",
+  "limits": "Group cumulative net change not individual patch. 21 grouped semantic dispositions plus selected per-SHA observations, other rows retain group-only tier. Historical independent reports are not tests rerun by this audit. Actual host receipts restricted, economic P&L UNKNOWN. No new runtime or code change.",
   "commit_review": {
     "count": 151,
     "cumulative_count": 967,
@@ -2095,7 +2137,10 @@
         "archive_runs": "",
         "group_id": 9,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_READ_ONLY_HOST_PREFLIGHT",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 818,
@@ -2112,7 +2157,10 @@
         "archive_runs": "",
         "group_id": 9,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_READ_ONLY_HOST_PREFLIGHT",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 819,
@@ -2129,7 +2177,10 @@
         "archive_runs": "35577379469:success:1|35577439352:success:1|35577459130:success:1|35577472810:success:1|35577484571:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 820,
@@ -2146,7 +2197,10 @@
         "archive_runs": "35577446201:success:1",
         "group_id": 8,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 821,
@@ -2163,7 +2217,10 @@
         "archive_runs": "35577469922:success:1",
         "group_id": 10,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PREACTIVATION_AUDIT",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 822,
@@ -2180,7 +2237,10 @@
         "archive_runs": "35577479266:success:1",
         "group_id": 12,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_RECEPTION_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 823,
@@ -2197,7 +2257,10 @@
         "archive_runs": "35577488476:success:1",
         "group_id": 11,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GATE_C_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 824,
@@ -2214,7 +2277,10 @@
         "archive_runs": "35578459014:success:1",
         "group_id": 10,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PREACTIVATION_AUDIT",
+        "individual_observation": "F1 reproduced false PASS despite independent FAIL and UNKNOWN/REAL_DEFECT subartifact; F2/F3/F4 etc operational proof missing.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 825,
@@ -2231,7 +2297,10 @@
         "archive_runs": "35578663832:success:1",
         "group_id": 11,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GATE_C_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 826,
@@ -2248,7 +2317,10 @@
         "archive_runs": "35578693764:success:1",
         "group_id": 12,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_RECEPTION_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 827,
@@ -2265,7 +2337,10 @@
         "archive_runs": "35578863651:success:1",
         "group_id": 8,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 828,
@@ -2282,7 +2357,10 @@
         "archive_runs": "35578978630:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 829,
@@ -2299,7 +2377,10 @@
         "archive_runs": "35578985238:success:1|35579011710:success:1|35579418489:success:1|35579425425:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 830,
@@ -2316,7 +2397,10 @@
         "archive_runs": "35579026110:success:1",
         "group_id": 5,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SCHEMA_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 831,
@@ -2333,7 +2417,10 @@
         "archive_runs": "35579422131:success:1",
         "group_id": 14,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_AUTHORITY_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 832,
@@ -2350,7 +2437,10 @@
         "archive_runs": "35579436663:success:1",
         "group_id": 13,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SANITIZATION_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 833,
@@ -2370,7 +2460,10 @@
         "archive_runs": "35579909353:success:1|35580474881:success:1",
         "group_id": 5,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SCHEMA_REPAIR",
+        "individual_observation": "Schema PASS conditional constrains independent verdict/CI and sub-artifact classifications/reference; no actual evidence content verification.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 834,
@@ -2387,7 +2480,10 @@
         "archive_runs": "35579952613:success:1",
         "group_id": 13,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SANITIZATION_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 835,
@@ -2404,7 +2500,10 @@
         "archive_runs": "35580135801:success:1",
         "group_id": 14,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_AUTHORITY_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 836,
@@ -2421,7 +2520,10 @@
         "archive_runs": "35580399149:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 837,
@@ -2438,7 +2540,10 @@
         "archive_runs": "35580404893:success:1|35580447129:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 838,
@@ -2455,7 +2560,10 @@
         "archive_runs": "35580454851:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 839,
@@ -2472,7 +2580,10 @@
         "archive_runs": "",
         "group_id": 15,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F5_PRELIMINARY",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 840,
@@ -2489,7 +2600,10 @@
         "archive_runs": "35580480323:success:1",
         "group_id": 5,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SCHEMA_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 841,
@@ -2506,7 +2620,10 @@
         "archive_runs": "35581258391:success:1",
         "group_id": 5,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SCHEMA_REPAIR",
+        "individual_observation": "Independent F1 report: D1–D7 rejected; other controls preserved; repository-only PASS.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 842,
@@ -2523,7 +2640,10 @@
         "archive_runs": "",
         "group_id": 15,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F5_PRELIMINARY",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 843,
@@ -2540,7 +2660,10 @@
         "archive_runs": "35581684101:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 844,
@@ -2557,7 +2680,10 @@
         "archive_runs": "",
         "group_id": 6,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F5_HOST_FEASIBILITY",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 845,
@@ -2574,7 +2700,10 @@
         "archive_runs": "35581739682:success:1",
         "group_id": 8,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PRESTAGE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 846,
@@ -2591,7 +2720,10 @@
         "archive_runs": "",
         "group_id": 6,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F5_HOST_FEASIBILITY",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 847,
@@ -2608,7 +2740,10 @@
         "archive_runs": "35583213501:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 848,
@@ -2625,7 +2760,10 @@
         "archive_runs": "35583255391:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 849,
@@ -2642,7 +2780,10 @@
         "archive_runs": "35583266665:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 850,
@@ -2659,7 +2800,10 @@
         "archive_runs": "35583276906:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 851,
@@ -2676,7 +2820,10 @@
         "archive_runs": "35583287189:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 852,
@@ -2693,7 +2840,10 @@
         "archive_runs": "35583302765:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 853,
@@ -2710,7 +2860,10 @@
         "archive_runs": "",
         "group_id": 6,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F5_HOST_FEASIBILITY",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 854,
@@ -2727,7 +2880,10 @@
         "archive_runs": "35584382491:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Initial run authority construction; later audit rejects partial write and freshness semantics.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 855,
@@ -2744,7 +2900,10 @@
         "archive_runs": "35584472795:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Initial M4 verifier; later audit finds foreign object store/replace-ref bypass.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 856,
@@ -2761,7 +2920,10 @@
         "archive_runs": "35584546269:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Historical run failed status freshness; full unit skipped.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 857,
@@ -2778,7 +2940,10 @@
         "archive_runs": "35584606912:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 858,
@@ -2795,7 +2960,10 @@
         "archive_runs": "",
         "group_id": 6,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F5_HOST_FEASIBILITY",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 859,
@@ -2812,7 +2980,10 @@
         "archive_runs": "35585340322:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 860,
@@ -2829,7 +3000,10 @@
         "archive_runs": "35585585066:success:1|35586389102:success:1|35592046151:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 861,
@@ -2846,7 +3020,10 @@
         "archive_runs": "35586406165:success:1",
         "group_id": 16,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_AUTHORITY_BLOCK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 862,
@@ -2863,7 +3040,10 @@
         "archive_runs": "35588182384:success:1",
         "group_id": 16,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_AUTHORITY_BLOCK",
+        "individual_observation": "Independent BLOCK M1 durability, M2/M3 freshness/binding, M4 Git indirection; no target execution.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 863,
@@ -2880,7 +3060,10 @@
         "archive_runs": "35592137051:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 864,
@@ -2897,7 +3080,10 @@
         "archive_runs": "35592182941:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 865,
@@ -2914,7 +3100,10 @@
         "archive_runs": "35592223780:success:1|35592244077:success:1|35592247923:success:1|35597894100:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 866,
@@ -2931,7 +3120,10 @@
         "archive_runs": "35592293147:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 867,
@@ -2948,7 +3140,10 @@
         "archive_runs": "35593399776:success:1",
         "group_id": 7,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M1_M3_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 868,
@@ -2965,7 +3160,10 @@
         "archive_runs": "35593466858:failure:1",
         "group_id": 7,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M1_M3_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 869,
@@ -2982,7 +3180,10 @@
         "archive_runs": "35593480573:success:1",
         "group_id": 7,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M1_M3_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 870,
@@ -2999,7 +3200,10 @@
         "archive_runs": "35594389110:success:1",
         "group_id": 7,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M1_M3_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 871,
@@ -3016,7 +3220,10 @@
         "archive_runs": "35594710390:success:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 872,
@@ -3033,7 +3240,10 @@
         "archive_runs": "35594767848:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 873,
@@ -3050,7 +3260,10 @@
         "archive_runs": "35594848962:success:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 874,
@@ -3067,7 +3280,10 @@
         "archive_runs": "35595203015:success:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 875,
@@ -3084,7 +3300,10 @@
         "archive_runs": "35595208661:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 876,
@@ -3101,7 +3320,10 @@
         "archive_runs": "35595329192:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 877,
@@ -3118,7 +3340,10 @@
         "archive_runs": "35595330106:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 878,
@@ -3135,7 +3360,10 @@
         "archive_runs": "35595478852:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 879,
@@ -3152,7 +3380,10 @@
         "archive_runs": "35595501015:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 880,
@@ -3169,7 +3400,10 @@
         "archive_runs": "35595594556:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 881,
@@ -3186,7 +3420,10 @@
         "archive_runs": "35595650769:success:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 882,
@@ -3204,7 +3441,10 @@
         "archive_runs": "35595746717:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 883,
@@ -3221,7 +3461,10 @@
         "archive_runs": "35595899206:failure:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 884,
@@ -3238,7 +3481,10 @@
         "archive_runs": "35595954070:success:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 885,
@@ -3255,7 +3501,10 @@
         "archive_runs": "35596726936:success:1",
         "group_id": 3,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_M4_REPAIR",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 886,
@@ -3275,7 +3524,10 @@
         "archive_runs": "35597907606:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "M1/M3 merge recorded; distinct SHA from later integrated candidate.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 887,
@@ -3297,7 +3549,10 @@
         "archive_runs": "35597937290:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "M4 merge recorded; exact run fails freshness, tests skipped.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 888,
@@ -3314,7 +3569,10 @@
         "archive_runs": "35598077120:success:1|35598816973:success:1|35599096671:success:1|35605819020:success:1|35608473931:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Integrated inventory refresh; exact run all steps success; does not defeat new independent falsifier.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 889,
@@ -3331,7 +3589,10 @@
         "archive_runs": "35599038190:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 890,
@@ -3348,7 +3609,10 @@
         "archive_runs": "35599060570:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 891,
@@ -3365,7 +3629,10 @@
         "archive_runs": "35599080176:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 892,
@@ -3382,7 +3649,10 @@
         "archive_runs": "35599166175:success:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 893,
@@ -3399,7 +3669,10 @@
         "archive_runs": "35599316174:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 894,
@@ -3416,7 +3689,10 @@
         "archive_runs": "",
         "group_id": 17,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PRODUCT_DESIGN",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 895,
@@ -3433,7 +3709,10 @@
         "archive_runs": "35599420283:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 896,
@@ -3450,7 +3729,10 @@
         "archive_runs": "35602017157:failure:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 897,
@@ -3467,7 +3749,10 @@
         "archive_runs": "35602044321:failure:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 898,
@@ -3484,7 +3769,10 @@
         "archive_runs": "35602051120:failure:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 899,
@@ -3501,7 +3789,10 @@
         "archive_runs": "",
         "group_id": 17,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_PRODUCT_DESIGN",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 900,
@@ -3518,7 +3809,10 @@
         "archive_runs": "35602684740:failure:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 901,
@@ -3535,7 +3829,10 @@
         "archive_runs": "35602729254:failure:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 902,
@@ -3552,7 +3849,10 @@
         "archive_runs": "35603155680:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 903,
@@ -3569,7 +3869,10 @@
         "archive_runs": "35603191803:failure:1",
         "group_id": 4,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_INDEPENDENT_RECHECK",
+        "individual_observation": "Independent F11 reproduction: lock pathname replacement creates second independently locked inode; A1–A10 green reported, overall BLOCK.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 904,
@@ -3586,7 +3889,10 @@
         "archive_runs": "35607380259:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 905,
@@ -3603,7 +3909,10 @@
         "archive_runs": "35607433844:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 906,
@@ -3620,7 +3929,10 @@
         "archive_runs": "35607438789:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 907,
@@ -3637,7 +3949,10 @@
         "archive_runs": "35607507647:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 908,
@@ -3654,7 +3969,10 @@
         "archive_runs": "35607516253:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 909,
@@ -3671,7 +3989,10 @@
         "archive_runs": "35607522343:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 910,
@@ -3688,7 +4009,10 @@
         "archive_runs": "35607549703:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "First hardlink authority repair; later combined replacement counterexample.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 911,
@@ -3705,7 +4029,10 @@
         "archive_runs": "35607593685:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 912,
@@ -3722,7 +4049,10 @@
         "archive_runs": "35607604206:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 913,
@@ -3739,7 +4069,10 @@
         "archive_runs": "35607613740:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 914,
@@ -3756,7 +4089,10 @@
         "archive_runs": "35607637071:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 915,
@@ -3773,7 +4109,10 @@
         "archive_runs": "35607967245:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 916,
@@ -3790,7 +4129,10 @@
         "archive_runs": "35607994057:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 917,
@@ -3807,7 +4149,10 @@
         "archive_runs": "35608016063:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 918,
@@ -3824,7 +4169,10 @@
         "archive_runs": "35608431005:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 919,
@@ -3841,7 +4189,10 @@
         "archive_runs": "35608469032:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Parent-directory serialization added, still assumes stable parent path.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 920,
@@ -3858,7 +4209,10 @@
         "archive_runs": "35608489889:success:1",
         "group_id": 18,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F11_MANDATE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 921,
@@ -3875,7 +4229,10 @@
         "archive_runs": "35608519002:failure:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 922,
@@ -3892,7 +4249,10 @@
         "archive_runs": "35608527966:success:1",
         "group_id": 18,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_F11_MANDATE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 923,
@@ -3909,7 +4269,10 @@
         "archive_runs": "35608538693:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 924,
@@ -3926,7 +4289,10 @@
         "archive_runs": "35608593890:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 925,
@@ -3943,7 +4309,10 @@
         "archive_runs": "35608601301:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 926,
@@ -3960,7 +4329,10 @@
         "archive_runs": "35609487496:success:1|35609549212:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 927,
@@ -3977,7 +4349,10 @@
         "archive_runs": "35609525656:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 928,
@@ -3994,7 +4369,10 @@
         "archive_runs": "35609539788:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 929,
@@ -4011,7 +4389,10 @@
         "archive_runs": "35610033532:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Builder delivery acknowledges stable-parent domain; independent review pending.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 930,
@@ -4028,7 +4409,10 @@
         "archive_runs": "35610716612:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 931,
@@ -4045,7 +4429,10 @@
         "archive_runs": "35610756991:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 932,
@@ -4062,7 +4449,10 @@
         "archive_runs": "35610765518:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 933,
@@ -4079,7 +4469,10 @@
         "archive_runs": "35610774660:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 934,
@@ -4096,7 +4489,10 @@
         "archive_runs": "35610801396:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 935,
@@ -4113,7 +4509,10 @@
         "archive_runs": "35610808197:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 936,
@@ -4130,7 +4529,10 @@
         "archive_runs": "35611378115:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 937,
@@ -4147,7 +4549,10 @@
         "archive_runs": "35611397304:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 938,
@@ -4164,7 +4569,10 @@
         "archive_runs": "35614222156:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 939,
@@ -4181,7 +4589,10 @@
         "archive_runs": "",
         "group_id": 19,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_ECONOMIC_PREP",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 940,
@@ -4198,7 +4609,10 @@
         "archive_runs": "35614382327:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 941,
@@ -4215,7 +4629,10 @@
         "archive_runs": "35615384313:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 942,
@@ -4232,7 +4649,10 @@
         "archive_runs": "35615407050:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 943,
@@ -4249,7 +4669,10 @@
         "archive_runs": "",
         "group_id": 19,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_ECONOMIC_PREP",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 944,
@@ -4267,7 +4690,10 @@
         "archive_runs": "",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Final parent replacement repair uses dir_fd and parent authority marker; exact source reviewed, tests not rerun here.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 945,
@@ -4284,7 +4710,10 @@
         "archive_runs": "",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 946,
@@ -4301,7 +4730,10 @@
         "archive_runs": "35615746802:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Builder delivery report includes F11-P1/P2/P3; exact run success.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 947,
@@ -4318,7 +4750,10 @@
         "archive_runs": "35615915230:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 948,
@@ -4335,7 +4770,10 @@
         "archive_runs": "35615934416:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 949,
@@ -4352,7 +4790,10 @@
         "archive_runs": "35617257622:success:1|35619505884:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Documentary exact CI binding, not independent pass.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 950,
@@ -4369,7 +4810,10 @@
         "archive_runs": "",
         "group_id": 21,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_ECONOMIC_CHALLENGE",
+        "individual_observation": "Economic bridge counterexample: VALIDATED lifecycle cap zero before admission; source verified.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 951,
@@ -4386,7 +4830,10 @@
         "archive_runs": "35619190743:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": "Blue resolves C1–C8: economic admission before SHADOW; sizing cap only after, bind coordinate, recheck costs after size; real estimator missing.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 952,
@@ -4403,7 +4850,10 @@
         "archive_runs": "35619214961:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 953,
@@ -4420,7 +4870,10 @@
         "archive_runs": "35619545254:success:1|35620795432:success:1|35637016014:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Final F11 integration candidate; exact hosted gate success, independent recheck still required.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 954,
@@ -4437,7 +4890,10 @@
         "archive_runs": "35619613737:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 955,
@@ -4454,7 +4910,10 @@
         "archive_runs": "",
         "group_id": 20,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SCIENCE_BLOCK",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 956,
@@ -4471,7 +4930,10 @@
         "archive_runs": "",
         "group_id": 20,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_SCIENCE_BLOCK",
+        "individual_observation": "Scientific prestage reports frozen-coordinate estimate producer missing; no lawful positive EffectEstimate; NO_TRADE.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 957,
@@ -4488,7 +4950,10 @@
         "archive_runs": "35620519379:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 958,
@@ -4505,7 +4970,10 @@
         "archive_runs": "35620626089:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 959,
@@ -4522,7 +4990,10 @@
         "archive_runs": "35620658145:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 960,
@@ -4539,7 +5010,10 @@
         "archive_runs": "35620664218:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 961,
@@ -4556,7 +5030,10 @@
         "archive_runs": "35620668560:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 962,
@@ -4573,7 +5050,10 @@
         "archive_runs": "35620675165:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 963,
@@ -4590,7 +5070,10 @@
         "archive_runs": "35620786809:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 964,
@@ -4607,7 +5090,10 @@
         "archive_runs": "35620840766:success:1",
         "group_id": 2,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_IMPLEMENTATION_INTEGRATION",
+        "individual_observation": "Independent F11 recheck dispatch, not completed independent pass.",
+        "individual_semantic_status": "SELECTED_MATERIAL_EVIDENCE"
       },
       {
         "ordinal": 965,
@@ -4624,7 +5110,10 @@
         "archive_runs": "35620858717:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 966,
@@ -4641,7 +5130,10 @@
         "archive_runs": "35620908262:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       },
       {
         "ordinal": 967,
@@ -4658,7 +5150,10 @@
         "archive_runs": "35620949498:success:1",
         "group_id": 1,
         "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
-        "financial_impact": "UNKNOWN"
+        "financial_impact": "UNKNOWN",
+        "group_semantic_disposition": "GROUP_GOVERNANCE",
+        "individual_observation": null,
+        "individual_semantic_status": "GROUP_ONLY_NOT_EXHAUSTIVE"
       }
     ],
     "next_sha": "9e2b91951fbeefdba6b945e319c3cfeff52724cf",
@@ -4673,6 +5168,202 @@
     "individual_diff_requests": 0,
     "ratio": 7.190476190476191,
     "merge_extra_memberships": 19,
-    "no_missing_archive_rows": true
+    "no_missing_archive_rows": true,
+    "selected_individual_observations": 22,
+    "group_decision_review_count": 21
+  },
+  "primary_evidence": [
+    {
+      "sha": "aff6b7a2ca6355f518578c0ddbcac72fb49a356c",
+      "path": "handoff/ASTRA_GATE_B_V4_TRANSITION_PREACTIVATION_REVIEW_2026-09-21.md",
+      "blob": "5f13ecbd2278a07730d6da04536afda102f453c6",
+      "finding": "F1 reproduced; F2/F3/F4 operational proof missing"
+    },
+    {
+      "sha": "65e05aa86d54aa354a7e2a911ab3366ea96f01a0",
+      "path": "handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md",
+      "blob": "60d4ef0b13dfc843057fa62164da9f3de45b0cc6",
+      "finding": "D1–D7 independently rejected per report"
+    },
+    {
+      "sha": "12a666fde821d80f7323f527c64c96ff1c290058",
+      "path": "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json",
+      "blob": "993279ed89bffd19cec514b84dea7e5b44a15389",
+      "finding": "Actual PASS constraints inspected"
+    },
+    {
+      "sha": "17d692be",
+      "path": "handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md",
+      "blob": "21d5f654f2315a75d4be17a4270f037e0356d1c6",
+      "finding": "Historical feasibility receipt only, not host bytes"
+    },
+    {
+      "sha": "02432fae0ceb6440d2aec2182d06756f7151c648",
+      "path": "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_INDEPENDENT_REVIEW_2026-09-21.md",
+      "blob": "8cc67e3f67e57d5c5acd5829a293a0322b156a0b",
+      "finding": "M1–M4 defects"
+    },
+    {
+      "sha": "41c3f291f46b7b5849bdb702c09ccefbeecde691",
+      "path": "handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_2026-09-21.md",
+      "blob": "0416fd2fe2743e83745a7ba9e686b422109bb739",
+      "finding": "F11 independently reproduced"
+    },
+    {
+      "sha": "6ec12cd73de24b4a789d6abe9e292d8b616e3da1",
+      "path": "handoff/BUILDER_GATE_B_LOCK_PATH_IDENTITY_REPAIR_2026-09-21.md",
+      "blob": "837ffe34245d12138a1badf4e776be3b72b11e5b",
+      "finding": "Builder stable parent assumption"
+    },
+    {
+      "sha": "54a7dd6ebf8e81d6dec06bd82d150dd7faef44e4",
+      "path": "handoff/BUILDER_GATE_B_LOCK_PATH_IDENTITY_REPAIR_2026-09-21.md",
+      "blob": "a70269d8016bf3f1bb7e9804daa9f8f1dfcdc12a",
+      "finding": "Parent-path replacement closure report"
+    },
+    {
+      "sha": "c5943e16b8cc67559e923a6c6c2b0a2e6d3ca338",
+      "path": "scripts/quant_gate_b_runctl.py",
+      "blob": "e9b5a137aee98ec269a1fd8cf5171b9fd99df927",
+      "finding": "Actual dir_fd and parent authority implementation inspected"
+    },
+    {
+      "sha": "ce8b1ffe",
+      "path": "handoff/CLAUDE_POST_P0_VERTICAL_BUILD_PREP_2026-09-21.md",
+      "blob": "bfa382e6ca5896e92756ec663e6e90480ade8ebc",
+      "finding": "Initial composition proposed, no integration"
+    },
+    {
+      "sha": "9e6431de",
+      "path": "handoff/CLAUDE_POST_P0_VERTICAL_ADVERSARIAL_CHALLENGE_2026-09-21.md",
+      "blob": "41bcfe9baa2ad49563f5eabcc20afb8f42c6dffe",
+      "finding": "Zero-cap circularity and coordinate/learning/cost gaps"
+    },
+    {
+      "sha": "02e5a004",
+      "path": "governance/BLUE_POST_P0_VERTICAL_PREBIGBUILD_CORRECTION_SPEC_2026-09-21.md",
+      "blob": "5143562f5c766a76ec315177ce577f721c210c73",
+      "finding": "C1–C8 correction spec, future build only"
+    },
+    {
+      "sha": "1226427082e55e7b3c51f96c5f091b90a6278447",
+      "path": "handoff/CLAUDE_RESEARCH_FROZEN_EFFECT_ESTIMATE_PRESTAGE_2026-09-21.md",
+      "blob": "68c6c80b3eb6773ed69c73839d9923ac6c531fc4",
+      "finding": "BLOCKED_MISSING_SCIENTIFIC_ESTIMATOR"
+    },
+    {
+      "sha": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+      "path": "src/quant/factory/strategies.py",
+      "blob": "48664529b4097fb65eff94b354ca186c855089fd",
+      "finding": "VALIDATED not in TRADABLE; capital_fraction=0 unless evaluation track; SHADOW=.35"
+    },
+    {
+      "sha": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+      "path": "src/quant/desk/desk.py",
+      "blob": "da6ca414447043d73b9c29ae0af4fe611362b561",
+      "finding": "SIZE uses NAV * capital_fraction * allocation"
+    },
+    {
+      "sha": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+      "path": "src/quant/factory/workers.py",
+      "blob": "473a9e3bd1eef9131d3758591d3eacb2a0d72749",
+      "finding": "Historical workers auto-promote VALIDATED→SHADOW; proposed removal creates circularity if sizing still pre-admission"
+    },
+    {
+      "sha": "35dff27b8fac53618da434ee6d31febbddcc0e69",
+      "path": "src/quant/economics/decision.py",
+      "blob": "68b81c2c23a9f08251159e52457e4a4f49822e46",
+      "finding": "EffectEstimate label/interval/form checks, separate coordinate gate"
+    },
+    {
+      "sha": "35dff27b8fac53618da434ee6d31febbddcc0e69",
+      "path": "src/quant/economics/coordinate.py",
+      "blob": "1dd7fc83cd6874df409c0b5a13cea7ca87810420",
+      "finding": "Undeclared binding returns unresolved"
+    }
+  ],
+  "verified_jobs": [
+    {
+      "run": 35549017908,
+      "job": 106180178088,
+      "conclusion": "success",
+      "all_proof_steps": "success",
+      "scope": "preceding lot restart-burst repair"
+    },
+    {
+      "run": 35584546269,
+      "job": 106284732309,
+      "conclusion": "failure",
+      "freshness": "failure",
+      "unit": "skipped"
+    },
+    {
+      "run": 35597937290,
+      "job": 106326991391,
+      "conclusion": "failure",
+      "freshness": "failure",
+      "unit": "skipped"
+    },
+    {
+      "run": 35598077120,
+      "job": 106327420322,
+      "conclusion": "success",
+      "all_proof_steps": "success"
+    },
+    {
+      "run": 35603191803,
+      "job": 106343944587,
+      "conclusion": "failure",
+      "unit": "failure",
+      "later": "skipped"
+    },
+    {
+      "run": 35615746802,
+      "job": 106385874723,
+      "conclusion": "success",
+      "all_proof_steps": "success"
+    },
+    {
+      "run": 35619545254,
+      "job": 106398855432,
+      "conclusion": "success",
+      "all_proof_steps": "success"
+    }
+  ],
+  "decision_edges": [
+    [
+      "aff6b7a2",
+      "12a666fd",
+      "65e05aa8",
+      "cab5bd82"
+    ],
+    [
+      "45da8756/c2aff041",
+      "02432fae",
+      "4a5005bd/80403530",
+      "1d41bf1d/3fe528d5",
+      "644da76e",
+      "41c3f291",
+      "b779da29",
+      "fa886cfc",
+      "c5943e16",
+      "54a7dd6e",
+      "4f26c1f0",
+      "15ef2ca7"
+    ],
+    [
+      "ce8b1ffe",
+      "9e6431de",
+      "02e5a004",
+      "12264270"
+    ]
+  ],
+  "economic_counterexample": {
+    "formula": "min(positive Economic size, NAV × capital_fraction × allocation)",
+    "validated_non_evaluation_fraction": 0,
+    "shadow_fraction": 0.35,
+    "result_before_admission": 0,
+    "classification": "Algebraic counterexample to proposed wiring; not a new simulated trade; actual financial impact UNKNOWN",
+    "historical_decision": "Durable economic admission before SHADOW, then use lifecycle cap; real frozen-coordinate producer missing so real Research remains NO_TRADE"
   }
 }
