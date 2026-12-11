@@ -1,0 +1,514 @@
+{
+  "scope": "Exact frozen historical evidence groups outside contiguous individual frontier; separate tiers. No current runtime or real capital claim.",
+  "wake_receipts": {
+    "scope": "Historical exact wake receipt contents, not independent runtime observation. One new JSON file per qualifying commit. Normalization excludes observed_at and input_head only. Not a new experiment or a manual per-commit interpretation.",
+    "candidate_count": 1961,
+    "unique_blobs": 1961,
+    "qualifying_count": 1961,
+    "exception_count": 0,
+    "group_count": 7,
+    "status_counts": {
+      "NOOP_FRONTIER_EXHAUSTED": 1911,
+      "NOOP_SEARCH_SPACE_INCOMPLETE": 46,
+      "NOOP_SOURCE_MISSING": 4
+    },
+    "queue_patterns": [
+      {
+        "queue": {
+          "active_count": 0,
+          "claimed_count": 0,
+          "ready_count": 0,
+          "task_count": 72,
+          "terminal_count": 72
+        },
+        "count": 1911
+      },
+      {
+        "queue": {
+          "active_count": 0,
+          "claimed_count": 0,
+          "ready_count": 0,
+          "task_count": 72,
+          "terminal_count": 72,
+          "unknown_count": 0
+        },
+        "count": 46
+      },
+      {
+        "queue": {
+          "active_count": 0,
+          "claimed_count": 0,
+          "ready_count": 0,
+          "task_count": 73,
+          "terminal_count": 73,
+          "unknown_count": 0
+        },
+        "count": 2
+      },
+      {
+        "queue": {
+          "active_count": 0,
+          "claimed_count": 0,
+          "ready_count": 0,
+          "task_count": 75,
+          "terminal_count": 75,
+          "unknown_count": 0
+        },
+        "count": 2
+      }
+    ],
+    "unique_release_shas": {
+      "a67ffec48fff895d5edc42171855e2213e49cf0d": 1911,
+      "f7949decd0e1b23c017c03bf57951f91a7303192": 42,
+      "d0414d7a2acca5b40321bab5cd525dfcf9a6a9c7": 3,
+      "d12fffdb7c2a382fd7714b7f3f5d813a4a0af8dd": 5
+    },
+    "state_branch_counts": {
+      "builder/oracle-v2-core-20261020": 1756,
+      "code/canonical": 205
+    },
+    "observed_range": [
+      "2026-10-20T21:00:18Z",
+      "2026-11-04T18:10:18Z"
+    ],
+    "unique_observed_times": 1961,
+    "exception_reasons": {},
+    "seconds": 0.901
+  },
+  "all_input_heads_equal_first_parent": true,
+  "interval_9_to_11_minutes": 1951,
+  "observed_span_hours": 357.1666666666667,
+  "heartbeat_diff_candidates": 146,
+  "heartbeat_counts": {
+    "EXACT_DIFF_METADATA_FIELDS_ONLY": 125,
+    "SUBSTANTIVE_OR_PROJECTION_CHANGE_REVIEW": 21
+  },
+  "heartbeat_exceptions": [
+    {
+      "ordinal": 1816,
+      "commit": "96711705182a831824a35e76a08a9b32070ff6a5",
+      "fields": [
+        "research/edge_lab/STATE.json:decisions.build:treasury-auction-zf:okx-l2-access-clock.status",
+        "research/edge_lab/STATE.json:events",
+        "research/edge_lab/STATUS.md:- Prêtes : 0 ; différées : 1 ; en cours : 1 ; récupération : 0 ; WAIT : 12.",
+        "research/edge_lab/STATUS.md:+ Prêtes : 0 ; différées : 1 ; en cours : 0 ; récupération : 1 ; WAIT : 12.",
+        "research/edge_lab/STATUS.md:- Investigations documentaires en réserve : 0 ; déjà traitées/prélevées : 1. Pilotage : `BUSY`.",
+        "research/edge_lab/STATUS.md:+ Investigations documentaires en réserve : 0 ; déjà traitées/prélevées : 1. Pilotage : `RECOVERY_NEEDED`.",
+        "research/edge_lab/STATUS.md:- - `build:treasury-auction-zf:okx-l2-access-clock` : **RESEARCHING** — Les archives L2 OKX offrent-elles un accès sans compte ni paiement, des droits de recherche, une horloge et des bornes de fichiers documentées ? ; preuves owner-free-source-universe-20261011T1235Z.",
+        "research/edge_lab/STATUS.md:+ - `build:treasury-auction-zf:okx-l2-access-clock` : **RECOVERY_NEEDED** — Les archives L2 OKX offrent-elles un accès sans compte ni paiement, des droits de recherche, une horloge et des bornes de fichiers documentées ? ; preuves owner-free-source-universe-20261011T1235Z."
+      ]
+    },
+    {
+      "ordinal": 1822,
+      "commit": "561984cbe9b539db9cef1f46a58fabb66339c8b9",
+      "fields": [
+        "research/edge_lab/STATUS.md:- # Quant — labo de recherche",
+        "research/edge_lab/STATUS.md:+ # Quant — labo de recherche V3",
+        "research/edge_lab/STATUS.md:- **État : IDLE**",
+        "research/edge_lab/STATUS.md:+ **État opérationnel V3 : RECOVERY_NEEDED**",
+        "research/edge_lab/STATUS.md:- Un état IDLE/BLOCKED est normal lorsqu'aucun travail économique n'est admissible.",
+        "research/edge_lab/STATUS.md:+ Le statut opérationnel combine file, lease worker et planificateur ; le dernier tick seul ne pilote plus l'affichage.",
+        "research/edge_lab/STATUS.md:- Worker de recherche programmé : configuration observée `2026-10-11T17:35:42.938259+00:00`. Politique : résultat/progrès utile/blocage externe, sans message de relance.",
+        "research/edge_lab/STATUS.md:- L'activité d'un worker économique est attestée par une réservation et un reçu d'exécution, pas un commit récent.",
+        "research/edge_lab/STATUS.md:+ Worker de recherche programmé : configuration observée `2026-10-11T17:35:42.938259+00:00`.",
+        "research/edge_lab/STATUS.md:+ ",
+        "research/edge_lab/STATUS.md:+ ## Autonomie observable V3",
+        "research/edge_lab/STATUS.md:+ ",
+        "research/edge_lab/STATUS.md:+ Preuve : `SINGLE_SCHEDULED_PASS_OBSERVED` ; passages scheduled enregistrés : **1**.",
+        "research/edge_lab/STATUS.md:+ Dernière session scheduled : `2026-10-11T17:53:21.503214+00:00` ; delivery_verified=`false`.",
+        "research/edge_lab/STATUS.md:+ Une session scheduled enregistrée prouve un passage ; elle ne prouve pas à elle seule un daemon permanent. La salle doit afficher cette nuance.",
+        "research/edge_lab/STATUS.md:+ Flux machine de salle : [`LIVE.json`](https://github.com/fahimahmedb/Quant-Trade/blob/research/edge-lab-continuous/research/edge_lab/LIVE.json).",
+        "research/edge_lab/STATUS.md:- La pause empêche tout nouveau travail. Le contrôle et l'état du scheduler sont distincts ; désactiver les rappels arrête ses réveils.",
+        "research/edge_lab/STATUS.md:+ La pause empêche tout nouveau travail.",
+        "research/edge_lab/STATUS.md:+ ",
+        "research/edge_lab/STATUS.md:+ ## Travail courant",
+        "research/edge_lab/STATUS.md:+ ",
+        "research/edge_lab/STATUS.md:+ `build:treasury-auction-zf:okx-l2-access-clock` — **RECOVERY_NEEDED** — claim `deedea6791580c1dd06e3caa594b8f19a56a6b9f3c744f445b65bf8905b2b768` — Les archives L2 OKX offrent-elles un accès sans compte ni paiement, des droits de recherche, une horloge et des bornes de fichiers documentées ?",
+        "research/edge_lab/STATUS.md:- ## File V2",
+        "research/edge_lab/STATUS.md:+ ## File V3",
+        "research/edge_lab/STATUS.md:- Sessions CLI conservées : 3. Un reçu interactif n’atteste pas une livraison autonome du scheduler.",
+        "research/edge_lab/STATUS.md:+ Sessions CLI conservées : 3.",
+        "research/edge_lab/STATUS.md:- Investigations documentaires en réserve : 0 ; déjà traitées/prélevées : 1. Pilotage : `RECOVERY_NEEDED`.",
+        "research/edge_lab/STATUS.md:+ Investigations documentaires en réserve : 0 ; déjà traitées/prélevées : 1. Pilotage plan : `RECOVERY_NEEDED`."
+      ]
+    },
+    {
+      "ordinal": 1829,
+      "commit": "b4d9219a3e4320fd0675c167d202558ed1d18d89",
+      "fields": [
+        "research/edge_lab/LIVE.json:other_change"
+      ]
+    },
+    {
+      "ordinal": 1873,
+      "commit": "e002cc89b1d48e67a8244241efa01e7868aaa50c",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry"
+      ]
+    },
+    {
+      "ordinal": 1889,
+      "commit": "5dd5054b5a65c070885f078bb73d763fc66fd6a7",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1893,
+      "commit": "5ac90a5af8f1d3c7492b1a46bf43e4a274a85184",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1897,
+      "commit": "62fb70472a7298774df74719bae747f7c0baed90",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1900,
+      "commit": "66297d7f81f2601e532372947990486db1adaf3c",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1905,
+      "commit": "d734bd93b5568cb2031b840b313f382dece90d39",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1908,
+      "commit": "34cf968d50b2587f0cfb0b1ce8c5c45a59fa2b29",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1913,
+      "commit": "8655830f76a1678374af46b637d65117a6f4013c",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1916,
+      "commit": "507ccdf60ff145e97adc562a373b07883cf6d28d",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1921,
+      "commit": "e62504d5c3ec445b9a20e42d94df493c5dbbcc30",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 1924,
+      "commit": "e953a83d6dd820fa2787e2be4cc65c9f4c54e202",
+      "fields": [
+        "research/edge_lab/LIVE.json:discovery.next_work.alternative",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds",
+        "research/edge_lab/LIVE.json:discovery.next_work.constraints",
+        "research/edge_lab/LIVE.json:discovery.next_work.decision_use",
+        "research/edge_lab/LIVE.json:discovery.next_work.family",
+        "research/edge_lab/LIVE.json:discovery.next_work.kind",
+        "research/edge_lab/LIVE.json:discovery.next_work.level",
+        "research/edge_lab/LIVE.json:discovery.next_work.parent_experiment_id",
+        "research/edge_lab/LIVE.json:discovery.next_work.qualification",
+        "research/edge_lab/LIVE.json:discovery.next_work.qualification_sha256",
+        "research/edge_lab/LIVE.json:discovery.next_work.question",
+        "research/edge_lab/LIVE.json:discovery.next_work.status"
+      ]
+    },
+    {
+      "ordinal": 1948,
+      "commit": "ba2b064ff04d27af095f5d3f24cf8d46301a3831",
+      "fields": [
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.completion_results",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.max_minutes",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.max_primary_document_metadata_requests",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.max_primary_metadata_requests",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.new_census",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.paid_usd",
+        "research/edge_lab/LIVE.json:discovery.next_work.bounds.position_rows",
+        "research/edge_lab/LIVE.json:discovery.next_work.constraints",
+        "research/edge_lab/LIVE.json:discovery.next_work.decision_use",
+        "research/edge_lab/LIVE.json:discovery.next_work.family",
+        "research/edge_lab/LIVE.json:discovery.next_work.level",
+        "research/edge_lab/LIVE.json:discovery.next_work.priority_precondition",
+        "research/edge_lab/LIVE.json:discovery.next_work.qualification",
+        "research/edge_lab/LIVE.json:discovery.next_work.qualification_sha256",
+        "research/edge_lab/LIVE.json:discovery.next_work.question"
+      ]
+    },
+    {
+      "ordinal": 1959,
+      "commit": "e83c5ee0b889a38b410a2a9ca949c6e9d692e3c6",
+      "fields": [
+        "research/edge_lab/LIVE.json:discovery.next_work",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/STATUS.md:- Discovery : **READY_TO_QUALIFY** ; Validation : **RECOVERY_NEEDED**.",
+        "research/edge_lab/STATUS.md:+ Discovery : **IDLE_NO_ADMISSIBLE_WORK** ; Validation : **RECOVERY_NEEDED**."
+      ]
+    },
+    {
+      "ordinal": 1961,
+      "commit": "434ed6b9cfb88e116bc1bbc54bbfec80f63d3b8b",
+      "fields": [
+        "research/edge_lab/LIVE.json:discovery.next_work",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/STATUS.md:- Discovery : **IDLE_NO_ADMISSIBLE_WORK** ; Validation : **RECOVERY_NEEDED**.",
+        "research/edge_lab/STATUS.md:+ Discovery : **READY_TO_QUALIFY** ; Validation : **RECOVERY_NEEDED**."
+      ]
+    },
+    {
+      "ordinal": 1963,
+      "commit": "35795dfbf94e021f1eb751d8903c412a35607c33",
+      "fields": [
+        "research/edge_lab/LIVE.json:discovery.next_work",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/STATUS.md:- Discovery : **READY_TO_QUALIFY** ; Validation : **RECOVERY_NEEDED**.",
+        "research/edge_lab/STATUS.md:+ Discovery : **IDLE_NO_ADMISSIBLE_WORK** ; Validation : **RECOVERY_NEEDED**."
+      ]
+    },
+    {
+      "ordinal": 2012,
+      "commit": "b034f998091f716aeff96da95246f8d2fc561e32",
+      "fields": [
+        "research/edge_lab/LIVE.json:discovery.groups.parked",
+        "research/edge_lab/LIVE.json:next_due_at",
+        "research/edge_lab/LIVE.json:queue.ready",
+        "research/edge_lab/LIVE.json:queue.scheduled",
+        "research/edge_lab/LIVE.json:validation.counts.ready",
+        "research/edge_lab/LIVE.json:validation.counts.scheduled",
+        "research/edge_lab/STATUS.md:- Aucune question admissible due maintenant ; prochaine échéance : 2026-10-13T12:45:00+00:00",
+        "research/edge_lab/STATUS.md:+ Construction : Après le retour annoncé13Oct12:45UTC, un unique probe de métadonnées Public Inspection peut-il qualifier schéma/filing/amendements et première réception UTC future, sans prix/news corpus/retours ? (`build:policy-announcement-repricing:announced-api-return`)",
+        "research/edge_lab/STATUS.md:- Prêtes : 0 ; différées : 1 ; en cours : 0 ; récupération : 1 ; WAIT : 12.",
+        "research/edge_lab/STATUS.md:+ Prêtes : 1 ; différées : 0 ; en cours : 0 ; récupération : 1 ; WAIT : 12.",
+        "research/edge_lab/STATUS.md:- - `build:policy-announcement-repricing:announced-api-return` : reprise programmée après `2026-10-13T12:45:00+00:00` ; aucun probe anticipé."
+      ]
+    },
+    {
+      "ordinal": 2367,
+      "commit": "06a16c9e66ae429325ffcc361587f46e763d906c",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    },
+    {
+      "ordinal": 2379,
+      "commit": "e3ebed5b8e8e678b8c1163ccbe84a3795e9f3e24",
+      "fields": [
+        "research/edge_lab/LIVE.json:active_task.authority",
+        "research/edge_lab/LIVE.json:active_task.claim_id",
+        "research/edge_lab/LIVE.json:active_task.claimed_at",
+        "research/edge_lab/LIVE.json:active_task.id",
+        "research/edge_lab/LIVE.json:active_task.next",
+        "research/edge_lab/LIVE.json:active_task.question",
+        "research/edge_lab/LIVE.json:active_task.source_scope",
+        "research/edge_lab/LIVE.json:active_task.status",
+        "research/edge_lab/LIVE.json:discovery.active_external_claim",
+        "research/edge_lab/LIVE.json:discovery.active_lease",
+        "research/edge_lab/LIVE.json:discovery.counts.running",
+        "research/edge_lab/LIVE.json:discovery.groups.running",
+        "research/edge_lab/LIVE.json:discovery.status",
+        "research/edge_lab/LIVE.json:discovery.telemetry_overlay",
+        "research/edge_lab/LIVE.json:next_action",
+        "research/edge_lab/LIVE.json:operational_status",
+        "research/edge_lab/LIVE.json:telemetry.overlay"
+      ]
+    }
+  ],
+  "individual_interpreted_prior": 1742,
+  "first_parent_and_frozen_index_crosscheck": "PASS",
+  "source_raw_sha256": "1cec2c14acaf9ead873ac726a6d99d3d0f6a570a51cca8a0b6981e8262155f89",
+  "disjoint_disposition_coverage": 3828,
+  "remaining_without_disposition": 2976,
+  "raw_only_feeds_1507_1757_separately_tracked": 15
+}
