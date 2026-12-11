@@ -18,3 +18,4 @@
 {"key": "2026-12-09T06:11:46+00:00", "kind": "observation", "observed_at": "2026-12-09T06:11:46+00:00", "record": {"last_remaining": 470, "plan": [["soccer_korea_kleague1", "anchor"], ["soccer_mexico_ligamx", "anchor"]], "used_month": 30, "used_today": 0}}
 {"key": "2026-12-09T21:45:57+00:00", "kind": "observation", "observed_at": "2026-12-09T21:45:57+00:00", "record": {"last_remaining": 468, "plan": [["soccer_epl", "anchor"], ["basketball_nba", "anchor"]], "used_month": 32, "used_today": 2}}
 {"key": "2026-12-10T09:59:51+00:00", "kind": "observation", "observed_at": "2026-12-10T09:59:51+00:00", "record": {"last_remaining": 466, "plan": [["soccer_epl", "anchor"], ["basketball_nba", "anchor"]], "used_month": 34, "used_today": 0}}
+{"key": "2026-12-11T03:54:02+00:00", "kind": "observation", "observed_at": "2026-12-11T03:54:02+00:00", "record": {"last_remaining": 464, "plan": [["soccer_epl", "anchor"], ["basketball_nba", "anchor"]], "used_month": 36, "used_today": 0}}
