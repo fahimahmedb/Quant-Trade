@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned patch scanned programmatically, excerpts retained; not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "3064daa9fe6e50dea95c9494cabbe8eddef237ed",
+  "commit_review": {
+    "count": 13,
+    "cumulative_count": 268,
+    "rows": [
+      {
+        "sha": "6259e62ea9e81fd093ca73a9355f299208371f7a",
+        "utc": "2026-09-15T23:26:46Z",
+        "parents": "d29973e020524897b6846d1099f444002084e954",
+        "title": "governance: add D05 ceiling visibility firewall after Astra review",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_STOPPING_SNAPSHOT_REPLAY_RULE.md",
+              "patch_chars": 7313,
+              "added_lines": 48,
+              "removed_lines": 14,
+              "added_excerpt": [
+                "+**Status:** CLOSED / FROZEN RULE — ASTRA-CORRECTED  ",
+                "+- frozen power-floor derivation recipe hash or explicit mechanically enforced access-separation state.",
+                "+- power-floor derivation-recipe hash/state;",
+                "+## 7. Power-floor recipe must precede ceiling visibility",
+                "+D05-A ceilings can influence later choices even when no market outcome has been exposed.",
+                "+- any equivalent count that materially reveals proximity to a future power threshold;",
+                "+is published, the complete derivation recipe for `N_RAW_REQUIRED_FLOOR` must already be frozen/hash-addressable.",
+                "+- D09 delta / MEUE mapping;",
+                "+- alpha / target-power policy;",
+                "+- floor transform;",
+                "+- power-function / inference-family rule used for the floor;",
+                "+The final numerical floor may remain unresolved pending external measurements. What may not remain mutable is the rule that will derive it.",
+                "+Alternative execution is permitted only under a mechanically proven access separation in which no actor able to modify the floor recipe can inspect ceiling values before recipe freeze.",
+                "+- `POWER_FLOOR_RECIPE_PRECEDES_D05_CEILING_VISIBILITY`",
+                "+- `NO_CEILING_INFORMED_POWER_FLOOR_DESIGN`",
+                "+D05-A should publish nothing human-readable from the scientific result surface until the pass is atomically complete and all visibility gates in this rule are satisfied.",
+                "+This is the preferred structural realization of outcome/result exposure level E0.",
+                "+A ceiling exposed before power-floor recipe freeze additionally creates:",
+                "+`CEILING_BEFORE_POWER_FLOOR_RECIPE_EXPOSURE`.",
+                "+That lineage cannot later use a newly designed power-floor recipe for an authority-bearing early impossibility verdict unless a pre-existing mechanical separation proves the recipe designers were not exposed."
+              ],
+              "removed_excerpt": [
+                "-**Status:** CLOSED / FROZEN RULE  ",
+                "-D05-A should publish nothing human-readable from the scientific result surface until the pass is atomically complete.",
+                "-This is the preferred structural realization of outcome-exposure level E0.",
+                "-## 10. Open recovery/classification conditions do not extend pass lifetime",
+                "-## 11. Condition discharge after pass completion",
+                "-It is not authority to change the scientific stopping rule, metric surface, denominator rule, or pass-completion semantics."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "a7fafcc1285059c3ec3bc79f56a82cb989f32c7c",
+        "utc": "2026-09-15T23:27:12Z",
+        "parents": "6259e62ea9e81fd093ca73a9355f299208371f7a",
+        "title": "governance: correct D08 transport contract to raw required sample",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D08_EXTERNAL_LOWER_BOUND_TRANSPORT_CONTRACT.md",
+              "patch_chars": 13929,
+              "added_lines": 121,
+              "removed_lines": 46,
+              "added_excerpt": [
+                "+**Purpose:** define ex ante when external evidence may supply authority-bearing ingredients for `N_RAW_REQUIRED_FLOOR`.",
+                "+Source search remains blocked until the D08 delta gate, D09 MEUE mapping dependency, raw-count power formulation, source-search rule and uncertainty treatment are resolved.",
+                "+Quant's governance assumption that the external quantity validly lower-bounds the target floor object or an ingredient used to derive it.",
+                "+The final authority-bearing object is a lower bound on the **raw number of statistical observations required** for target power.",
+                "+For a direct required-sample route:",
+                "+`N_raw_required_external_floor <= N_raw_required_target`.",
+                "+For a variance/dependence ingredient route, every transported inequality must be oriented such that the resulting normalized raw requirement satisfies the same inequality.",
+                "+- `RAW_REQUIRED_SAMPLE_IS_THE_COMMON_POWER_FLOOR_UNIT`",
+                "+- return/outcome definition;",
+                "+- whether the statistic can be mapped to the frozen raw-count power object.",
+                "+## 4. Search universe, search procedure and stopping rule precede values",
+                "+Before numerical source inspection, freeze/hash-address at minimum:",
+                "+- extraction schema;",
+                "+- rule for superseded/corrected versions.",
+                "+A search may not stop because a convenient low required-N value has been found or continue because an inconvenient value was found.",
+                "+## 5. Floor-transform compatibility",
+                "+An admitted external population must belong to a predeclared class for which Quant explicitly adopts the governance assumption that the transported uncertainty/power ingredient is oriented favorably enough that the normalized raw required-sample floor cannot exceed the true target requirement.",
+                "+No horizon scaling is authorized without a pre-frozen lower-bound proof connecting the source statistic to the frozen 20-session outcome transform.",
+                "+For example, if variance is transported, the rule must establish an inequality of the form:",
+                "+The function `f` and its assumptions must be frozen before candidate scaled-source values are inspected."
+              ],
+              "removed_excerpt": [
+                "-**Purpose:** define ex ante when external evidence may supply an authority-bearing lower bound for `N_eff_required_floor`.",
+                "-Source search remains blocked until the D08 delta gate and the D09 MEUE mapping dependency are resolved.",
+                "-Quant's governance assumption that the external quantity validly lower-bounds the target floor object.",
+                "-`V_external_floor <= V_target`.",
+                "-For direct required-sample transport:",
+                "-`N_required_external_floor <= N_required_target`.",
+                "-## 4. Floor-transform compatibility",
+                "-An admitted external population must belong to a predeclared class for which Quant explicitly adopts the governance assumption that its relevant uncertainty / required-sample object lies at or below the target population's.",
+                "-No horizon scaling is authorized without a pre-frozen lower-bound proof:",
+                "-The function `f` and the assumptions supporting the inequality must be frozen before candidate scaled-source values are inspected.",
+                "-A looser function may be used if defensible; its cost is reduced early-rejection power.",
+                "-## 7. Direct-power route",
+                "-`N_required_external(effect_T, alpha, target_power)`.",
+                "-## 8. Variance-plus-dependence route",
+                "-If no direct-power source is admitted, a construction may instead combine:",
+                "-`kappa = V_aggregate / D_diagonal`",
+                "-`kappa >= kappa_floor`.",
+                "-PSD alone is insufficient to establish `kappa_floor > 0`.",
+                "-A positive dependence floor requires an explicit economic or empirical restriction independent of Form 4 outcomes.",
+                "-**Invariant:** `POSITIVE_DEPENDENCE_FLOOR_REQUIRES_ECONOMIC_OR_EMPIRICAL_RESTRICTION`"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "919764b92fa50ba6ff92a95a09dde0e4e13f8311",
+        "utc": "2026-09-15T23:27:29Z",
+        "parents": "a7fafcc1285059c3ec3bc79f56a82cb989f32c7c",
+        "title": "governance: harden D08 transform coverage after Astra review",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md",
+              "patch_chars": 6405,
+              "added_lines": 38,
+              "removed_lines": 18,
+              "added_excerpt": [
+                "+**Status:** FREEZE CANDIDATE — ASTRA-CORRECTED — `DELTA_COORDINATE_COMPATIBILITY_GATE` OPEN  ",
+                "+**Purpose:** bound the outcome transform space used only to construct a one-sided lower bound on required **raw observation count** before final D08 inference is frozen.",
+                "+`N_raw_required(final science) >= N_RAW_REQUIRED_FLOOR`.",
+                "+No execution-noise term is silently added to this gross market-return transform. If final science instead targets a net executed-return transform, that is a distinct transform requiring its own admission/mapping/covariance treatment.",
+                "+**Invariant:** `DELTA_MISMATCH_INVALIDATES_FLOOR_TRANSFORM_ASSUMPTION`.",
+                "+**Invariant:** `SINGLETON_FLOOR_TRANSFORM_HAS_NO_DESIGN_SELECTION_CHANNEL`.",
+                "+as the subset of admitted transforms for which an authority-bearing lower bound on raw required sample has been produced under the frozen external lower-bound transport contract or another pre-frozen admissible route.",
+                "+**Invariant:** `TRANSFORM_ADMISSION_AND_FLOOR_INSTANTIATION_ARE_SEPARATE`.",
+                "+If the delta gate passes, either:",
+                "+- `POWER_REQUIREMENT_UNRESOLVED_SOURCE` / another cause-preserving unresolved state remains.",
+                "+`N_RAW_REQUIRED_FLOOR = min_T N_raw_floor(T)`",
+                "+2. covered by an independently frozen/proven dominance relation showing that omitting its separate instantiation cannot make the true minimum lower than the published floor.",
+                "+An admissible transform with unknown/unbounded required-sample floor may not simply be omitted from the minimum.",
+                "+`POWER_REQUIREMENT_UNRESOLVED_TRANSFORM_COVERAGE`.",
+                "+- `EVERY_ADMISSIBLE_TRANSFORM_MUST_BE_INSTANTIATED_OR_PROVEN_DOMINATED`",
+                "+If the floor object is defined but no source/route produces an admissible bound:",
+                "+### Transform-coverage failure",
+                "+`POWER_REQUIREMENT_UNRESOLVED_TRANSFORM_COVERAGE`.",
+                "+**Invariant:** `POWER_UNRESOLVED_CAUSE_MUST_BE_PRESERVED`.",
+                "+**Invariant:** `SOURCE_FAILURE_DOES_NOT_EXPAND_TRANSFORM_SPACE`."
+              ],
+              "removed_excerpt": [
+                "-**Status:** FREEZE CANDIDATE — `DELTA_COORDINATE_COMPATIBILITY_GATE` OPEN  ",
+                "-**Purpose:** bound the outcome transform space used only to construct a one-sided lower bound on required effective sample before final D08 inference is frozen.",
+                "-`N_eff_required(final science) >= N_eff_required_floor`.",
+                "-**Invariant:** `DELTA_MISMATCH_INVALIDATES_FLOOR_TRANSFORM_ASSUMPTION`",
+                "-**Invariant:** `SINGLETON_FLOOR_TRANSFORM_HAS_NO_DESIGN_SELECTION_CHANNEL`",
+                "-as the subset of admitted transforms for which at least one external source passes the frozen external lower-bound transport contract.",
+                "-**Invariant:** `TRANSFORM_ADMISSION_AND_FLOOR_INSTANTIATION_ARE_SEPARATE`",
+                "-`N_eff_required_floor = min_{T in G_T_INSTANTIATED} N_floor(T)`.",
+                "-A transform with no admissible source is absent from this aggregation; its absence does not invalidate floors from other already-admitted transforms.",
+                "-In the current singleton lineage, either the singleton is instantiated or no external floor is available.",
+                "-If the floor object is defined but no source passes the frozen transport contract:",
+                "-**Invariant:** `POWER_UNRESOLVED_CAUSE_MUST_BE_PRESERVED`",
+                "-**Invariant:** `SOURCE_FAILURE_DOES_NOT_EXPAND_TRANSFORM_SPACE`",
+                "-`N_required(final_D08) >= N_eff_required_floor`.",
+                "-**Invariant:** `FINAL_D08_CANNOT_UNDERCUT_PRIOR_POWER_FLOOR_WITHOUT_INVALIDATION`",
+                "-This artifact remains `FREEZE_CANDIDATE`, not a hash-addressable scientific authority for the floor, until D09 resolves:"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "5ca2dc3847aec82b5f84747b199d8cb040835349",
+        "utc": "2026-09-15T23:27:56Z",
+        "parents": "919764b92fa50ba6ff92a95a09dde0e4e13f8311",
+        "title": "governance: align D09 power-floor dependency with raw-count theorem",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_MEUE_POWER_FLOOR_DERIVATION_DEPENDENCY.md",
+              "patch_chars": 12958,
+              "added_lines": 89,
+              "removed_lines": 36,
+              "added_excerpt": [
+                "+**Status:** DECIDED_NOT_SPECIFIED — ASTRA-CORRECTED — BLOCKING CONSUMABLE POWER-FLOOR AUTHORITY  ",
+                "+Astra review additionally established that the one-sided D05 theorem must use a **raw-observation requirement**, not an unproven bridge from effective sample to raw observations.",
+                "+The repository does not yet expose an authority-bearing specification for the exact `delta` coordinate, root equation, deployment domain, execution-cost decomposition and deterministic MEUE mapping needed by D08.",
+                "+**Invariant:** `DELTA_MISMATCH_INVALIDATES_FLOOR_TRANSFORM_ASSUMPTION`.",
+                "+The contract must state:",
+                "+- which economic terms enter expected value;",
+                "+- their units and sign conventions;",
+                "+- what state is emitted when there is no economically meaningful root or multiple roots.",
+                "+- `BEEE_ROOT_EXISTENCE_AND_UNIQUENESS_MUST_BE_SPECIFIED`",
+                "+The intended-deployment component must resolve upstream to D02/D03 authority, not be invented inside D09 after D05 ceiling values or market outcomes are observed.",
+                "+The domain must name the dimensions that materially alter `Phi` or the statistical power object, including where applicable:",
+                "+- expected economic cost / mean inside `Phi`;",
+                "+- statistical variance of the **tested outcome transform**;",
+                "+- `EXECUTION_VARIANCE_REQUIRES_ESTIMAND_COMPATIBILITY`",
+                "+For the current D08 candidate:",
+                "+`T_SPY_SIMPLE_EXCESS_20 = R_security_20 - R_SPY_20`",
+                "+which is a gross market-return transform. Therefore execution mean/cost may enter `Phi -> BEEE -> MEUE`, but execution variance is **not automatically added to the variance of T**.",
+                "+If a future inference target is net executed return, it is a distinct transform and must explicitly define execution-error variance and covariance with market return, e.g. the relevant terms in:",
+                "+No generic rule `execution_variance -> Sigma_floor` is authority-bearing for the current gross transform.",
+                "+A friction bound may be an explicit governance assumption when calibration is unavailable, but it must be economically/execution feasible and frozen before D05 ceiling visibility / outcome inspection."
+              ],
+              "removed_excerpt": [
+                "-**Status:** DECIDED_NOT_SPECIFIED — BLOCKING CONSUMABLE POWER-FLOOR AUTHORITY  ",
+                "-But the repository does not yet expose an authority-bearing specification for the exact `delta` coordinate, root equation, deployment domain, execution-moment decomposition and deterministic MEUE mapping needed by D08.",
+                "-**Invariant:** `DELTA_MISMATCH_INVALIDATES_FLOOR_TRANSFORM_ASSUMPTION`",
+                "-The contract must state which economic terms enter expected value and how.",
+                "-The intended-deployment component must resolve upstream to D02/D03 authority, not be invented inside D09 after outcomes.",
+                "-`execution_variance(theta) -> Sigma_floor(theta)`.",
+                "-A friction bound may be an explicit governance assumption when calibration is unavailable, but it must be economically/execution feasible and frozen before outcome inspection.",
+                "-D09 should not collapse this to a single scenario merely to simplify D08.",
+                "-## 3. Joint floor downstream",
+                "-The one-sided power floor is a joint optimization problem because expected execution costs and execution variance can move in opposite directions.",
+                "-Therefore D08 should ultimately compute:",
+                "-`N_eff_required_floor = inf_{theta in THETA_PROGRAM_DEPLOYMENT} N_required(theta)`",
+                "-Do not compute `sup MEUE` and combine it with a variance bound taken from a different theta. That can produce a floor corresponding to no real admissible scenario.",
+                "-**Invariant:** `POWER_FLOOR_OPTIMIZES_JOINTLY_OVER_ONE_SCENARIO`",
+                "-There is no assumption that the infimum occurs at a boundary of the deployment domain.",
+                "-`N_floor_authorized <= true_inf_theta N_required(theta)`.",
+                "-**Invariant:** `NUMERICAL_INFIMUM_MUST_BE_A_CERTIFIED_LOWER_BOUND`",
+                "-For any block marked `DECIDED`, follow the dependencies required by a real consumer until they terminate in versioned/hash-addressable objects.",
+                "-## 7. Current blocker chain",
+                "-← `N_eff_required_floor`"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "663cb2f76cca2b7b48960ed99ef2cc73ee43a97e",
+        "utc": "2026-09-15T23:28:26Z",
+        "parents": "5ca2dc3847aec82b5f84747b199d8cb040835349",
+        "title": "governance: record D19 adverse-treatment consumability dependency",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D19_ADVERSE_TREATMENT_SPEC_DEPENDENCY.md",
+              "patch_chars": 5167,
+              "added_lines": 77,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+**Status:** DECIDED_NOT_SPECIFIED — BLOCKING ROBUSTNESS AUTHORITY  ",
+                "+D05-A can identify and route missing/indecidable objects outcome-blind, but the repository does not yet expose a standalone hash-addressable D19 object that mechanically defines how those objects enter outcome robustness and the primary scientific verdict.",
+                "+**Invariant:** `D19_DECISION_NAME_IS_NOT_ADVERSE_TREATMENT_SPEC`.",
+                "+## 2. What D05-A may do before this specification exists",
+                "+D05-A may record:",
+                "+- `QUALIFICATION_INDECIDABLE` identities/states;",
+                "+- `BIAS_CAPABLE` reason/state;",
+                "+- `ROUTED_B_FOR_LACK_OF_CAUSAL_CLEARANCE` reason/state;",
+                "+- bounded/unbounded denominator status;",
+                "+`BIAS_RULE_READY_PENDING_OUTCOME_APPLICATION`",
+                "+## 3. Required specification outputs",
+                "+The future D19 consumable artifact must define at minimum:",
+                "+- issuer/security identity;",
+                "+- outcome observation.",
+                "+One scientific object may carry multiple missingness reasons, but one estimand must not count/subtract it twice merely because multiple reasons exist.",
+                "+Define how objects that fail before successful parsing/qualification enter the possible qualifying population.",
+                "+The contract must not assume that `QUALIFICATION_INDECIDABLE` exists only inside the already-parsed partition.",
+                "+Expected-but-unacquired, unparsable, identity-unresolved and other upstream states require explicit translation rules where they can alter claim membership.",
+                "+Define the complete set of outcome/membership completions over which the primary claim must remain valid.",
+                "+The set must be broad enough that conservative routing spends power rather than scientific validity."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "5c27d38b91d24581f07133a5b021745c55416e16",
+        "utc": "2026-09-15T23:28:49Z",
+        "parents": "663cb2f76cca2b7b48960ed99ef2cc73ee43a97e",
+        "title": "governance: add D05-A unit and ceiling conversion contract",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_UNIT_AND_CEILING_CONVERSION_CONTRACT.md",
+              "patch_chars": 8087,
+              "added_lines": 128,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A UNIT AND CEILING CONVERSION CONTRACT",
+                "+**Purpose:** make every conversion from SEC submissions to potential Form-4 threshold-crossing observations explicit so D05 raw ceilings cannot mix incompatible scientific units.",
+                "+D05 uses several distinct units:",
+                "+- SEC accession/submission;",
+                "+- issuer formation-session state;",
+                "+- market/outcome availability record.",
+                "+No count or ratio may silently treat one unit as another.",
+                "+**Invariant:** `SCIENTIFIC_UNIT_CONVERSION_REQUIRES_EXPLICIT_KEYS`.",
+                "+One accession is one SEC submission in the denominator contract.",
+                "+Security/ticker mapping is downstream and point-in-time governed; it does not redefine issuer formation history.",
+                "+For formation counting, the logical qualifying unit is an issuer/owner/public-observation fact derived under the frozen Form-4 qualification rules.",
+                "+must never be used directly as:",
+                "+## 4. Formation state",
+                "+For each issuer and formation session, the frozen state machine maintains the set of distinct qualifying reporting-owner CIKs inside the trailing ten regular-session window.",
+                "+Closed semantics remain:",
+                "+A threshold crossing is a derived state transition:",
+                "+After a crossing, no new signal occurs until the state rearms below 2 according to the frozen expiry semantics.",
+                "+**Invariant:** `CROSSING_IS_DERIVED_FROM_FORMATION_STATE_NOT_SOURCE_ROW_COUNT`.",
+                "+## 5. Market/outcome availability does not rewrite formation",
+                "+Market/security resolution and outcome availability are downstream properties."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "39ac9a9de5e471719abce35cb582a6ec5c3d9ad0",
+        "utc": "2026-09-15T23:29:06Z",
+        "parents": "5c27d38b91d24581f07133a5b021745c55416e16",
+        "title": "governance: record D07 public-observability entry dependency from Astra review",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D07_PUBLIC_OBSERVABILITY_ENTRY_DEPENDENCY.md",
+              "patch_chars": 3630,
+              "added_lines": 47,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D07 PUBLIC OBSERVABILITY / ENTRY DEPENDENCY",
+                "+**Status:** DECIDED_NOT_SPECIFIED — REQUIRED BEFORE FINAL D07 / ENTRY AUTHORITY  ",
+                "+**Nature:** causality specification implied by the frozen public-observability and next-open rules; does not alter the D05 crossing-count envelope.",
+                "+The frozen claim requires public EDGAR observability and entry at the first regular-session open after the relevant public information is available.",
+                "+The current D07 boundary can count threshold crossings without selecting O2 trigger identity, but final entry authority additionally requires a mechanical function that states **when the complete crossing becomes publicly knowable**.",
+                "+## 2. Failure mode to prevent",
+                "+A non-session filing may be attached by O1 to a later regular formation session. Another filing published on that regular session may also be required to establish the `<2 -> >=2` crossing.",
+                "+Even if O2 labels the earlier filing as the logical trigger, Quant cannot enter at the later session's opening if the second required filing was not yet public at that opening.",
+                "+## 3. Required specification outputs",
+                "+Before final D07 / entry-adapter freeze, a hash-addressable specification must define:",
+                "+- the authoritative SEC source field(s) for public acceptance/availability;",
+                "+- how source timestamps/dates map to regular-session knowledge state;",
+                "+- the set of public facts required to establish a crossing;",
+                "+- the crossing public-knowledge instant/date as the latest required public fact;",
+                "+Conceptually, if `F_crossing` is the set of public source facts required to establish a threshold crossing, then:",
+                "+Entry must satisfy:",
+                "+## 5. Relationship to D05 ceiling",
+                "+This dependency does not invalidate the D05 raw crossing-count ceiling.",
+                "+D05 may count formation crossings under the sealed O1/O2/O4 envelope without revealing trigger identities.",
+                "+- final D07 entry geometry;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "92db3d2d8a3da6543b184a4c22d5d62b8caa7025",
+        "utc": "2026-09-15T23:29:28Z",
+        "parents": "39ac9a9de5e471719abce35cb582a6ec5c3d9ad0",
+        "title": "governance: record Astra D05-D09 correction phase",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/ASTRA_D05_D09_CORRECTION_2026-09-16.md",
+              "patch_chars": 7278,
+              "added_lines": 130,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# ASTRA D05–D09 CORRECTION PHASE — 2026-09-16",
+                "+**Purpose:** record which findings Blue accepted and the exact governance repairs made. Astra findings are inputs; Blue retains decision authority.",
+                "+Therefore a D05 raw observation ceiling cannot be compared to an effective-sample requirement unless a separate unit-compatibility theorem is proven.",
+                "+`N_RAW_REQUIRED_FLOOR`.",
+                "+`N_raw_required(theta) = min { n : Power_n(MEUE(theta), Sigma_n(theta), T(theta), alpha, target_power) >= target_power }`.",
+                "+`N_RAW_REQUIRED_FLOOR = inf_theta N_raw_required(theta)`.",
+                "+Dependence enters `Power_n` / `Sigma_n` exactly once.",
+                "+D05 compares:",
+                "+`raw ceiling < raw required floor`.",
+                "+No authority-bearing D05 theorem now depends on `N_eff <= N_raw`.",
+                "+A D05 ceiling is itself decision-relevant information. Seeing it before the power-floor recipe is frozen could adapt the threshold without reading any market outcome.",
+                "+Before human-visible D05 ceiling publication, freeze/hash-address the complete power-floor recipe, including:",
+                "+- D09 delta/MEUE mapping rule;",
+                "+- alpha/target power;",
+                "+- power-function/inference family;",
+                "+- a proven analytic majorant that never understates the admissible maximum.",
+                "+## 4. Unit-conversion gap accepted",
+                "+Accession, reporting owner, formation state, crossing and market/outcome availability are distinct scientific units.",
+                "+`D05A_UNIT_AND_CEILING_CONVERSION_CONTRACT.md`.",
+                "+- crossing derives from issuer/session formation state;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "4b0e1c2add05ba76ca8100e07bd46f163bae647c",
+        "utc": "2026-09-15T23:29:51Z",
+        "parents": "92db3d2d8a3da6543b184a4c22d5d62b8caa7025",
+        "title": "governance: update Blue checkpoint after Astra correction phase",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D07_GOVERNANCE_PACKET_2026-09-15.md",
+              "patch_chars": 14740,
+              "added_lines": 129,
+              "removed_lines": 58,
+              "added_excerpt": [
+                "+# BLUE D05/D07/D08/D09 Governance Checkpoint — Astra-corrected 2026-09-16",
+                "+2. `governance/D07_PUBLIC_OBSERVABILITY_ENTRY_DEPENDENCY.md`",
+                "+3. `governance/D05_OBSERVATION_UNIT_TAXONOMY.md`",
+                "+4. `governance/D05_REPRESENTATIVENESS_FAILURE_MODE_REGISTER.md`",
+                "+5. `governance/D05_DENOMINATOR_RECONCILIATION_CONTRACT.md`",
+                "+6. `governance/D05_SAMPLE_SUFFICIENCY_AND_ROBUSTNESS_GENERATOR.md`",
+                "+7. `governance/D05_SAMPLE_SUFFICIENCY_AND_ROBUSTNESS_GENERATOR_AMENDMENT_2026-09-16.md`",
+                "+8. `governance/D05A_MINIMAL_METRIC_AND_STRATUM_SURFACE.md`",
+                "+9. `governance/D05A_UNIT_AND_CEILING_CONVERSION_CONTRACT.md`",
+                "+10. `governance/D05A_STOPPING_SNAPSHOT_REPLAY_RULE.md`",
+                "+## D08/D09/D19 dependency artifacts",
+                "+11. `governance/D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md`",
+                "+12. `governance/D08_EXTERNAL_LOWER_BOUND_TRANSPORT_CONTRACT.md`",
+                "+13. `governance/D09_MEUE_POWER_FLOOR_DERIVATION_DEPENDENCY.md`",
+                "+15. `governance/ASTRA_D05_D09_CORRECTION_2026-09-16.md`",
+                "+- D07 Open Space Boundary: **FROZEN — pre-D05-A crossing boundary only**",
+                "+- D07 public-observability / entry mechanics: **DECIDED_NOT_SPECIFIED — blocks final entry/outcome geometry**",
+                "+- D05 Sample Sufficiency / Robustness Generator: **FROZEN BASE + ASTRA-CORRECTED AMENDMENT**",
+                "+- D05-A Minimal Metric / Stratum Surface: **CLOSED / FROZEN — ASTRA-CORRECTED**",
+                "+- D05-A Unit / Ceiling Conversion Contract: **FROZEN**"
+              ],
+              "removed_excerpt": [
+                "-# BLUE D05/D07/D08/D09 Governance Checkpoint — updated 2026-09-16",
+                "-2. `governance/D05_OBSERVATION_UNIT_TAXONOMY.md`",
+                "-3. `governance/D05_REPRESENTATIVENESS_FAILURE_MODE_REGISTER.md`",
+                "-4. `governance/D05_DENOMINATOR_RECONCILIATION_CONTRACT.md`",
+                "-5. `governance/D05_SAMPLE_SUFFICIENCY_AND_ROBUSTNESS_GENERATOR.md`",
+                "-6. `governance/D05_SAMPLE_SUFFICIENCY_AND_ROBUSTNESS_GENERATOR_AMENDMENT_2026-09-16.md`",
+                "-7. `governance/D05A_MINIMAL_METRIC_AND_STRATUM_SURFACE.md`",
+                "-8. `governance/D05A_STOPPING_SNAPSHOT_REPLAY_RULE.md`",
+                "-## D08/D09 power-floor dependency artifacts",
+                "-9. `governance/D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md`",
+                "-10. `governance/D08_EXTERNAL_LOWER_BOUND_TRANSPORT_CONTRACT.md`",
+                "-11. `governance/D09_MEUE_POWER_FLOOR_DERIVATION_DEPENDENCY.md`",
+                "-## Closed D05-A amendments",
+                "-require named owner, mission, independent certifier, deadline and proof artifact. Classification work is analysis/review, not implicit repair.",
+                "-### Same object across gates",
+                "-## D05-A replay / exposure closure",
+                "-## Power-floor status",
+                "-D05 consumes `N_eff_required_floor`; D05 does not choose it.",
+                "-If the floor remains unresolved, D05-A may still produce denominator, qualification, availability, missing-set and ceiling outputs, but cannot issue the definitive power-impossibility ELEs.",
+                "-### D08 outcome-transform boundary"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "b9a37737f598e2217fadb993d4d564253712b722",
+        "utc": "2026-09-17T13:30:25Z",
+        "parents": "4b0e1c2add05ba76ca8100e07bd46f163bae647c",
+        "title": "governance: freeze D09 EC1 allocation-weighted economic effect",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md",
+              "patch_chars": 8612,
+              "added_lines": 114,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D09 ECONOMIC CORE — EC1 ALLOCATION-WEIGHTED EFFECT",
+                "+**Status:** CLOSED / FROZEN — COMMON D09 CORE  ",
+                "+**Scope:** effect coordinate, allocation-policy role, economic-value/root semantics. This artifact does not complete the full mini-D09 common specification and does not authorize outcome access.",
+                "+## 1. Primitive scientific outcome",
+                "+For each admissible Form 4 threshold crossing `j` under an authorized D07 geometry `G`:",
+                "+`T_j(G) = R_security,j(G) - R_SPY,j(G)`.",
+                "+The security and SPY use the same economically valid holding interval and compatible return/corporate-action convention. Entry may not precede the separately authorized public-knowledge rule. `T_j` is gross of Form 4 deployment frictions.",
+                "+SPY remains the Scientific Benchmark. The dynamic Capital Opportunity Set is not substituted into the scientific outcome.",
+                "+Let `A_CONSTRUCTOR` be the frozen outcome-blind function that maps an admissible geometry plus permitted pre-outcome state into an allocation-policy instance:",
+                "+`A_CONSTRUCTOR(G, pre_outcome_state, C) -> A_claim^G`.",
+                "+- allocation from permitted pre-outcome state;",
+                "+- issuer/security capacity clipping;",
+                "+A post-confirmation change that alters relative weights, eligibility, event-specific clipping, or the mapping from pre-outcome state into relative size is `NEW_POLICY_VERSION` and does not inherit confirmatory authority merely because the underlying Form 4 signal is unchanged.",
+                "+The final D07 geometry is not required before the allocation semantics can be protected.",
+                "+After D07 freezes `G*`:",
+                "+`A_claim^{G*} = A_CONSTRUCTOR(G*, permitted_pre_outcome_state, C)`.",
+                "+- `ALLOCATION_CONSTRUCTOR_PRECEDES_D05_CEILING_VISIBILITY`",
+                "+- `POST_D05_GEOMETRY_INSTANTIATION_CANNOT_REWRITE_ALLOCATION_CONSTRUCTOR`",
+                "+- `NO_SCALING_AUTHORITY_WITHOUT_WEIGHT_HOMOGENEITY_PROOF`",
+                "+- `C_CLAIM_IS_DERIVED_FROM_HOMOGENEITY_PROOF`"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "0963d3f42cc8a8306da5ff15349f0d7df3960929",
+        "utc": "2026-09-17T13:31:06Z",
+        "parents": "b9a37737f598e2217fadb993d4d564253712b722",
+        "title": "governance: close power route on final-protocol-only lineage",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md",
+              "patch_chars": 10851,
+              "added_lines": 151,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE POWER-ROUTE DECISION — ROUTE B FINAL PROTOCOL ONLY",
+                "+**Status:** CLOSED / FROZEN DECISION  ",
+                "+## 1. Decision",
+                "+The current lineage does **not** pursue a pre-D07 global power-floor / early-impossibility route.",
+                "+Active route:",
+                "+`ROUTE_B_FINAL_PROTOCOL_ONLY`.",
+                "+The two pre-D07 power-impossibility Economic Learning Events are retired for this lineage:",
+                "+- `CLAIM_POPULATION_TOO_SPARSE_FOR_REQUIRED_POWER`",
+                "+- `POWER_IMPOSSIBLE_DUE_TO_AVAILABILITY`",
+                "+They are not merely unresolved; they are **not reachable authority states in the current lineage**.",
+                "+D05-A retains its outcome-blind descriptive, denominator, availability, condition-ledger, unit-conversion and robustness-routing roles, but it cannot issue a pre-D07 power kill.",
+                "+## 2. Why Route A is unavailable",
+                "+The corrected Route-A floor would require a non-trivial lower bound on raw observations required that is valid over the complete honest pre-D07 scientific/deployment domain.",
+                "+For the deployment-weighted estimator frozen by D09 EC1, Route A must prevent an admissible weight/covariance configuration from becoming arbitrarily precise.",
+                "+Even positive/equal weights do not prevent cancellation. Example:",
+                "+The frozen insider-information mechanism asserts an average economic effect on the affected security. It does not assert a uniform lower eigenvalue, non-cancellable idiosyncratic component, factor-structure restriction, or other covariance condition sufficient to keep weighted estimator variance bounded away from zero over all admissible geometries, policies and capital domains.",
+                "+Adding such a restriction solely to obtain a useful floor would narrow/change the honest scientific claim space to rescue Route A.",
+                "+`RD2_UNIFORM_FLOOR_TRIVIAL`.",
+                "+The non-trivial global floor is not identifiable on the honest current scientific domain.",
+                "+## 3. Consequence for `N_RAW_REQUIRED_FLOOR`"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "78a8e68f591832fe5b8fa93c5ab001efa41ed8e4",
+        "utc": "2026-09-17T13:31:39Z",
+        "parents": "0963d3f42cc8a8306da5ff15349f0d7df3960929",
+        "title": "governance: amend D05-A surface and visibility for Route B",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_ROUTE_B_SURFACE_VISIBILITY_AMENDMENT_2026-09-17.md",
+              "patch_chars": 7542,
+              "added_lines": 117,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A ROUTE-B SURFACE / VISIBILITY AMENDMENT — 2026-09-17",
+                "+**Parent decision:** `BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md`",
+                "+This amendment supersedes conflicting active-current-lineage language in:",
+                "+- `D05_SAMPLE_SUFFICIENCY_AND_ROBUSTNESS_GENERATOR_AMENDMENT_2026-09-16.md` §§9–10, 14–16 and corresponding early-floor invariants;",
+                "+- `D05A_MINIMAL_METRIC_AND_STRATUM_SURFACE.md` §§19–20 and corresponding power-floor surface/invariants;",
+                "+- `D05A_STOPPING_SNAPSHOT_REPLAY_RULE.md` §§1–2, 7, 10, 13, 16–17 only where those clauses require a pre-D07 power-floor recipe/hash for current-lineage visibility or pass identity.",
+                "+All non-conflicting D05-A denominator, unit, availability, routing, stopping, replay, non-exposure and anti-rescue rules remain in force.",
+                "+## 1. Early power states removed from active D05-A authority",
+                "+For the current lineage D05-A cannot emit:",
+                "+- `CLAIM_POPULATION_TOO_SPARSE_FOR_REQUIRED_POWER`;",
+                "+- `POWER_IMPOSSIBLE_DUE_TO_AVAILABILITY`;",
+                "+- a positive/negative `POWER_AVAILABILITY_VERDICT` based on a pre-D07 floor;",
+                "+- `N_RAW_REQUIRED_FLOOR` as a current-lineage D05-A input/output.",
+                "+Instead expose the fixed route state:",
+                "+`EARLY_POWER_AUTHORITY_STATE = ROUTE_B_NO_PRE_D07_POWER_KILL`.",
+                "+Historical raw-count unit corrections remain valid if a future new lineage reintroduces a floor.",
+                "+## 2. Active terminal D05-A surface",
+                "+- denominator/reconciliation verdict and J0–J5 status surface;",
+                "+- unified `D05A_CONDITION_LEDGER`;",
+                "+- Branch-B routing states/counts authorized by the frozen surface;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "b278d9382ead4d10a7baf0c592cb1e06fe4ccad9",
+        "utc": "2026-09-17T13:32:11Z",
+        "parents": "78a8e68f591832fe5b8fa93c5ab001efa41ed8e4",
+        "title": "governance: checkpoint Route B and EC1 closure",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md",
+              "patch_chars": 7511,
+              "added_lines": 107,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE D05/D07/D08/D09 ROUTE-B CHECKPOINT — 2026-09-17",
+                "+**Supersedes current-status portions of:** `BLUE_D05_D07_GOVERNANCE_PACKET_2026-09-15.md` where this checkpoint is more recent/specific.",
+                "+1. `governance/D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`",
+                "+2. `governance/BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md`",
+                "+3. `governance/D05A_ROUTE_B_SURFACE_VISIBILITY_AMENDMENT_2026-09-17.md`",
+                "+Earlier Astra-corrected D05/D07/D08/D09 artifacts remain controlling where not superseded by these three.",
+                "+## 2. Blue decisions closed in this phase",
+                "+### D09 EC1",
+                "+Closed/frozen:",
+                "+- primitive outcome remains gross 20-session SPY simple excess under authorized geometry;",
+                "+- primary economic coordinate is deployment-weighted:",
+                "+- freeze `A_CONSTRUCTOR` before D05 ceiling visibility; instantiate `A_claim^{G*}` only after final geometry is chosen;",
+                "+- random-denominator estimator behavior is distinct from primitive-return variance;",
+                "+The common mini-D09 is **not yet complete** because the conservative economic-margin rule and remaining consumable final-protocol inputs still need hashable closure.",
+                "+### Power route",
+                "+Closed/frozen:",
+                "+`ROUTE_B_FINAL_PROTOCOL_ONLY`.",
+                "+`RD2_UNIFORM_FLOOR_TRIVIAL`.",
+                "+No mechanism-implied or otherwise independently justified condition supplies the uniform positive anti-superprecision restriction required to keep weighted estimator variance/information away from the detection-favorable boundary across all admissible `G × A_claim^G × C_claim(G)`.",
+                "+The project does not add a covariance/factor restriction merely to rescue a pre-D07 floor."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "68cbc3728a6bcf7d78986e1a80862d97ac6320e1",
+    "next_index_line": 270
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep triage separate from manually adjudicated 219-prefix. Missing patch flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
