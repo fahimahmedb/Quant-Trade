@@ -1,0 +1,160 @@
+{
+  "scope": "Exact single-parent net change comparisons for final four source-missing wake commits.",
+  "previous_receipt_blob": "d69c2f892b75bf49fac8fcc40d05d39b451e236a",
+  "groups_total": 34,
+  "missing_wake_title_rows": 421,
+  "groups": [
+    {
+      "first": "914800c47c5e2dcc07cb2925a0489f57bcd158af",
+      "last": "914800c47c5e2dcc07cb2925a0489f57bcd158af",
+      "base": "2d61aeea25e17a6e2bda0ea6c326937adeb0d1f6",
+      "n": 1,
+      "dates": [
+        "2026-11-04T12:30:15Z",
+        "2026-11-04T12:30:15Z"
+      ],
+      "rows": [
+        {
+          "sha": "914800c47c5e2dcc07cb2925a0489f57bcd158af",
+          "title": "Research OS bounded wake NOOP_SOURCE_MISSING [skip ci]",
+          "shard": 8,
+          "line": 739
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "2d61aeea25e17a6e2bda0ea6c326937adeb0d1f6",
+        "merge_base": "2d61aeea25e17a6e2bda0ea6c326937adeb0d1f6",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-4557d9cccc3be19107efa10896774899cd9b5cd0375e536546f3356ba16bf561.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "23575818667b606957c9ddd616ee980ebcfad930",
+      "last": "23575818667b606957c9ddd616ee980ebcfad930",
+      "base": "c1e8a442ab9ccd49d8427080a292f3084ad7812c",
+      "n": 1,
+      "dates": [
+        "2026-11-04T15:10:26Z",
+        "2026-11-04T15:10:26Z"
+      ],
+      "rows": [
+        {
+          "sha": "23575818667b606957c9ddd616ee980ebcfad930",
+          "title": "Research OS bounded wake NOOP_SOURCE_MISSING [skip ci]",
+          "shard": 8,
+          "line": 743
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "c1e8a442ab9ccd49d8427080a292f3084ad7812c",
+        "merge_base": "c1e8a442ab9ccd49d8427080a292f3084ad7812c",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-f43cdc7cdb34820f812b454fb741218d163e39317c200a9cbe04271c4e03a82b.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "d4262372fe90641ce6762f24636a872b3d5174af",
+      "last": "d4262372fe90641ce6762f24636a872b3d5174af",
+      "base": "5cf398167a9d5b6af55883f506d123c9acc00c12",
+      "n": 1,
+      "dates": [
+        "2026-11-04T17:30:05Z",
+        "2026-11-04T17:30:05Z"
+      ],
+      "rows": [
+        {
+          "sha": "d4262372fe90641ce6762f24636a872b3d5174af",
+          "title": "Research OS bounded wake NOOP_SOURCE_MISSING [skip ci]",
+          "shard": 8,
+          "line": 772
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "5cf398167a9d5b6af55883f506d123c9acc00c12",
+        "merge_base": "5cf398167a9d5b6af55883f506d123c9acc00c12",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-f7d88faa5b33dae7c4f2fe5b56c09cddf22275596335e1e4cc5bb0d1d4e9e417.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "c5f0bbeedf34fe2e4bfce0837f068480be40856c",
+      "last": "c5f0bbeedf34fe2e4bfce0837f068480be40856c",
+      "base": "1e7cb46bde11eba4878f79953c59729983cd0ab3",
+      "n": 1,
+      "dates": [
+        "2026-11-04T18:10:18Z",
+        "2026-11-04T18:10:18Z"
+      ],
+      "rows": [
+        {
+          "sha": "c5f0bbeedf34fe2e4bfce0837f068480be40856c",
+          "title": "Research OS bounded wake NOOP_SOURCE_MISSING [skip ci]",
+          "shard": 8,
+          "line": 780
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "1e7cb46bde11eba4878f79953c59729983cd0ab3",
+        "merge_base": "1e7cb46bde11eba4878f79953c59729983cd0ab3",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-29587a2301bb70124642bfd9683da28a060f8542261ee735cbf40b2e06d0e00b.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    }
+  ],
+  "source_index_blobs": [
+    "89541df0a15a2f31bd8c1ba23205cb8f23664458",
+    "087611267ac12a2fce66a9e3d9d2e4522bcea838"
+  ]
+}
