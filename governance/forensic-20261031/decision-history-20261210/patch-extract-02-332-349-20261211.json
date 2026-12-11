@@ -1,0 +1,989 @@
+{
+  "schema": "quant.history.patch-extract/v1",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "source_ref": "aec526510cd6d2908f54f9aac00d49150e488916",
+  "start": 332,
+  "end": 349,
+  "metrics": {
+    "rows": 18,
+    "patch": 18,
+    "metadata": 0,
+    "failed": 0,
+    "paths": 37
+  },
+  "records": [
+    {
+      "line": 332,
+      "ordinal": 1049,
+      "sha": "e117ddda2b20669f98419761e09490f30885d59e",
+      "index_record": "\"e117ddda2b20669f98419761e09490f30885d59e\",\"2026-09-21T18:15:38Z\",\"5f4efaf842410b16094f7aa65bfb11a61b681cc4\",\"governance: fix Gate-B reservation preseal output contract\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1228,
+          "visible_additions": 31,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_2026-09-21.md`",
+            "+- authority-storage binding proposal and all read-only prerequisites;",
+            "+- exact copy/paste-safe OWNER HOST RELAY command block;",
+            "+- preseal machine-activation field map with reservation fields left unfilled;",
+            "+- broader Blue activation-envelope field map;",
+            "+- mutation attestation;"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## 14. Required cloud output",
+            "+When the cloud preparation is complete and all required exact-head CI gates are green,"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 333,
+      "ordinal": 1050,
+      "sha": "e8b9ff266c677b43fff3c5a6a0d0e1a4229512db",
+      "index_record": "\"e8b9ff266c677b43fff3c5a6a0d0e1a4229512db\",\"2026-09-21T18:17:13Z\",\"590011ffb6aa79e01635a3137ce61d54705bc918\",\"builder: complete M3 desk execution book boundary\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 8639,
+          "visible_additions": 124,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+- Proof inventory: **450 unit tests discovered**; **35 end-to-end demo assertions**.",
+            "+new `MarginOfSafetyThreadingTests` (gap 1, `AssessmentRecord.from_verdict` ->",
+            "+semantics_is_a_conflict` now asserts `FillConflict` is raised (previously",
+            "+SHADOW-promotion call site (both the accepted and `ADMISSION_REFUSED` record",
+            "+- New `_maybe_scheduled_exit` hook: today's SCAN stage returned `NO_TRADE`",
+            "+  SIZE -> pre-size cost check -> independent Risk -> post-size cost check ->"
+          ],
+          "removed_excerpt": [
+            "-- Proof inventory: **416 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "fallback": [
+            "+- Proof inventory: **450 unit tests discovered**; **35 end-to-end demo assertions**.",
+            "+## M3 — Desk/Book execution boundary: SIZE -> RISK -> FILLS -> BOOK (2026-09-21)"
+          ]
+        },
+        {
+          "path": "schemas/book_state.schema.json",
+          "blob": null,
+          "status": null,
+          "patch_chars": 244,
+          "visible_additions": 6,
+          "visible_deletions": 0,
+          "added_excerpt": [],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    \"operation_fingerprints\": {",
+            "+      \"additionalProperties\": {"
+          ]
+        },
+        {
+          "path": "src/quant/book/ledger.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4566,
+          "visible_additions": 49,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+    return \"sha256:\" + hashlib.sha256(payload.encode(\"utf-8\")).hexdigest()",
+            "+                        repr(round(cost, 10)), date, strategy_id])",
+            "+class FillConflict(ValueError):",
+            "+    def __init__(self, operation_id: str, existing_fingerprint: str, new_fingerprint: str):",
+            "+def _fill_fingerprint(symbol: str, quantity: float, price: float, cost: float,",
+            "+    \"\"\"Same Book ``operation_id``, a different fill fingerprint. Fails closed."
+          ],
+          "removed_excerpt": [
+            "-        replay after a crash is recognised rather than applied twice."
+          ],
+          "fallback": [
+            "+import hashlib",
+            "+class FillConflict(ValueError):"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 11373,
+          "visible_additions": 118,
+          "visible_deletions": 8,
+          "added_excerpt": [
+            "+    def _economic_admission(self, definition: StrategyDefinition) -> LaneEconomicAdmission | None:",
+            "+            return None",
+            "+        return LaneEconomicAdmission.from_assessment_record(record, self.margin_rule)",
+            "+                return exit_ticket",
+            "+    def _maybe_scheduled_exit(self, panel: PricePanel, date: str, next_date: str | None,",
+            "+            return None"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+from ..economics.consistency import AdvReference",
+            "+from ..economics.journal import EconomicAssessmentJournal"
+          ]
+        },
+        {
+          "path": "src/quant/desk/economic_size.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 20710,
+          "visible_additions": 413,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    # --- pre-size execution-cost consistency (§15A / §2.6 first check) -",
+            "+    # --- post-size / pre-fill execution-cost consistency (§15B), for every",
+            "+        return card.stop(OUTCOME_NO_TRADE, \"ECONOMIC_ADMISSION_NOT_CAPITAL_ORDER_ELIGIBLE\",",
+            "+        return card.stop(OUTCOME_NO_TRADE, *size.reason_codes)",
+            "+        return card.stop(OUTCOME_NO_TRADE, *pre_check.violations())",
+            "+            return card.stop(OUTCOME_NO_TRADE,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"M3 — Economic SIZE -> independent RISK -> FILLS -> BOOK.",
+            "+Frozen topology (``governance/BLUE_FIRST_VERTICAL_ONE_BIG_BUILD_FROZEN_SPEC_2026-09-21.md``"
+          ]
+        },
+        {
+          "path": "src/quant/desk/execution.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3035,
+          "visible_additions": 32,
+          "visible_deletions": 3,
+          "added_excerpt": [
+            "+class UnknownExecutionPhase(ValueError):",
+            "+            raise UnknownExecutionPhase(",
+            "+                f\"UNKNOWN_EXECUTION_PHASE: {phase!r} not in {EXECUTION_PHASES}\")",
+            "+    \"\"\"An execution phase outside :data:`EXECUTION_PHASES`. Fails closed.\"\"\"",
+            "+        \"\"\"Model one order. Returns the (possibly capacity-truncated) fill.",
+            "+        phase fails closed with :class:`UnknownExecutionPhase` rather than"
+          ],
+          "removed_excerpt": [
+            "-        \"\"\"Model one order. Returns the (possibly capacity-truncated) fill.\"\"\""
+          ],
+          "fallback": [
+            "+#: Execution phases this one authority supports. Both are the same model,",
+            "+#: same cost mechanics, same fill call — only the label and the caller's"
+          ]
+        },
+        {
+          "path": "src/quant/economics/consistency.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5858,
+          "visible_additions": 133,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+class AdvReference:",
+            "+    def violations(self) -> list[str]:",
+            "+            return problems",
+            "+            return problems",
+            "+        return problems",
+            "+    def valid(self) -> bool:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# --- post-size / pre-fill check (M3) ----------------------------------------",
+            "+# The pre-size check above binds Research's declared participation envelope to"
+          ]
+        },
+        {
+          "path": "src/quant/economics/journal.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3367,
+          "visible_additions": 29,
+          "visible_deletions": 2,
+          "added_excerpt": [
+            "+    def latest_for_strategy(self, strategy_id: str) -> dict[str, Any] | None:",
+            "+        if not candidates:",
+            "+            return None",
+            "+        return max(candidates, key=lambda record: str(record.get(\"recorded_at\", \"\")))",
+            "+    #: ``EconomicVerdict.margin_of_safety`` at the moment of assessment, so",
+            "+    #: M3 SIZE can size a lane from the same number Economic already computed"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    #: The strategy this assessment was made for. Added so downstream",
+            "+    #: consumers (M3 SIZE) can look up \"the durable assessment for strategy"
+          ]
+        },
+        {
+          "path": "src/quant/economics/sizing.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4427,
+          "visible_additions": 92,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+        return self.final_size_notional <= 0.0",
+            "+class LaneSizeResult:",
+            "+    def zero_size(self) -> bool:",
+            "+    def lifecycle_cap_binding(self) -> bool:",
+            "+        return self.desk_lifecycle_cap_notional < self.economic_margin_notional",
+            "+    def to_dict(self) -> dict[str, Any]:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+@dataclass(frozen=True)",
+            "+class LaneSizeResult:"
+          ]
+        },
+        {
+          "path": "src/quant/integration/econ_bridge.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1052,
+          "visible_additions": 2,
+          "visible_deletions": 2,
+          "added_excerpt": [],
+          "removed_excerpt": [],
+          "fallback": [
+            "+            code_sha=code_sha, strategy_id=strategy_id)",
+            "+        code_sha=code_sha, strategy_id=strategy_id)"
+          ]
+        },
+        {
+          "path": "tests/test_m3_size_risk_fills_book.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 40658,
+          "visible_additions": 717,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+        self.assertLess(card.risk_verdict[\"scale\"], 1.0)",
+            "+GOOD_COST_BPS = 12.0",
+            "+            limits=self.limits, adv_by_symbol=good_adv(), research_one_way_cost_bps=0.1,",
+            "+            research_one_way_cost_bps=GOOD_COST_BPS, opportunity_id=\"OPP-4\", signal_date=\"2026-01-01\",",
+            "+            verdict=CONTINUE, reason=\"ok\", meue=0.01, delta_incremental=0.05,",
+            "+        record = AssessmentRecord.from_verdict(\"ASSESS-1\", \"fp-1\", verdict, meue_result,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"M3 -- SIZE / RISK / FILLS / BOOK: targeted deterministic acceptance tests.",
+            "+Ported onto the landed M2 boundary (``quant.integration.econ_bridge`` /"
+          ]
+        }
+      ],
+      "file_count": 11,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 334,
+      "ordinal": 1051,
+      "sha": "233758d7dceb34d6dbbeae8140d9eec3a9a11dcc",
+      "index_record": "\"233758d7dceb34d6dbbeae8140d9eec3a9a11dcc\",\"2026-09-21T18:21:07Z\",\"e117ddda2b20669f98419761e09490f30885d59e\",\"Gate-B run-reservation host-relay preseal: prepared, CI pending\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 15307,
+          "visible_additions": 306,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+- Operator target-host rebind: `operator/gate-b-target-host-read-only-rebind-2026-09-21@4a503eed81df6656d6aec856f8440b66c5c39943` → `TARGET_HOST_READ_ONLY_REBIND = READY_FOR_BLUE_RUN_RESERVATION`",
+            "+`GATE_B_RUN_RESERVATION_PRESEAL = READY_FOR_OWNER_HOST_RELAY`",
+            "+`GATE_B_RUN_RESERVATION_PRESEAL = BLOCKED_MISSION_EXACT_HEAD_CI_FAILURE` and the host relay",
+            "+GATE_B = NOT_STARTED",
+            "+fail-closed on ambiguity → create authority dirs only if safe → init revocation epoch only",
+            "+activation_storage_reference = /var/lib/quant-p0-qualification/gate-b-authority/activations (created empty by relay if absent)"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B RUN RESERVATION / HOST-RELAY PRESEAL — 2026-09-21",
+            "+## 0. Mission identity"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 335,
+      "ordinal": 1052,
+      "sha": "26d8bb0f6e4840cd6976175888071b4623cb8f8c",
+      "index_record": "\"26d8bb0f6e4840cd6976175888071b4623cb8f8c\",\"2026-09-21T18:25:25Z\",\"233758d7dceb34d6dbbeae8140d9eec3a9a11dcc\",\"Gate-B run-reservation host-relay preseal: CI confirmed green, READY\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2115,
+          "visible_additions": 9,
+          "visible_deletions": 18,
+          "added_excerpt": [
+            "+All read-only preparation below is complete. The host-relay command block in section 4 is",
+            "+The owner may now run the section 4 command block on the actual target host. All fields in",
+            "+section 6/7 marked `<PLACEHOLDER>` remain unfilled until the owner returns the real",
+            "+activation."
+          ],
+          "removed_excerpt": [
+            "-`GATE_B_RUN_RESERVATION_PRESEAL = WAITING_FOR_EXACT_HEAD_CI`",
+            "-`GATE_B_RUN_RESERVATION_PRESEAL = WAITING_FOR_EXACT_HEAD_CI`"
+          ],
+          "fallback": [
+            "+Mission-head CI: `35637245376` on `SEC P0 pre-t0 gate`, head_sha `e117ddda2b20669f98419761e09490f30885d59e` — **status: `completed` / conclusion: `success`** (confirmed on recheck",
+            "+All read-only preparation below is complete. The host-relay command block in section 4 is"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 336,
+      "ordinal": 1053,
+      "sha": "5ea73f3ff3b29242c56073ca2cf4e7bde645c143",
+      "index_record": "\"5ea73f3ff3b29242c56073ca2cf4e7bde645c143\",\"2026-09-21T18:31:09Z\",\"26d8bb0f6e4840cd6976175888071b4623cb8f8c\",\"governance: receive authoritative Gate-B run reservation\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_RECEPTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3792,
+          "visible_additions": 133,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+GATE_B = NOT_STARTED",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+`GATE_B_RUN_RESERVATION = RESERVED_READY_FOR_ACTIVATION_SEAL`",
+            "+REMAINING_BLOCKER =",
+            "+accepted executable authority checkout:",
+            "+No alternate Gate-B authority history was reported by the pre-check."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B RUN RESERVATION RECEPTION — 2026-09-21",
+            "+## 0. Received authoritative host reservation"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 337,
+      "ordinal": 1054,
+      "sha": "698bfaef347477bbfac154cfd7752ea4fdfe3da4",
+      "index_record": "\"698bfaef347477bbfac154cfd7752ea4fdfe3da4\",\"2026-09-21T18:32:51Z\",\"5ea73f3ff3b29242c56073ca2cf4e7bde645c143\",\"mission: prepare one Gate-B activation seal host relay\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 11944,
+          "visible_additions": 406,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`GATE_B_ACTIVATION_SEAL_PREP = READY_FOR_OWNER_HOST_SEAL_RELAY`",
+            "+GATE_B = NOT_STARTED",
+            "+- accepted final Astra F11 PASS;",
+            "+ALLOW_SUPERVISOR_SIGKILL = TRUE",
+            "+- declare Gate-B PASS;",
+            "+GATE_B_PASS_DECLARED = FALSE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B ACTIVATION SEAL / HOST-RELAY MISSION — 2026-09-21",
+            "+## 0. Mission identity"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 338,
+      "ordinal": 1055,
+      "sha": "1624b534866b798dcfa05198f348af46b7d81941",
+      "index_record": "\"1624b534866b798dcfa05198f348af46b7d81941\",\"2026-09-21T18:33:28Z\",\"e8b9ff266c677b43fff3c5a6a0d0e1a4229512db\",\"builder: complete M4 learning replay and vertical e2e\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 7996,
+          "visible_additions": 110,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`.",
+            "+- Proof inventory: **478 unit tests discovered**; **35 end-to-end demo assertions**.",
+            "+  `KILL` kind, since `economic_gate`'s `KILL` verdict is a real M2 outcome",
+            "+Learning records; Risk-veto, zero-size and post-size-cost-failure E2E paths;",
+            "+path (no scientific evidence -> fail closed, zero Book mutation, asserted",
+            "+`Ledger`/`ExecutionModel`/`CapitalDesk`/`DurableOutcomeStore` class exists"
+          ],
+          "removed_excerpt": [
+            "-- Proof inventory: **450 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "fallback": [
+            "+- Proof inventory: **478 unit tests discovered**; **35 end-to-end demo assertions**.",
+            "+## M4 — durable Learning processed-id/payload-digest authority, wired end to end (2026-09-21)"
+          ]
+        },
+        {
+          "path": "src/quant/clock.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3018,
+          "visible_additions": 20,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+        # M4: the durable Learning processed-id/payload-digest authority,",
+            "+            # The durable authority backs this specific Research terminal",
+            "+            # cap. ``ticket_id`` is the scientific identity already scoped to",
+            "+            # the frozen research cohort (``workers.run_lane``), so replaying"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+from .learning.durable import RESEARCH_RESULT, DurableOutcomeStore  # noqa: E402",
+            "+        # M4: the durable Learning processed-id/payload-digest authority,"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2503,
+          "visible_additions": 10,
+          "visible_deletions": 2,
+          "added_excerpt": [
+            "+        # M4: the durable Learning processed-id/payload-digest authority for"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+from ..learning.durable import DurableOutcomeStore",
+            "+                 margin_rule: MarginSizingRule | None = None,"
+          ]
+        },
+        {
+          "path": "src/quant/desk/economic_size.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 9723,
+          "visible_additions": 61,
+          "visible_deletions": 14,
+          "added_excerpt": [
+            "+        return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE, \"ECONOMIC_ADMISSION_NOT_CAPITAL_ORDER_ELIGIBLE\",",
+            "+        return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE, *size.reason_codes)",
+            "+        return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE, *pre_check.violations())",
+            "+            return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE,",
+            "+        return _terminal(card, learning, PHASE_ENTRY, OUTCOME_NO_TRADE, \"NO_ORDER_CLEARED_MINIMUM_SIZE_AFTER_CHECKS\")",
+            "+        return _terminal(card, learning, PHASE_SCHEDULED_EXIT, OUTCOME_NO_TRADE, \"SCHEDULED_EXIT_NO_OPEN_SLEEVE\")"
+          ],
+          "removed_excerpt": [
+            "-        return card.stop(OUTCOME_NO_TRADE, \"ECONOMIC_ADMISSION_NOT_CAPITAL_ORDER_ELIGIBLE\",",
+            "-        return card.stop(OUTCOME_NO_TRADE, *size.reason_codes)"
+          ],
+          "fallback": [
+            "+from ..learning.durable import BOOKED as LEARNING_BOOKED",
+            "+from ..learning.durable import DurableOutcomeStore"
+          ]
+        },
+        {
+          "path": "src/quant/integration/econ_bridge.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6039,
+          "visible_additions": 61,
+          "visible_deletions": 5,
+          "added_excerpt": [
+            "+    elif verdict.verdict == NO_TRADE:",
+            "+        kind = (LEARNING_INSUFFICIENT if STRUCTURAL_INSUFFICIENT in reason_codes",
+            "+    if verdict.verdict == KILL:",
+            "+def _record_admission_outcome(learning: DurableOutcomeStore | None, *, assessment_id: str,",
+            "+        kind=outcome_kind, status=ADMITTED if eligible else REFUSED, reason=verdict.reason,",
+            "+from ..economics.states import (CONTINUE, KILL, NO_TRADE,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+from ..economics.states import (CONTINUE, KILL, NO_TRADE,",
+            "+                                ORDER_ELIGIBILITY_PORTFOLIO_CONSIDERATION_ELIGIBLE)"
+          ]
+        },
+        {
+          "path": "src/quant/learning/__init__.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 773,
+          "visible_additions": 8,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+from .durable import (BOOKED, ECONOMIC_ASSESSMENT, INSUFFICIENT, KILL, KINDS,",
+            "+                      NO_TRADE, REJECTION_COUNTERFACTUAL, RESEARCH_RESULT,",
+            "+                      RISK_VETO, SHADOW_EXECUTION_FACT, DurableOutcomeStore,",
+            "+          \"NO_TRADE\", \"KILL\", \"RISK_VETO\", \"BOOKED\", \"INSUFFICIENT\", \"SHADOW_EXECUTION_FACT\",",
+            "+          \"REJECTION_COUNTERFACTUAL\"]"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+from .durable import (BOOKED, ECONOMIC_ASSESSMENT, INSUFFICIENT, KILL, KINDS,",
+            "+                      NO_TRADE, REJECTION_COUNTERFACTUAL, RESEARCH_RESULT,"
+          ]
+        },
+        {
+          "path": "src/quant/learning/durable.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 8939,
+          "visible_additions": 186,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    return hashlib.sha256(canonical.encode(\"utf-8\")).hexdigest()",
+            "+class LearningConflict(Exception):",
+            "+def payload_digest(payload: dict[str, Any]) -> str:",
+            "+class OutcomeRecord:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+        return {\"processed_id\": self.processed_id, \"kind\": self.kind,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The durable Learning processed-id / payload-digest idempotence authority.",
+            "+``LearningStore`` (`store.py`) keeps a human-readable ``lessons`` list that is"
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 908,
+          "visible_additions": 14,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    def learning_outcomes(self) -> Path:",
+            "+        return self.var / \"learning_outcomes.json\"",
+            "+        \"\"\"Durable Learning processed-id/payload-digest idempotence authority.",
+            "+        ``lessons`` unsuitable as an idempotence authority on its own: a",
+            "+        replayed processed id can no longer be found there once 200 later"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    @property",
+            "+    def learning_outcomes(self) -> Path:"
+          ]
+        },
+        {
+          "path": "tests/test_learning_durable.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 27946,
+          "visible_additions": 500,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+        matches = [r for r in reloaded.records if r[\"kind\"] == NO_TRADE]",
+            "+        matches = [r for r in store.records if r[\"kind\"] == INSUFFICIENT]",
+            "+        matches = [r for r in self.learning.records if r[\"kind\"] == NO_TRADE]",
+            "+        matches = [r for r in self.learning.records if r[\"kind\"] == INSUFFICIENT]",
+            "+        matches_after = [r for r in self.learning.records if r[\"kind\"] == INSUFFICIENT]",
+            "+    def test_research_survives_200_later_lessons_and_restart_and_replay(self) -> None:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"M4: durable Learning processed-id / payload-digest idempotence authority.",
+            "+Covers the acceptance matrix from the M4 mission brief: exactly-once terminal"
+          ]
+        },
+        {
+          "path": "tests/test_vertical_e2e.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 17888,
+          "visible_additions": 324,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+        matches = [r for r in self.learning.records if r[\"kind\"] == NO_TRADE]",
+            "+        matches = [r for r in self.learning.records if r[\"kind\"] == NO_TRADE]",
+            "+    return EffectEstimate(delta_hat=delta_hat, lower=lower, upper=upper, confidence_level=0.95,",
+            "+    return MEUEResult(recipe_state=\"RECIPE_CONSUMABLE\", theta_id=\"THETA-1\", beee=None,",
+            "+    return ThetaState(theta_id=\"THETA-1\", capital=10_000.0, geometry_id=\"G1\",",
+            "+    return ResearchExecutionConsistency(research_one_way_cost_bps=10.0, model=model,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"M4 -- the mission's full vertical-slice end-to-end tests.",
+            "+Chains the real, unmodified M1/M2/M3 authorities exactly as the frozen spec's"
+          ]
+        }
+      ],
+      "file_count": 10,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 339,
+      "ordinal": 1056,
+      "sha": "5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df",
+      "index_record": "\"5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df\",\"2026-09-21T18:33:46Z\",\"1624b534866b798dcfa05198f348af46b7d81941\",\"builder: final M4/mission handoff (BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW)\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BUILDER_POST_P0_FIRST_VERTICAL_SHADOW_LOOP_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 11579,
+          "visible_additions": 194,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW",
+            "+  (tests/test_vertical_e2e.py::SoleAuthorityAndIsolationTests asserts exactly",
+            "+PRE_SIZE_COST_CHECK = UNCHANGED_FROM_M3 (economic_size.pre_size_cost_check;",
+            "+POST_SIZE_COST_CHECK = UNCHANGED_FROM_M3 (economic_size.post_size_cost_check;",
+            "+  econ_bridge/economic_size chain (test_e2e_true_replay_survives_",
+            "+    end to end, Risk-veto/zero-size/post-size-cost-failure E2E paths, sole-"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BUILDER — POST-P0 FIRST VERTICAL SHADOW LOOP — FINAL HANDOFF — 2026-09-21",
+            "+Mission: `governance/BLUE_FIRST_VERTICAL_ONE_BIG_BUILD_FROZEN_SPEC_2026-09-21.md`."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 340,
+      "ordinal": 1057,
+      "sha": "3f063b7af053b788e66bde4bea27e0848ddf55ea",
+      "index_record": "\"3f063b7af053b788e66bde4bea27e0848ddf55ea\",\"2026-09-21T18:39:01Z\",\"698bfaef347477bbfac154cfd7752ea4fdfe3da4\",\"Gate-B activation seal host-relay: preparation complete, CI pending\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 23931,
+          "visible_additions": 462,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`GATE_B_ACTIVATION_SEAL_PREP = READY_FOR_OWNER_HOST_SEAL_RELAY`",
+            "+GATE_B = NOT_STARTED",
+            "+GATE_B = NOT_STARTED",
+            "+if any(e.get(\"run_id\") == EXPECTED_RUN_ID and e[\"event_type\"] in (\"ACTIVATION_SEALED\", \"ACTIVATION_CONSUMED\", \"RUN_COMPLETED\", \"RUN_BLOCKED_TERMINAL\", \"FAILED_TERMINAL\") for e in events):",
+            "+    raise SystemExit(\"ABORT: run already sealed/consumed/terminal — refuse duplicate seal\")",
+            "+    \"ALLOW_SUPERVISOR_SIGKILL\": true,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B ACTIVATION SEAL / HOST-RELAY — 2026-09-21",
+            "+## 0. Mission identity"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 341,
+      "ordinal": 1058,
+      "sha": "be7b0ed33b79bcb2ebb9b7cbe5d86d6e8ef233c4",
+      "index_record": "\"be7b0ed33b79bcb2ebb9b7cbe5d86d6e8ef233c4\",\"2026-09-21T18:44:15Z\",\"3f063b7af053b788e66bde4bea27e0848ddf55ea\",\"Gate-B activation seal host-relay: CI confirmed green, READY\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1906,
+          "visible_additions": 9,
+          "visible_deletions": 15,
+          "added_excerpt": [
+            "+The owner may now run the section 8 command block on the actual target host. It will abort",
+            "+authority-storage identity, registry head, reservation, revocation epoch) has drifted."
+          ],
+          "removed_excerpt": [
+            "-`GATE_B_ACTIVATION_SEAL_PREP = WAITING_FOR_EXACT_HEAD_CI`",
+            "-`GATE_B_ACTIVATION_SEAL_PREP = WAITING_FOR_EXACT_HEAD_CI`"
+          ],
+          "fallback": [
+            "+**status: `completed` / conclusion: `success`** (confirmed on recheck).",
+            "+All read-only preparation is complete and the host-seal relay in section 8 is cleared to"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 342,
+      "ordinal": 1059,
+      "sha": "ad1b4d318c9e3657326e81b94cb9710b3953ffcd",
+      "index_record": "\"ad1b4d318c9e3657326e81b94cb9710b3953ffcd\",\"2026-09-21T18:51:22Z\",\"be7b0ed33b79bcb2ebb9b7cbe5d86d6e8ef233c4\",\"governance: block Gate-B seal pending concrete Route-1 mutation pack\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_CORRECTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4960,
+          "visible_additions": 163,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`GATE_B_ACTIVATION_SEAL_PREP = READY_FOR_OWNER_HOST_SEAL_RELAY`",
+            "+`GATE_B_ACTIVATION_SEAL_PREP = BLOCKED_MISSING_CONCRETE_ROUTE1_MUTATION_PACK`",
+            "+GATE_B = NOT_STARTED",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+REMAINING_BLOCKER =",
+            "+`handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_2026-09-21.md`"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B ACTIVATION SEAL CORRECTION — 2026-09-21",
+            "+## 0. Superseding disposition"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 343,
+      "ordinal": 1060,
+      "sha": "6e4f37d77d8ddb7cab4e53133e6c8570d3e9fc25",
+      "index_record": "\"6e4f37d77d8ddb7cab4e53133e6c8570d3e9fc25\",\"2026-09-21T18:52:55Z\",\"ad1b4d318c9e3657326e81b94cb9710b3953ffcd\",\"mission: materialize exact Gate-B Route-1 mutation pack\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BUILDER_GATE_B_ROUTE1_CONCRETE_MUTATION_PACK_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 12255,
+          "visible_additions": 389,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`GATE_B_ROUTE1_CONCRETE_MUTATION_PACK = READY_FOR_BLUE_SEAL_INTEGRATION`",
+            "+The canonical manifest must explicitly map each future command class to an activation",
+            "+- assert nft artifact contains `table inet quant_gate_b`, `hook output`,",
+            "+- assert no SEC allow exception exists;",
+            "+- fail closed if an exact semantic cannot be verified repository-side.",
+            "+ALLOW_SUPERVISOR_SIGKILL"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BUILDER — GATE-B ROUTE-1 CONCRETE MUTATION PACK MISSION — 2026-09-21",
+            "+## 0. Mission identity"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 344,
+      "ordinal": 1061,
+      "sha": "ee093a1a4380db10b4a67897c69b91372030d238",
+      "index_record": "\"ee093a1a4380db10b4a67897c69b91372030d238\",\"2026-09-21T20:20:41Z\",\"68e72392d8ee3db5cd099da43ef6c60a3ad8bd68\",\"governance: compact live mission router and remove stale overrides\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 31953,
+          "visible_additions": 77,
+          "visible_deletions": 927,
+          "added_excerpt": [
+            "+F11_REPOSITORY_DEFECT = CLOSED",
+            "+TARGET_HOST_READ_ONLY_REBIND = PASS",
+            "+`GATE_B_ACTIVATION_SEAL_PREP = BLOCKED_MISSING_CONCRETE_ROUTE1_MUTATION_PACK`",
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`",
+            "+-> possible Gate-B PASS",
+            "+> **CURRENT AUTHORITY — 2026-09-21**"
+          ],
+          "removed_excerpt": [
+            "-> This block is the current routing/context authority for this file.",
+            "-> current state when they conflict with this block."
+          ],
+          "fallback": [
+            "+> **CURRENT AUTHORITY — 2026-09-21**",
+            "+> Historical routing remains available in Git history. This file is intentionally kept"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 345,
+      "ordinal": 1062,
+      "sha": "3caadf6629ebc291716fd87afb1ddeb1363bbc1e",
+      "index_record": "\"3caadf6629ebc291716fd87afb1ddeb1363bbc1e\",\"2026-09-21T20:21:02Z\",\"ee093a1a4380db10b4a67897c69b91372030d238\",\"governance: compact project reacquisition to live two-rail state\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 34775,
+          "visible_additions": 76,
+          "visible_deletions": 998,
+          "added_excerpt": [
+            "+F11_REPOSITORY_DEFECT = CLOSED",
+            "+TARGET_HOST_READ_ONLY_REBIND = PASS",
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`",
+            "+GATE_B = NOT_STARTED",
+            "+`BLOCKED_MISSING_CONCRETE_ROUTE1_MUTATION_PACK`",
+            "+REMAINING_BLOCKER ="
+          ],
+          "removed_excerpt": [
+            "-> This block is the current routing/context authority for this file.",
+            "-> current state when they conflict with this block."
+          ],
+          "fallback": [
+            "+# BLUE — PROJECT REACQUISITION — 2026-09-21",
+            "+This file is the compact restart surface for a fresh Blue session."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 346,
+      "ordinal": 1063,
+      "sha": "acd1db4656a3b4ca2cff0f256e633640ee4ae53f",
+      "index_record": "\"acd1db4656a3b4ca2cff0f256e633640ee4ae53f\",\"2026-09-21T20:21:27Z\",\"3caadf6629ebc291716fd87afb1ddeb1363bbc1e\",\"governance: replace stale state stack with compact live authority\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 39332,
+          "visible_additions": 89,
+          "visible_deletions": 911,
+          "added_excerpt": [
+            "+GATE_A_V4_REPOSITORY_DISPOSITION = PASS",
+            "+F1_SCHEMA = CLOSED_REPOSITORY_EVIDENCE",
+            "+F5_ROUTE1_FEASIBILITY = CLOSED",
+            "+F11_REPOSITORY_DEFECT = CLOSED",
+            "+V4_ACTIVATION_PRESTAGE = READY",
+            "+TARGET_HOST_READ_ONLY_REBIND = PASS"
+          ],
+          "removed_excerpt": [
+            "-> This block is the current routing/context authority for this file.",
+            "-> current state when they conflict with this block."
+          ],
+          "fallback": [
+            "+# CURRENT GOVERNANCE STATE — 2026-09-21",
+            "+This file is the compact current-state authority. Older governance states remain in Git history."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 347,
+      "ordinal": 1064,
+      "sha": "93b2e3e45204e92b5424fc208397106828463541",
+      "index_record": "\"93b2e3e45204e92b5424fc208397106828463541\",\"2026-09-21T20:21:56Z\",\"acd1db4656a3b4ca2cff0f256e633640ee4ae53f\",\"governance: add GitHub branch hygiene index\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/GITHUB_BRANCH_HYGIENE_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3983,
+          "visible_additions": 116,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+- FROZEN AUTHORITY branches remain reference authorities and should not be edited.",
+            "+- SUPERSEDED branches must never be used as authority.",
+            "+- `blue/gate-b-activation-seal-host-relay-2026-09-21`",
+            "+- `builder/post-p0-first-vertical-shadow-loop-2026-09-21`",
+            "+- `builder/gate-b-v4-materialization-activation-prestage-2026-09-21`",
+            "+- `blue/gate-b-run-reservation-host-relay-preseal-2026-09-21`"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# GITHUB BRANCH HYGIENE — 2026-09-21",
+            "+Purpose: keep GitHub readable without destroying audit/proof history."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 348,
+      "ordinal": 1065,
+      "sha": "bd061dcd5a2a75b37119ee3eb65edafd16a58544",
+      "index_record": "\"bd061dcd5a2a75b37119ee3eb65edafd16a58544\",\"2026-09-21T21:42:51Z\",\"93b2e3e45204e92b5424fc208397106828463541\",\"governance: receive first-vertical Builder for one Astra review\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_FIRST_VERTICAL_BUILDER_RECEPTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3915,
+          "visible_additions": 145,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`",
+            "+`BLUE_FIRST_VERTICAL_BUILDER_RECEPTION = PASS_TO_ONE_INDEPENDENT_ASTRA_REVIEW`",
+            "+ASTRA_FIRST_VERTICAL_REVIEW = PASS_REPOSITORY_EVIDENCE",
+            "+- Builder final disposition is READY_FOR_INDEPENDENT_REVIEW;",
+            "+- Research -> Economic -> SHADOW;",
+            "+REMAINING_BLOCKER ="
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — FIRST VERTICAL BUILDER RECEPTION — 2026-09-21",
+            "+## 0. Received Builder delivery"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 349,
+      "ordinal": 1066,
+      "sha": "8688226d927468d74c05db959711735c27f6e947",
+      "index_record": "\"8688226d927468d74c05db959711735c27f6e947\",\"2026-09-21T21:43:32Z\",\"5c8b5b71ef627ac0ec0faa509edc40b7d9d0c4df\",\"mission: independent review of first vertical economic loop\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/ASTRA_FIRST_VERTICAL_INDEPENDENT_REVIEW_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6781,
+          "visible_additions": 228,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`ASTRA_FIRST_VERTICAL_REVIEW = PASS_REPOSITORY_EVIDENCE`",
+            "+`ASTRA_FIRST_VERTICAL_REVIEW = BLOCKED_<EXACT_REPRODUCED_REASON>`",
+            "+Block only if they contradict the frozen build scope or allow false-positive authority,",
+            "+- every reproduced blocker, if any;",
+            "+return to Blue for final Product integration disposition.",
+            "+return only the exact reproduced defect to Blue for one bounded repair owner."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# ASTRA — FIRST VERTICAL INDEPENDENT REVIEW MISSION — 2026-09-21",
+            "+## 0. Role"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    }
+  ],
+  "limits": "Automated extraction of each individual commit response, not exhaustive diff or human semantic certification. Historical claims in excerpts not fresh execution. No current authority or code change."
+}
