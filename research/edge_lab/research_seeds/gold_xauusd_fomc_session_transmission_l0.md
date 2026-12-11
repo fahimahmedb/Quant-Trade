@@ -924,3 +924,72 @@ ALFRED release dates downloaded directly https://alfred.stlouisfed.org/release/d
 
 ### Reconciliation
 A012/A015 C→E; A103 B→E partial; A013/A070/A074 E enriched, A020 C refined. E67 C24 B26 P0=117 (57.26% experimental partial; E+C91/117=77.78%; 117 dispositions); 67/124=54.03% incl LuxAlgo, exact scripts0/7. No economic qualification, no admission, no code branch change, no trade/capital. Local DC acceleration demonstrably productive, reuse scratch while available; do not rely on temporary path as canonical. Further priority accessible primary historical gold options, true GC contract/intraday/stock delivery, exact LuxAlgo source/license/runtime, Atlanta actual historical timestamp, ALFRED/Cleveland/BEA income remaining. Use existing common-family design, avoid re-tuning exposed panels. 
+
+## 2026-12-12 — Cross-family attribution and exact LuxAlgo local research runtime
+
+Reconciled project HEAD c61c21a7d321296d0a0c981868b58118eb7627fa, code HEAD 8a7ee84a8e74f23f269e0a1a3d22f785f68fb415, journal ba2a3afdf3249e316d1101a0d27a88afd190efe2, inventory e6873c63f5244e90214841aea8f54a160a0bb79f. Owner reiterated use of publicly available LuxAlgo source for tests. Research-only technical/noncommercial descriptive tests; CC BY-NC-SA restrictions remain, no commercial integration or raw-source republication authorized by this record. Mac DC isolated scratch reused /var/folders/0j/svycxw6924lb83nmg2kt5skm0000gn/T/qt-or-dc-e7gih4ez. Local dirty repo HEAD 644da76eb0227be275b8e3448118dac0cc7096ca and status verified unchanged (modified scripts/quant_gate_b_runctl.py, three untracked files). No production or capital.
+
+### Primary CFTC/OFR/GPR and cross-family tests
+Primary CFTC https://www.cftc.gov/files/dea/history/fut_disagg_txt_{year}.zip 2017–26 successfully acquired, code 088691, futures only. Raw counts 52,53,52,52,52,52,52,53,52,49 =519. Long and short reportable+nonreportable identities checked. Archive SHA256 by year:
+2017 6fc467b989df527a4fbea4ba07185e8951f35cb72563f156488904a37c100e43
+2018 df4bf7d72e8984d6ea04087f793c9f2bf3503ea8c2149f4b01eedeef4fbe40a8
+2019 942a438bcc6f66e65aaf594a1a1fdb8c1505fe4a0feece77a1fd97270317e753
+2020 0aa03c0fd6360f56b6897b6eaff30e8dba774c826bf93cac61598312e19bd1cd
+2021 12d5d49a8963367fd3439050e3e20e6a5338757dfa083432795c5556827ff8ae
+2022 74205d75d4d7b75a9f4159ef2e6abed53eeb4771a74e5a4bf78bc0451410ab7f
+2023 9fe75dba0256819d476bb0d01f9e8e5ac6ec2c4390f609a7e3259e85796b79ce
+2024 5e40f60993120d26c116ab347beaf93702f5da60c7bdccbbee43cb3d0a91d01a
+2025 17ac2fef1b53303d01e486bbf5768a4e062308a3c34a2970871f3eab89829cbc
+2026 4f29df3a8729d61002c10f3d35edf9d0f673c1b9d19214362c2988a064c54a6d
+Conservative disruption exclusions Dec18 2018–Mar12 2019, Jan24–Apr4 2023, Sep23 2025–Jan6 2026; 479 remaining and457 exact 28-day features. OFR https://www.financialresearch.gov/financial-stress-index/data/fsi.csv SHA256 836a86b82134f63d608a9147969f600542f20790f30efaef27854f53cd8d7c79. Initial accounting assertion failed one row 2018-11-01 geographic sum; excluded, 6819 rows retained with category and geographic identities <=.009. GPR https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls SHA256 a8e3a6566dde30f5415df396e04d50a3c41395d37a28f5023ea137650991ccaf, 15316 nonnegative finite daily obs. Reused primary WGC465 weekly demand, FRED and price blobs from preceding Mac batch. 316 exact common A/B Mon–Fri weekly origins Jan22 2018–Jun2 2025, 126 train before2021 (8 full-path touches),122 evaluation2021–23,68 evaluation2024–25; C 55 later non-overlapping-in-time weekly origins after Jun6 2025 (from152 total C). Lags fixed before evaluation (extra7d stress); revised data and assumed availability, no certified PIT. P prior 5/20/60 close returns and 10d mean absolute returns. Five groups M macro real-rate/dollar, V GVZ/VIX/realized proxy, F regional ETF demand+managed money/swap net/OI, S OFR level/change/funding+GPR 7d log mean, T generic independent OHLC distance to prior20 highs/lows and last-bar sweep; T is NOT LuxAlgo. COT as-of t-17/24 with max6d staleness; ETF t-10/17; OFR t-7/14 and GPR seven days ending lagged; other macro same prior script. Ridge standardized train lambda1, log adverse excursion and penalized logistic full-path barrier touch, not actual KO. 13 specifications P/add-one5/FULL/leave-one-out5/INTER (real×global ETF, OFR×GVZ, sweep×GVZ). 4000 month-block bootstrap Bonferroni percentile intervals over48 comparisons per source/lag/split (not entire study). Synthetic payoff same EUR200,4.0625%,1% target,2 fees+10bp stress, same-bar KO first. No prospective validation.
+
+| source/lag | period | P net | FULL net | INTER net | P/FULL MSE×1e6 |
+|---|---|---:|---:|---:|---|
+| A/0 |2021–23|-757.69|-155.68|-384.69|390.759/501.470|
+| B/0 |2021–23|-888.98|-107.57|-477.35|396.219/507.967|
+| A/0 |2024–25|334.85|41.63|169.23|440.332/924.567|
+| B/0 |2024–25|407.54|41.79|169.23|429.019/969.144|
+| A/1 |2021–23|-757.69|-602.62|-957.28|390.759/760.144|
+| B/1 |2021–23|-888.98|-934.33|-697.15|396.219/758.145|
+| A/1 |2024–25|334.85|614.83|547.75|440.332/558.819|
+| B/1 |2024–25|407.54|549.45|557.65|429.019/529.101|
+| C/0 A-trained|newer|-975.57|-117.38|-117.38|1141.987/1375.855|
+| C/1 A-trained|newer|-975.57|-198.92|-119.92|1141.987/1241.529|
+No adjusted nonzero economic improvement in 48-comparison sets. FULL worse direction MSE in all ten panels; often worse risk vs P+V. C/0 adverse-excursion MSE×1e6 P+V578.645 vs FULL2779.355, Brier .12424 vs .13125. C/1 P+V586.822 vs FULL1943.952, Brier .13230 vs .12691. No robust risk improvement; rare touches. Preserve simpler risk baseline. Script cross_family.py SHA256 20a601714fd3311b41cfda45e744e7d1aba6408081958eea9cd7a2c95e793865, log 6d0c394c6ea6cb32fdc3d9f03167243bbc7795a80a7635dacb0fd054617e9204.
+
+### Exact group attribution, 32 subsets
+All 2^5 group subsets, always P baseline, fit on same126 training origins separately A/B and two lags; compute exact Shapley of OOS MSE reduction and hypothetical net increment, not explanation of causal price rise. Sum check exact to1e-8; 128 fits across source/lag, 10 evaluation panels; direct ablation intervals Bonferroni over10 comparisons per panel. Shapley economic contributions EUR (M,V,F,S,T):
+A/0 2021–23 [-114.43,60.30,164.93,-34.87,526.09] total602.01;
+B/0 [-24.10,101.16,199.09,17.59,487.67] total781.42;
+A/0 2024–25 [3.25,-58.64,203.81,-301.10,-140.54] total-293.22;
+B/0 [-28.27,-78.83,194.28,-265.49,-187.43] total-365.75;
+A/1 2021–23 [-254.47,106.51,82.42,-50.54,271.15] total155.07;
+B/1 [-294.49,140.22,36.36,-197.52,270.08] total-45.35;
+A/1 2024–25 [95.68,79.78,257.43,-13.66,-139.25] total279.98;
+B/1 [23.04,86.53,187.88,56.94,-212.47] total141.92;
+C/0 [ -14.76,539.15,86.75,174.02,73.02] total858.19;
+C/1 [129.25,287.52,-315.63,419.93,255.58] total776.65.
+All complete model Shapley accuracy totals negative. Direct ablation C/1 macro net CI positive [.81353413,23.62172248] EUR/origin but not replicated, exposed sample. F contributes positive economic Shapley 9/10, not stable across C lag and often harms accuracy. No selection of best subset; multiple outcomes, no global adjustment. A031/A080/A066/A070/A081/A096 enriched, no new E IDs. Process54295 exit0; family_attribution.py SHA256 11ed221ed5bea56ec11055af09e34daa05a8d0240e2fc2260af196f3beb1ceb6 log8852bf2a479f118fe975a30ac97c3b79fdea8f6526d0e5b5d59314f2c9041a3a.
+
+### LuxAlgo six exact current publisher codes, technical execution
+Official https://www.luxalgo.com/library/indicator/{slug}/ embedded pineScriptCode JSON decoded without edits, CC BY-NC-SA4.0, Pine v6 headers, SHA256 verified at execution. Not proven identical to historical TradingView versions. Local npm pinets0.13.1 installed in isolated pine_lab using --ignore-scripts --save-exact, no global install. Six source IDs by slug/lines/hash:
+liquidity-delta-profiler 569 3688d350c8e31b814c35dff5b6c2ba79d9d593f7eece921491c0e2ddc2673244
+liquidity-structure-order-flow 462 7d8d8754f2d42aea223ef8849707ae318971f04215a497b2fc6097b81f76d2e5
+market-structure-break-ob-probability-toolkit 330 9a47e472d63690551b99f2bfb7534c72e4caa71a2d9e001a6cc86c9da5704341
+market-structure-targets-model 287 556882dcf44db1c2778b9a6500442439b2aef1a3d80ccbe013a3f2996736dd40
+market-structure-with-inducements-sweeps 218 aa6c4542eb3d240e214ca59c72c949d5d8a7c517d2b87878e4c92f8551e07f9d
+smart-money-concepts-smc 848 a8046ad353c1b495e3c31e79365d7658a295be743ba56293e7d4c861813af48b.
+Liquidity Pools original public page https://www.tradingview.com/script/yXJBwibN-Liquidity-Pools-LuxAlgo/ identified, exact code not acquired. Source C 2025/26 same previous blobs, raw601 bars includes Sunday sessions, tick count used as volume proxy NOT actual exchange volume. First 12 executions all return, SMA3 fixture expected3352.553 passed; numerical prefix comparable only2 points from inducements/sweeps, not full parity. Probe result hash1d2fb69bd061fac14e24d6810e9de1bf774ef4d276fd119bae21890ad94777ba. Repair: setAlertMode('all'), clock fixture 111 expected/actual events with exact indices. Run six scripts at 180/200/400/601 lengths, 24 completed, 3 scripts produce nonempty alerts: delta profiler19, order flow26, SMC42; remaining3 no alert events (not evidence of no signal). Nonempty prefix checks all9 identical at same index/title/type; drawings retrospectively anchored, do not treat final labels as historical signal; some drawings null/NaN, unqualified. Full alert hash b3a0f319fa2a245617ec26bed76f796f8b2f873e5a782be3835e5da3cb7e4689, script d964df024e2d334a9d48d40419f77064e7479edab332c413abc76a66cb0f76f0, log c9c71a6166ba162cc89acf87cd1cb68a3e188a7c3423ed9a0939606c9415441a, PID54722 exit0. Stress: merge Sunday into Monday (OHLC, summed tick counts), remove Saturday,501 bars hash304d00f8ddca1166da128eb4813468b0a053f662db25318c3be5ec02d6725498; 24 executions at180/200/400/501, alert fixture118 expected/actual exact. Delta20, flow32, SMC33 raw alerts, all9 nonempty prefix tests pass. Hash3ce36ee13cb7587b88ded03473f5af3ba746a55bf38da0d474040f339565f679, PID54994 exit0. Total exact-source executions60 (12+24+24), 6/7 technical, 3/7 alert replay, 0/7 economic qualified or TradingView parity. Prefix checks finite specific samples, no general non-repainting proof.
+
+### Descriptive event tests and matching risk countercheck
+Original unmatched test used inconsistent warmup event/control restriction. Repair both use index>=150; dedup same-bar alerts; exclude path gaps>4 days; lag1/2, horizon1/5 subsequent bars. Not optimization. Delta profiler mixed signs, raw15 eligible, merged14; raw five-bar mean log returns +1.010%/-0.212%; merged +.482%/+1.001%. SMC direction explicit bullish/bearish labels, exclude ambiguous and neutral, signed 5-bar means raw +.567%/+.269%, merged +1.010%/+1.493%, one-bar signed direction mixed; tiny sample, no net cost or independent comparison. No qualification. Output hashes raw9dd9720eb2fd0e336dde93a6a6d79234787583ffe708e8cbd9b5de5b52325415, merged ab25d0057be31d3310302207cea86fc24260ee3ae8bdce65d620ed383a27e7cc.
+Liquidity Structure & Order Flow unusual volume alerts: raw26, merged32 eligible. Matched each event to five preceding non-event origins in past250 bars ending at least10 bars before event, exclude ±5 of any alert, distance abs(log(pre20 realized RMS ratio))+abs(pre5 momentum difference)/(event RMS*sqrt5). NOTE control origins may be before index150, have required20-bar history but different indicator warmup; this is a price-matched risk comparison, not absence-of-signal guarantee. Controls repeat, monthly clusters only6/7, overlapping event paths, same underlying across conventions, no independent validation. 4000 event-month-block bootstrap (unadjusted across4 configurations):
+| convention/lag | n | mean full-path adverse excursion event/control | difference95% CI | touches event/control assignments |
+|---|---:|---|---|---|
+| raw1|26|5.4881%/2.2304%|[1.0038,7.3201]pp|14/26 vs19/130|
+| raw2|26|5.1871%/2.1464%|[1.2918,6.7825]pp|15/26 vs14/130|
+| merged1|32|6.1521%/2.0709%|[1.7565,8.3979]pp|20/32 vs16/160|
+| merged2|32|5.4439%/2.3096%|[1.3763,6.3992]pp|18/32 vs25/160|
+Median match distance .3444/.3684. Script alert_risk_match.py SHA256 0996637a05e4f8c8f9f7153dbb94d85795a7c31bf1235443293db6ba73eda2ad, log09649dd6dec686be7b3e0d0348354ed1581edce4ef7ff7822240f0c4864c698e, PID55096 exit0. Exploratory risk association, not calibrated touch probability or KO, not causal, not a recommendation. Need same warmup controls, condition on event-day observable volatility/tick volume, distinct price provider and held-out future before considering incremental risk. No economic LuxAlgo use or deployment. 
+### Disposition
+A031/A080/A066/A070/A081/A096/A100 enriched; 67 E24 C26 B0 P of117 (E=67,C=24,B=26,P=0), original count unchanged. LuxAlgo6/7 current publisher code technically executed, 3/7 alerts studied, 0/7 qualified. Expanded partial experimental73/124=58.87% including technical execution; distinguish 67/117 original. Further action: exact Liquidity Pools source; extract causal confirmation of graphical-only scripts; separate alert research from commercial implementation and verify rights if needed; primary options and contract GC still open. No retune of exposed panels.
