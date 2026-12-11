@@ -287,7 +287,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 
 | ID Astra | Ressource | Statut | Trace / limite |
 |---|---|---|---|
-| A001 | COMEX Gold Futures (GC) | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A001 | COMEX Gold Futures (GC) | C | Official GC July21/Dec8 preliminary curve snapshots; public 2541-row sparse GC sample lacks contract ID, rejected for active-future replay. Journal OR commit 1ea3f24c. |
 | A002 | LBMA Gold Price AM et PM | C | Spécifications et références de place documentées; pas de série empirique propre |
 | A003 | Dukascopy XAU/USD | E | Prix spot et contrôles de source; replays minute et journaliers |
 | A004 | Shanghai Gold Exchange (SGE) | C | Spécifications et références de place documentées; pas de série empirique propre |
@@ -343,15 +343,15 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A054 | Cboe Gold ETF Volatility Index (GVZ) | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
 | A055 | CME Gold CVOL (GCVL), UpVar, DownVar et skew | B | Historique options détaillé et CVOL asymétrique non acquis |
 | A056 | Options hebdomadaires or et calendrier d’expiration CME | B | Historique options détaillé et CVOL asymétrique non acquis |
-| A057 | Chaîne d’options, volatilités par strike et par échéance | B | Historique options détaillé et CVOL asymétrique non acquis |
-| A058 | Straddle à la monnaie et amplitude implicite | B | Historique options détaillé et CVOL asymétrique non acquis |
-| A059 | Grecs des options et positions ouvertes par strike | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A057 | Chaîne d’options, volatilités par strike et par échéance | B | 40 selected official CME option settlements/deltas July10/Aug7 2026; monotonicity/convexity tests pass, matched futures and historical chain still absent. Journal OR commit 1ea3f24c. |
+| A058 | Straddle à la monnaie et amplitude implicite | B | Two delta-balanced straddle settlement premiums 3.6141%/4.0572% of strike and spot path counterexample executed; no chain history or executable payoff. Journal OR commit 1ea3f24c. |
+| A059 | Grecs des options et positions ouvertes par strike | B | Selected official delta/OI anchors, delta-complement checks pass; no historical Greeks/OI panel, gamma or calibrated surface. Journal OR commit 1ea3f24c. |
 | A060 | Écart entre volatilité implicite et réalisée | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
-| A061 | Risk reversal à 25 delta | B | Historique options détaillé et CVOL asymétrique non acquis |
-| A062 | Courbe GC, écarts entre échéances et roulement | C | CME SER-9637 active-month roll schedule incl October checked; actual curve history pending; journal OR 2026-12-11 financement/crédit/pétrole. |
+| A061 | Risk reversal à 25 delta | B | Near-25-delta raw premium differences −5.30/+1.30 USD/oz not IV risk reversal; matching futures/IV history remains absent. Journal OR commit 1ea3f24c. |
+| A062 | Courbe GC, écarts entre échéances et roulement | C | 52 dated GC expiry observations on two CME preliminary snapshots; exact volume/OI totals and near/far slope computed; historical curve panel pending. Journal OR commit 1ea3f24c. |
 | A063 | Base Londres–COMEX et exchange for physical (EFP) | C | LBMA OTC guide and CME EFP documentation inspected: settlement, rates, transport, purity and taxes; true EFP transactions not acquired; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A064 | Forwards, swaps et prêts d’or de gré à gré | C | LBMA forward/lease/swap conventions and ACT/360 numerical example checked; historical metal-rate curve pending; journal OR 2026-12-11 TPO/attribution/RSI. |
-| A065 | Volumes et intérêt ouvert GC par échéance | B | GC hourly volume candidate read and challenged; per-expiry contract ID and OI missing, 2025 quarantine; no actual curve or per-contract OI series; journal OR 2026-12-11 COT/GLD/GC. |
+| A065 | Volumes et intérêt ouvert GC par échéance | B | Two CME official per-expiry volume/OI snapshots (27/25 contracts), six exact total checks; historical contract-ID series still absent. Journal OR commit 1ea3f24c. |
 | A066 | CFTC Commitments of Traders désagrégé | E | COT net/OI, 4-report change and OI combined with GLD/macro on 719 weeks; two lags and paired bootstrap, negative robust forecast result; journal OR 2026-12-11 COT/GLD/GC.; Primary CFTC 2017–26 519 gold futures rows, accounting identities checked,479 after disruption exclusions,457 features; cross-family tested, no robust incremental edge. Journal OR ea245b08. |
 | A067 | CFTC Bank Participation Report | E | 25 official monthly CFTC BPR futures reports Dec24–Dec26 extracted; US/non-US totals and percentages reconciled; 13 OI matches COT; exploratory 18-window replay executed, options and earlier archive pending; journal OR 2026-12-11 Shanghai/China/BPR. |
 | A068 | Marges initiales et de maintenance du future or | E | COT et marges; replays et études appariées, pas causalité |
@@ -369,7 +369,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A080 | Indice de risque géopolitique et stress financier | E | GPR officiel; OFR non testé; Official GPR15316 daily and OFR6819 rows; lagged stress and volatility interactions, 316 common weekly origins, no robust improvement. Journal OR ea245b08. |
 | A081 | Attribution des variations de l’or avec GRAM et la Fed de Chicago | E | 842-week group Shapley attribution and 719-week GLD incremental R² extension; lagged forward models and interactions adverse, not GRAM replication; journal OR 2026-12-11 COT/GLD/GC.; Exact group Shapley over all32 subsets of five families (128 fitted models across sources/lags), 10 OOS panels; complete model worsens accuracy in all panels, economics unstable; not causal attribution. Journal OR ea245b08. |
 | A082 | Qaurum et travaux de la BCE sur le rôle de l’or dans les réserves | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
-| A083 | Prévisions des analystes de l’or, enquête annuelle LBMA | C | LBMA annual forecasts and archive verified; numerical dispersion/replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
+| A083 | Prévisions des analystes de l’or, enquête annuelle LBMA | E | 32 annual LBMA forecast/January anchor/actual pairs 2018–25, four metals, paired year bootstrap; gold MAPE8.7094% vs8.6636% anchor, no robust increment; individual dispersion/vintage limits. Journal OR commit 1ea3f24c. |
 | A084 | Suivi de tendance et momentum temporel | E | Momentum, annonces, séances, or/argent; tests historiques |
 | A085 | Poursuite ou retour du prix après une surprise macroéconomique | E | Momentum, annonces, séances, or/argent; tests historiques |
 | A086 | Profils horaires et chevauchement des séances | E | Momentum, annonces, séances, or/argent; tests historiques |
@@ -472,3 +472,8 @@ Journal OR commit ea245b08c25b0aebf8ee913efefe8cb10c2078f7, blob 4cb6764a6fe72dd
 ### Checkpoint courant — contre-épreuve risque LuxAlgo 2023–2026
 
 Journal OR commit 0b7a1e4a5c247cb80467c9d05843e3ba7d7793dc blob cd83dd7b521ca23e52533d5adc3ef086ca6971ad. Six sources originales actuelles,108 exécutions,32 contrôles de préfixe non vides,3 scripts avec alertes,0 parité TradingView ou qualification économique. Deux périodes distinctes, deux conventions de séance, deux délais, témoins même chauffe et caractéristiques du jour de l'alerte; association risque directionnel défavorable persistante mais contrôles mal appariés en régime extrême, clusters peu nombreux, même fournisseur et pas de test prospectif. 2023–24 excursion1,67–2,04% vs .84–1,01% témoins EVENT, un seul franchissement par configuration; 2025–26 excursion5,19–6,15% vs1,28–1,88%, 14–20 franchissements. Pas de probabilité de KO calibrée. E67 C24 B26 P0=117; 73/124 expérimental partiel élargi incluant tests techniques. DC quota mensuel95% signalé, préserver le reste. Prochaine action indépendante: autre fournisseur volume/prix, common support/caliper, validation prospective, causalité des objets graphiques, exact Liquidity Pools, GC/options. Aucun code de production ni capital.
+
+
+### Checkpoint courant — analystes LBMA, futures et options CME
+
+Journal OR commit 1ea3f24c25d35716b9a45105b531ca327a258320, blob ed43e821b987f7c893cb093aee780c164c77b298. A083 C→E; A001/A062/A065/A057/A058/A059/A061 enrichis sans changement de statut, deux instantanés ne constituent pas une série historique. E68 C23 B26 P0=117; E58,12%, élargi74/124=59,68%, LuxAlgo exact6/7 et108 exécutions déjà acquises, aucune qualification. 32 prévisions annuelles comparées, 52 échéances GC, 40 observations options, quatre configurations spot sur deux événements. Correction de la transcription OI et distinction dates bulletin texte/screenshot, pas d'IV risk reversal inféré des primes. Échantillon GC sparse sans identifiant rejeté. A104 B, installation container non disponible. Code HEAD8a7ee84a inchangé; aucune action capital. Prochaine action: historiques datés GC/options et sous-jacent synchronisé, sans refaire les essais précédents.
