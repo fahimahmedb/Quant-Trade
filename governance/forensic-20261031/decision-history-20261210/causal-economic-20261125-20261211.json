@@ -1,0 +1,2286 @@
+{
+  "schema_version": 1,
+  "status": "HISTORICAL_CAUSAL_ECONOMIC_RECONCILIATION_20261125",
+  "anchor_project": "26822b9280b86ea62b5ccf047d830ea11a62931c",
+  "anchor_code": "303ab341826135550ad8dfab05f70bb71bd5b968",
+  "anchor_inventory_blob": "34b3589826ff7345a3d601458b9968d6c76cb7f1",
+  "source_issue": 60,
+  "records": [
+    {
+      "run": 45517970155,
+      "job": 138882224080,
+      "head": "1e4be9276d6b0eaf1494385ef0afb91f5068509f",
+      "protocol_comment": 7148473179,
+      "result_comment": 7148514438,
+      "family": "SPF_CALIBRATION",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_CANDIDATE",
+      "log_characters": 18992,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": 167
+      },
+      "source_hashes": [
+        {
+          "key": "spf",
+          "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/data-files/files/Mean_RECESS_Level.xlsx?hash=177B473A08F05FE5EF62292B36352526&sc_lang=en",
+          "bytes": 16327,
+          "sha256": "57492debe6cb742e9456a6b930f5a798a4ade7a58ffca7d68f19a865666abf16"
+        },
+        {
+          "key": "gdp",
+          "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/routput_first_second_third.xlsx?hash=AB8BB59BBBF6840DE1448851E90D7A80&sc_lang=en",
+          "bytes": 16461,
+          "sha256": "5885946698a5dd7446d9c7890ff964447bfe85caa0e6802afa6c0b08ad666211"
+        }
+      ],
+      "qa": [],
+      "output": [
+        {
+          "keys": [
+            "base",
+            "bins",
+            "bootstrap_assumption",
+            "halves",
+            "mean_probabilities",
+            "missing_test",
+            "missing_training",
+            "paired_block_bootstrap",
+            "scores",
+            "test_expected",
+            "test_n",
+            "test_positive",
+            "training_expected",
+            "training_n",
+            "training_positive",
+            "verdict"
+          ],
+          "verdict": "FAIL_FROZEN_CANDIDATE"
+        }
+      ],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45520501631,
+      "job": 138890834001,
+      "head": "185a14b9a390f6e7f6c58babe1519cb68f70051a",
+      "protocol_comment": 7148586004,
+      "result_comment": 7148849798,
+      "family": "TED_ACCESS",
+      "hosted_conclusion": "success",
+      "disposition": "SOURCE_PASS_ONLY",
+      "log_characters": 23002,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": null,
+        "result": 164
+      },
+      "source_hashes": [],
+      "qa": [],
+      "output": [
+        {
+          "verdict": "PASS_ACCESS",
+          "returned": 1,
+          "unique": 1,
+          "unique_procedure_ids": 1,
+          "sha256": "799d16e9de601b0f7ca55723af7acb9ce94f14c46eb0d7ce0587fde64a547835",
+          "request_sha256": "e3d6f8970c07354f45cf3488e8ccf1db0e9a2c23ea98a09d83c0dde032c4bf60"
+        },
+        {
+          "verdict": "PASS_COHORT_METADATA",
+          "returned": 30,
+          "unique": 30,
+          "unique_procedure_ids": 24,
+          "sha256": "b35a4d2e7a2adbcd0636bbf4591bf6a4d7e7137a6977263cb5cd9d1c6da6f7bc",
+          "request_sha256": "b3c61a5c299c0ffe12fcec3c457d70ab98d5c823e83495914a43bb6ab1ae7603"
+        }
+      ],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45520793969,
+      "job": 138891814680,
+      "head": "57500a5b5dd2fd3e567da55a79425063c2faa9b5",
+      "protocol_comment": 7148854840,
+      "result_comment": 7148891971,
+      "family": "TED_AWARDS",
+      "hosted_conclusion": "success",
+      "disposition": "SOURCE_PASS_ONLY",
+      "log_characters": 32559,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": null,
+        "result": 164
+      },
+      "source_hashes": [],
+      "qa": [],
+      "output": [
+        {
+          "verdict": "PASS_AWARD_METADATA_COVERAGE",
+          "returned": 15,
+          "unique": 15,
+          "coverage": {
+            "change-notice-version-identifier": 0,
+            "contract-conclusion-date": 14,
+            "contract-framework-agreement": 0,
+            "contract-identifier": 14,
+            "framework-value-notice": 3,
+            "notice-identifier": 15,
+            "notice-version": 15,
+            "result-value-notice": 12,
+            "tender-value": 13,
+            "tender-value-cur": 14,
+            "winner-name": 14,
+            "winner-selection-status": 15
+          },
+          "same_procedure_pairs": [
+            {
+              "a": "168830-2026",
+              "a_only": 0,
+              "b": "204015-2026",
+              "b_only": 1,
+              "shared": 31
+            },
+            {
+              "a": "211180-2026",
+              "a_only": 17,
+              "b": "213243-2026",
+              "b_only": 0,
+              "shared": 0
+            }
+          ],
+          "sha256": "e55fbced07ae56e712040f1a80eedb4463594352fd678a1168ada13e9ef77b70",
+          "request_sha256": "ca41dbe47112c529b26ce0c2231bc37b117cd25c62d0c1940d3dd172ce88106a"
+        }
+      ],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45523020157,
+      "job": 138899360496,
+      "head": "a8d87ca827cff3b1af04960299cf8ec1a797a8b4",
+      "protocol_comment": 7149172250,
+      "result_comment": 7149206945,
+      "family": "VOL_ALLOCATION",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSION",
+      "log_characters": 29661,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": 166
+      },
+      "source_hashes": [
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+          "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+          "bytes": 178326
+        }
+      ],
+      "qa": [
+        {
+          "rows": 15605,
+          "first": "19640102",
+          "last": "20251231",
+          "months": 744,
+          "header": [
+            "",
+            "Mkt-RF",
+            "SMB",
+            "HML",
+            "RF"
+          ]
+        }
+      ],
+      "output": [
+        {
+          "keys": [
+            "results",
+            "risk_matched_static_weight",
+            "train_M",
+            "train_V",
+            "verdict"
+          ],
+          "verdict": "FAIL_FROZEN_EXPRESSION"
+        }
+      ],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 34,
+        "max_absolute_error": 1.1102230246251565e-16,
+        "failed": [],
+        "checks_detail": [
+          {
+            "path": "0.results.10.early.80",
+            "years": 20,
+            "reported": 0.11366339822139324,
+            "recomputed": 0.11366339822139326,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.results.10.early.M",
+            "years": 20,
+            "reported": 0.1282447523626288,
+            "recomputed": 0.1282447523626289,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.results.10.early.R",
+            "years": 20,
+            "reported": 0.11262364687267173,
+            "recomputed": 0.11262364687267179,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.10.early.V",
+            "years": 20,
+            "reported": 0.11335706456572711,
+            "recomputed": 0.11335706456572714,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.results.10.late.80",
+            "years": 9,
+            "reported": 0.12653235556516376,
+            "recomputed": 0.12653235556516385,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.results.10.late.M",
+            "years": 9,
+            "reported": 0.15006659343845635,
+            "recomputed": 0.1500665934384564,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.10.late.R",
+            "years": 9,
+            "reported": 0.1248742733155761,
+            "recomputed": 0.1248742733155761,
+            "error": 0
+          },
+          {
+            "path": "0.results.10.late.V",
+            "years": 9,
+            "reported": 0.10474891995028048,
+            "recomputed": 0.10474891995028046,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.results.10.middle.80",
+            "years": 12,
+            "reported": 0.06773500073058385,
+            "recomputed": 0.06773500073058392,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.10.middle.M",
+            "years": 12,
+            "reported": 0.0789290911748916,
+            "recomputed": 0.07892909117489166,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.10.middle.R",
+            "years": 12,
+            "reported": 0.06691837730693223,
+            "recomputed": 0.06691837730693218,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.10.middle.V",
+            "years": 12,
+            "reported": 0.0657829643917723,
+            "recomputed": 0.06578296439177223,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.10.pooled.80",
+            "years": 41,
+            "reported": 0.10279793457672876,
+            "recomputed": 0.1027979345767287,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.10.pooled.M",
+            "years": 41,
+            "reported": 0.11827468116323504,
+            "recomputed": 0.11827468116323514,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.results.10.pooled.R",
+            "years": 41,
+            "reported": 0.10169248864491459,
+            "recomputed": 0.10169248864491465,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.10.pooled.V",
+            "years": 41,
+            "reported": 0.0973459977168164,
+            "recomputed": 0.09734599771681651,
+            "error": 1.1102230246251565e-16
+          },
+          {
+            "path": "0.results.25.early.80",
+            "years": 20,
+            "reported": 0.11355366364080989,
+            "recomputed": 0.11355366364080988,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.results.25.early.M",
+            "years": 20,
+            "reported": 0.1282447523626288,
+            "recomputed": 0.1282447523626289,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.results.25.early.R",
+            "years": 20,
+            "reported": 0.11250847508085317,
+            "recomputed": 0.11250847508085315,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.results.25.early.V",
+            "years": 20,
+            "reported": 0.11074569627303937,
+            "recomputed": 0.11074569627303932,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.25.late.80",
+            "years": 9,
+            "reported": 0.12640582537084816,
+            "recomputed": 0.1264058253708482,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.25.late.M",
+            "years": 9,
+            "reported": 0.15006659343845635,
+            "recomputed": 0.1500665934384564,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.results.25.late.R",
+            "years": 9,
+            "reported": 0.12474153654752415,
+            "recomputed": 0.12474153654752418,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.results.25.late.V",
+            "years": 9,
+            "reported": 0.10152225779869452,
+            "recomputed": 0.1015222577986945,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.results.25.middle.80",
+            "years": 12,
+            "reported": 0.06762219649632266,
+            "recomputed": 0.06762219649632262,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.results.25.middle.M",
+            "years": 12,
+            "reported": 0.0789290911748916,
+            "recomputed": 0.07892909117489166,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.25.middle.R",
+            "years": 12,
+            "reported": 0.06679996869757868,
+            "recomputed": 0.06679996869757865,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.results.25.middle.V",
+            "years": 12,
+            "reported": 0.06259747485592577,
+            "recomputed": 0.0625974748559257,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.25.pooled.80",
+            "years": 41,
+            "reported": 0.1026836379410703,
+            "recomputed": 0.10268363794107027,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.results.25.pooled.M",
+            "years": 41,
+            "reported": 0.11827468116323504,
+            "recomputed": 0.11827468116323514,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.results.25.pooled.R",
+            "years": 41,
+            "reported": 0.10157253663198333,
+            "recomputed": 0.10157253663198329,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.results.25.pooled.V",
+            "years": 41,
+            "reported": 0.09442693136638088,
+            "recomputed": 0.0944269313663808,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.train_M",
+            "years": 20,
+            "reported": 0.08330673016262206,
+            "recomputed": 0.08330673016262202,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.train_V",
+            "years": 20,
+            "reported": 0.07704514971688892,
+            "recomputed": 0.07704514971688892,
+            "error": 0
+          }
+        ]
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45523677569,
+      "job": 138901585739,
+      "head": "6d8f13bb64f2145072969863e38febfa3e998ed3",
+      "protocol_comment": 7149233676,
+      "result_comment": 7149306314,
+      "family": "PREMIA_ORIGINAL",
+      "hosted_conclusion": "success",
+      "disposition": "BLOCK_DATA_NOT_ECONOMIC_FAIL",
+      "log_characters": 17900,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 160,
+        "source": 165,
+        "result": 173
+      },
+      "source_hashes": [
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+          "bytes": 13078,
+          "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_2x3_CSV.zip",
+          "bytes": 149549,
+          "sha256": "28d382168866a2f424bf32da868b08895c31c954cbad948f88606cd4ef73db58"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip",
+          "bytes": 4993,
+          "sha256": "842332540d9c86681cbda628c6acc9d75d0c1563e364a2bf6a535072f651471e"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_BE-ME_CSV.zip",
+          "bytes": 29118,
+          "sha256": "b86ecd408aaae18f2fb903540bfcda4d042fa70b71589c72594ccab770a590f3"
+        }
+      ],
+      "qa": [],
+      "output": [
+        {
+          "regions": {
+            "EU": {
+              "BLOCK_DATA": "header mismatch [['', 'SMALL LoBM', 'ME1 BM2', 'SMALL HiBM', 'BIG LoBM', 'ME2 BM2', 'BIG HiBM'], ['199007   ', '6.23   ', '5.22   ', '4.86   ', '6.22   ', '4.67   ', '4.55'], ['199008  ', '-9.80 ', '-10.05 ', '-10.65 ', '-10.45 ', '-10.37 ', '-10.20'], ['199009  ', '-9.98  ', '-9.70 ', '-10.03 ', '-12.35 ', '-11.86 ', '-11.43'], ['199010   ', '4.42   ', '5.59   ', '4.21   ', '7.94   ', '8.24   ', '5.92']]"
+            },
+            "US": {
+              "BLOCK_DATA": "new-line character seen in unquoted field - do you need to open the file with newline=''?"
+            }
+          },
+          "screen_pass": {
+            "M": false,
+            "Q": false,
+            "S": false,
+            "V": false,
+            "X": false
+          }
+        }
+      ],
+      "screen_flags": [
+        {
+          "path": "0.screen_pass",
+          "pass": {
+            "M": false,
+            "Q": false,
+            "S": false,
+            "V": false,
+            "X": false
+          }
+        }
+      ],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [
+        "BLOCK_DATA US new-line character seen in unquoted field - do you need to open the file with newline=''?",
+        "BLOCK_DATA EU header mismatch [['', 'SMALL LoBM', 'ME1 BM2', 'SMALL HiBM', 'BIG LoBM', 'ME2 BM2', 'BIG HiBM'], ['199007   ', '6.23   ', '5.22   ', '4.86   ', '6.22   ', '4.67   ', '4.55'], ['199008  ', '-9.80 ', '-10.05 ', '-10.65 ', '-10.45 ', '-10.37 ', '-10.20'], ['199009  ', '-9.98  ', '-9.70 ', '-10.03 ', '-12.35 ', '-11.86 ', '-11.43'], ['199010   ', '4.42   ', '5.59   ', '4.21   ', '7.94   ', '8.24   ', '5.92']]"
+      ],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45523987755,
+      "job": 138902635279,
+      "head": "e4e3a8e6550188aef6cb78871908fe5de6174156",
+      "protocol_comment": 7149233676,
+      "result_comment": 7149329447,
+      "family": "PREMIA_REPAIR",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSIONS",
+      "log_characters": 30639,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 163,
+        "source": 168,
+        "result": 186
+      },
+      "source_hashes": [
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+          "bytes": 13078,
+          "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_2x3_CSV.zip",
+          "bytes": 149549,
+          "sha256": "28d382168866a2f424bf32da868b08895c31c954cbad948f88606cd4ef73db58"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_OP_2x3_CSV.zip",
+          "bytes": 106098,
+          "sha256": "c266e7f9b59c13a9a5cbe9f8d646ffa78334e2d95fa7d7b05cdc027ce8c29240"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip",
+          "bytes": 122033,
+          "sha256": "e973a50bf2c2f3738132e6efa05533fb7a473c18995aa36899a493904842bfee"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip",
+          "bytes": 4993,
+          "sha256": "842332540d9c86681cbda628c6acc9d75d0c1563e364a2bf6a535072f651471e"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_BE-ME_CSV.zip",
+          "bytes": 29118,
+          "sha256": "b86ecd408aaae18f2fb903540bfcda4d042fa70b71589c72594ccab770a590f3"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_OP_CSV.zip",
+          "bytes": 29041,
+          "sha256": "f1bc70df923f8feb734bcb17ff57ab5d17bc06dd24122d46634189e01de6d091"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_Prior_12_2_CSV.zip",
+          "bytes": 30038,
+          "sha256": "6b8dff6bff3c01382c702517759830812bc229dc61c91cd2909be5b5ca1fe952"
+        }
+      ],
+      "qa": [],
+      "output": [
+        {
+          "keys": [
+            "regions",
+            "screen_pass"
+          ],
+          "screen_pass": {
+            "M": false,
+            "Q": false,
+            "S": false,
+            "V": false,
+            "X": false
+          }
+        }
+      ],
+      "screen_flags": [
+        {
+          "path": "0.screen_pass",
+          "pass": {
+            "M": false,
+            "Q": false,
+            "S": false,
+            "V": false,
+            "X": false
+          }
+        },
+        {
+          "path": "0.regions.EU.base.candidates.M",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.base.candidates.Q",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.base.candidates.S",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.base.candidates.V",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.base.candidates.X",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.stress.candidates.M",
+          "pass": true
+        },
+        {
+          "path": "0.regions.EU.stress.candidates.Q",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.stress.candidates.S",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.stress.candidates.V",
+          "pass": false
+        },
+        {
+          "path": "0.regions.EU.stress.candidates.X",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.base.candidates.M",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.base.candidates.Q",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.base.candidates.S",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.base.candidates.V",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.base.candidates.X",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.stress.candidates.M",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.stress.candidates.Q",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.stress.candidates.S",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.stress.candidates.V",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.stress.candidates.X",
+          "pass": false
+        }
+      ],
+      "arithmetic": {
+        "checks": 24,
+        "max_absolute_error": 9.71445146547012e-17,
+        "failed": [],
+        "checks_detail": [
+          {
+            "path": "0.regions.EU.base.benchmark",
+            "years": 35,
+            "reported": 0.08120750702634368,
+            "recomputed": 0.0812075070263436,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.regions.EU.base.candidates.M",
+            "years": 35,
+            "reported": 0.0922173432493471,
+            "recomputed": 0.09221734324934716,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.EU.base.candidates.Q",
+            "years": 35,
+            "reported": 0.08117929475966497,
+            "recomputed": 0.08117929475966501,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.EU.base.candidates.S",
+            "years": 35,
+            "reported": 0.0922438110681043,
+            "recomputed": 0.09224381106810431,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.EU.base.candidates.V",
+            "years": 35,
+            "reported": 0.08371784950632746,
+            "recomputed": 0.08371784950632755,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.EU.base.candidates.X",
+            "years": 35,
+            "reported": 0.08610079981575534,
+            "recomputed": 0.08610079981575525,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.regions.EU.stress.benchmark",
+            "years": 35,
+            "reported": 0.08116108931671873,
+            "recomputed": 0.08116108931671873,
+            "error": 0
+          },
+          {
+            "path": "0.regions.EU.stress.candidates.M",
+            "years": 35,
+            "reported": 0.08934915705963167,
+            "recomputed": 0.08934915705963165,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.regions.EU.stress.candidates.Q",
+            "years": 35,
+            "reported": 0.0783707968106848,
+            "recomputed": 0.07837079681068482,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.EU.stress.candidates.S",
+            "years": 35,
+            "reported": 0.08936723054860667,
+            "recomputed": 0.08936723054860662,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.EU.stress.candidates.V",
+            "years": 35,
+            "reported": 0.0808771146277397,
+            "recomputed": 0.08087711462773961,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.EU.stress.candidates.X",
+            "years": 35,
+            "reported": 0.08325085129730297,
+            "recomputed": 0.08325085129730292,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.US.base.benchmark",
+            "years": 35,
+            "reported": 0.11410410950372965,
+            "recomputed": 0.11410410950372962,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.regions.US.base.candidates.M",
+            "years": 35,
+            "reported": 0.11857216130092244,
+            "recomputed": 0.11857216130092252,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.base.candidates.Q",
+            "years": 35,
+            "reported": 0.1202140277511051,
+            "recomputed": 0.12021402775110501,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.base.candidates.S",
+            "years": 35,
+            "reported": 0.12400677137090946,
+            "recomputed": 0.12400677137090943,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.regions.US.base.candidates.V",
+            "years": 35,
+            "reported": 0.11615799194635094,
+            "recomputed": 0.1161579919463509,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.US.base.candidates.X",
+            "years": 35,
+            "reported": 0.11887198256753699,
+            "recomputed": 0.11887198256753706,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.regions.US.stress.benchmark",
+            "years": 35,
+            "reported": 0.11405627949819343,
+            "recomputed": 0.11405627949819341,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.US.stress.candidates.M",
+            "years": 35,
+            "reported": 0.11564043460579694,
+            "recomputed": 0.11564043460579687,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.regions.US.stress.candidates.Q",
+            "years": 35,
+            "reported": 0.11730571686586413,
+            "recomputed": 0.11730571686586422,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.stress.candidates.S",
+            "years": 35,
+            "reported": 0.12100270132910272,
+            "recomputed": 0.12100270132910262,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.regions.US.stress.candidates.V",
+            "years": 35,
+            "reported": 0.11319870121455602,
+            "recomputed": 0.11319870121455611,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.stress.candidates.X",
+            "years": 35,
+            "reported": 0.11592497828047842,
+            "recomputed": 0.11592497828047832,
+            "error": 9.71445146547012e-17
+          }
+        ]
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45524372541,
+      "job": 138903910718,
+      "head": "24812f400a7e8a6b550a9828459be884c1b1f890",
+      "protocol_comment": 7149351486,
+      "result_comment": 7149373199,
+      "family": "GEOGRAPHIC",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSION",
+      "log_characters": 19939,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 160,
+        "source": 165,
+        "result": 175
+      },
+      "source_hashes": [
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Developed_3_Factors_CSV.zip",
+          "bytes": 4975,
+          "sha256": "3f99cfdeddd1914e3d8f84ce51d775aeed3e98ed0c290957e88f4df9912f8a23"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_3_Factors_CSV.zip",
+          "bytes": 5052,
+          "sha256": "90932f0935812fc03e5dffb05ea23136c81e6d8d718558de875bae64daec8c26"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip",
+          "bytes": 4993,
+          "sha256": "842332540d9c86681cbda628c6acc9d75d0c1563e364a2bf6a535072f651471e"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_3_Factors_CSV.zip",
+          "bytes": 5084,
+          "sha256": "525605ffa42317b6a66389fb5911d5b2a7f34359b5cecdfa1c3aa52f63a6a15d"
+        },
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_CSV.zip",
+          "bytes": 5091,
+          "sha256": "d4496131f1e6b372c1969ee8966681a924155be076fd2346efcab70247404096"
+        }
+      ],
+      "qa": [],
+      "output": [
+        {
+          "keys": [
+            "result",
+            "verdict"
+          ],
+          "verdict": "FAIL_FROZEN_EXPRESSION"
+        }
+      ],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 6,
+        "max_absolute_error": 1.1102230246251565e-16,
+        "failed": [],
+        "checks_detail": [
+          {
+            "path": "0.result.base.metrics.B0",
+            "years": 35,
+            "reported": 0.08909468722336854,
+            "recomputed": 0.08909468722336844,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.result.base.metrics.B1",
+            "years": 35,
+            "reported": 0.08790313083793404,
+            "recomputed": 0.08790313083793411,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.result.base.metrics.R",
+            "years": 35,
+            "reported": 0.08375387112090549,
+            "recomputed": 0.0837538711209056,
+            "error": 1.1102230246251565e-16
+          },
+          {
+            "path": "0.result.stress.metrics.B0",
+            "years": 35,
+            "reported": 0.08904793090636456,
+            "recomputed": 0.08904793090636454,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.result.stress.metrics.B1",
+            "years": 35,
+            "reported": 0.08458631618004571,
+            "recomputed": 0.08458631618004575,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.result.stress.metrics.R",
+            "years": 35,
+            "reported": 0.08038350182021248,
+            "recomputed": 0.08038350182021237,
+            "error": 1.1102230246251565e-16
+          }
+        ]
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45524732154,
+      "job": 138905131221,
+      "head": "0ef0a87922fa76d12a2a0c481cc5a0317a538d05",
+      "protocol_comment": 7149399213,
+      "result_comment": 7149426538,
+      "family": "TREASURY",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSIONS",
+      "log_characters": 35753,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": 166
+      },
+      "source_hashes": [
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+          "bytes": 16679479,
+          "sha256": "26ae7fccdf348a190b9859e512c6c40190418d3fe84966a7ad1a9d0519404129"
+        }
+      ],
+      "qa": [
+        {
+          "header": [
+            "Date",
+            "SVENY01",
+            "SVENY02",
+            "SVENY04",
+            "SVENY05",
+            "SVENY09",
+            "SVENY10"
+          ],
+          "complete_months": 73,
+          "candidate_rows": 1502,
+          "first": "1989-11-30",
+          "last": "2025-12-31"
+        }
+      ],
+      "output": [
+        {
+          "keys": [
+            "result",
+            "screen_pass"
+          ],
+          "screen_pass": {
+            "C": false,
+            "S": false
+          }
+        }
+      ],
+      "screen_flags": [
+        {
+          "path": "0.screen_pass",
+          "pass": {
+            "C": false,
+            "S": false
+          }
+        },
+        {
+          "path": "0.result.10.candidates.C",
+          "pass": false
+        },
+        {
+          "path": "0.result.10.candidates.S",
+          "pass": false
+        },
+        {
+          "path": "0.result.25.candidates.C",
+          "pass": false
+        },
+        {
+          "path": "0.result.25.candidates.S",
+          "pass": false
+        }
+      ],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45525161031,
+      "job": 138906561005,
+      "head": "aba4583b72a06a22b6fcb76c82d902ccc1fc059f",
+      "protocol_comment": 7149456987,
+      "result_comment": 7149486914,
+      "family": "TIPS_ORIGINAL",
+      "hosted_conclusion": "failure",
+      "disposition": "BLOCK_DATA_TRANSPORT",
+      "log_characters": 19354,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": null
+      },
+      "source_hashes": [
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+          "bytes": 16679479,
+          "sha256": "26ae7fccdf348a190b9859e512c6c40190418d3fe84966a7ad1a9d0519404129"
+        },
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200805.csv",
+          "bytes": 15203846,
+          "sha256": "a205b662458cd10107860f580accf47fdbc894f7b356a75e9f2976a959f5fffc"
+        }
+      ],
+      "qa": [],
+      "output": [],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [
+        "Traceback (most recent call last):",
+        "TimeoutError: The read operation timed out"
+      ],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45525359394,
+      "job": 138907212952,
+      "head": "88386cdb645cbc2ade0ab328e7b54bb12b0fac0a",
+      "protocol_comment": 7149456987,
+      "result_comment": 7149529791,
+      "family": "TIPS_RETRY",
+      "hosted_conclusion": "failure",
+      "disposition": "PARK_DATA_TRANSPORT",
+      "log_characters": 19423,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": null
+      },
+      "source_hashes": [
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+          "bytes": 16679479,
+          "sha256": "26ae7fccdf348a190b9859e512c6c40190418d3fe84966a7ad1a9d0519404129"
+        },
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200805.csv",
+          "bytes": 15203846,
+          "sha256": "a205b662458cd10107860f580accf47fdbc894f7b356a75e9f2976a959f5fffc"
+        }
+      ],
+      "qa": [],
+      "output": [],
+      "screen_flags": [],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [
+        "Traceback (most recent call last):",
+        "TimeoutError: The read operation timed out"
+      ],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45525741128,
+      "job": 138908481175,
+      "head": "990a72244ae284c77ec89fb82d8da0e442820df7",
+      "protocol_comment": 7149506623,
+      "result_comment": 7149578921,
+      "family": "INFORMATION_FLOW",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSIONS",
+      "log_characters": 24622,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 178,
+        "result": 182
+      },
+      "source_hashes": [
+        {
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+          "bytes": 13078,
+          "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/resolve/57a99733a1885ffcb4b5055a92729a4c3e45d1f7/Portfolios/Full%20Sets%20Alt/PredictorAltPorts_QuintilesVW.parquet",
+          "bytes": 13896457,
+          "sha256": "1c3f424e8b5839226d88b856daed888567f7e5d760a47fc4849ebc65ecd04c93"
+        }
+      ],
+      "qa": [],
+      "output": [
+        {
+          "keys": [
+            "results",
+            "screen_pass"
+          ],
+          "screen_pass": {
+            "Accruals": false,
+            "AnalystRevision": false,
+            "EarningsSurprise": false,
+            "MIX": false,
+            "NetEquityFinance": false,
+            "RevenueSurprise": false
+          }
+        }
+      ],
+      "screen_flags": [
+        {
+          "path": "0.screen_pass",
+          "pass": {
+            "Accruals": false,
+            "AnalystRevision": false,
+            "EarningsSurprise": false,
+            "MIX": false,
+            "NetEquityFinance": false,
+            "RevenueSurprise": false
+          }
+        },
+        {
+          "path": "0.results.base.candidates.Accruals",
+          "pass": false
+        },
+        {
+          "path": "0.results.base.candidates.AnalystRevision",
+          "pass": false
+        },
+        {
+          "path": "0.results.base.candidates.EarningsSurprise",
+          "pass": false
+        },
+        {
+          "path": "0.results.base.candidates.MIX",
+          "pass": false
+        },
+        {
+          "path": "0.results.base.candidates.NetEquityFinance",
+          "pass": false
+        },
+        {
+          "path": "0.results.base.candidates.RevenueSurprise",
+          "pass": false
+        },
+        {
+          "path": "0.results.stress.candidates.Accruals",
+          "pass": false
+        },
+        {
+          "path": "0.results.stress.candidates.AnalystRevision",
+          "pass": false
+        },
+        {
+          "path": "0.results.stress.candidates.EarningsSurprise",
+          "pass": false
+        },
+        {
+          "path": "0.results.stress.candidates.MIX",
+          "pass": false
+        },
+        {
+          "path": "0.results.stress.candidates.NetEquityFinance",
+          "pass": false
+        },
+        {
+          "path": "0.results.stress.candidates.RevenueSurprise",
+          "pass": false
+        }
+      ],
+      "arithmetic": {
+        "checks": 14,
+        "max_absolute_error": 1.1102230246251565e-16,
+        "failed": [],
+        "checks_detail": [
+          {
+            "path": "0.results.base.benchmark",
+            "years": 18,
+            "reported": 0.10471434065866417,
+            "recomputed": 0.10471434065866414,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.results.base.candidates.Accruals",
+            "years": 18,
+            "reported": 0.09310905033824572,
+            "recomputed": 0.09310905033824568,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.results.base.candidates.AnalystRevision",
+            "years": 18,
+            "reported": 0.09991802039665247,
+            "recomputed": 0.09991802039665254,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.base.candidates.EarningsSurprise",
+            "years": 18,
+            "reported": 0.10297114253889149,
+            "recomputed": 0.1029711425388915,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.results.base.candidates.MIX",
+            "years": 18,
+            "reported": 0.10209139347959972,
+            "recomputed": 0.10209139347959972,
+            "error": 0
+          },
+          {
+            "path": "0.results.base.candidates.NetEquityFinance",
+            "years": 18,
+            "reported": 0.1074870913747004,
+            "recomputed": 0.10748709137470036,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.results.base.candidates.RevenueSurprise",
+            "years": 18,
+            "reported": 0.10603422817877503,
+            "recomputed": 0.10603422817877495,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.results.stress.benchmark",
+            "years": 18,
+            "reported": 0.10462212357549132,
+            "recomputed": 0.10462212357549139,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.stress.candidates.Accruals",
+            "years": 18,
+            "reported": 0.08743206715662878,
+            "recomputed": 0.08743206715662888,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.results.stress.candidates.AnalystRevision",
+            "years": 18,
+            "reported": 0.09420543766433893,
+            "recomputed": 0.09420543766433886,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.results.stress.candidates.EarningsSurprise",
+            "years": 18,
+            "reported": 0.09725124100275093,
+            "recomputed": 0.09725124100275084,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.results.stress.candidates.MIX",
+            "years": 18,
+            "reported": 0.09636548000301577,
+            "recomputed": 0.09636548000301581,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.results.stress.candidates.NetEquityFinance",
+            "years": 18,
+            "reported": 0.10175257653530012,
+            "recomputed": 0.10175257653530001,
+            "error": 1.1102230246251565e-16
+          },
+          {
+            "path": "0.results.stress.candidates.RevenueSurprise",
+            "years": 18,
+            "reported": 0.1002941063085412,
+            "recomputed": 0.10029410630854119,
+            "error": 1.3877787807814457e-17
+          }
+        ]
+      },
+      "errors": [
+        "Traceback (most recent call last):",
+        "ModuleNotFoundError: No module named 'pyarrow'"
+      ],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45525872221,
+      "job": 138908916571,
+      "head": "b43fdc4bc7b8f297bc2ada10024aac4f69ada96d",
+      "protocol_comment": 7149456987,
+      "result_comment": 7149607075,
+      "family": "TIPS_BLS",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSION",
+      "log_characters": 28207,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": 170
+      },
+      "source_hashes": [
+        {
+          "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+          "start": 2003,
+          "end": 2012,
+          "bytes": 10607,
+          "sha256": "7f9b96993d3eb56311626d4747d27fcd75ca5c86c9e449b83db840e3af69c25f"
+        },
+        {
+          "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+          "start": 2013,
+          "end": 2022,
+          "bytes": 10703,
+          "sha256": "b67802d98b836fb64fa4557d97633e10a39a874cadc41e8ce211ed75c3c9494e"
+        },
+        {
+          "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+          "start": 2023,
+          "end": 2024,
+          "bytes": 2239,
+          "sha256": "27e3a64a2d235e0a46c236dec3fd7118c494de8dcaed6569afdaba8917d70046"
+        },
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+          "bytes": 16679479,
+          "sha256": "26ae7fccdf348a190b9859e512c6c40190418d3fe84966a7ad1a9d0519404129"
+        },
+        {
+          "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200805.csv",
+          "bytes": 15203846,
+          "sha256": "a205b662458cd10107860f580accf47fdbc894f7b356a75e9f2976a959f5fffc"
+        }
+      ],
+      "qa": [],
+      "output": [
+        {
+          "keys": [
+            "result",
+            "screen_pass"
+          ],
+          "screen_pass": false
+        }
+      ],
+      "screen_flags": [
+        {
+          "path": "0.screen_pass",
+          "pass": false
+        },
+        {
+          "path": "0.result.10.candidate",
+          "pass": false
+        },
+        {
+          "path": "0.result.25.candidate",
+          "pass": false
+        }
+      ],
+      "arithmetic": {
+        "checks": 0,
+        "max_absolute_error": null,
+        "failed": [],
+        "checks_detail": []
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    },
+    {
+      "run": 45527657484,
+      "job": 138914873956,
+      "head": "3ac87c18bb68e5331958ed552f558abe9ea39b75",
+      "protocol_comment": 7149837103,
+      "result_comment": 7149869984,
+      "family": "CALENDAR",
+      "hosted_conclusion": "success",
+      "disposition": "FAIL_FROZEN_EXPRESSION",
+      "log_characters": 46583,
+      "log_markers": {
+        "admission": 153,
+        "self_test": 159,
+        "source": 164,
+        "result": 173
+      },
+      "source_hashes": [
+        {
+          "file": "F-F_Research_Data_Factors_daily_CSV.zip",
+          "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+          "bytes": 178326
+        },
+        {
+          "file": "Europe_3_Factors_Daily_CSV.zip",
+          "sha256": "53598ec5af305d321ee93db492a32076fc882f976e67d27eba724d0266d20ad2",
+          "bytes": 64819
+        },
+        {
+          "file": "Japan_3_Factors_Daily_CSV.zip",
+          "sha256": "3fd49c8815c017c0b95c0e47eb493369a1a86d38c0925985bea602237e9e8119",
+          "bytes": 66327
+        }
+      ],
+      "qa": [
+        {
+          "rows": 8814,
+          "months": 420,
+          "first": "19910102",
+          "last": "20251231",
+          "min_sessions": 15,
+          "header": [
+            "",
+            "Mkt-RF",
+            "SMB",
+            "HML",
+            "RF"
+          ]
+        },
+        {
+          "rows": 9132,
+          "months": 420,
+          "first": "19910101",
+          "last": "20251231",
+          "min_sessions": 20,
+          "header": [
+            "",
+            "Mkt-RF",
+            "SMB",
+            "HML",
+            "RF"
+          ]
+        },
+        {
+          "rows": 9132,
+          "months": 420,
+          "first": "19910101",
+          "last": "20251231",
+          "min_sessions": 20,
+          "header": [
+            "",
+            "Mkt-RF",
+            "SMB",
+            "HML",
+            "RF"
+          ]
+        }
+      ],
+      "output": [
+        {
+          "keys": [
+            "regions",
+            "screen"
+          ],
+          "screen": false
+        }
+      ],
+      "screen_flags": [
+        {
+          "path": "0",
+          "pass": false
+        },
+        {
+          "path": "0.regions.Europe",
+          "pass": false
+        },
+        {
+          "path": "0.regions.Europe.modes.5",
+          "pass": false
+        },
+        {
+          "path": "0.regions.Europe.modes.15",
+          "pass": false
+        },
+        {
+          "path": "0.regions.Japan",
+          "pass": false
+        },
+        {
+          "path": "0.regions.Japan.modes.5",
+          "pass": false
+        },
+        {
+          "path": "0.regions.Japan.modes.15",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.modes.5",
+          "pass": false
+        },
+        {
+          "path": "0.regions.US.modes.15",
+          "pass": false
+        }
+      ],
+      "arithmetic": {
+        "checks": 78,
+        "max_absolute_error": 1.1449174941446927e-16,
+        "failed": [],
+        "checks_detail": [
+          {
+            "path": "0.regions.Europe.modes.5.early.B",
+            "years": 10,
+            "reported": 0.05174598183297267,
+            "recomputed": 0.05174598183297263,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.early.C",
+            "years": 10,
+            "reported": 0.030907342308231358,
+            "recomputed": 0.030907342308231334,
+            "error": 2.42861286636753e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.early.R",
+            "years": 10,
+            "reported": 0.04086376099572855,
+            "recomputed": 0.040863760995728526,
+            "error": 2.0816681711721685e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.early.T",
+            "years": 10,
+            "reported": 0.0863287479830697,
+            "recomputed": 0.08632874798306966,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.late.B",
+            "years": 15,
+            "reported": 0.07487244016330744,
+            "recomputed": 0.07487244016330741,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.late.C",
+            "years": 15,
+            "reported": 0.027673611933794744,
+            "recomputed": 0.027673611933794806,
+            "error": 6.245004513516506e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.late.R",
+            "years": 15,
+            "reported": 0.0445419420016363,
+            "recomputed": 0.044541942001636414,
+            "error": 1.1102230246251565e-16
+          },
+          {
+            "path": "0.regions.Europe.modes.5.late.T",
+            "years": 15,
+            "reported": 0.00013016216753699498,
+            "recomputed": 0.000130162167536918,
+            "error": 7.697835424647081e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.pooled.B",
+            "years": 25,
+            "reported": 0.06560408652409819,
+            "recomputed": 0.0656040865240981,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.pooled.C",
+            "years": 25,
+            "reported": 0.028973457760924245,
+            "recomputed": 0.028973457760924193,
+            "error": 5.204170427930421e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.pooled.R",
+            "years": 25,
+            "reported": 0.04308754128508816,
+            "recomputed": 0.04308754128508818,
+            "error": 2.0816681711721685e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.5.pooled.T",
+            "years": 25,
+            "reported": 0.03379826790708084,
+            "recomputed": 0.03379826790708074,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.Europe.modes.15.early.B",
+            "years": 10,
+            "reported": 0.051535443134917876,
+            "recomputed": 0.05153544313491798,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.Europe.modes.15.early.C",
+            "years": 10,
+            "reported": 0.03049234722707967,
+            "recomputed": 0.03049234722707972,
+            "error": 4.85722573273506e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.early.R",
+            "years": 10,
+            "reported": 0.040146483051217555,
+            "recomputed": 0.040146483051217485,
+            "error": 6.938893903907228e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.early.T",
+            "years": 10,
+            "reported": 0.06032945240412273,
+            "recomputed": 0.060329452404122685,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.late.B",
+            "years": 15,
+            "reported": 0.07472898993932321,
+            "recomputed": 0.07472898993932331,
+            "error": 9.71445146547012e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.late.C",
+            "years": 15,
+            "reported": 0.027344087211904948,
+            "recomputed": 0.027344087211904844,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.Europe.modes.15.late.R",
+            "years": 15,
+            "reported": 0.04397228132135186,
+            "recomputed": 0.04397228132135189,
+            "error": 3.469446951953614e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.late.T",
+            "years": 15,
+            "reported": -0.023740980692979953,
+            "recomputed": -0.02374098069297992,
+            "error": 3.469446951953614e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.pooled.B",
+            "years": 25,
+            "reported": 0.06551875627306283,
+            "recomputed": 0.0655187562730628,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.pooled.C",
+            "years": 25,
+            "reported": 0.028624947662734164,
+            "recomputed": 0.028624947662734268,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.Europe.modes.15.pooled.R",
+            "years": 25,
+            "reported": 0.04249554276489037,
+            "recomputed": 0.042495542764890315,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.Europe.modes.15.pooled.T",
+            "years": 25,
+            "reported": 0.009177408720008867,
+            "recomputed": 0.00917740872000894,
+            "error": 7.28583859910259e-17
+          },
+          {
+            "path": "0.regions.Europe.train_B",
+            "years": 10,
+            "reported": 0.1216687307442787,
+            "recomputed": 0.12166873074427875,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.Europe.train_T",
+            "years": 10,
+            "reported": 0.1080580137963094,
+            "recomputed": 0.10805801379630942,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.early.B",
+            "years": 10,
+            "reported": 0.017493252238778054,
+            "recomputed": 0.017493252238778068,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.early.C",
+            "years": 10,
+            "reported": 0.025280649034566144,
+            "recomputed": 0.02528064903456606,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.early.R",
+            "years": 10,
+            "reported": 0.02681340974266062,
+            "recomputed": 0.026813409742660665,
+            "error": 4.5102810375396984e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.early.T",
+            "years": 10,
+            "reported": 0.05129399696719567,
+            "recomputed": 0.05129399696719572,
+            "error": 4.85722573273506e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.late.B",
+            "years": 15,
+            "reported": 0.07223234088057186,
+            "recomputed": 0.07223234088057184,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.late.C",
+            "years": 15,
+            "reported": 0.027560786841752703,
+            "recomputed": 0.02756078684175267,
+            "error": 3.122502256758253e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.late.R",
+            "years": 15,
+            "reported": 0.042681544514089,
+            "recomputed": 0.0426815445140889,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.Japan.modes.5.late.T",
+            "years": 15,
+            "reported": -0.029276016882246327,
+            "recomputed": -0.029276016882246347,
+            "error": 2.0816681711721685e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.pooled.B",
+            "years": 25,
+            "reported": 0.050033929736745496,
+            "recomputed": 0.050033929736745586,
+            "error": 9.020562075079397e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.pooled.C",
+            "years": 25,
+            "reported": 0.02665567947454205,
+            "recomputed": 0.02665567947454206,
+            "error": 1.0408340855860843e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.5.pooled.R",
+            "years": 25,
+            "reported": 0.03632247905337704,
+            "recomputed": 0.03632247905337693,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.Japan.modes.5.pooled.T",
+            "years": 25,
+            "reported": 0.002223324402071057,
+            "recomputed": 0.0022233244020710696,
+            "error": 1.2576745200831851e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.early.B",
+            "years": 10,
+            "reported": 0.01728957025823694,
+            "recomputed": 0.017289570258236964,
+            "error": 2.42861286636753e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.early.C",
+            "years": 10,
+            "reported": 0.024814341523914568,
+            "recomputed": 0.024814341523914596,
+            "error": 2.7755575615628914e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.early.R",
+            "years": 10,
+            "reported": 0.02603077158111394,
+            "recomputed": 0.026030771581113887,
+            "error": 5.204170427930421e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.early.T",
+            "years": 10,
+            "reported": 0.02613319420075047,
+            "recomputed": 0.026133194200750554,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.late.B",
+            "years": 15,
+            "reported": 0.07208924299870684,
+            "recomputed": 0.07208924299870678,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.late.C",
+            "years": 15,
+            "reported": 0.027202435234580675,
+            "recomputed": 0.02720243523458077,
+            "error": 9.367506770274758e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.late.R",
+            "years": 15,
+            "reported": 0.0420747564344795,
+            "recomputed": 0.04207475643447944,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.late.T",
+            "years": 15,
+            "reported": -0.052445291998309086,
+            "recomputed": -0.05244529199830905,
+            "error": 3.469446951953614e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.pooled.B",
+            "years": 25,
+            "reported": 0.049949846295293684,
+            "recomputed": 0.04994984629529364,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.pooled.C",
+            "years": 25,
+            "reported": 0.026269190953794628,
+            "recomputed": 0.026269190953794652,
+            "error": 2.42861286636753e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.pooled.R",
+            "years": 25,
+            "reported": 0.035679466995866424,
+            "recomputed": 0.03567946699586644,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.Japan.modes.15.pooled.T",
+            "years": 25,
+            "reported": -0.021645548384934623,
+            "recomputed": -0.0216455483849346,
+            "error": 2.42861286636753e-17
+          },
+          {
+            "path": "0.regions.Japan.train_B",
+            "years": 10,
+            "reported": -0.005812316248210899,
+            "recomputed": -0.00581231624821088,
+            "error": 1.9081958235744878e-17
+          },
+          {
+            "path": "0.regions.Japan.train_T",
+            "years": 10,
+            "reported": 0.08650868944676265,
+            "recomputed": 0.0865086894467626,
+            "error": 5.551115123125783e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.early.B",
+            "years": 10,
+            "reported": 0.024679087175317672,
+            "recomputed": 0.02467908717531775,
+            "error": 7.632783294297951e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.early.C",
+            "years": 10,
+            "reported": 0.025793809977932215,
+            "recomputed": 0.025793809977932236,
+            "error": 2.0816681711721685e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.early.R",
+            "years": 10,
+            "reported": 0.028727189562970885,
+            "recomputed": 0.028727189562970823,
+            "error": 6.245004513516506e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.early.T",
+            "years": 10,
+            "reported": 0.0299463873949657,
+            "recomputed": 0.02994638739496569,
+            "error": 1.0408340855860843e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.late.B",
+            "years": 15,
+            "reported": 0.13902739079396684,
+            "recomputed": 0.13902739079396675,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.late.C",
+            "years": 15,
+            "reported": 0.03964797926560734,
+            "recomputed": 0.03964797926560726,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.late.R",
+            "years": 15,
+            "reported": 0.07305114603995476,
+            "recomputed": 0.07305114603995477,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.late.T",
+            "years": 15,
+            "reported": 0.020134055933456806,
+            "recomputed": 0.02013405593345685,
+            "error": 4.5102810375396984e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.pooled.B",
+            "years": 25,
+            "reported": 0.0918752605447902,
+            "recomputed": 0.09187526054479012,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.pooled.C",
+            "years": 25,
+            "reported": 0.03409184947680107,
+            "recomputed": 0.034091849476800995,
+            "error": 7.632783294297951e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.pooled.R",
+            "years": 25,
+            "reported": 0.055115934641751275,
+            "recomputed": 0.05511593464175135,
+            "error": 7.632783294297951e-17
+          },
+          {
+            "path": "0.regions.US.modes.5.pooled.T",
+            "years": 25,
+            "reported": 0.024088693442674565,
+            "recomputed": 0.024088693442674503,
+            "error": 6.245004513516506e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.early.B",
+            "years": 10,
+            "reported": 0.024473966733058513,
+            "recomputed": 0.02447396673305846,
+            "error": 5.204170427930421e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.early.C",
+            "years": 10,
+            "reported": 0.02539053359899956,
+            "recomputed": 0.025390533598999676,
+            "error": 1.1449174941446927e-16
+          },
+          {
+            "path": "0.regions.US.modes.15.early.R",
+            "years": 10,
+            "reported": 0.02804621984238054,
+            "recomputed": 0.028046219842380538,
+            "error": 3.469446951953614e-18
+          },
+          {
+            "path": "0.regions.US.modes.15.early.T",
+            "years": 10,
+            "reported": 0.005296500695321345,
+            "recomputed": 0.005296500695321393,
+            "error": 4.85722573273506e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.late.B",
+            "years": 15,
+            "reported": 0.13887537858467733,
+            "recomputed": 0.13887537858467724,
+            "error": 8.326672684688674e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.late.C",
+            "years": 15,
+            "reported": 0.03932166439391372,
+            "recomputed": 0.039321664393913824,
+            "error": 1.0408340855860843e-16
+          },
+          {
+            "path": "0.regions.US.modes.15.late.R",
+            "years": 15,
+            "reported": 0.07248814916774117,
+            "recomputed": 0.07248814916774116,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.late.T",
+            "years": 15,
+            "reported": -0.004214540586509835,
+            "recomputed": -0.0042145405865098295,
+            "error": 5.204170427930421e-18
+          },
+          {
+            "path": "0.regions.US.modes.15.pooled.B",
+            "years": 25,
+            "reported": 0.09178782658009373,
+            "recomputed": 0.09178782658009377,
+            "error": 4.163336342344337e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.pooled.C",
+            "years": 25,
+            "reported": 0.03375018954659169,
+            "recomputed": 0.0337501895465917,
+            "error": 1.3877787807814457e-17
+          },
+          {
+            "path": "0.regions.US.modes.15.pooled.R",
+            "years": 25,
+            "reported": 0.05454249525523469,
+            "recomputed": 0.05454249525523469,
+            "error": 0
+          },
+          {
+            "path": "0.regions.US.modes.15.pooled.T",
+            "years": 25,
+            "reported": -0.00030092327371859193,
+            "recomputed": -0.0003009232737185563,
+            "error": 3.561604136614882e-17
+          },
+          {
+            "path": "0.regions.US.train_B",
+            "years": 10,
+            "reported": 0.17159619830276818,
+            "recomputed": 0.1715961983027683,
+            "error": 1.1102230246251565e-16
+          },
+          {
+            "path": "0.regions.US.train_T",
+            "years": 10,
+            "reported": 0.09084771220701053,
+            "recomputed": 0.0908477122070106,
+            "error": 6.938893903907228e-17
+          }
+        ]
+      },
+      "errors": [],
+      "proof_scope": "Historical job log read; source data bytes not reacquired; numeric consistency only, not a new experiment."
+    }
+  ],
+  "workflow_definition_failure": {
+    "run": 45525618057,
+    "head": "98af189c68b184e131509bef65301d3ad79aaf54",
+    "jobs": 0,
+    "conclusion": "failure",
+    "scope": "Run and jobs endpoint verified; no outcome."
+  },
+  "causal_edges": [
+    {
+      "from": "SPF_CALIBRATION",
+      "to": "PARK_C1",
+      "relation": "Historical forecast comparison, not trading PNL; six held-out contraction events, no candidate superiority."
+    },
+    {
+      "from": "TED_ACCESS",
+      "to": "TED_AWARDS",
+      "relation": "Fixed 30 notices / 24 procedures then 15 award notices; repeated contract identity prevents counting publications as independent events; source qualified, economic effect UNKNOWN."
+    },
+    {
+      "from": "PREMIA_ORIGINAL",
+      "to": "PREMIA_REPAIR",
+      "relation": "Both region parsers blocked despite SUCCESS status. Repair commit changes CR newline and header aliases, keeps POL and economic evaluation unchanged in visible diff. No negative economic result before repair."
+    },
+    {
+      "from": "TIPS_ORIGINAL",
+      "to": "TIPS_RETRY",
+      "relation": "FRED timeout, no TIPS result; one retry also timed out."
+    },
+    {
+      "from": "TIPS_RETRY",
+      "to": "TIPS_BLS",
+      "relation": "Original publisher exact CPI series CUUR0000SA0 accessed in 3 chunks; 264 months, same yield curve source hashes. Frozen expression then failed, not a new hypothesis."
+    },
+    {
+      "from": "INFORMATION_FLOW_YAML_FAIL",
+      "to": "INFORMATION_FLOW",
+      "relation": "45525618057 failure zero jobs. YAML block scalar plus fresh admission repair, runner unchanged. Missing pyarrow initial import in log is conditional dependency installation, not economic failure."
+    }
+  ],
+  "shared_source_hashes": [
+    {
+      "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+      "families": [
+        "VOL_ALLOCATION",
+        "CALENDAR"
+      ]
+    },
+    {
+      "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+      "families": [
+        "PREMIA_ORIGINAL",
+        "PREMIA_REPAIR",
+        "INFORMATION_FLOW"
+      ]
+    },
+    {
+      "sha256": "28d382168866a2f424bf32da868b08895c31c954cbad948f88606cd4ef73db58",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_2x3_CSV.zip",
+      "families": [
+        "PREMIA_ORIGINAL",
+        "PREMIA_REPAIR"
+      ]
+    },
+    {
+      "sha256": "842332540d9c86681cbda628c6acc9d75d0c1563e364a2bf6a535072f651471e",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip",
+      "families": [
+        "PREMIA_ORIGINAL",
+        "PREMIA_REPAIR",
+        "GEOGRAPHIC"
+      ]
+    },
+    {
+      "sha256": "b86ecd408aaae18f2fb903540bfcda4d042fa70b71589c72594ccab770a590f3",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_BE-ME_CSV.zip",
+      "families": [
+        "PREMIA_ORIGINAL",
+        "PREMIA_REPAIR"
+      ]
+    },
+    {
+      "sha256": "26ae7fccdf348a190b9859e512c6c40190418d3fe84966a7ad1a9d0519404129",
+      "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+      "families": [
+        "TREASURY",
+        "TIPS_ORIGINAL",
+        "TIPS_RETRY",
+        "TIPS_BLS"
+      ]
+    },
+    {
+      "sha256": "a205b662458cd10107860f580accf47fdbc894f7b356a75e9f2976a959f5fffc",
+      "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200805.csv",
+      "families": [
+        "TIPS_ORIGINAL",
+        "TIPS_RETRY",
+        "TIPS_BLS"
+      ]
+    }
+  ],
+  "metrics": {
+    "runs": 14,
+    "job_logs": 13,
+    "hosted_success": 11,
+    "hosted_failure": 3,
+    "arithmetic_checks": 156,
+    "arithmetic_failures": 0,
+    "unique_source_digests": 23,
+    "shared_source_digests": 7
+  },
+  "limits": "Historical log-derived analysis only, no rerun, no new sources, no code mutation. Hosted SUCCESS can hide BLOCK_DATA. Source PASS is not economic PASS. Do not count shared datasets, costs or overlapping windows as independent experiments. No real PNL."
+}
