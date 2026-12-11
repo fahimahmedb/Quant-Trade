@@ -1,0 +1,407 @@
+{
+  "scope": "Net interval comparison; single-commit intervals are exact parent-to-child net changes, multi-commit intervals do not attribute intermediate changes.",
+  "previous_receipt_blob": "530da4e06ba07b3dc075b6d953affe9ce5c31b95",
+  "groups_total": 34,
+  "missing_wake_title_rows": 421,
+  "groups": [
+    {
+      "first": "549b8a1745670fa058d0ebcf0388650cc47b70d0",
+      "last": "549b8a1745670fa058d0ebcf0388650cc47b70d0",
+      "base": "8a220f1c07333c4c7e3c876fccd8503a89ddb9aa",
+      "n": 1,
+      "dates": [
+        "2026-11-03T19:30:16Z",
+        "2026-11-03T19:30:16Z"
+      ],
+      "rows": [
+        {
+          "sha": "549b8a1745670fa058d0ebcf0388650cc47b70d0",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 655
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "8a220f1c07333c4c7e3c876fccd8503a89ddb9aa",
+        "merge_base": "8a220f1c07333c4c7e3c876fccd8503a89ddb9aa",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T193016Z-1c6d2c28f5.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "344bc43fcbc1e00fcd531441b354e503f1f43b80",
+      "last": "344bc43fcbc1e00fcd531441b354e503f1f43b80",
+      "base": "12931944acd14ea530e79af229e2a89448f01bbc",
+      "n": 1,
+      "dates": [
+        "2026-11-03T19:40:15Z",
+        "2026-11-03T19:40:15Z"
+      ],
+      "rows": [
+        {
+          "sha": "344bc43fcbc1e00fcd531441b354e503f1f43b80",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 657
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "12931944acd14ea530e79af229e2a89448f01bbc",
+        "merge_base": "12931944acd14ea530e79af229e2a89448f01bbc",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T194015Z-33c0d5b840.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "134f78fb0f97b2c9b6810b41f0834ef8da2c3562",
+      "last": "134f78fb0f97b2c9b6810b41f0834ef8da2c3562",
+      "base": "21e9f041a6eac677421bcd88a4a78b48b6ea19bd",
+      "n": 1,
+      "dates": [
+        "2026-11-03T19:50:06Z",
+        "2026-11-03T19:50:06Z"
+      ],
+      "rows": [
+        {
+          "sha": "134f78fb0f97b2c9b6810b41f0834ef8da2c3562",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 660
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "21e9f041a6eac677421bcd88a4a78b48b6ea19bd",
+        "merge_base": "21e9f041a6eac677421bcd88a4a78b48b6ea19bd",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T195006Z-de24b27810.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "d623a06710220829fb10ac834a04587967bed45c",
+      "last": "d623a06710220829fb10ac834a04587967bed45c",
+      "base": "c787113ca55b2b2b1f9ab1ef5860eccc168a3e5f",
+      "n": 1,
+      "dates": [
+        "2026-11-03T20:00:15Z",
+        "2026-11-03T20:00:15Z"
+      ],
+      "rows": [
+        {
+          "sha": "d623a06710220829fb10ac834a04587967bed45c",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 663
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "c787113ca55b2b2b1f9ab1ef5860eccc168a3e5f",
+        "merge_base": "c787113ca55b2b2b1f9ab1ef5860eccc168a3e5f",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T200015Z-838c761c0d.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "5c05ce2e90f898ff56d4feaf4a3d8f4c35308216",
+      "last": "5c05ce2e90f898ff56d4feaf4a3d8f4c35308216",
+      "base": "2ea05ecf6ed17c91385faf19dcba7c9facc7d8ab",
+      "n": 1,
+      "dates": [
+        "2026-11-03T20:10:06Z",
+        "2026-11-03T20:10:06Z"
+      ],
+      "rows": [
+        {
+          "sha": "5c05ce2e90f898ff56d4feaf4a3d8f4c35308216",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 666
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "2ea05ecf6ed17c91385faf19dcba7c9facc7d8ab",
+        "merge_base": "2ea05ecf6ed17c91385faf19dcba7c9facc7d8ab",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T201006Z-3c2212defa.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "6ba74e0c9dfe6eaf3b91e14df7723ae5031baccd",
+      "last": "6ba74e0c9dfe6eaf3b91e14df7723ae5031baccd",
+      "base": "17fc56b932975dc56be7751d5cf7535e9c136c25",
+      "n": 1,
+      "dates": [
+        "2026-11-04T01:40:06Z",
+        "2026-11-04T01:40:06Z"
+      ],
+      "rows": [
+        {
+          "sha": "6ba74e0c9dfe6eaf3b91e14df7723ae5031baccd",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 704
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "17fc56b932975dc56be7751d5cf7535e9c136c25",
+        "merge_base": "17fc56b932975dc56be7751d5cf7535e9c136c25",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T014006Z-b05a245324.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "cd969c1211a72a0429c810517124c8b3bac9d209",
+      "last": "afeb0f52d3389ff46267e18d1dbfd1eef05d58a3",
+      "base": "d0414d7a2acca5b40321bab5cd525dfcf9a6a9c7",
+      "n": 3,
+      "dates": [
+        "2026-11-04T01:50:07Z",
+        "2026-11-04T02:04:05Z"
+      ],
+      "rows": [
+        {
+          "sha": "cd969c1211a72a0429c810517124c8b3bac9d209",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 706
+        },
+        {
+          "sha": "d1a5cddd20b461586d4671a44c1c97cfb7aa6454",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 708
+        },
+        {
+          "sha": "afeb0f52d3389ff46267e18d1dbfd1eef05d58a3",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 709
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 3,
+        "behind": 0,
+        "total": 3,
+        "too_large": null,
+        "base": "d0414d7a2acca5b40321bab5cd525dfcf9a6a9c7",
+        "merge_base": "d0414d7a2acca5b40321bab5cd525dfcf9a6a9c7",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T015006Z-cdfe76222b.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T020021Z-b8f2293436.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-e30b73b01bf684aeb6aac4f4bb07fefacdc57aff0eb46b97c2d47830b098c747.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 3
+      }
+    },
+    {
+      "first": "406ce5fe3d4ea4ea22ba473845a6123299489a18",
+      "last": "406ce5fe3d4ea4ea22ba473845a6123299489a18",
+      "base": "5d2d167ff981abaecbc765ebd90a10712965c0d1",
+      "n": 1,
+      "dates": [
+        "2026-11-04T03:40:23Z",
+        "2026-11-04T03:40:23Z"
+      ],
+      "rows": [
+        {
+          "sha": "406ce5fe3d4ea4ea22ba473845a6123299489a18",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 721
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "5d2d167ff981abaecbc765ebd90a10712965c0d1",
+        "merge_base": "5d2d167ff981abaecbc765ebd90a10712965c0d1",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-f1779be3e35fe4ea5ec894b22418641ff5ebfff4c451c5bf6afd373d38c52d05.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "eabe9e3b031f84708095dc893aae20a9a487c73f",
+      "last": "eabe9e3b031f84708095dc893aae20a9a487c73f",
+      "base": "d12fffdb7c2a382fd7714b7f3f5d813a4a0af8dd",
+      "n": 1,
+      "dates": [
+        "2026-11-04T03:50:13Z",
+        "2026-11-04T03:50:13Z"
+      ],
+      "rows": [
+        {
+          "sha": "eabe9e3b031f84708095dc893aae20a9a487c73f",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 723
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "d12fffdb7c2a382fd7714b7f3f5d813a4a0af8dd",
+        "merge_base": "d12fffdb7c2a382fd7714b7f3f5d813a4a0af8dd",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-25dded8bf0fa5431e02f6674d11067c8eb558e970238f8f4d449066fd93efc7f.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    },
+    {
+      "first": "fdf346e76d45b457bfb13377f618ddbe559332a4",
+      "last": "fdf346e76d45b457bfb13377f618ddbe559332a4",
+      "base": "72ddf1fd2985d1c234df57c4e351b9d99759f413",
+      "n": 1,
+      "dates": [
+        "2026-11-04T11:45:47Z",
+        "2026-11-04T11:45:47Z"
+      ],
+      "rows": [
+        {
+          "sha": "fdf346e76d45b457bfb13377f618ddbe559332a4",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 728
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0,
+        "total": 1,
+        "too_large": null,
+        "base": "72ddf1fd2985d1c234df57c4e351b9d99759f413",
+        "merge_base": "72ddf1fd2985d1c234df57c4e351b9d99759f413",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/idempotent-35aecf9f1da4628e884c7dff5455aeee0cbc3ab74b49a7c88979625e7056520a.json",
+            "status": "added",
+            "additions": 79,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 1
+      }
+    }
+  ],
+  "source_index_blobs": [
+    "89541df0a15a2f31bd8c1ba23205cb8f23664458",
+    "087611267ac12a2fce66a9e3d9d2e4522bcea838",
+    "c846ed073c0778d79a533d1e93caad958b5f174e"
+  ]
+}
