@@ -1,0 +1,344 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 294,
+      "ordinal": 1011,
+      "sha": "19d708b07bed5fc06924a01a123a47902d3bc9e2",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "+> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE",
+            "+> RAIL_B_BRANCH = parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "+> S11_METHODS_CHALLENGE = COMPLETE",
+            "+> S11_METHODS_VERDICT = BLOCKED_MAX_4_INDEPENDENT_COMPONENTS",
+            "+> SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 295,
+      "ordinal": 1012,
+      "sha": "eb30e53f624958f1e950afbdbcb126c78be6377a",
+      "files": [
+        {
+          "path": "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "+> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE",
+            "+> RAIL_B_BRANCH = parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "+> S11_METHODS_CHALLENGE = COMPLETE",
+            "+> S11_METHODS_VERDICT = BLOCKED_MAX_4_INDEPENDENT_COMPONENTS",
+            "+> SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 296,
+      "ordinal": 1013,
+      "sha": "cd30271938946ec947e26c06d5f43c3de64ca04b",
+      "files": [
+        {
+          "path": "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 297,
+      "ordinal": 1014,
+      "sha": "f0726eaf4b6438f978ee790412aa06da65b00d0d",
+      "files": [
+        {
+          "path": "governance/BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+> BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK =",
+            "+> ACTIVE_CONVERGENCE_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+> GATE_B_MUTATION_AUTHORIZED = FALSE",
+            "+> GATE_B = NOT_STARTED",
+            "+> `READY_FOR_TARGET_HOST_READ_ONLY_REBIND` or one precise blocker."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 298,
+      "ordinal": 1015,
+      "sha": "c14f28466cf7aeaddfe265a8b8aaf77fd301d4d3",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_POST_ASTRA_CONVERGENCE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE B POST-ASTRA CONVERGENCE — 2026-09-21",
+            "+ECONOMIC_PROGRESS = repository/governance boundary closed so P0 can proceed to the",
+            "+already-prepared Gate-B execution path without reopening F11.",
+            "+REMAINING_BLOCKER (at start) = exact post-Astra convergence and any real authority drift.",
+            "+EXIT_CONDITION = POST_ASTRA_GATE_B_CONVERGENCE decided as READY or BLOCKED.",
+            "+ASSIGNED_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "+## 2. Post-Astra F11 authority chain — verified live",
+            "+ASTRA_VERDICT = ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE (read from",
+            "+  handoff/ASTRA_GATE_B_F11_LOCK_IDENTITY_RECHECK_2026-09-21.md on the Astra branch)",
+            "+Ancestry verified: `644da76e` (audited run-authority integration base, A1-A10",
+            "+    blue/p0-gate-a-v4-frozen-2026-09-20)",
+            "+No frozen V4 production byte was touched by F11/run-authority repair work."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 299,
+      "ordinal": 1016,
+      "sha": "6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_FIRST_SLICE_COHORT_GEOMETRY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# CLAUDE — FIRST-SLICE COHORT GEOMETRY / TIME-TO-EVIDENCE DESIGN — 2026-09-21",
+            "+ROLE: Scientific Design Reviewer / Cohort Geometry Architect. READ_ONLY SCIENTIFIC",
+            "+target-host work, no new generic interval-method review.",
+            "+ECONOMIC_PROGRESS (start) = S11 isolated the blocker as cohort information geometry",
+            "+  (G_max<=4 disjoint components in the frozen 252-session cohort), not estimator choice.",
+            "+REMAINING_BLOCKER (start) = No prospective cohort/dependence geometry yet selected that",
+            "+  supplies enough disjoint/weakly-dependent evidence units for an established interval method.",
+            "+EXIT_CONDITION (start) = One exact implementable cohort geometry selected for spec",
+            "+  freeze, or one irreducible blocker stated.",
+            "+From the S11 independent reviewer",
+            "+(`parallel/claude-s11-dependence-interval-challenge-2026-09-21@7080288b5c88cf70b9b908837f5fc859255d571a`),",
+            "+  an issuer or resolved corporate predecessor/successor **anywhere in the cohort**,"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 300,
+      "ordinal": 1017,
+      "sha": "c0bb94cf4072e863ee6791201ca5d6812cceb3f3",
+      "files": [
+        {
+          "path": "governance/BLUE_ONE_BIG_BUILD_PRESTAGE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — ONE BIG BUILD PRESTAGE — FIRST TRACEABLE ECONOMIC LOOP — 2026-09-21",
+            "+## 0. Status / authority boundary",
+            "+It is NOT implementation authority.",
+            "+ONE_BIG_BUILD_PRESTAGE = READY_PENDING_COHORT_GEOMETRY",
+            "+ECONOMIC_PROGRESS = Product implementation scope, authority ordering, milestones,",
+            "+REMAINING_BLOCKER = exact prospective cohort/inference geometry from the active",
+            "+  FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE mission.",
+            "+EXIT_CONDITION = receive COHORT_GEOMETRY_READY_FOR_SPEC_FREEZE, substitute the finite",
+            "+The future single build must create the first traceable economic loop:",
+            "+A valid NO_TRADE result is a successful system decision.",
+            "+### 2.1 Scientific / Economic boundary",
+            "+t-statistic or beta is a substitute for the frozen Economic effect coordinate."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 301,
+      "ordinal": 1018,
+      "sha": "e7bd933006eed92e26890b09aa6fe356b2ff179c",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> ONE_BIG_BUILD_PRESTAGE = READY_PENDING_COHORT_GEOMETRY",
+            "+> ONE_BIG_BUILD_PRESTAGE_AUTHORITY = governance/BLUE_ONE_BIG_BUILD_PRESTAGE_2026-09-21.md"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 302,
+      "ordinal": 1019,
+      "sha": "7a22081179f3923c2094b6c083dfad2a0cf9d05c",
+      "files": [
+        {
+          "path": "handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — COHORT GEOMETRY RECEPTION / SPEC-FREEZE DECISION — 2026-09-21",
+            "+`parallel/claude-first-slice-cohort-geometry-2026-09-21`",
+            "+`handoff/CLAUDE_FIRST_SLICE_COHORT_GEOMETRY_2026-09-21.md`",
+            "+`COHORT_GEOMETRY_READY_FOR_SPEC_FREEZE`",
+            "+DESIGN = repeated frozen 252-entry-session cohorts",
+            "+INTER_COHORT_GAP = >=80 regular sessions",
+            "+POOLING = union of components across accrued cohorts",
+            "+PRIMARY_INTERVAL_CLASS = wild cluster bootstrap / Rademacher sign-flip",
+            "+ONE_CLAIM_ONE_LOOK = TRUE",
+            "+## 2. Blue correction required for one-look integrity",
+            "+Blue resolves this in favor of strict one-look integrity.",
+            "+INTERMEDIATE_INTERVAL_COMPUTATION = FORBIDDEN"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 303,
+      "ordinal": 1020,
+      "sha": "b20f6919386d8347acad37b333f83df4d2c6e092",
+      "files": [
+        {
+          "path": "governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — ONE BIG BUILD SELECTIVE IMPORT MANIFEST — 2026-09-21",
+            "+## 0. Authority",
+            "+This manifest is the exact pre-build composition authority for the first vertical",
+            "+Whole Forward/Economic branch merges are forbidden.",
+            "+ECONOMIC = 35dff27b8fac53618da434ee6d31febbddcc0e69",
+            "+Current Blue/Product spine already descends from:",
+            "+## 1. Already present byte-identically on Blue — do not recopy",
+            "+## 2. Forward/dataplane files to import byte-identically",
+            "+## 3. Forward/science package to import byte-identically",
+            "+Copy the complete current science package so its `__init__.py` import surface remains",
+            "+## 4. Economic package to import byte-identically",
+            "+Copy the complete pinned Economic package:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 304,
+      "ordinal": 1021,
+      "sha": "aa6a5c17467d0da17482b88ab1dfcc362ec24d46",
+      "files": [
+        {
+          "path": "governance/BLUE_FIRST_VERTICAL_ONE_BIG_BUILD_FROZEN_SPEC_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## 0. Freeze",
+            "+This document freezes the first traceable economic-loop implementation specification.",
+            "+COHORT_GEOMETRY = FROZEN",
+            "+SELECTIVE_IMPORT_MANIFEST = FROZEN",
+            "+No further general architecture, S11-method or economic-question design cycle is",
+            "+protocol_id = FORM4_FIRST_VERTICAL_MULTI_COHORT_V1",
+            "+entry_session_horizon = 252 per cohort",
+            "+inter_cohort_gap = >=80 regular sessions",
+            "+registration_freeze_instant =",
+            "+  before cohort-1 activation and before its 20-session warm-up begins",
+            "+  frozen connected-component rule over the union of accrued cohorts;",
+            "+  issuer/corporate recurrence merges across cohorts"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 305,
+      "ordinal": 1022,
+      "sha": "1c8fc582d889d7921038fde5ef8355726105457b",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## RAIL B SPEC FREEZE OVERRIDE — 2026-09-21",
+            "+Cohort geometry delivery:",
+            "+`parallel/claude-first-slice-cohort-geometry-2026-09-21@6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0`",
+            "+`handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md`",
+            "+Selective import manifest:",
+            "+`governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md`",
+            "+COHORT_GEOMETRY = FROZEN",
+            "+Blue one-look correction:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 306,
+      "ordinal": 1023,
+      "sha": "8488054aa1ae14c079ed6c57c8c0445151605bba",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## RAIL B SPEC FREEZE OVERRIDE — 2026-09-21",
+            "+Cohort geometry delivery:",
+            "+`parallel/claude-first-slice-cohort-geometry-2026-09-21@6eb0c23da0c8f16a2dcc0c50bd1898baaa9b21d0`",
+            "+`handoff/BLUE_COHORT_GEOMETRY_RECEPTION_2026-09-21.md`",
+            "+Selective import manifest:",
+            "+`governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md`",
+            "+COHORT_GEOMETRY = FROZEN",
+            "+Blue one-look correction:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 307,
+      "ordinal": 1024,
+      "sha": "4f6dc0a6e549198264e9fd8445cb1a21967f3ea3",
+      "files": [
+        {
+          "path": "handoff/BLUE_ONE_BIG_BUILD_DISPATCH_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — ONE BIG BUILD DISPATCH AUTHORITY — 2026-09-21",
+            "+Selective import manifest:",
+            "+`governance/BLUE_ONE_BIG_BUILD_IMPORT_MANIFEST_2026-09-21.md`",
+            "+Cohort geometry:",
+            "+`COHORT_GEOMETRY = FROZEN`",
+            "+GATE_B_MUTATION_AUTHORIZED = FALSE",
+            "+GATE_B_PASS_DECLARED = FALSE",
+            "+The Builder implements exactly the frozen first traceable economic loop:",
+            "+`Forward -> Research -> Scientific Effect -> Economic -> SHADOW -> SIZE -> RISK -> FILLS -> BOOK -> Learning`",
+            "+M2_RESEARCH_ECONOMIC_BOUNDARY",
+            "+The Builder must not self-certify Product PASS.",
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 308,
+      "ordinal": 1025,
+      "sha": "cf3e924ddc4113b21d1d36581b48ac5d3c9f0026",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 309,
+      "ordinal": 1026,
+      "sha": "d5cab58675f46e64265c165a0eb204d48aa8f255",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": []
+        }
+      ]
+    }
+  ]
+}
