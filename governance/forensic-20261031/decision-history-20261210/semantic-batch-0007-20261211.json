@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned file patch scanned programmatically, excerpts retained. This is not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "1540ef1040667b69b69243b23231d89d9b7488ef",
+  "commit_review": {
+    "count": 12,
+    "cumulative_count": 231,
+    "rows": [
+      {
+        "sha": "9f7ae95149fd99ea0db033a783aef29f3bb5939a",
+        "utc": "2026-09-14T22:02:09Z",
+        "parents": "148e927177ed76716a4d6a028a2984c38c12da74",
+        "title": "ci: fix live SEC progress instrumentation",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": ".github/workflows/sec-form4-census-proof.yml",
+              "patch_chars": 9379,
+              "added_lines": 47,
+              "removed_lines": 34,
+              "added_excerpt": [
+                "+              block = (",
+                "+                  '    store=dict(resumed); failures={}; store_lock=threading.Lock(); checkpoint_lock=threading.Lock(); buffered=[]\\n'",
+                "+                  '    progress_started=time.monotonic(); progress_last=[progress_started]; progress_done=[len(resumed)]; progress_lock=threading.Lock()\\n'",
+                "+                  '    def report_progress(force=False):\\n'",
+                "+                  '        with progress_lock:\\n'",
+                "+                  '            if not force and now-progress_last[0] < 30.0: return\\n'",
+                "+                  '            done=progress_done[0]; fresh=max(0,done-len(resumed)); elapsed=max(now-progress_started,1e-9)\\n'",
+                "+                  '            rate=fresh/elapsed; remaining=max(0,len(wanted)-done)\\n'"
+              ],
+              "removed_excerpt": [
+                "-              block = '''    store=dict(resumed); failures={}; store_lock=threading.Lock(); checkpoint_lock=threading.Lock(); buffered=[]",
+                "-    progress_started=time.monotonic(); progress_last=[progress_started]; progress_done=[len(resumed)]; progress_lock=threading.Lock()",
+                "-    def report_progress(force=False):",
+                "-        with progress_lock:",
+                "-            if not force and now-progress_last[0] < 30.0: return",
+                "-            done=progress_done[0]; fresh=max(0,done-len(resumed)); elapsed=max(now-progress_started,1e-9)",
+                "-            rate=fresh/elapsed; remaining=max(0,len(wanted)-done)",
+                "-            print(f'[SEC acceptance] {done}/{len(wanted)} ({pct:.1f}%) | {rate:.2f} docs/s | ETA {eta}',flush=True)"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "d33c2d2a2e1998a0a52ef5667496046221e21b2c",
+        "utc": "2026-09-14T22:02:37Z",
+        "parents": "9f7ae95149fd99ea0db033a783aef29f3bb5939a",
+        "title": "obs: report live SEC acquisition progress",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "scripts/sec_form4_census.py",
+              "patch_chars": 3754,
+              "added_lines": 21,
+              "removed_lines": 1,
+              "added_excerpt": [
+                "+    def q3_progress(force=False):",
+                "+            if not force and now-q3_last[0] < 30.0:return",
+                "+            print(f'[SEC Q3 headers] {done}/{len(rows)} ({pct:.1f}%) | {rate:.2f} docs/s | ETA {eta}',flush=True)",
+                "+    q3_progress(force=True)",
+                "+        q3_progress()",
+                "+    q3_progress(force=True)",
+                "+    print(f'[SEC Q3 full] 0/{full_total} (0.0%) | ETA n/a',flush=True)",
+                "+                print(f'[SEC Q3 full] {full_done}/{full_total} ({pct:.1f}%) | {rate:.2f} docs/s | ETA {eta}',flush=True);full_last=now"
+              ],
+              "removed_excerpt": []
+            },
+            {
+              "path": "src/quant/dataplane/sec_form4.py",
+              "patch_chars": 2562,
+              "added_lines": 19,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+    progress_started=time.monotonic(); progress_last=[progress_started]; progress_done=[len(resumed)]; progress_lock=threading.Lock()",
+                "+    def report_progress(force=False):",
+                "+        with progress_lock:",
+                "+            if not force and now-progress_last[0] < 30.0: return",
+                "+            done=progress_done[0]; fresh=max(0,done-len(resumed)); elapsed=max(now-progress_started,1e-9)",
+                "+            rate=fresh/elapsed; remaining=max(0,len(wanted)-done)",
+                "+            print(f'[SEC acceptance] {done}/{len(wanted)} ({pct:.1f}%) | {rate:.2f} docs/s | ETA {eta}',flush=True)",
+                "+            progress_last[0]=now"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "759301ee7469327264903efd8815741c8acd1e6c",
+        "utc": "2026-09-15T01:03:12Z",
+        "parents": "d33c2d2a2e1998a0a52ef5667496046221e21b2c",
+        "title": "ci: resume SEC proof from preserved cache after schema drift",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": ".github/workflows/sec-form4-census-proof.yml",
+              "patch_chars": 19082,
+              "added_lines": 19,
+              "removed_lines": 161,
+              "added_excerpt": [
+                "+        with: {fetch-depth: 0, ref: builder/sec-form4-census-v2a}",
+                "+      - name: Accept observed official SEC SUBMISSION schema variant",
+                "+          p=Path('src/quant/dataplane/sec_form4.py')",
+                "+          old='    \"NO_SECURITIES_OWNED\", \"NOT_SUBJECT_SEC16\", \"FORM3_HOLDING_REPORTED\",\\n'",
+                "+          new='    \"NO_SECURITIES_OWNED\", \"NOT_SUBJECT_SEC16\", \"FORM3_HOLDING_REPORTED\", \"FORM3_HOLDINGS_REPORTED\",\\n'",
+                "+              raise SystemExit('unexpected SUBMISSION schema declaration')",
+                "+          t=Path('tests/test_sec_submission_schema_variant.py')",
+                "+          git add src/quant/dataplane/sec_form4.py tests/test_sec_submission_schema_variant.py"
+              ],
+              "removed_excerpt": [
+                "-      - name: Stop stale SEC proof runs",
+                "-        run: |",
+                "-          gh api \"repos/$GITHUB_REPOSITORY/actions/runs?branch=builder%2Fsec-form4-census-v2a&status=in_progress&per_page=100\" \\",
+                "-            --jq '.workflow_runs[] | select(.name == \"SEC Form-4 census proof\") | .id' | while read -r RUN_ID; do",
+                "-                echo \"cancelling stale SEC proof run $RUN_ID\"",
+                "-                gh api -X POST \"repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/cancel\" || true",
+                "-      - name: Install bounded SEC throughput patch",
+                "-          source_path = Path('src/quant/dataplane/sec_form4.py')"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "a4445b5bdb21105766dd0adcc80ce3eaad1d68e6",
+        "utc": "2026-09-15T01:03:22Z",
+        "parents": "759301ee7469327264903efd8815741c8acd1e6c",
+        "title": "fix: accept official SEC submission schema variant",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "src/quant/dataplane/sec_form4.py",
+              "patch_chars": 507,
+              "added_lines": 1,
+              "removed_lines": 1,
+              "added_excerpt": [
+                "+    \"NO_SECURITIES_OWNED\", \"NOT_SUBJECT_SEC16\", \"FORM3_HOLDING_REPORTED\", \"FORM3_HOLDINGS_REPORTED\","
+              ],
+              "removed_excerpt": [
+                "-    \"NO_SECURITIES_OWNED\", \"NOT_SUBJECT_SEC16\", \"FORM3_HOLDING_REPORTED\","
+              ]
+            },
+            {
+              "path": "tests/test_sec_submission_schema_variant.py",
+              "patch_chars": 1470,
+              "added_lines": 19,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+from quant.dataplane.sec_form4 import parse_quarter_zip",
+                "+    out=io.StringIO();w=csv.DictWriter(out,fieldnames=header,delimiter=\"\\t\",lineterminator=\"\\n\");w.writeheader();w.writerow(row);return out.getvalue()",
+                "+class OfficialSubmissionSchemaVariantTests(unittest.TestCase):",
+                "+        self.assertEqual(\"0\",subs[0][\"FORM3_HOLDINGS_REPORTED\"]);self.assertEqual(1,len(owners));self.assertEqual(1,len(txs))"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "6b6a19b2bda0055f1c2b61f004affcf34823c114",
+        "utc": "2026-09-15T02:35:32Z",
+        "parents": "a4445b5bdb21105766dd0adcc80ce3eaad1d68e6",
+        "title": "fix: reconcile Q3 master rows with unique filing manifest",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "scripts/sec_form4_proof.py",
+              "patch_chars": 1653,
+              "added_lines": 5,
+              "removed_lines": 2,
+              "added_excerpt": [
+                "+    if any(not a for a in tail_accessions) or len(set(tail_accessions))!=len(tail):return fail('Q3 tail manifest accessions are missing or duplicated')",
+                "+    if q3.get('master_form4_count',0)<len(tail):return fail('Q3 unique filing manifest exceeds master Form4 row count')"
+              ],
+              "removed_excerpt": [
+                "-    if q3.get('master_form4_count',0)!=len(tail):return fail('Q3 master Form4 count does not match tail manifest')"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "7ff4676e3150f7ee2fe2d7da22d46e9e67b3e350",
+        "utc": "2026-09-15T03:27:40Z",
+        "parents": "6b6a19b2bda0055f1c2b61f004affcf34823c114",
+        "title": "ci: retry SEC proof on reconciled current head",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": ".github/workflows/sec-form4-census-proof.yml",
+              "patch_chars": 114,
+              "added_lines": 1,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# Fresh-head retry after cached Q3 reconciliation."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "311f05db750201bbf87e5a5ca26520df5ee9c2b9",
+        "utc": "2026-09-15T06:21:12Z",
+        "parents": "7ff4676e3150f7ee2fe2d7da22d46e9e67b3e350",
+        "title": "ci: stop SEC proof from self-cancelling",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": ".github/workflows/sec-form4-census-proof.yml",
+              "patch_chars": 3010,
+              "added_lines": 0,
+              "removed_lines": 23,
+              "added_excerpt": [],
+              "removed_excerpt": [
+                "-      - name: Accept observed official SEC SUBMISSION schema variant",
+                "-        run: |",
+                "-          p=Path('src/quant/dataplane/sec_form4.py')",
+                "-          old='    \"NO_SECURITIES_OWNED\", \"NOT_SUBJECT_SEC16\", \"FORM3_HOLDING_REPORTED\",\\n'",
+                "-          new='    \"NO_SECURITIES_OWNED\", \"NOT_SUBJECT_SEC16\", \"FORM3_HOLDING_REPORTED\", \"FORM3_HOLDINGS_REPORTED\",\\n'",
+                "-              raise SystemExit('unexpected SUBMISSION schema declaration')",
+                "-          t=Path('tests/test_sec_submission_schema_variant.py')",
+                "-          git add src/quant/dataplane/sec_form4.py tests/test_sec_submission_schema_variant.py"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "6ddcfcfedd7e7a858e3c58a590ddd4fe404e8e56",
+        "utc": "2026-09-15T06:34:50Z",
+        "parents": "356c5b246ddb5cfdbbd7720f036db9aa6745fa24",
+        "title": "test(recorders): add fail-closed live provenance proof mode",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "scripts/record_forward_market.py",
+              "patch_chars": 5531,
+              "added_lines": 75,
+              "removed_lines": 3,
+              "added_excerpt": [
+                "+    \"\"\"Fail closed unless the just-completed full plan is durably verifiable.",
+                "+    store = AtomicCaptureStore(root)",
+                "+    state = store.recover_state()",
+                "+    failures: list[str] = []",
+                "+        cursor = state.last_by_source.get(spec.source_id)",
+                "+            failures.append(f\"{spec.source_id}: missing durable cursor\")",
+                "+        capture_id = str(cursor.get(\"capture_id\", \"\"))",
+                "+        matches = list((root / \"captures\").glob(f\"**/{capture_id}.json\"))"
+              ],
+              "removed_excerpt": [
+                "-    parser.add_argument(\"--max-endpoints\", type=int, default=0, help=\"0 = all; positive values bound a short proof run\")",
+                "-    summary = ForwardRecorder(AtomicCaptureStore(args.root)).run_once(plan, timeout_seconds=args.timeout)"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "85d61b435bcc635df48feeea3780c36fc5c53bde",
+        "utc": "2026-09-15T06:35:09Z",
+        "parents": "6ddcfcfedd7e7a858e3c58a590ddd4fe404e8e56",
+        "title": "docs(recorders): record honest Builder D live-proof gate",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "src/quant/recorders/BUILDER_D_STATUS.md",
+              "patch_chars": 2672,
+              "added_lines": 28,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# Builder D — Passive Forward Data Recorder",
+                "+Status: **BLOCKED_EXTERNAL_LIVE_PROOF**",
+                "+- generic restart-safe passive recorder under `src/quant/recorders/**`;",
+                "+- instrument status, depth, funding/mark information and funding-history capture endpoints where publicly available;",
+                "+- durable `RUN` / `IDLE` state, replay-safe raw storage, state reconciliation after interrupted writes;",
+                "+- JSON schemas and deterministic restart/storage/public-plan tests;",
+                "+- fail-closed `--proof` mode that succeeds only when the complete public plan has been captured with HTTP 2xx and every persisted raw SHA/provenance field verifies.",
+                "+There is no API-key or credential loading, account/user endpoint, order endpoint, signal, return/P&L calculation, carry calculation, funding ranking/filter, trade decision, Book mutation or Capital Desk integration."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "3c703a4de8729b3d964ce407cbba69f0a51c488e",
+        "utc": "2026-09-15T06:35:28Z",
+        "parents": "85d61b435bcc635df48feeea3780c36fc5c53bde",
+        "title": "test(recorders): harden live provenance proof gate",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "tests/test_forward_recorder_proof.py",
+              "patch_chars": 4704,
+              "added_lines": 94,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+from quant.recorders.models import CaptureRecord",
+                "+from quant.recorders.storage import AtomicCaptureStore",
+                "+assert SPEC is not None and SPEC.loader is not None",
+                "+class LiveProofGateTests(unittest.TestCase):",
+                "+        store = AtomicCaptureStore(root)",
+                "+        state = store.load_state()",
+                "+            capture_id = \"cap_\" + f\"{sequence:024x}\"",
+                "+            record = CaptureRecord("
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "3de7a3cccc51219e3492123ffe0f533a0fc2a514",
+        "utc": "2026-09-15T06:35:57Z",
+        "parents": "3c703a4de8729b3d964ce407cbba69f0a51c488e",
+        "title": "fix(recorders): require fresh captures in live proof",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "scripts/record_forward_market.py",
+              "patch_chars": 4204,
+              "added_lines": 28,
+              "removed_lines": 5,
+              "added_excerpt": [
+                "+    source must have advanced during the current run so stale captures cannot satisfy",
+                "+    a failed proof attempt.",
+                "+            failures.append(f\"{spec.source_id}: invalid durable sequence\")",
+                "+            failures.append(f\"{spec.source_id}: no fresh capture committed by this proof run\")",
+                "+        help=\"run the complete BTCUSDT+ETHUSDT public plan once and verify fresh persisted provenance/raw hashes\",",
+                "+    store = AtomicCaptureStore(root)",
+                "+    if args.proof:",
+                "+        before = store.recover_state()"
+              ],
+              "removed_excerpt": [
+                "-    summary = ForwardRecorder(AtomicCaptureStore(root)).run_once(plan, timeout_seconds=args.timeout)",
+                "-        proof = _verify_live_provenance(root, plan)"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "a4b3841db85cdde1ee4a142ee253f7cd61322e3f",
+        "utc": "2026-09-15T06:36:15Z",
+        "parents": "3de7a3cccc51219e3492123ffe0f533a0fc2a514",
+        "title": "test(recorders): reject stale captures in proof gate",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "tests/test_forward_recorder_proof.py",
+              "patch_chars": 1149,
+              "added_lines": 14,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+    def test_stale_successful_captures_cannot_satisfy_new_proof_run(self):",
+                "+            state = AtomicCaptureStore(root).recover_state()",
+                "+                for source_id, cursor in state.last_by_source.items()",
+                "+            proof = SCRIPT._verify_live_provenance(root, plan, prior_sequences=prior_sequences)",
+                "+            self.assertEqual(proof[\"proof\"], \"FAIL\")",
+                "+            self.assertEqual(proof[\"verified_sources\"], 0)",
+                "+            self.assertEqual(len(proof[\"failures\"]), len(plan))",
+                "+            self.assertTrue(all(\"no fresh capture\" in failure for failure in proof[\"failures\"]))"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "fa2dbe827e7f0a8012bb1d869c1dfe86ef1cea97",
+    "next_index_line": 233
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep automated structural triage separate from manually adjudicated 219-prefix. No missing patch treated as proof; any missing returned patch is flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
