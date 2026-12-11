@@ -1,0 +1,2189 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 358,
+      "ordinal": 1075,
+      "sha": "8af21cf2df140361f4fc2dfdf1bd2d1a1aa9a31c",
+      "files": [
+        {
+          "path": "governance/QUANT_EVIDENCE_PROPORTIONAL_SIZING_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+                              RESEARCH_ONE_WAY_COST_BPS = 5.0 (conservative envelope)",
+            "+**Every friction in the system is proportional. There is no fixed-cost term",
+            "+value. The D09 cost contract states `OMITTED_COST_IS_NOT_IMPLICIT_ZERO`; the",
+            "+execution model omits fixed cost entirely, so all economic evidence produced so",
+            "+\"early deployment is nearly free\" argument look sound.",
+            "-this; it is an arithmetic fact about fixed costs.",
+            "+of real capital and open above it**, depending on the fixed-cost base. The",
+            "+DECISIVE UNKNOWN = real capital and real annual fixed-cost base"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_ECONOMIC_ACCELERATION_CONVERGENCE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+    crossover ~100k-400k depending on the fixed-cost base",
+            "+only below ~100k-400k of real capital. The statement \"economic value at small",
+            "+The system also contains no fixed-cost term at all",
+            "+requires `OMITTED_COST_IS_NOT_IMPLICIT_ZERO`. All economic evidence produced so",
+            "+of this packet, and it is what made the first draft's argument look sound.",
+            "+C2b REAL CAPITAL AND FIXED-COST BASE",
+            "+C2c FIXED COST ABSENT FROM THE FRICTION MODEL",
+            "+    Builder work, independent of this packet: add a fixed/periodic cost",
+            "+    dimension to ExecutionModel and to the research cost envelope, per the",
+            "+    D09 invariant OMITTED_COST_IS_NOT_IMPLICIT_ZERO."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 359,
+      "ordinal": 1076,
+      "sha": "edfbb0aa4a23c806376d5d72858bb027566d5e3b",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_PROJECT_REVIEW_AUDIT_2026-09-23.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> Méthode : lecture de la gouvernance courante, puis 5 audits parallèles et indépendants (état, vertical économique, runtime P0/Gate-B, process, voie rapide).",
+            "+> Sondes reproductibles : scratchpad de session (`audit_vertical/`, `audit_runtime/`, `fastlane/geom_power.py`).",
+            "+ECONOMIC_PROGRESS  = aucune évidence économique sur l'edge à ce jour (ni historique, ni prospective)",
+            "+REMAINING_BLOCKER  = (A) seal Gate-B ; (B) réception finale du vertical ; (science) lignée gelée quasi-certaine d'échouer",
+            "+1. **Le constat le plus important est scientifique, pas logiciel.**",
+            "+   - La lignée prospective gelée `FORM4_FIRST_VERTICAL_MULTI_COHORT_V1` (3,6–5,0 ans) va **presque certainement se terminer en `INSUFFICIENT_CLUSTER_INFORMATION`**.",
+            "+   - Ce raisonnement n'utilise aucun rendement : Blue peut le recevoir **maintenant** sans contaminer le one-look.",
+            "+2. **Rail A (Gate-B) avance mais le binaire P0 V4 a 2 défauts bloquants.** Il est gelé et c'est lui qui sera qualifié. Il faut les corriger **avant** de consommer le run réservé :",
+            "+### Rail A — Gate-B / hôte cible",
+            "+| Candidat production | V4 `4d06bdb` gelé (Gate A v4 PASS). 423 tests OK. |",
+            "+| Pack Route-1 | **Livré** : `builder/gate-b-route1-concrete-mutation-pack@929cba2`, CI verte. Il contient nft tcp/443 drop, l'unité egress-guard et le montage synthétique `/var/lib/quant-p0`. `ALLOW_REAL_SEC_NETWORK=false`. Six vérifications restent TARGET_HOST_ONLY. |",
+            "+| Réception Blue du pack | **Faite mais hors routeur** : `blue/gate-b-route1-seal-integration@738c4a5`, verdict `PASS_TO_FINAL_SEAL_INTEGRATION`, CI verte. Elle n'est ni sur master ni dans GITHUB_BRANCH_HYGIENE. |",
+            "+| Run Gate-B | `gate-b-31f4fa2e…`, tentative 1 : réservé, **non scellé, non consommé**. `GATE_B = NOT_STARTED`, `t0 = NOT_DECLARED`. |",
+            "+| Builder | `5c8b5b7`, M1–M4 verts, 478 tests OK, demo 35/35. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 360,
+      "ordinal": 1077,
+      "sha": "e39694e9a1192ea0b429dd1db8ae01bf0b659f01",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md",
+          "patch_present": true,
+          "excerpt": [
+            "+ECONOMIC_PROGRESS  = passer de « zéro évidence » à une décision GO/NO-GO chiffrée, nette de frictions, en ~10 semaines",
+            "+REMAINING_BLOCKER  = défauts P0 bloquants ; verdict économique non contraignant ; géométrie gelée non puissante",
+            "+EXIT_CONDITION     = V4.1 scellé et Gate-B exécuté ; vertical réparé et reçu ; lecture unique du holdout de la voie rapide",
+            "+  3. **H3** — `sec-serve` n'amorce plus le Desk ni la recherche. L'empreinte d'acquisition devient la **fermeture d'imports du point d'entrée SEC** au lieu de tout `src/`. Une fusion de code produit ne réinitialisera plus l'identité P0.",
+            "+  - Suivent Gate-B, t0, puis Gate C (≈ 6–8 jours).",
+            "+  - **V-B1** : pas d'ordre sur le Book capital sans admission économique éligible liée à la stratégie (sinon NO_TRADE motivé). Le chemin inline passe par les contrôles de cohérence de coûts.",
+            "+  - Les sorties de pure réduction de risque sont exemptées du halt de drawdown et du blocage ADV.",
+            "+| Multiplicité | M ≤ 48 variantes déclarées d'avance. Deflated Sharpe et Romano-Wolf/SPA en découverte. ≤ 3 finalistes. Holm, α famille = 0,05 sur le holdout. |",
+            "+| **Critère GO** | Alpha net annualisé vs SPY ≥ 3 %/an **et** p ajusté Holm < 0,05 **et** positif à 1× C0 après frictions **et** DSR > 0,95. Sinon NO-GO, enregistré comme résultat. |",
+            "+  - attestations point-in-time et survivant.",
+            "+  - drawdown de la lignée > 15 % ;",
+            "+| 7 | Scellement Gate-B, puis consommation | Blue, puis **propriétaire root** | Après 3 |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 361,
+      "ordinal": 1078,
+      "sha": "d59f04c56c5dc2d0f523934d58b537f0cbcd8d32",
+      "files": [
+        {
+          "path": "CLAUDE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-6. Read only the architecture, code and tests relevant to that exact mission.",
+            "+5. Check pending, not-yet-ratified owner-delegated decisions: `handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md` (evidence: `handoff/CLAUDE_PROJECT_REVIEW_AUDIT_2026-09-23.md`).",
+            "+7. Read only the architecture, code and tests relevant to that exact mission.",
+            "+`handoff/BLUE_MASTER_V2_STATE_2026-09-20.md` and `handoff/BLUE_CONTEXT_REACQUISITION_2026-09-20.md` are historical snapshots, not restart authority."
+          ]
+        },
+        {
+          "path": "CLAUDE_CURRENT_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "-The former PR #12 corrective mission is historical and is no longer current authority.",
+            "+5. pending owner-delegated decisions awaiting ratification:",
+            "+   `handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 362,
+      "ordinal": 1079,
+      "sha": "930a1028fa711e387a25e7e36c1928cc8c3ebb04",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"authority\": {",
+            "+    \"decisions\": \"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md §D5-D6\",",
+            "+      \"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md\": \"sha256:a97b8394b94760acc0faa7ea0256dc8eaa784821798cd9fec13805a3db8773bc\",",
+            "+    \"rule\": \"same constructor at each multiple with the 0.1% ADV20 cap; net excess return reported at each\"",
+            "+    \"order\": \"process entries by (entry_session, issuer_cik, accession-set digest); lowest free slot; if the issuer already holds an active slot or all slots are busy, a_j = 0 with the reason logged\",",
+            "+    \"rationale\": \"Power of the one-look holdout scales with concurrent positions, not event count: K=20 gives an annualized MDE of ~15%/yr on invested capital, K=100 ~7%/yr. C0 = USD 100,000 keeps a USD 1,000 slot so the USD 1 commission minimum costs 10 bp per side.\",",
+            "+    \"missing_return_base\": -0.3,",
+            "+    \"missing_return_stress\": -1.0,",
+            "+    \"rule\": \"a position whose security stops trading without a vendor delisting return takes the base value; stress is reported\"",
+            "+    \"outcome_access\": \"only via a sealed prereg whose sha256 matches; holdout via the one-look ledger\",",
+            "+    \"missing_delisting_return\": {",
+            "+      \"cost_per_side\": \"half of max(Abdi-Ranaldo estimate over the 21 sessions before entry (before exit for the exit leg), ADV20 bucket floor)\",",
+            "+      \"annualized net alpha vs SPY >= 3%/yr at 1x C0 (base delisting)\",",
+            "+      \"vendor attestation go_eligible (includes delisted, PIT mapping, raw prices plus actions, verified)\""
+          ]
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## Power reading",
+            "+The holdout tests a *portfolio*, whose noise falls with the number of concurrent positions, not with the number of events. With σ20d = 14 % and deff 1.5, the annualized MDE on invested capital is ≈ 15.1 %/yr at K = 20 concurrent positions and ≈ 6.8 %/yr at K = 100. Both exceed the 3 %/yr GO bar, so the Holm p < 0.05 leg — not the 3 % leg — is the "
+          ]
+        },
+        {
+          "path": "research/fastlane/census_v1.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/census_v1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Outcome-blind: built only from SEC Insider Transactions Data Sets filing fields. No prices, returns, market caps or delisting status were read."
+          ]
+        },
+        {
+          "path": "research/fastlane/events_build_manifest_v1.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+  \"code_fingerprint\": \"sha256:ba76ede02b89b415c615abaef214e73094b9101e5c8b3fd1b23356db37f754ef\",",
+            "+  \"counts\": {",
+            "+    \"excluded_P_A_rows_by_document_type\": {",
+            "+      \"4/A\": 25044,",
+            "+      \"5\": 18704,",
+            "+      \"5/A\": 724",
+            "+    },",
+            "+    \"excluded_transaction_rows\": {",
+            "+      \"P_acquired_disposed_not_A\": 3997,",
+            "+      \"document_type_not_original_form4\": 280528,",
+            "+      \"shares_missing_nonpositive_or_unparseable\": 3763,",
+            "+      \"trans_code_not_P\": 6195978",
+            "+    },"
+          ]
+        },
+        {
+          "path": "research/fastlane/sec_insider_manifest_v1.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+  \"index_page\": {",
+            "+    \"bytes\": 131240,",
+            "+    \"http_etag\": \"\\\"1790233287-gzip\\\"\",",
+            "+    \"http_last_modified\": \"Thu, 24 Sep 2026 07:01:27 GMT\",",
+            "+    \"retrieved_at_utc\": \"2026-09-24T07:34:59Z\",",
+            "+    \"sha256\": \"18aa79bcabe2bc37d7022be26ce7e055cd9d62f8f6097b15dc792726c6b41e11\",",
+            "+    \"ua_binding\": \"sha256:31eee656c5d4ff60102fbf97166853f4e52f70c03425f2dfb37d2a686503d998\",",
+            "+    \"url\": \"https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets\"",
+            "+  },",
+            "+  \"lineage\": \"QUANT_FASTLANE_HPIT_V1\",",
+            "+  \"quarter_count\": 82,",
+            "+  \"quarters\": [",
+            "+    {"
+          ]
+        },
+        {
+          "path": "scripts/fastlane.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        Build original-Form-4 P/A events and issuer filing-day aggregates.",
+            "+from __future__ import annotations",
+            "+import argparse",
+            "+import json",
+            "+import sys",
+            "+from pathlib import Path",
+            "+from quant.fastlane.firewall import Firewall  # noqa: E402",
+            "+def _log(message: str) -> None:",
+            "+def cmd_fetch_insider(fw: Firewall, args) -> int:",
+            "+    from quant.fastlane import sec_insider as si",
+            "+    return 0",
+            "+def cmd_build_events(fw: Firewall, args) -> int:",
+            "+    from quant.fastlane import events as ev",
+            "+    from quant.fastlane import sec_insider as si"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/__init__.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Nothing in this package reads prices or returns without a sealed",
+            "+from quant.fastlane.firewall import FROZEN_LINEAGE_ID, LINEAGE_ID  # noqa: F401"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/census.py",
+          "patch_present": true,
+          "excerpt": [
+            "+events_v1.jsonl.gz``). It never touches prices, returns, market caps or",
+            "+delisting status; :func:`assert_outcome_blind` rejects any census object whose",
+            "+the date after which information is public and the portfolio could act.",
+            "+from __future__ import annotations",
+            "+import re",
+            "+from collections import Counter, defaultdict",
+            "+from dataclasses import dataclass",
+            "+from datetime import date",
+            "+from typing import Any, Iterable, Mapping",
+            "+from quant.fastlane.events import events_path, read_jsonl_gz",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall",
+            "+from quant.fastlane.preregistration import SPLITS",
+            "+FORBIDDEN_KEY_TOKENS = (\"price\", \"return\", \"ret_\", \"market_cap\", \"marketcap\", \"mcap\",",
+            "+                        \"delist\", \"close\", \"volume\", \"adv20\", \"alpha\", \"sharpe\", \"pnl\","
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/events.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import bisect",
+            "+import gzip",
+            "+import json",
+            "+import os",
+            "+import re",
+            "+import zipfile",
+            "+from array import array",
+            "+from collections import Counter, defaultdict",
+            "+from dataclasses import dataclass, field",
+            "+from datetime import date",
+            "+from pathlib import Path",
+            "+from typing import Any, Iterable, Iterator, Mapping",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall, sha256_bytes, sha256_file"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/firewall.py",
+          "patch_present": true,
+          "excerpt": [
+            "+The fast lane (``handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md`` D5)",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+import json",
+            "+import os",
+            "+from dataclasses import dataclass",
+            "+from pathlib import Path",
+            "+from typing import Any, Iterable",
+            "+def _refuse_frozen(path: Path) -> None:",
+            "+                raise FirewallViolation(",
+            "+def _within(path: Path, root: Path) -> bool:",
+            "+        return False",
+            "+    return True",
+            "+    def __post_init__(self) -> None:"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+:class:`FrictionParams.from_protocol`; nothing economic is a buried constant.",
+            "+* Missing delisting return: protocol base/stress values (-30 % / -100 % in D5).",
+            "+from __future__ import annotations",
+            "+import math",
+            "+from dataclasses import dataclass",
+            "+from typing import Any, Mapping, Sequence",
+            "+def _finite(name: str, value: float, *, positive: bool = False, nonneg: bool = False) -> float:",
+            "+        raise ValueError(f\"{name} must be a finite number, got {value!r}\")",
+            "+        raise ValueError(f\"{name} must be > 0, got {value}\")",
+            "+        raise ValueError(f\"{name} must be >= 0, got {value}\")",
+            "+    return float(value)",
+            "+    missing_delisting_return: Mapping[str, float]",
+            "+    def from_protocol(cls, frictions: Mapping[str, Any]) -> \"FrictionParams\":",
+            "+            raise ValueError(\"spread buckets must end with exactly one open (null) bucket\")"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/holdout.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"One-look holdout ledger and trial (multiplicity) ledger.",
+            "+  ``request_id`` with the same payload after a crash returns the committed",
+            "+  ``trial_id``, so multiplicity (M, Deflated Sharpe trial count) is counted",
+            "+from __future__ import annotations",
+            "+import fcntl",
+            "+import json",
+            "+import os",
+            "+from contextlib import contextmanager",
+            "+from datetime import datetime, timezone",
+            "+from pathlib import Path",
+            "+from typing import Any, Iterator, Mapping, Sequence",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall, sha256_bytes",
+            "+from quant.fastlane.preregistration import MAX_FINALISTS, SPLITS, canonical_json",
+            "+class HoldoutAlreadyConsumed(PermissionError):"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/preregistration.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Any outcome access (prices, returns, market caps, delisting status) in any",
+            "+expected hash. Holdout access additionally consumes the one-look ledger",
+            "+from __future__ import annotations",
+            "+import json",
+            "+from dataclasses import dataclass",
+            "+from datetime import date, datetime, timezone",
+            "+from pathlib import Path",
+            "+from typing import Any, Mapping, Sequence",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall, sha256_bytes",
+            "+    pass",
+            "+class PreregAlreadySealed(PreregError):",
+            "+    \"\"\"A different protocol is already sealed; sealing is write-once.\"\"\"",
+            "+    pass",
+            "+    pass"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/prices.py",
+          "patch_present": true,
+          "excerpt": [
+            "+attestation implies; it performs no network access.",
+            "+from __future__ import annotations",
+            "+import bisect",
+            "+import os",
+            "+from dataclasses import dataclass",
+            "+from datetime import date",
+            "+from typing import Mapping, Protocol, Sequence, runtime_checkable",
+            "+from quant.fastlane.preregistration import OutcomeAccessGrant, OutcomeAccessRefused",
+            "+class VendorAttestation:",
+            "+    def evidence_label(self) -> str:",
+            "+            return LABEL_SURVIVORSHIP_BIASED",
+            "+            return LABEL_PIT_INCOMPLETE",
+            "+        return LABEL_HISTORICAL_PIT_CANDIDATE",
+            "+    def go_eligible(self) -> bool:"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/protocol_draft.py",
+          "patch_present": true,
+          "excerpt": [
+            "+The draft encodes D5 of ``handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md``",
+            "+Power follows the audit convention (sigma of a 20-session excess return 14 %,",
+            "+design effect 1.5, one-sided alpha 0.05, power 80 %), reported two ways:",
+            "+from __future__ import annotations",
+            "+import math",
+            "+from statistics import NormalDist",
+            "+from typing import Any, Mapping",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall",
+            "+from quant.fastlane.frictions import FrictionParams",
+            "+from quant.fastlane.preregistration import SPLITS, STATUS_DRAFT, protocol_sha256",
+            "+ALPHA_ONE_SIDED = 0.05",
+            "+POWER = 0.80",
+            "+             \"slot; if the issuer already holds an active slot or all slots are busy, a_j = 0 \"",
+            "+    \"rationale\": \"Power of the one-look holdout scales with concurrent positions, not event \""
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/sec_insider.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import csv",
+            "+import hashlib",
+            "+import io",
+            "+import os",
+            "+import re",
+            "+import shutil",
+            "+import time",
+            "+import urllib.error",
+            "+import urllib.request",
+            "+import zipfile",
+            "+from dataclasses import dataclass",
+            "+from datetime import date, datetime, timezone",
+            "+from pathlib import Path"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_census.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import unittest",
+            "+from datetime import date, timedelta",
+            "+from quant.fastlane import census as cs",
+            "+def event(acc, issuer, day, owners, value=50_000.0, lag=2, ticker=\"SYNA\"):",
+            "+    return {",
+            "+def walk_keys(obj):",
+            "+class OutcomeBlindTests(unittest.TestCase):",
+            "+    def sample(self):",
+            "+        return [event(\"a1\", \"I1\", d, [(\"O1\", \"DIRECTOR\")]),",
+            "+    def test_census_schema_has_no_price_or_return_fields(self):",
+            "+        cs.assert_outcome_blind(doc)",
+            "+        forbidden = (\"price\", \"return\", \"market_cap\", \"mcap\", \"delist\", \"close\", \"volume\",",
+            "+                     \"alpha\", \"sharpe\", \"pnl\", \"excess\")",
+            "+                self.assertNotIn(token, str(key).lower(), key)"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_events.py",
+          "patch_present": true,
+          "excerpt": [
+            "+All fixtures are SYNTHETIC, built in-test; no market or SEC data is embedded.",
+            "+import io",
+            "+import tempfile",
+            "+import unittest",
+            "+import zipfile",
+            "+from array import array",
+            "+from datetime import date",
+            "+from pathlib import Path",
+            "+from quant.fastlane import events as ev",
+            "+from quant.fastlane.firewall import Firewall",
+            "+from quant.fastlane.sec_insider import (REQUIRED_COLUMNS, SecParseError, parse_number,",
+            "+def _tsv(cols, rows):",
+            "+    return (\"\\n\".join(lines) + \"\\n\").encode(\"utf-8\")",
+            "+def synthetic_zip(submissions, owners, trans) -> bytes:"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_firewall_prereg.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Fast-lane firewall, pre-registration seal, one-look holdout and trial ledgers.\"\"\"",
+            "+import copy",
+            "+import json",
+            "+import os",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.fastlane import holdout as ho",
+            "+from quant.fastlane import preregistration as pr",
+            "+from quant.fastlane.firewall import Firewall, FirewallViolation, LINEAGE_ID",
+            "+def final_protocol(**overrides):",
+            "+    return protocol",
+            "+class FirewallTests(unittest.TestCase):",
+            "+    def setUp(self):"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_prices_frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import math",
+            "+import tempfile",
+            "+import unittest",
+            "+from datetime import date",
+            "+from pathlib import Path",
+            "+from quant.fastlane import frictions as fr",
+            "+from quant.fastlane import prices as px",
+            "+from quant.fastlane import preregistration as pr",
+            "+from quant.fastlane.firewall import Firewall",
+            "+from tests.test_fastlane_firewall_prereg import final_protocol",
+            "+    \"missing_delisting_return\": {\"base\": -0.30, \"stress\": -1.00},",
+            "+class AttestationTests(unittest.TestCase):",
+            "+    def test_vendor_without_delisted_names_can_never_yield_go(self):",
+            "+        att = px.VendorAttestation(\"SYNTH_SURVIVOR_ONLY\", includes_delisted=False,"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_sec_insider.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import io",
+            "+import tempfile",
+            "+import unittest",
+            "+import urllib.error",
+            "+import zipfile",
+            "+from pathlib import Path",
+            "+from quant.fastlane import sec_insider as si",
+            "+from quant.fastlane.firewall import Firewall",
+            "+from tests.test_fastlane_events import owner, sub, synthetic_zip, trans",
+            "+SYNTH_UA = \"Synthetic Tester synthetic@example.invalid\"",
+            "+    def __init__(self, body: bytes, status=200, headers=None):",
+            "+    def read(self, n=-1):",
+            "+        return self._buf.read(n)",
+            "+    def __enter__(self):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 363,
+      "ordinal": 1080,
+      "sha": "80b816f6706a9e8db2e664bb5234be2d8e0d9526",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"decisions\": \"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md §D5-D6\",",
+            "+    \"decisions\": \"handoff/CLAUDE_DELEGATED_DECISIONS_AND_PLAN_2026-09-23.md §D5-D6 plus the lead's repair-round decisions (2026-09-24)\",",
+            "+    \"manifest\": \"research/fastlane/vendor/BENCHMARK_SOURCE.json (lineage, series SPY, return_type TOTAL_RETURN, vendor_id, dataset, fallback NONE)\",",
+            "+    \"series\": \"SPY total return (dividends reinvested) from the licensed vendor\"",
+            "-    \"rule\": \"same constructor at each multiple with the 0.1% ADV20 cap; net excess return reported at each\"",
+            "+    \"rule\": \"same constructor at each multiple with the 0.1% ADV20 cap; net annualized alpha reported at each\"",
+            "-    \"order\": \"process entries by (entry_session, issuer_cik, accession-set digest); lowest free slot; if the issuer already holds an active slot or all slots are busy, a_j = 0 with the reason logged\",",
+            "-    \"rationale\": \"Power of the one-look holdout scales with concurrent positions, not event count: K=20 gives an annualized MDE of ~15%/yr on invested capital, K=100 ~7%/yr. C0 = USD 100,000 keeps a USD 1,000 slot so the USD 1 commission minimum costs 10 bp per side.\",",
+            "-    \"missing_return_base\": -0.3,",
+            "-    \"missing_return_stress\": -1.0,",
+            "-    \"rule\": \"a position whose security stops trading without a vendor delisting return takes the base value; stress is reported\"",
+            "-    \"outcome_access\": \"only via a sealed prereg whose sha256 matches; holdout via the one-look ledger\",",
+            "-    \"missing_delisting_return\": {",
+            "-      \"cost_per_side\": \"half of max(Abdi-Ranaldo estimate over the 21 sessions before entry (before exit for the exit leg), ADV20 bucket floor)\","
+          ]
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.md",
+          "patch_present": true,
+          "excerpt": [
+            "-The holdout tests a *portfolio*, whose noise falls with the number of concurrent positions, not with the number of events. With σ20d = 14 % and deff 1.5, the annualized MDE on invested capital is ≈ 15.1 %/yr at K = 20 concurrent positions and ≈ 6.8 %/yr at K = 100. Both exceed the 3 %/yr GO bar, so the Holm p < 0.05 leg — not the 3 % leg — is the ",
+            "+The holdout tests a portfolio. With σ20d = 14 %, deff 1.5 and 8 %/yr tracking error vs SPY, the annualized MDE on invested capital is ≈ 17.55 %/yr at K = 20 and ≈ 11.18 %/yr at K = 100 (13.35 %/yr at the first Holm step). All exceed the 3 %/yr GO bar: the significance legs bind, and a true 3–10 %/yr alpha will most likely read INCONCLUSIVE rather "
+          ]
+        },
+        {
+          "path": "research/fastlane/census_v1.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/census_v1.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Coverage: 2006-01-03 → 2026-06-30, 393907 original Form 4 P/A accessions. Events input `071d48baed7c1f8c…`.",
+            "+Coverage: 2006-01-03 → 2026-06-30, 341213 primary accessions (`research/fastlane/data/events_primary_v1.jsonl.gz`, sha256 `1113a2058e854e16…`).",
+            "-Entry-event unit: issuer × filing date. Value tiers use the reported transaction value (window sum for the crossing families).",
+            "+Primary population: original Form 4 P/A, common-equity titles, frozen footnote/remarks exclusions, exact duplicates removed, backdated accessions excluded. Entry-event unit: issuer × filing date.",
+            "-## Entry events per year by split",
+            "+Row exclusions (base): P_acquired_disposed_not_A 3997, accession_year_after_filing_year 4, document_type_not_original_form4 280528, shares_missing_nonpositive_or_unparseable 3763, trans_code_not_P 6195978.",
+            "+",
+            "+Row exclusions (primary): exact_duplicate_of_earlier_accession 3247, footnote_exclusion 36012, remarks_exclusion 1550, security_title_not_common_equity 47195; footnote categories: conversion 683, ipo_underwritten 4733, plan_drip_fees 28368, private_placement 2228, remarks:conversion 11, remarks:ipo_underwritten 124, remarks:plan_drip_fees 1353, re",
+            "+",
+            "+## Primary entry events per year by split",
+            "-| ALL_P | discovery | 14922.4 | 193991 | 11101 | 10491.2 | 4268.8 | 1175.7 | 44981 | 2/5 |",
+            "-| ALL_P | walk_forward | 11556.8 | 28892 | 4381 | 8885.2 | 4224.0 | 1340.4 | 6975 | 2/4 |",
+            "-| ALL_P | holdout | 10965.6 | 54828 | 5698 | 8421.6 | 4265.2 | 1337.0 | 12475 | 2/5 |",
+            "-| OD | discovery | 12341.2 | 160435 | 10264 | 8366.8 | 2917.0 | 588.8 | 35217 | 2/5 |"
+          ]
+        },
+        {
+          "path": "research/fastlane/data/events_primary_v1.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/events_build_manifest_v1.json",
+          "patch_present": true,
+          "excerpt": [
+            "-  \"code_fingerprint\": \"sha256:ba76ede02b89b415c615abaef214e73094b9101e5c8b3fd1b23356db37f754ef\",",
+            "+  \"code_fingerprint\": \"sha256:9b4ce71cac7592dd95f1a4d00a4b0fd9b1a5adc7a409d23a77214e141685a7f4\",",
+            "+      \"accession_year_after_filing_year\": 4,",
+            "+      \"accession_year_after_filing_year\",",
+            "-      \"events\": 393907,",
+            "+      \"events\": 393903,",
+            "+      \"primary_events\": 341213,",
+            "+      \"primary_transaction_rows\": 721560,",
+            "-      \"transaction_rows_in_events\": 809568",
+            "+      \"transaction_rows_in_events\": 809564",
+            "+    },",
+            "+    \"primary_excluded_transaction_rows\": {",
+            "+      \"exact_duplicate_of_earlier_accession\": 3247,",
+            "+      \"footnote_exclusion\": 36012,"
+          ]
+        },
+        {
+          "path": "research/fastlane/sec_insider_manifest_v1.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"ua_binding\": \"sha256:31eee656c5d4ff60102fbf97166853f4e52f70c03425f2dfb37d2a686503d998\",",
+            "-    \"url\": \"https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets\"",
+            "+    \"url\": \"https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets\",",
+            "+    \"user_agent\": {",
+            "+      \"declared\": true,",
+            "+      \"source_env\": \"QUANT_SEC_USER_AGENT\",",
+            "+      \"value_stored\": false",
+            "+    }",
+            "-      \"ua_binding\": \"sha256:31eee656c5d4ff60102fbf97166853f4e52f70c03425f2dfb37d2a686503d998\",",
+            "-      \"url\": \"https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2006q1_form345.zip\"",
+            "+      \"url\": \"https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2006q1_form345.zip\",",
+            "+      \"user_agent\": {",
+            "+        \"declared\": true,",
+            "+        \"source_env\": \"QUANT_SEC_USER_AGENT\","
+          ]
+        },
+        {
+          "path": "scripts/fastlane.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def cmd_refresh_manifest(fw: Firewall, args) -> int:",
+            "+    from quant.fastlane import sec_insider as si",
+            "+    return 0"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/census.py",
+          "patch_present": true,
+          "excerpt": [
+            "-events_v1.jsonl.gz``). It never touches prices, returns, market caps or",
+            "-delisting status; :func:`assert_outcome_blind` rejects any census object whose",
+            "+table. It never touches prices, returns, market caps or delisting status;",
+            "+:func:`assert_outcome_blind` rejects any census object whose keys name such a",
+            "-the date after which information is public and the portfolio could act.",
+            "-from dataclasses import dataclass",
+            "+from dataclasses import dataclass, field",
+            "-from quant.fastlane.events import events_path, read_jsonl_gz",
+            "+from quant.fastlane.events import (build_manifest_path, events_path, read_jsonl_gz,",
+            "-def compact(event: Mapping[str, Any]) -> Ev:",
+            "-    return Ev(event[\"accession\"], event[\"issuer_cik\"], date.fromisoformat(event[\"filing_date\"]),",
+            "+def compact(row: Mapping[str, Any]) -> Ev:",
+            "+    return Ev(row[\"accession\"], row[\"issuer_cik\"], date.fromisoformat(row[\"filing_date\"]),",
+            "+def merges_owners(family: str) -> bool:"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/constructor.py",
+          "patch_present": true,
+          "excerpt": [
+            "+admission order must not correlate with anything economic. Issuer CIK order",
+            "+from __future__ import annotations",
+            "+import hashlib",
+            "+from dataclasses import dataclass",
+            "+from typing import Iterable, Sequence",
+            "+def tie_break_key(seed: int, accessions: Iterable[str]) -> str:",
+            "+        raise TypeError(\"seed must be an integer\")",
+            "+        raise ValueError(\"an issuer-day needs at least one accession\")",
+            "+    return hashlib.sha256(f\"{seed}|{joined}\".encode(\"utf-8\")).hexdigest()",
+            "+def admit(entries: Sequence[Entry], *, slots: int, horizon: int, seed: int) -> list[Entry]:",
+            "+    return admitted"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/events.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def normalize_title(title: str) -> str:",
+            "+    return \" \".join((title or \"\").upper().split())",
+            "+def title_is_common_equity(title: str) -> bool:",
+            "+    return bool(_TITLE_INCLUDE_RE.search(norm)) and not _TITLE_EXCLUDE_RE.search(norm)",
+            "+def footnote_category(texts: Iterable[str]) -> str | None:",
+            "+                return name",
+            "+    return None",
+            "+def row_footnote_ids(row: Mapping[str, str]) -> set[str]:",
+            "+    return ids",
+            "+def accession_year(accession: str) -> int:",
+            "+    return 2000 + int(accession[11:13])",
+            "+def _load_footnotes(archive_source, wanted: set[str], stats: TableStats) -> dict[tuple[str, str], str]:",
+            "+    return notes",
+            "-        return QuarterResult(quarter, events, accs,"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/firewall.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        \"\"\"Write a file exactly once; raise FileExistsError if it exists.\"\"\"",
+            "+        \"\"\"Write a file exactly once, atomically; raise FileExistsError if it exists."
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "-* Missing delisting return: protocol base/stress values (-30 % / -100 % in D5).",
+            "+* Delisting: vendor-agnostic classes with base/stress extra returns.",
+            "+* Stress: all friction costs times the protocol multiplier (reported, not gating).",
+            "-    missing_delisting_return: Mapping[str, float]",
+            "-        delist = frictions[\"missing_delisting_return\"]",
+            "+        from quant.fastlane.prices import DELISTING_CLASSES",
+            "+            raise ValueError(f\"delisting classes must be exactly {DELISTING_CLASSES}\")",
+            "+            raise ValueError(\"friction stress is reported, never gating\")",
+            "-            missing_delisting_return={k: _finite(f\"delisting {k}\", v)",
+            "+def is_tradeable(adv20_usd: float, params: FrictionParams) -> bool:",
+            "+    return _finite(\"adv20_usd\", adv20_usd, nonneg=True) >= params.untradeable_adv20_below_usd",
+            "+        raise ValueError(f\"ADV20 {adv20_usd} is below the untradeable threshold\")",
+            "-    return {\"spread\": spread, \"half_spread_usd\": half, \"commission_usd\": fee,",
+            "+    return {\"spread\": spread, \"half_spread_usd\": half * scale, \"commission_usd\": fee * scale,"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/gitcheck.py",
+          "patch_present": true,
+          "excerpt": [
+            "+it cannot prove \"sealed before the look\". A commitment is accepted only if:",
+            "+from __future__ import annotations",
+            "+import subprocess",
+            "+from dataclasses import dataclass",
+            "+from pathlib import Path",
+            "+    pass",
+            "+def _git(root: Path, *args: str) -> subprocess.CompletedProcess:",
+            "+        return subprocess.run([\"git\", \"-C\", str(root), *args], capture_output=True,",
+            "+        raise GitCheckFailed(f\"git unavailable: {exc}\") from exc",
+            "+def _out(root: Path, *args: str) -> str:",
+            "+    if proc.returncode != 0:",
+            "+        raise GitCheckFailed(f\"git {' '.join(args)} failed: \"",
+            "+    return proc.stdout.decode(\"utf-8\", \"replace\")",
+            "+def verify_committed(repo_root: Path, path: Path, *, write_once: bool = True) -> CommittedFile:"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/holdout.py",
+          "patch_present": true,
+          "excerpt": [
+            "-\"\"\"One-look holdout ledger and trial (multiplicity) ledger.",
+            "+\"\"\"One-look holdout request, holdout cache ledger and trial (multiplicity) ledger.",
+            "+Authority for the single holdout look is the committed, write-once file",
+            "-  ``request_id`` with the same payload after a crash returns the committed",
+            "-  ``trial_id``, so multiplicity (M, Deflated Sharpe trial count) is counted",
+            "+* it must pass the git checks of :mod:`quant.fastlane.gitcheck` (exactly one",
+            "+* its finalists must belong to the sealed grid and each must already have",
+            "+``var/fastlane/ledgers/holdout_one_look.jsonl`` is a cache of that request: if",
+            "-from quant.fastlane.firewall import LINEAGE_ID, Firewall, sha256_bytes",
+            "-from quant.fastlane.preregistration import MAX_FINALISTS, SPLITS, canonical_json",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall, sha256_bytes, sha256_file",
+            "+from quant.fastlane.preregistration import (MAX_FINALISTS, PREREG_DIR, SPLITS,",
+            "+def code_fingerprint() -> str:",
+            "+    return \"sha256:\" + sha256_bytes(\"|\".join(parts).encode(\"utf-8\"))"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/preregistration.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Pre-registration and outcome-access gate for ``QUANT_FASTLANE_HPIT_V1``.",
+            "-Any outcome access (prices, returns, market caps, delisting status) in any",
+            "-expected hash. Holdout access additionally consumes the one-look ledger",
+            "+Outcome access (prices, returns, market caps, delisting status) in any split",
+            "+import hashlib",
+            "+import hmac",
+            "+import secrets",
+            "+    \"return_object.formula\", \"return_object.weights\", \"return_object.idle_cash\",",
+            "+    \"return_object.annualized_alpha\",",
+            "+    \"inference.primary_test\", \"inference.block_length_sessions\", \"inference.bootstrap_draws\",",
+            "+    \"inference.block_length_sessions\": 80,",
+            "-    return fw.artifact(\"prereg\", f\"{LINEAGE_ID}_PREREG_SEALED.json\")",
+            "+    return fw.artifact(*PREREG_DIR, f\"{LINEAGE_ID}_PREREG_SEALED.json\")",
+            "+def delisting_map_path(fw: Firewall) -> Path:"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/prices.py",
+          "patch_present": true,
+          "excerpt": [
+            "+  return source (:func:`validate_benchmark_manifest`) before any grant.",
+            "-from quant.fastlane.preregistration import OutcomeAccessGrant, OutcomeAccessRefused",
+            "+from quant.fastlane.firewall import LINEAGE_ID",
+            "+from quant.fastlane.preregistration import (OutcomeAccessGrant, OutcomeAccessRefused,",
+            "+GO_ALPHA_BAR = 0.03",
+            "-def resolve_verdict(attestation: VendorAttestation, criteria_met: bool) -> dict:",
+            "+def resolve_verdict(attestation: VendorAttestation, criteria_met: bool, *,",
+            "+      alpha is >= 3 %/yr, else NO_GO. Neither INCONCLUSIVE nor NO_GO authorizes sizing.",
+            "-    if not attestation.go_eligible:",
+            "+    elif not attestation.go_eligible:",
+            "+    elif ci_upper_annual is not None and ci_upper_annual >= GO_ALPHA_BAR:",
+            "-    return {\"verdict\": verdict, \"evidence_label\": label,",
+            "-            \"vendor_id\": attestation.vendor_id, \"criteria_met\": bool(criteria_met)}",
+            "+    return {\"verdict\": verdict, \"evidence_label\": label, \"vendor_id\": attestation.vendor_id,"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/protocol_draft.py",
+          "patch_present": true,
+          "excerpt": [
+            "-Power follows the audit convention (sigma of a 20-session excess return 14 %,",
+            "-design effect 1.5, one-sided alpha 0.05, power 80 %), reported two ways:",
+            "+draft passes the full seal validation (``open_decisions == []``).",
+            "+Power (audit convention: sigma of a 20-session excess return 14 %, design",
+            "+effect 1.5, one-sided alpha 0.05, power 80 %):",
+            "+from quant.fastlane import events as ev",
+            "-from quant.fastlane.preregistration import SPLITS, STATUS_DRAFT, protocol_sha256",
+            "+from quant.fastlane.preregistration import (BOOTSTRAP_SEED, SPLITS, STATUS_DRAFT,",
+            "-             \"slot; if the issuer already holds an active slot or all slots are busy, a_j = 0 \"",
+            "-    \"rationale\": \"Power of the one-look holdout scales with concurrent positions, not event \"",
+            "-                 \"minimum costs 10 bp per side.\",",
+            "-        \"cost_per_side\": \"half of max(Abdi-Ranaldo estimate over the 21 sessions before entry \"",
+            "+                     \"ADV20-bucket full-spread floor); cost per side = half of it\",",
+            "-    \"missing_delisting_return\": {\"base\": -0.30, \"stress\": -1.00},"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/sec_insider.py",
+          "patch_present": true,
+          "excerpt": [
+            "-def ua_binding(user_agent: str) -> str:",
+            "-    return \"sha256:\" + sha256_bytes(f\"{LINEAGE_ID}|user-agent|{user_agent}\".encode(\"utf-8\"))",
+            "-    def ua_binding(self) -> str:",
+            "-        return ua_binding(self._user_agent)",
+            "+def scrub_user_agent_bindings(fw: Firewall) -> int:",
+            "+    return changed"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_census.py",
+          "patch_present": true,
+          "excerpt": [
+            "-def event(acc, issuer, day, owners, value=50_000.0, lag=2, ticker=\"SYNA\"):",
+            "+def event(acc, issuer, day, owners, value=50_000.0, lag=2, ticker=\"SYNA\", tx=None):",
+            "+    def test_joint_filing_is_one_decision_unit_except_in_the_literal_frozen_family(self):",
+            "+        self.assertEqual(self.rows(\"OD_CLUSTER_10CD\", joint), [])",
+            "+        self.assertEqual(self.rows(\"FROZEN_FV_PROXY_10WD_MERGED\", joint), [])",
+            "+        self.assertEqual(len(self.rows(\"FROZEN_FV_PROXY_10WD\", joint)), 1)   # D07 2.1 literal",
+            "+    def test_identical_transactions_merge_owners(self):",
+            "+        self.assertEqual(self.rows(\"OD_CLUSTER_10CD\", events), [])",
+            "+        self.assertEqual(len(self.rows(\"FROZEN_FV_PROXY_10WD\", events)), 1)",
+            "+    def test_merging_is_point_in_time(self):",
+            "+        self.assertEqual([r.day for r in formed], [d0 + timedelta(days=1)])"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_events.py",
+          "patch_present": true,
+          "excerpt": [
+            "-def synthetic_zip(submissions, owners, trans) -> bytes:",
+            "+def synthetic_zip(submissions, owners, trans, footnotes=()) -> bytes:",
+            "+        z.writestr(\"FOOTNOTES.tsv\", _tsv(FN_COLS, [",
+            "-def sub(acc, doc=\"4\", filing=\"15-FEB-2010\", issuer=\"0000000001\", ticker=\"SYNA\"):",
+            "+def sub(acc, doc=\"4\", filing=\"15-FEB-2010\", issuer=\"0000000001\", ticker=\"SYNA\", remarks=\"\"):",
+            "-def trans(acc, sk, code=\"P\", acq=\"A\", shares=\"1000\", price=\"10.5\", tdate=\"11-FEB-2010\"):",
+            "-    return {\"ACCESSION_NUMBER\": acc, \"NONDERIV_TRANS_SK\": sk, \"SECURITY_TITLE\": \"Common Stock\",",
+            "+def trans(acc, sk, code=\"P\", acq=\"A\", shares=\"1000\", price=\"10.5\", tdate=\"11-FEB-2010\",",
+            "+    return {\"ACCESSION_NUMBER\": acc, \"NONDERIV_TRANS_SK\": sk, \"SECURITY_TITLE\": title,",
+            "-    def build(self, subs, owners, trs, quarter=\"2010q1\"):",
+            "+    def build(self, subs, owners, trs, quarter=\"2010q1\", footnotes=()):",
+            "+    def test_backdated_accession_year_is_excluded(self):",
+            "+        self.assertEqual([e[\"accession\"] for e in result.events], [early])",
+            "+        self.assertEqual(counters.exclusions[\"accession_year_after_filing_year\"], 1)"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_firewall_prereg.py",
+          "patch_present": true,
+          "excerpt": [
+            "-\"\"\"Fast-lane firewall, pre-registration seal, one-look holdout and trial ledgers.\"\"\"",
+            "+\"\"\"Fast-lane firewall, sealed pre-registration, git anchoring, grants and one-look holdout.",
+            "+import gzip",
+            "+import subprocess",
+            "+from datetime import date",
+            "-from quant.fastlane.firewall import Firewall, FirewallViolation, LINEAGE_ID",
+            "+from quant.fastlane import prices as px",
+            "+from quant.fastlane.firewall import LINEAGE_ID, Firewall, FirewallViolation",
+            "+from quant.fastlane.gitcheck import GitCheckFailed, verify_committed",
+            "+from quant.fastlane.protocol_draft import build_protocol",
+            "+def git(root, *args):",
+            "+    return subprocess.run([\"git\", *args], cwd=root, env=GIT_ENV, check=True,",
+            "+def synthetic_census(events_sha, relpath, rate=4000.0):",
+            "+    return {\"by_split\": {s: {f: fam for f in (\"OD\", \"CEO_CFO\", \"FROZEN_FV_PROXY_10WD\")}"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_prices_frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import hashlib",
+            "+import statistics",
+            "-from pathlib import Path",
+            "+from quant.fastlane import constructor as ct",
+            "-from quant.fastlane import prices as px",
+            "-from quant.fastlane.firewall import Firewall",
+            "-from tests.test_fastlane_firewall_prereg import final_protocol",
+            "-    \"missing_delisting_return\": {\"base\": -0.30, \"stress\": -1.00},",
+            "-class AttestationTests(unittest.TestCase):",
+            "+from quant.fastlane import prices as px",
+            "+from quant.fastlane.firewall import LINEAGE_ID",
+            "+from quant.fastlane.protocol_draft import FRICTIONS, portfolio_mde_annual",
+            "+from tests.test_fastlane_firewall_prereg import World",
+            "+class AttestationAndVerdictTests(unittest.TestCase):"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_sec_insider.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    def test_binding_never_contains_the_address(self):",
+            "-        self.assertTrue(binding.startswith(\"sha256:\"))",
+            "-        self.assertNotIn(\"example\", binding)",
+            "-        self.assertEqual(binding, si.ua_binding(SYNTH_UA))",
+            "-        self.assertNotEqual(binding, si.ua_binding(SYNTH_UA + \"x\"))",
+            "+    def test_manifests_store_no_user_agent_value_or_hash(self):",
+            "+        self.assertFalse(hasattr(si, \"ua_binding\"))",
+            "+        self.assertEqual(si.USER_AGENT_RECORD,",
+            "+    def test_scrub_removes_legacy_bindings_without_touching_retrieval_facts(self):",
+            "+            self.assertEqual(si.scrub_user_agent_bindings(fw), 1)",
+            "+            self.assertNotIn(\"ua_binding\", after)",
+            "+            self.assertEqual(after[\"user_agent\"], si.USER_AGENT_RECORD)",
+            "+                self.assertEqual(after[key], legacy[key])",
+            "+            self.assertEqual(si.scrub_user_agent_bindings(fw), 0)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 364,
+      "ordinal": 1081,
+      "sha": "7387002a4c4a495a01113b628aa000cc4f755cca",
+      "files": [
+        {
+          "path": ".gitignore",
+          "patch_present": true,
+          "excerpt": [
+            "+research/fastlane/prereg/.*.tmp"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"authority_if_go\": \"SHADOW_PROVISIONAL paper only (D6 caps); never FORWARD_CONFIRMATION or real capital\"",
+            "+    \"alpha_min_annual\": 0.03,",
+            "+    \"authority_if_go\": \"SHADOW_PROVISIONAL paper only (D6 caps); never FORWARD_CONFIRMATION or real capital\",",
+            "+    \"holm_family_alpha\": 0.05",
+            "-    \"dsr\": \"Deflated Sharpe on discovery with N = trial-ledger trial count\",",
+            "+    \"dsr\": \"Deflated Sharpe on discovery with N = N_trials\",",
+            "+      \"power_holm_first_step_0p0167\": {",
+            "+      \"power_one_sided_0p05\": {"
+          ]
+        },
+        {
+          "path": "research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Status `DRAFT_NOT_SEALED`; `open_decisions` = []. Canonical sha256 of this draft: `sha256:b6954828f9d6ff77be4c2ae679717cdae435c9068a6da1ccc57b44e9f70120af`. Sealing requires flipping status to `FINAL_FOR_SEAL` by explicit decision, then `python3 scripts/fastlane.py seal-prereg --protocol research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.json`, the",
+            "+Status `DRAFT_NOT_SEALED`; `open_decisions` = []. Canonical sha256 of this draft: `sha256:726b0db2e74d619943e30a7ffb3e0371df9c2893d28d17cbe91dd5e9024b666e`. Sealing requires flipping status to `FINAL_FOR_SEAL` by explicit decision, then `python3 scripts/fastlane.py seal-prereg --protocol research/fastlane/QUANT_FASTLANE_HPIT_V1_PROTOCOL.json`, the",
+            "-## Variant grid (M = 21)",
+            "+## Variant grid (M = 22)",
+            "-| `OD_V10K_H5` | 7538.5 | 6608.4 | 5981.8 | 100.0 | 13.4 | 11.18 | 13.35 |",
+            "-| `OD_V10K_H20` | 7538.5 | 6608.4 | 5981.8 | 100.0 | 53.7 | 11.18 | 13.35 |",
+            "-| `OD_V10K_H60` | 7538.5 | 6608.4 | 5981.8 | 100.0 | 161.1 | 11.18 | 13.35 |",
+            "-| `OD_V100K_H5` | 2580.3 | 2762.4 | 2618.6 | 52.0 | 18.6 | 12.93 | 15.45 |",
+            "-| `OD_V100K_H20` | 2580.3 | 2762.4 | 2618.6 | 100.0 | 53.7 | 11.18 | 13.35 |",
+            "-| `OD_V100K_H60` | 2580.3 | 2762.4 | 2618.6 | 100.0 | 161.1 | 11.18 | 13.35 |",
+            "-| `OD_V1M_H20` | 500.2 | 626.0 | 601.2 | 47.7 | 77.8 | 13.23 | 15.81 |",
+            "-| `OD_V1M_H60` | 500.2 | 626.0 | 601.2 | 100.0 | 161.1 | 11.18 | 13.35 |",
+            "-| `CEO_CFO_V10K_H5` | 2090.2 | 2035.2 | 1912.8 | 38.0 | 21.8 | 14.14 | 16.88 |",
+            "-| `CEO_CFO_V10K_H20` | 2090.2 | 2035.2 | 1912.8 | 100.0 | 53.7 | 11.18 | 13.35 |"
+          ]
+        },
+        {
+          "path": "research/fastlane/census_v1.json",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/census_v1.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Coverage: 2006-01-03 → 2026-06-30, 341213 primary accessions (`research/fastlane/data/events_primary_v1.jsonl.gz`, sha256 `1113a2058e854e16…`).",
+            "+Coverage: 2006-01-03 → 2026-06-30, 360115 primary accessions (`research/fastlane/data/events_primary_v1.jsonl.gz`, sha256 `dc72010fefc2709b…`).",
+            "-Row exclusions (primary): exact_duplicate_of_earlier_accession 3247, footnote_exclusion 36012, remarks_exclusion 1550, security_title_not_common_equity 47195; footnote categories: conversion 683, ipo_underwritten 4733, plan_drip_fees 28368, private_placement 2228, remarks:conversion 11, remarks:ipo_underwritten 124, remarks:plan_drip_fees 1353, re",
+            "+Row exclusions (primary): exact_duplicate_of_earlier_accession 3312, footnote_exclusion 20680, remarks_exclusion 1598, security_title_not_common_equity 28356; footnote categories: conversion 328, ipo_underwritten 4406, plan_drip_fees 13839, private_placement 2107, remarks:conversion 52, remarks:ipo_underwritten 129, remarks:plan_drip_fees 1355, re",
+            "-| ALL_P | discovery | 13412.5 | 174362 | 10392 | 9441.5 | 3797.2 | 1031.3 | 28894 | 2/5 |",
+            "-| ALL_P | walk_forward | 10360.0 | 25900 | 3983 | 8025.2 | 3772.8 | 1146.8 | 4535 | 2/4 |",
+            "-| ALL_P | holdout | 9783.4 | 48917 | 5182 | 7564.6 | 3774.6 | 1139.0 | 7548 | 2/4 |",
+            "-| OD | discovery | 11118.1 | 144535 | 9673 | 7538.5 | 2580.3 | 500.2 | 26873 | 2/5 |",
+            "-| OD | walk_forward | 8737.6 | 21844 | 3682 | 6608.4 | 2762.4 | 626.0 | 4211 | 2/4 |",
+            "-| OD | holdout | 7912.2 | 39561 | 4793 | 5981.8 | 2618.6 | 601.2 | 6881 | 2/4 |",
+            "-| CEO_CFO | discovery | 3349.9 | 43549 | 6557 | 2090.2 | 744.4 | 123.7 | 3942 | 1/5 |",
+            "-| CEO_CFO | walk_forward | 2993.6 | 7484 | 1967 | 2035.2 | 786.8 | 153.6 | 754 | 2/4 |",
+            "-| CEO_CFO | holdout | 2807.8 | 14039 | 2906 | 1912.8 | 823.6 | 172.2 | 1276 | 2/4 |",
+            "-| OD_CLUSTER_10CD | discovery | 2067.2 | 26873 | 5941 | 1773.2 | 810.1 | 161.5 | 26873 | 2/5 |"
+          ]
+        },
+        {
+          "path": "research/fastlane/data/events_primary_v1.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fastlane/events_build_manifest_v1.json",
+          "patch_present": true,
+          "excerpt": [
+            "-  \"code_fingerprint\": \"sha256:9b4ce71cac7592dd95f1a4d00a4b0fd9b1a5adc7a409d23a77214e141685a7f4\",",
+            "+  \"code_fingerprint\": \"sha256:d48fbd9a83d33a0a6b38ab9a739687f34b20ea778e7684a02005cff6fc60ecba\",",
+            "-      \"primary_events\": 341213,",
+            "-      \"primary_transaction_rows\": 721560,",
+            "+      \"primary_events\": 360115,",
+            "+      \"primary_transaction_rows\": 755618,",
+            "-      \"exact_duplicate_of_earlier_accession\": 3247,",
+            "-      \"footnote_exclusion\": 36012,",
+            "-      \"remarks_exclusion\": 1550,",
+            "-      \"security_title_not_common_equity\": 47195",
+            "+      \"exact_duplicate_of_earlier_accession\": 3312,",
+            "+      \"footnote_exclusion\": 20680,",
+            "+      \"remarks_exclusion\": 1598,",
+            "+      \"security_title_not_common_equity\": 28356"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/events.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    return bool(_TITLE_INCLUDE_RE.search(norm)) and not _TITLE_EXCLUDE_RE.search(norm)",
+            "+        return False",
+            "+        return not _TITLE_EXCLUDE_NO_UNIT_RE.search(norm)",
+            "+    return not _TITLE_EXCLUDE_RE.search(norm)"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/firewall.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                pass"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/gitcheck.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import time",
+            "-def _git(root: Path, *args: str) -> subprocess.CompletedProcess:",
+            "+def _git(root: Path, *args: str, timeout: float = 120) -> subprocess.CompletedProcess:",
+            "-def verify_committed(repo_root: Path, path: Path, *, write_once: bool = True) -> CommittedFile:",
+            "-    \"\"\"Raise GitCheckFailed unless ``path`` satisfies checks (a)-(d).\"\"\"",
+            "+def assert_complete_clone(root: Path) -> None:",
+            "+        raise GitCheckFailed(\"(0) this clone is shallow, so an earlier commit touching the \"",
+            "+def remote_tips(root: Path, remote: str = DEFAULT_REMOTE, *,",
+            "+        return cached[1]",
+            "+        raise GitCheckFailed(f\"(c) remote {remote!r} advertises no branch\")",
+            "+    return tips",
+            "+def _ensure_local(root: Path, remote: str, sha: str, ref: str) -> bool:",
+            "+    if _git(root, \"cat-file\", \"-e\", f\"{sha}^{{commit}}\").returncode == 0:",
+            "+        return True"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/holdout.py",
+          "patch_present": true,
+          "excerpt": [
+            "-* its finalists must belong to the sealed grid and each must already have",
+            "+* every declared variant must already have a discovery trial record, and each",
+            "-        return {",
+            "+            pass",
+            "+        return out",
+            "+def n_trials_for_dsr(sealed: Mapping[str, Any], records: Sequence[Mapping[str, Any]]) -> int:",
+            "+    return max(declared, len(evaluations))",
+            "+        raise OutcomeAccessRefused(",
+            "+        raise HoldoutAlreadyConsumed(f\"{REQUEST_NAME} already exists; one look only\")",
+            "-        raise HoldoutAlreadyConsumed(f\"{REQUEST_NAME} already exists; one look only\")",
+            "-def verify_holdout_request(fw: Firewall, sealed: Mapping[str, Any], request_id: str | None,",
+            "+def verify_committed_request(fw: Firewall, sealed: Mapping[str, Any], seal_commit: str, *,",
+            "-        raise OutcomeAccessRefused(\"holdout access needs request_id, finalists and \"",
+            "+        raise OutcomeAccessRefused("
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/preregistration.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"go_criterion.alpha_min_annual\": 0.03,",
+            "+    \"go_criterion.holm_family_alpha\": 0.05,",
+            "+def _same(actual: Any, expected: Any) -> bool:",
+            "+        return type(actual) is type(expected) and actual == expected",
+            "+        return float(actual) == float(expected)",
+            "+        return (isinstance(actual, list) and len(actual) == len(expected)",
+            "+        return (isinstance(actual, dict) and set(actual) == set(expected)",
+            "+    return actual == expected",
+            "+            raise PreregInvalid(f\"{dotted} must hold exactly {DELISTING_CLASS_NAMES}\")",
+            "+def _anchor_seal(fw: Firewall, *, max_age_s: float) -> str:",
+            "+    from quant.fastlane.gitcheck import GitCheckFailed, verify_committed",
+            "+        return verify_committed(fw.repo_root, sealed_path(fw), write_once=True,",
+            "+        raise OutcomeAccessRefused(f\"seal is not anchored in git: {exc}\") from exc",
+            "-    from quant.fastlane.gitcheck import GitCheckFailed, verify_committed"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/prices.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    returns): ``derivation`` = VENDOR_DOCUMENTATION_ONLY and ``source`` cites the",
+            "+        raise ValueError(\"delisting map must be derived from vendor documentation only\")",
+            "+        raise ValueError(\"delisting map must cite the vendor documentation URL\")",
+            "+        raise ValueError(\"delisting map must record the documentation retrieval date\") from exc"
+          ]
+        },
+        {
+          "path": "src/quant/fastlane/protocol_draft.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import copy",
+            "-from quant.fastlane.preregistration import (BOOTSTRAP_SEED, SPLITS, STATUS_DRAFT,",
+            "+from quant.fastlane.preregistration import (BOOTSTRAP_SEED, FROZEN_SPREAD_FLOORS,",
+            "-            \"dsr\": \"Deflated Sharpe on discovery with N = trial-ledger trial count\",",
+            "+            \"dsr\": \"Deflated Sharpe on discovery with N = N_trials\",",
+            "+            \"alpha_min_annual\": 0.03,",
+            "+            \"holm_family_alpha\": 0.05,"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_events.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        self.assertEqual(kept, [\"1\", \"4\"])",
+            "-        self.assertEqual(counters.primary_exclusions[\"security_title_not_common_equity\"], 3)",
+            "+        self.assertEqual(kept, [\"1\", \"3\", \"4\", \"5\"])",
+            "+        self.assertEqual(counters.primary_exclusions[\"security_title_not_common_equity\"], 1)",
+            "+    def test_probe_p8_title_filter_explicit_includes_and_excludes(self):",
+            "+            self.assertTrue(ev.title_is_common_equity(title), title)",
+            "+            self.assertFalse(ev.title_is_common_equity(title), title)",
+            "+    def test_probe_p8_holdings_footnotes_are_never_scanned(self):",
+            "+        self.assertEqual([t[\"sk\"] for t in result.primary_events[0][\"transactions\"]], [\"1\", \"2\"])",
+            "+        self.assertEqual(counters.footnote_categories[\"plan_drip_fees\"], 1)",
+            "+        self.assertEqual(ev.row_footnote_ids({\"NATURE_OF_OWNERSHIP_FN\": \"F1\","
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_firewall_prereg.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        (self.root / \"README\").write_text(\"synthetic fast-lane test repository\\n\")",
+            "-    def publish(self):",
+            "+    def publish(self, force=False):",
+            "+    def head(self):",
+            "+        return git(self.root, \"rev-parse\", \"HEAD\").stdout.decode().strip()",
+            "-    def variants(self, n):",
+            "-        return [v[\"variant_id\"] for v in self.protocol[\"variants\"]][:n]",
+            "+    def variants(self, n=None):",
+            "+        return ids if n is None else ids[:n]",
+            "+    def screen_all(self):",
+            "+    def test_probe_n1_local_remote_tracking_ref_does_not_count_as_published(self):",
+            "+            with self.assertRaises(pr.OutcomeAccessRefused) as ctx:",
+            "+            self.assertIn(\"(c)\", str(ctx.exception))",
+            "+    def test_probe_n3_shallow_clone_is_refused_with_unshallow_advice(self):"
+          ]
+        },
+        {
+          "path": "tests/test_fastlane_prices_frictions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                    {**good, \"lineage\": \"OTHER\"}, {**good, \"derivation\": \"FITTED_ON_RETURNS\"},",
+            "+    def test_probe_p5v2_seed_changes_ties_only(self):",
+            "+        self.assertEqual(len(a), 100)",
+            "+        self.assertLess(len(a & b), 60)                     # ties re-drawn by the seed",
+            "+        uncontested = [ct.Entry(i, f\"{i:010d}\", (f\"x-{i}\",)) for i in range(50)]",
+            "+        self.assertEqual(ct.admit(uncontested, slots=100, horizon=20, seed=1),",
+            "+                         ct.admit(uncontested, slots=100, horizon=20, seed=2))"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 365,
+      "ordinal": 1082,
+      "sha": "a258d4b83e1133fa198583c391a546931dcc97a5",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Pour chaque question, le rapport suit le même déroulé : **Process → Info → Test → Conclusion → Recommandation**.",
+            "+Aujourd'hui, Quant a une architecture complète mais **0 fill**. La recherche est `BLOCKED` en attendant un panel d'actions sans biais de survivance. Les seules données sont 12 ETF très corrélés. Et le repo compte environ 190 fichiers de gouvernance et de handoff.",
+            "+**Process** : calculer, pour une stratégie, la durée d'observation nécessaire pour distinguer son Sharpe de zéro. Deux approches : la formule du t-stat et la Minimum Track Record Length de Bailey & López de Prado.",
+            "+**Test** (`exp_shiller_timing_power.py`) : années requises pour atteindre t = 2.",
+            "+Les edges « beta-like » à SR 0,3-0,5 (timing actions, momentum sectoriel) ne se valident **jamais** vite. On les prend pour la gestion du risque, sur la base de la littérature, pas comme preuve d'alpha.",
+            "+**Reco R1** : réorienter le Research Factory vers des **univers à grande breadth** (crypto perps, marchés de prédiction). Classer chaque hypothèse selon le temps de validation attendu, (2/SR)² divisé par le N effectif, avant de la tester.",
+            "+**Test** (`exp_etf_baselines.py`) :",
+            "+Le test vol-managed (`exp_vol_managed.py`, Moreira-Muir) donne :",
+            "+**Conclusion** : sur cet univers, **aucune stratégie ne bat le beta** de façon significative, et 11 essais imposent de corriger pour le multiple testing (Deflated Sharpe). Seules deux familles sont robustes, et ce sont des overlays de risque :",
+            "+**Reco R2** : garder le vol-targeting et le filtre de tendance comme **couche RISK/SIZE par défaut** dans le Desk. C'est un gain de drawdown prouvé, pas de l'alpha. Arrêter de chercher de l'alpha sur les 12 ETF.",
+            "+**Test** (`exp_shiller_timing_power.py`) : S&P 500 mensuel Shiller, 1871-2026, dividendes inclus.",
+            "+**Conclusion** : 150 ans de données sont gratuits et confirment la conclusion du §2. Le filtre de tendance améliore le SR et le drawdown dans les 5 ères, mais c'est une **assurance, pas un alpha**. Il sous-performe la plupart du temps.",
+            "+| 7 | Saisonnalité overnight du momentum, en overlay | Tout l'alpha momentum est overnight (Lou-Polk-Skouras) | Coûts. Notre test : overnight SPY seul = **−0,27 SR après coûts** | — |",
+            "+**Test sur les frais Kalshi** (formule publique 0,07·C·P·(1−P), maker = 25 % du taker) :"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# Sources et provenance",
+            "+",
+            "+## Datasets copiés dans ce dossier (récupérés le 2026-09-24 via raw.githubusercontent.com)",
+            "+",
+            "+## Littérature principale",
+            "+",
+            "+## Praticiens",
+            "+",
+            "+Note : certaines pages primaires étaient bloquées par le proxy ; ces chiffres viennent d'abstracts et de résultats de recherche, et doivent être vérifiés avant de servir de preuve de gouvernance.",
+            "+Le texte exact des 7 posts X n'a pas pu être récupéré (x.com et ses miroirs sont bloqués) ; leur contenu a été reconstitué et n'est pas vérifié.",
+            "+ed6a0faf1864d60161806b594b45a2642f6149f59b26b3d7b32c2ce38758dc6f  shiller_sp500_monthly.csv",
+            "+570e05630c9a5e7350d0c3dbe3acc58e793cb5248181ab0e949c121cc082fb83  vix_daily.csv"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_etf_baselines.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np",
+            "+COST=5e-4  # 5bp per unit turnover (ETF spread+slip, conservative for retail)",
+            "+def run(W,name):",
+            "+    net=gross-COST*to",
+            "+    return name,net,to",
+            "+def stats(net,to):",
+            "+    return dict(SR=round(sr,2),CAGR=f\"{cagr:.1%}\",MDD=f\"{mdd:.1%}\",SR_1st=round(s1,2),SR_2nd=round(s2,2),TO_yr=round(to.mean()*ann,1),t=round(sr*np.sqrt(len(net)/ann),2))",
+            "+hold=((k<=2)|(kl==0)).astype(float)   # return day t held if in window; weights set at t-1 -> shift -1",
+            "+for nm,s in [('SPY overnight only (2 trades/day)',on-2*COST/2),('SPY intraday only',intr-2*COST/2)]:"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_shiller_timing_power.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np, warnings; warnings.filterwarnings('ignore')",
+            "+def st(x):",
+            "+    return sr,mdd",
+            "+cost=0.001",
+            "+ 'SMA10 timing':sig_sma*r+(1-sig_sma)*cash_tb-cost*sig_sma.diff().abs(),",
+            "+ 'TSMOM12 timing':sig_ts*r+(1-sig_ts)*cash_tb-cost*sig_ts.diff().abs()}",
+            "+# Power: years needed to reject SR=0 at t=2 for true SR"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_vol_managed.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np",
+            "+COST=5e-4",
+            "+def ev(w,name):",
+            "+    w=w.reindex(r.index).ffill().clip(0,2); net=w.shift(1)*r-COST*w.diff().abs().shift(1)"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/shiller_sp500_monthly.csv",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/deep_research_2026-09-24/vix_daily.csv",
+          "patch_present": false,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 366,
+      "ordinal": 1083,
+      "sha": "76d85695ba48b28aa7e44331996027af38088078",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/exp_futures_trend_carry.py",
+          "patch_present": true,
+          "excerpt": [
+            "+# Causal: forecasts from data through day t, position held on t+1. Costs from spreadcosts.csv (half spread per unit traded).",
+            "+import pandas as pd, numpy as np, glob, os, sys, warnings; warnings.filterwarnings('ignore')",
+            "+sc=pd.read_csv(f'{ROOT}/csvconfig/spreadcosts.csv').set_index('Instrument').iloc[:,0]",
+            "+def mon(c): c=int(c)//100; return (c//100)*12+c%100",
+            "+    R[ins]=(d/s).clip(-15,15)                        # return of 1 unit of risk",
+            "+def norm(F):  # per-instrument causal scalar: forecast / expanding median |forecast| (robust to outliers), cap +-2",
+            "+    return (F/s).clip(-2,2)",
+            "+def port(F,name):",
+            "+    pnl=G-(pos.diff().abs()*Cc.fillna(Cc.stack().median())).fillna(0).where(G.notna())",
+            "+    n=pnl.notna().sum(axis=1); pr=pnl.sum(axis=1)/np.sqrt(n.clip(lower=1))  # equal risk, sqrt-N diversification scaling",
+            "+    gross=G.sum(axis=1)[n>=5]/np.sqrt(n[n>=5]); out['cost_drag_SR']=f(gross)-out['SR']",
+            "+    return name,out",
+            "+pnl=(G-(pos.diff().abs()*Cc.fillna(Cc.stack().median())).fillna(0).loc['2000':].where(G.notna()))",
+            "+ok=[c for c in pnl.columns if pnl[c].loc[:'2001'].notna().sum()>200]"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_sprt_kill_rule.py",
+          "patch_present": true,
+          "excerpt": [
+            "+# Wald SPRT on daily returns: H0 SR=0 vs H1 SR=target (annual), alpha=beta=5%. Monte Carlo, fat tails (t, df=4).",
+            "+import numpy as np",
+            "+def run(true_sr,h1_sr,days=252*10,n=2000):",
+            "+        x=rng.standard_t(4,days)/np.sqrt(2)+true_sr/np.sqrt(252)   # unit-variance daily returns",
+            "+    return np.median(d)/21, np.percentile(d,90)/21, acc"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 367,
+      "ordinal": 1084,
+      "sha": "0479313a647b4cdf229e9667004e1444bf7e3493",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/exp_futures_min_capital.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import pandas as pd, numpy as np, glob, os, sys"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_pm_btc_lag.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Does Polymarket 'BTC Up or Down' lag Binance? Tests the X-post 'latency arbitrage' claim on real order books.",
+            "+Model (causal): P(Up) = Phi( ln(S_t/S_open) / (sigma*sqrt(tau)) ), sigma from trailing 30 min of Binance 1s returns.",
+            "+import pandas as pd, numpy as np, json, glob, os, sys",
+            "+from math import erf, sqrt, log",
+            "+def book_grid(f,t0,t1):",
+            "+    return out",
+            "+# 1) Information test: Brier of market mid vs model vs blend, and does model add info beyond mid? (per-market clustered)",
+            "+# 2) Trading test",
+            "+        pnl=[]",
+            "+            if c: pnl.append(min(c)[1])",
+            "+        pnl=np.array(pnl)",
+            "+        res.append(dict(latency_s=L,threshold=th,n=len(pnl),ret_per_usd=pnl.mean() if len(pnl) else np.nan,",
+            "+                        t=pnl.mean()/pnl.std()*np.sqrt(len(pnl)) if len(pnl)>2 else np.nan,hit=(pnl>0).mean() if len(pnl) else np.nan))"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_pm_favorite_longshot.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Favorite-longshot / calibration test on public GitHub-mirrored prediction-market and sports-odds data.",
+            "+Fees: Kalshi-style taker 0.07*P*(1-P) per contract, maker 25% of that. Return per $ staked = (payout - P - fee)/(P + fee).",
+            "+import json, os, numpy as np, pandas as pd",
+            "+def fee(p, maker=False):",
+            "+    return f * 0.25 if maker else f",
+            "+def expand(df, pcol, ycol, cl, hours):",
+            "+    out = pd.concat([a, b]); return out[(out.p > 0.005) & (out.p < 0.995)].dropna()",
+            "+def ret(x, px_col='p', maker=False, extra=0.0):",
+            "+    return (x.y - P - f) / (P + f)",
+            "+def clt(r, cl):",
+            "+    return m, (m / (s / np.sqrt(n)) if n > 1 and s > 0 else np.nan), n",
+            "+def table(x, label):",
+            "+def strat(x, label, px='p', extra=0.0):",
+            "+    print(f\"\\n### {label}: buy-and-hold to resolution (return per $ staked, net of fee)\")"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_pm_favorite_longshot.results.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+### A Polymarket 1h (mid quote): buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### A Polymarket 1h (mid + 1c half-spread): buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### A Polymarket 24h (mid quote): buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### A Polymarket 24h (mid + 1c half-spread): buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### A Polymarket 168h (mid quote): buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### A Polymarket 168h (mid + 1c half-spread): buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### B Polymarket p_1d: buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### B Polymarket p_7d: buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### B Polymarket p_30d: buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### C executable ask 1.0h: buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+### C executable ask 6.0h: buy-and-hold to resolution (return per $ staked, net of fee)",
+            "+Bet365 by season: longshot(<0.2) vs favorite(>0.65) mean return",
+            "+/tmp/claude-0/-home-user-Quant-Trade/d2846cea-5e9b-54a8-9c49-75ba0ab48fd0/scratchpad/pm/flb_test.py:126: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented fram",
+            "+/tmp/claude-0/-home-user-Quant-Trade/d2846cea-5e9b-54a8-9c49-75ba0ab48fd0/scratchpad/pm/flb_test.py:126: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented fram"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 368,
+      "ordinal": 1085,
+      "sha": "f2be3aa6d37af3ae84f2a662f301e42dbcdffe7e",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/exp_pm_btc_lag.py",
+          "patch_present": true,
+          "excerpt": [
+            "+print('median $ return per trade vs mean (skew check):',round(T.r.median(),3),round(T.r.mean(),3))"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 369,
+      "ordinal": 1086,
+      "sha": "68a95ffbfd05f4b1b6b473e9de4682c3688ed4e2",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Pour chaque question, le rapport suit le même déroulé : **Process → Info → Test → Conclusion → Recommandation**.",
+            "+Chaque question suit le même déroulé : **Process → Info → Test → Conclusion → Recommandation**.",
+            "-Aujourd'hui, Quant a une architecture complète mais **0 fill**. La recherche est `BLOCKED` en attendant un panel d'actions sans biais de survivance. Les seules données sont 12 ETF très corrélés. Et le repo compte environ 190 fichiers de gouvernance et de handoff.",
+            "+Tous les tests sont reproductibles avec les scripts `exp_*.py` de ce dossier. Au total, **environ 140 configurations ont été testées**, et ce nombre sert à ajuster le seuil de significativité (correction pour tests multiples).",
+            "-**Process** : calculer, pour une stratégie, la durée d'observation nécessaire pour distinguer son Sharpe de zéro. Deux approches : la formule du t-stat et la Minimum Track Record Length de Bailey & López de Prado.",
+            "-**Test** (`exp_shiller_timing_power.py`) : années requises pour atteindre t = 2.",
+            "-Les edges « beta-like » à SR 0,3-0,5 (timing actions, momentum sectoriel) ne se valident **jamais** vite. On les prend pour la gestion du risque, sur la base de la littérature, pas comme preuve d'alpha.",
+            "-**Reco R1** : réorienter le Research Factory vers des **univers à grande breadth** (crypto perps, marchés de prédiction). Classer chaque hypothèse selon le temps de validation attendu, (2/SR)² divisé par le N effectif, avant de la tester.",
+            "+1. **La vitesse d'apprentissage dépend du Sharpe et du nombre de paris indépendants, pas de la patience.** Pour prouver une stratégie, il faut environ (2/SR)² années d'observation. En shadow, un test séquentiel (SPRT) tranche en **3 mois pour une stratégie à SR 4**, 13 mois pour SR 2, et 4 ans pour SR 1.",
+            "+3. **Sur 190 futures, trend + carry donne un SR de 1,28 (t = 8,7), positif dans chaque période depuis 1980.** Le Sharpe monte avec le nombre d'instruments : 0,29 avec 1 instrument, 0,75 avec 40. C'est l'edge le mieux prouvé. Il faut environ 150 à 300 k$ pour le trader réellement.",
+            "+6. **Le carry crypto s'est effondré.** Le funding BTC est passé de 20 %/an (2021) à 3 % (2025), puis 1 % (2026), sous le taux sans risque stablecoin ou T-bill d'environ 4 %. Le carry cross-sectionnel sur altcoins perd de l'argent après coûts.",
+            "+9. **Le vol-targeting divise le drawdown par deux** sur SPY (−34 % → −18 %) avec un Sharpe au moins égal. C'est la couche RISK/SIZE par défaut.",
+            "+**Process** : calculer la puissance statistique, puis simuler un test séquentiel SPRT en Monte Carlo avec des queues épaisses (t de Student à 4 degrés de liberté).",
+            "-**Test** (`exp_etf_baselines.py`) :"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+",
+            "+## Lab v2 : datasets tiers (clonés, non vendorisés ; vérifier la licence de chaque dépôt)"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_crypto_carry_decomp.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import sys; sys.path.insert(0,'.')",
+            "+from crypto_edges import *",
+            "+print('ann funding %.1f%% basis %.1f%% turnover/yr %.1f cost %.1f%% (per unit notional)'%(sum(fu)/n*100,sum(ba)/n*100,sum(to)/n,sum(to)/n*0.00305*100))"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_crypto_edges.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Crypto structural-edge tests (paper research only).",
+            "+import glob, os, sys",
+            "+import numpy as np",
+            "+import pandas as pd",
+            "+def stats(r, per_year, label, extra=None):",
+            "+        return",
+            "+    row = dict(test=label, start=r.index[0].date(), end=r.index[-1].date(), ann_ret=mu * per_year, SR=sr, t=t,",
+            "+def test_btc_carry():",
+            "+    df[\"pnl_next\"] = df.f.shift(-1) - (df.prem.shift(-1) - df.prem)",
+            "+    switch_cost = perp_leg + spot_leg",
+            "+        cost = pos.diff().abs().fillna(pos.iloc[0]) * switch_cost",
+            "+        r8 = (pos * df.pnl_next - cost) / CAP",
+            "+def load_bybit():",
+            "+    return perp, spot, fund, turn, mp"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_crypto_edges.results.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+test,start,end,ann_ret,SR,t,MDD,SR2025,ann2025,by_year,time_in,switches",
+            "+E Bybit perps mom7d long-leg minus EW (gross of costs),2023-01-30,2025-05-12,0.6156402885239407,1.0295199204185088,1.5639530289070014,-0.4121666473060239,0.6157101334494849,0.3836784893481068,2023:15%/0.3 2024:112%/1.8 2025:38%/0.6,,",
+            "+E Bybit perps rev7d long-leg minus EW (gross of costs),2023-01-30,2025-05-12,0.02170426232800759,0.04224671328380457,0.06417736450860806,-0.7230696655141994,-3.3770506798503868,-1.94025063231795,2023:68%/1.3 2024:13%/0.3 2025:-194%/-3.4,,",
+            "+E Bybit perps mom28d long-leg minus EW (gross of costs),2023-02-06,2025-05-12,0.2591371180411401,0.36175151813047046,0.5472454649545779,-0.4510514077090142,-0.19567086499054137,-0.14308267840605732,2023:41%/0.7 2024:27%/0.3 2025:-14%/-0.2,,",
+            "+E Bybit perps lowfund7d long-leg minus EW (gross of costs),2023-01-30,2025-05-12,-0.2934331870922062,-0.5885792557615506,-0.8941160744377924,-0.646783883473858,-0.41117775889328506,-0.2733081854639939,2023:-93%/-2.6 2024:27%/0.5 2025:-27%/-0.4,,",
+            "+C HL perps mom7d long-leg minus EW (gross of costs),2023-07-03,2026-02-23,-0.03562433287519075,-0.08359221666485864,-0.13666948884959582,-0.6446181053340401,1.0995039352297706,0.4138186192965707,2023:-71%/-1.7 2024:-42%/-0.9 2025:41%/1.1 2026:179%/3.7,,",
+            "+C HL perps rev7d long-leg minus EW (gross of costs),2023-07-03,2026-02-23,-0.023596807522280605,-0.05473796165578696,-0.08949408854843925,-0.6893241421157865,-1.9147962129208236,-0.7088868572111796,2023:86%/1.6 2024:23%/0.6 2025:-71%/-1.9 2026:-12%/-0.3,,",
+            "+C HL perps mom28d long-leg minus EW (gross of costs),2023-07-10,2026-02-23,0.08993504261713695,0.21813454601830332,0.35535491096909444,-0.3988219239752857,0.4575609916768064,0.1639445449156239,2023:43%/1.4 2024:3%/0.1 2025:16%/0.5 2026:-107%/-3.1,,",
+            "+C HL perps lowfund7d long-leg minus EW (gross of costs),2023-07-03,2026-02-23,0.09572223240363753,0.28238023999650264,0.46167890506212916,-0.5216015981715496,0.4488772804445745,0.16279954454989948,2023:9%/0.3 2024:8%/0.2 2025:16%/0.4 2026:-21%/-0.7,,",
+            "+D Binance spot mom7d long-leg minus EW (gross of costs),2018-06-25,2021-02-15,0.3959656584390241,0.7241733712905818,1.1839906685281072,-0.3659866654431887,,,2018:34%/0.6 2019:15%/0.3 2020:56%/1.1 2021:129%/1.1,,",
+            "+D Binance spot rev7d long-leg minus EW (gross of costs),2018-06-25,2021-02-15,-0.3063911252806436,-0.6684012971604457,-1.0928058529129494,-0.7649087425076958,,,2018:30%/0.4 2019:3%/0.1 2020:-64%/-1.6 2021:-277%/-4.8,,",
+            "+D Binance spot mom28d long-leg minus EW (gross of costs),2018-07-02,2021-02-15,0.36261712732163415,0.64313819828467,1.0477126221588766,-0.4310324918584021,,,2018:-52%/-1.1 2019:43%/1.2 2020:119%/1.8 2021:-286%/-2.6,,"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_equity_factor_lab.SHA256SUMS",
+          "patch_present": true,
+          "excerpt": [
+            "+937b8007adecf6198cd2dd27cdd55d82ba3007f223b09082bdf1bbf3e2032b87  ff/49_Industry_Portfolios.CSV",
+            "+8363599b0cb406e98a020aa163ead836a096473b16091c84e0b3cca3a7a46444  ff/F-F_LT_Reversal_Factor.CSV",
+            "+8eea13c01207cb73bd3a39ee8682020462165217df958be9f23516d66b52507f  ff/F-F_Momentum_Factor.CSV",
+            "+71cb50a82e7e2f3366f7dacf4deb335cc0a80ef7b91657388f656f1ffef745ec  ff/F-F_Momentum_Factor_daily.CSV",
+            "+601888e9e2a639f8136569d7f56423e762fca14eca8bb0c481c511ef607b3fab  ff/F-F_Research_Data_5_Factors_2x3.CSV",
+            "+5b9305554a743845acc420a84cdb60e6fa11df10153578529024b4740cbfefe9  ff/F-F_Research_Data_5_Factors_2x3_daily.CSV",
+            "+204e9e4dd7d1d05d13221bf7fb25784e8a736c61733e23e09ae0634aa99e8998  ff/F-F_Research_Data_Factors.CSV",
+            "+d605fea3000ad0c2e519ec2dff533dba6047d483ac04d3862df2a6b82a3c9703  ff/F-F_Research_Data_Factors_daily.CSV",
+            "+31601016006fb87052e19fb5589de70091e976e0670071d1793c019287f06f79  ff/F-F_ST_Reversal_Factor.CSV",
+            "+6f55cab0ad967e1c431dcaca89500d8ee390bbbc18cc84e1414811635509dbde  aqrx/data/aqr_raw/Betting_Against_Beta/Betting-Against-Beta-Equity-Factors-Monthly.xlsx",
+            "+b660025cafe439d1d7ea282e37caab0426a25a0c14330a0914e1c01f549023c1  aqrx/data/aqr_raw/Betting_Against_Beta/Betting-Against-Beta-Original-Paper-Data.xlsx",
+            "+92ed77ab2b1398b542b3eb325951f7795b8668c5977991c17ae12450c605e586  aqrx/data/aqr_raw/Betting_Against_Beta/Betting-Against-Beta-Equity-Factors-Daily.xlsx",
+            "+6917124f76c068fac7f79a868b62ab9dab74a7b55d2285f71f34047d11220913  aqrx/data/aqr_raw/HML_Details/The-Devil-in-HMLs-Details-Factors-Monthly.xlsx",
+            "+afa1172cb91d84dbda2b562018930bf9c48a930ecdbcc7e24ad4e88d2ea1d79a  aqrx/data/aqr_raw/HML_Details/The-Devil-in-HMLs-Details-Factors-Daily.xlsx"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_equity_factor_lab.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Everything causal: signals at t use returns through t-1 only. Trial counter printed at end.",
+            "+import os, io, re, sys",
+            "+import numpy as np, pandas as pd",
+            "+def trial(name):",
+            "+def read_ff(fname, section=0):",
+            "+    blocks, cur, hdr = [], None, None",
+            "+            blocks.append((hdr, cur))",
+            "+    hdr, rows = blocks[section]",
+            "+    return df",
+            "+def read_aqr(path, sheet, col=\"USA\"):",
+            "+    return s.dropna()",
+            "+def nw_t(x, lags=6):",
+            "+    return x.mean() / np.sqrt(v / n)",
+            "+def stats(r, ppy=12):"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_equity_factor_lab.results.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+DECADE SHARPE (annualised)",
+            "+(B) VOL-MANAGED f*c/RV_{t-1}; alpha vs unmanaged, SR diff; expanding c (causal)",
+            "+  FF_Mkt-RF  full  capNone c 0 SR unm  0.41 -> vm  0.45  alpha   4.87%/yr t  2.04  max lev  17.4x",
+            "+  FF_Mkt-RF  2000  capNone c 0 SR unm  0.46 -> vm  0.47  alpha   2.53%/yr t  0.98  max lev   5.9x",
+            "+  FF_SMB     full  capNone c 0 SR unm  0.26 -> vm  0.14  alpha  -0.19%/yr t -0.15  max lev  11.5x",
+            "+  FF_SMB     2000  capNone c 0 SR unm  0.25 -> vm  0.10  alpha  -0.44%/yr t -0.59  max lev   2.7x",
+            "+  FF_HML     full  capNone c 0 SR unm  0.34 -> vm  0.35  alpha   2.88%/yr t  1.80  max lev  16.0x",
+            "+  FF_HML     2000  capNone c 0 SR unm  0.14 -> vm  0.11  alpha   0.39%/yr t  0.15  max lev   7.3x",
+            "+  FF_MOM     full  capNone c 0 SR unm  0.44 -> vm  0.75  alpha  13.44%/yr t  4.89  max lev  24.8x",
+            "+  FF_MOM     2000  capNone c 0 SR unm  0.11 -> vm  0.51  alpha   3.41%/yr t  2.78  max lev   6.9x",
+            "+  FF_RMW     full  capNone c 0 SR unm  0.44 -> vm  0.57  alpha   1.43%/yr t  2.57  max lev   5.4x",
+            "+  FF_RMW     2000  capNone c 0 SR unm  0.51 -> vm  0.37  alpha   0.35%/yr t  0.44  max lev   5.1x",
+            "+  FF_CMA     full  capNone c 0 SR unm  0.47 -> vm  0.36  alpha   0.22%/yr t  0.37  max lev   8.7x",
+            "+  FF_CMA     2000  capNone c 0 SR unm  0.43 -> vm  0.08  alpha  -1.13%/yr t -1.24  max lev   4.9x"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 370,
+      "ordinal": 1087,
+      "sha": "3aaa08e1b5c59a52fddefd7601e0a4d92695fe35",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "-3. **Sur 190 futures, trend + carry donne un SR de 1,28 (t = 8,7), positif dans chaque période depuis 1980.** Le Sharpe monte avec le nombre d'instruments : 0,29 avec 1 instrument, 0,75 avec 40. C'est l'edge le mieux prouvé. Il faut environ 150 à 300 k$ pour le trader réellement.",
+            "+3. **Sur 190 futures, trend + carry donne un SR de 1,06 (t = 6,9), positif dans chaque période depuis 1980** (après spread, commissions et rolls, SR hebdomadaire). Le Sharpe monte avec le nombre d'instruments : 0,22 avec 1 instrument, 0,65 avec 40. C'est l'edge le mieux prouvé. Il faut environ 100 k$ pour 5 classes d'actifs.",
+            "-9. **Le vol-targeting divise le drawdown par deux** sur SPY (−34 % → −18 %) avec un Sharpe au moins égal. C'est la couche RISK/SIZE par défaut.",
+            "+9. **Le vol-targeting divise le drawdown par deux** sur SPY (−34 % → −16 %) **sans gain de Sharpe** (0,90 contre 0,89, cible causale). C'est un outil de risque, la couche RISK/SIZE par défaut.",
+            "+Limite : le test suppose σ connu. Si la volatilité réelle vaut 1,5 fois l'hypothèse, les faux positifs montent à 17-20 %. Il faut un t-SPRT.",
+            "+Un agent indépendant a relu les tests et trouvé 21 problèmes. Les corrections principales :",
+            "+| Cible de vol-management fixée avec les données futures | Médiane expanding (causale) | SR : 1,01 → 0,90 ; le gain de drawdown reste |"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_etf_baselines.py",
+          "patch_present": true,
+          "excerpt": [
+            "-for nm,s in [('SPY overnight only (2 trades/day)',on-2*COST/2),('SPY intraday only',intr-2*COST/2)]:",
+            "+for nm,s in [('SPY overnight only (2 trades/day)',on-2*COST),('SPY intraday only',intr-2*COST)]:"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_futures_min_capital.py",
+          "patch_present": true,
+          "excerpt": [
+            "+# KNOWN LIMITS (adversarial review): currency not converted (e.g. JPY contracts inflate N=40), unadjusted-price vol",
+            "+# includes roll jumps, IDM=2.5 too high for small N. Review-corrected estimates: N=5 ~ $103k, N=40 ~ $3.8M."
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_futures_trend_carry.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    pnl=G-(pos.diff().abs()*Cc.fillna(Cc.stack().median())).fillna(0).where(G.notna())",
+            "+    pnl=G-(pos.diff().abs()*cc).fillna(0).where(G.notna())-(8/256*pos.abs()*cc).fillna(0).where(G.notna())  # + ~4 rolls/yr x 2 legs",
+            "-pnl=(G-(pos.diff().abs()*Cc.fillna(Cc.stack().median())).fillna(0).loc['2000':].where(G.notna()))",
+            "+cc=Cc.fillna(Cc.stack().median()); pnl=(G-((pos.diff().abs()+8/256*pos.abs())*cc).fillna(0).loc['2000':].where(G.notna()))"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_sprt_kill_rule.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    return np.median(d)/21, np.percentile(d,90)/21, acc",
+            "+    return np.median(d)/21, np.percentile(d,90)/21, acc, und"
+          ]
+        },
+        {
+          "path": "research/deep_research_2026-09-24/exp_vol_managed.py",
+          "patch_present": true,
+          "excerpt": [
+            "+rv=r.rolling(21).std()*np.sqrt(252); tv=rv.expanding(252).median()   # causal target (full-sample median was look-ahead)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 371,
+      "ordinal": 1088,
+      "sha": "a75b084a84f21a34284de4d61e3acc09b8f77fd8",
+      "files": [
+        {
+          "path": "research/deep_research_2026-09-24/IMPLEMENTATION_MAP.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Registre des essais par dataset | `factory/strategies.py:117` | Il n'existe pas de compteur global pour le Deflated Sharpe. |",
+            "+| # | Plane | Fichier | Changement | Test d'acceptation |",
+            "+| 1.3 | Factory | `factory/signals.py` | `StrategySpec.family = \"ts_trend_carry\"`. `weights_for` dispatche selon la famille : EWMAC 16/32/64 + carry, normalisés par instrument de façon causale, bornés à ±2. | Test d'équivalence : les rendements Factory = ceux de `exp_futures_trend_carry.py` à 1e-9 près sur un échantillon fixe. |",
+            "+| 1.4 | Factory | `factory/evaluate.py` | Falsification **par famille** : pour `ts_trend_carry`, le test beta < 0,15 est remplacé par « SR du signal démoyenné > 0 » (test du beta obligataire), plus SR positif sur 4 sous-périodes et coûts incluant commissions et rolls. | La stratégie `always_long` est rejetée ; trend + carry passe. |",
+            "+| 1.8 | Desk VET | `desk/desk.py` | **Hurdle** : si le rendement net attendu est inférieur au taux sans risque, `NO_TRADE`. | Un ticket `NO_TRADE` est créé quand le carry < hurdle. |",
+            "+| # | Plane | Fichier | Changement | Test |",
+            "+| 2.2 | Factory | `factory/strategies.py` | Registre **global** des essais (140 déjà faits en lab) alimentant le Deflated Sharpe. | Le seuil t monte avec le nombre global d'essais. |",
+            "+2. Décider d'acheter des données actions sans biais de survivance (CRSP, Norgate ou Sharadar)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 372,
+      "ordinal": 1089,
+      "sha": "c124c3b7d14331d07681b3950ed608866651fb43",
+      "files": [
+        {
+          "path": "CHIEF_BRIEF.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - caveat: returns are in each contract's local currency; P&L currency translation (second order for a margined futures position) is not modelled",
+            "+  - caveat: index excludes collateral interest: every return is an excess return over cash",
+            "+  - caveat: roll costs use the repository's current spread and commission estimates for the whole history, which likely understates early-2000s costs"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/futures_excess_return_daily.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/futures_excess_return_daily.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"adapter\": \"pysystemtrade_futures_excess_return\",",
+            "+    \"returns are in each contract's local currency; P&L currency translation (second order for a margined futures position) is not modelled\",",
+            "+    \"index excludes collateral interest: every return is an excess return over cash\",",
+            "+    \"roll costs use the repository's current spread and commission estimates for the whole history, which likely understates early-2000s costs\",",
+            "+  \"dataset_id\": \"futures_excess_return_daily\",",
+            "+  \"path\": \"data/datasets/futures_excess_return_daily.csv.gz\",",
+            "+    \"derivation\": \"excess-return index per instrument: back-adjusted daily change divided by the held contract's previous price, minus two half-spreads and two commissions on each roll (see quant.dataplane.futures)\",",
+            "+    \"information_available_at\": \"the close of the dated session\",",
+            "+    \"passed\": true,"
+          ]
+        },
+        {
+          "path": "scripts/quant.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        from quant.dataplane.futures import FUTURES_DATASET, FUTURES_UNIVERSE"
+          ]
+        },
+        {
+          "path": "src/quant/book/ledger.py",
+          "patch_present": true,
+          "excerpt": [
+            "+                 # Cumulative economic P&L per strategy sleeve (realised +",
+            "+                 # unrealised - costs). Differences give the sleeve's own daily",
+            "+                 # P&L, which the Learning plane tests sequentially.",
+            "+                 \"sleeve_pnl\": self.sleeve_pnl()}",
+            "+    def sleeve_pnl(self) -> dict[str, float]:",
+            "+            unrealized = sum(position.unrealized_pnl",
+            "+            out[strategy] = (bucket.get(\"realized_pnl\", 0.0) + unrealized",
+            "+                             - bucket.get(\"costs\", 0.0))",
+            "+        return out",
+            "+    def sleeve_returns(self, strategy_id: str, since: str | None = None) -> list[tuple[str, float]]:",
+            "+            pnl = (point.get(\"sleeve_pnl\") or {}).get(strategy_id)",
+            "+            if pnl is None:",
+            "+                out.append((point[\"date\"], (pnl - previous[0]) / previous[1]))",
+            "+            previous = (pnl, float(point[\"nav\"]))"
+          ]
+        },
+        {
+          "path": "src/quant/clock.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from .desk.profiles import profile_for  # noqa: E402",
+            "+from .learning.sequential import alternative_sharpe, sequential_test  # noqa: E402",
+            "+            from .dataplane.ingest import register_committed_snapshots",
+            "+            return []  # the ranked legacy map describes the equity instance only",
+            "+            return cached[1]",
+            "-            return None",
+            "-        return self.strategies.verify_research_cohort(self.dataset_id, rows)",
+            "+        return status",
+            "+    def _review_live_evidence(self, mark_date: str) -> list[dict[str, Any]]:",
+            "+        \"\"\"Monthly sequential test of every sleeve's own shadow P&L.",
+            "+        Evidence drives the lifecycle: a tradable strategy whose live returns",
+            "+        decisively accept the shrunk validated Sharpe is promoted, one whose",
+            "+        returns decisively reject it is demoted (ACTIVE_SHADOW -> DECAYING) or",
+            "+        have no capital authority to lose or gain. The test restarts after"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/futures.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Futures excess-return panel built from a pinned pysystemtrade data snapshot.",
+            "+feeding it back-adjusted levels would make notional, gross exposure and returns",
+            "+all wrong. Instead each instrument becomes a fully collateralised excess-return",
+            "+``r_t = (A_t - A_{t-1}) / P_{t-1} - roll_cost_t``    ``X_t = X_{t-1} * (1 + r_t)``",
+            "+``roll_cost`` charges two half-spreads plus two commissions whenever the held",
+            "+contract changes. ``X`` is positive, its percentage move is the economic return",
+            "+exactly what the existing Book, RISK and research code already assume.",
+            "+The excess return excludes the collateral yield, so strategy returns over this",
+            "+panel are returns in excess of cash. That is the hurdle the Research Factory",
+            "+from __future__ import annotations",
+            "+import csv",
+            "+import hashlib",
+            "+import subprocess",
+            "+from pathlib import Path"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/ingest.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from .futures import (FUTURES_DATASET, FUTURES_UNIVERSE, build_futures_panel,",
+            "+def ingest_futures_panel(paths: QuantPaths, registry: DatasetRegistry, log: EventLog,",
+            "+    \"\"\"Derive and register the futures excess-return panel.",
+            "+            raise DataUnavailable(f\"pysystemtrade source unavailable: {exc}\") from exc",
+            "+        adapter=\"pysystemtrade_futures_excess_return\",",
+            "+            \"information_available_at\": \"the close of the dated session\",",
+            "+    return registered"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/panel.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import gzip",
+            "+import io",
+            "+                return cls(list(csv.DictReader(handle)))",
+            "+    def feature(self, date: str, symbol: str, name: str) -> float | None:",
+            "+        return self.features.get((date, symbol), {}).get(name)"
+          ]
+        },
+        {
+          "path": "src/quant/desk/profiles.py",
+          "patch_present": true,
+          "excerpt": [
+            "+strategy the research validated. Both profiles keep the drawdown throttle,",
+            "+drawdown halt and NAV floor unchanged.",
+            "+from __future__ import annotations",
+            "+from dataclasses import dataclass",
+            "+from .execution import ExecutionModel",
+            "+from .risk import RiskLimits",
+            "+FUTURES_DATASET = \"futures_excess_return_daily\"",
+            "+def profile_for(dataset_id: str) -> DeskProfile:",
+            "+    return FUTURES_PROFILE if dataset_id == FUTURES_DATASET else DEFAULT_PROFILE"
+          ]
+        },
+        {
+          "path": "src/quant/factory/evaluate.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .signals import StrategySpec, should_rebalance, weights_for",
+            "+from .signals import TIME_SERIES_FAMILIES, StrategySpec, should_rebalance, weights_for",
+            "+def _sharpe(values: list[float]) -> float:",
+            "+        return 0.0",
+            "+    return statistics.fmean(values) / deviation * math.sqrt(TRADING_DAYS) if deviation else 0.0",
+            "-    \"\"\"Try to kill the result. ``passed`` means every declared attempt failed.\"\"\"",
+            "+    \"\"\"Try to kill the result. ``passed`` means every declared attempt failed.",
+            "+    directional by construction, so neutrality is the wrong test; instead they",
+            "+    baseline_sharpe = None",
+            "+            raise ValueError(\"time-series falsification requires baseline rows\")",
+            "+        baseline_sharpe = _sharpe([row[\"net_return\"] for row in baseline_rows])",
+            "+        exposure_tests = {",
+            "+            \"sharpe_exceeds_long_only_risk_parity\": _sharpe(net) > baseline_sharpe,",
+            "+        exposure_tests = {\"market_beta_below_0_15\": abs(summary[\"market_beta\"]) < 0.15}"
+          ]
+        },
+        {
+          "path": "src/quant/factory/lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .signals import StrategySpec",
+            "+from .signals import BASELINE_FAMILY, TREND_FAMILY, StrategySpec",
+            "+#: Dataset served by the futures lanes (kept literal to avoid a Data-Plane import).",
+            "+FUTURES_DATASET = \"futures_excess_return_daily\"",
+            "+#: One-way research cost for liquid futures, per unit of notional traded. The",
+            "+#: futures desk execution model lands under it (see ``profiles``); roll costs",
+            "+#: are already charged inside the excess-return index.",
+            "+FUTURES_COST_BPS = 4.0",
+            "+#: charged to the multiple-testing budget so the lab's look at the data is not",
+            "+def _ts_spec(universe: list[str], dataset_id: str, trend: float, carry: float,",
+            "+    return StrategySpec(family=family, universe=universe, lookback_days=256, direction=1,",
+            "+                        holding_days=5, no_trade_band=0.10, dataset_id=dataset_id,",
+            "+def baseline_spec(spec: StrategySpec) -> StrategySpec:",
+            "+    return _ts_spec(spec.universe, spec.dataset_id, 0.0, 0.0, family=BASELINE_FAMILY)"
+          ]
+        },
+        {
+          "path": "src/quant/factory/signals.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            return (f\"{self.family}_t{self.trend_weight:g}_c{self.carry_weight:g}\"",
+            "+                    f\"_v{self.vol_target:g}_h{self.holding_days}_b{self.no_trade_band:g}\")",
+            "+        return time_series_weights(panel, spec, asof)",
+            "+def _series(panel: PricePanel, symbol: str) -> dict[str, tuple[float, float, float | None]]:",
+            "+    One causal pass: each value at session ``i`` is computed from sessions",
+            "+        return cached  # type: ignore[return-value]",
+            "+    return out",
+            "+def time_series_forecasts(panel: PricePanel, spec: StrategySpec,",
+            "+    return result",
+            "+def time_series_weights(panel: PricePanel, spec: StrategySpec, asof: str) -> dict[str, float]:",
+            "+        return {}",
+            "+    return weights"
+          ]
+        },
+        {
+          "path": "src/quant/factory/workers.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .lanes import BENCHMARK, COST_BPS, WINDOWS, lane_definitions  # noqa: E402",
+            "-from .signals import StrategySpec  # noqa: E402",
+            "+from .lanes import BENCHMARK, COST_BPS, WINDOWS, baseline_spec, lane_definitions  # noqa: E402",
+            "+from .signals import TIME_SERIES_FAMILIES, StrategySpec  # noqa: E402",
+            "+    cost_bps = definition.get(\"cost_bps\", COST_BPS)",
+            "-                             \"cost_bps_one_way\": COST_BPS,",
+            "+                             \"cost_bps_one_way\": cost_bps,",
+            "-        rows = walk_forward(visible, spec, discovery, COST_BPS)",
+            "-        summary = summarize(rows, visible, BENCHMARK, COST_BPS)",
+            "+        rows = walk_forward(visible, spec, discovery, cost_bps)",
+            "+        summary = summarize(rows, visible, benchmark, cost_bps)",
+            "-                         \"benchmark\": f\"zero-return cash, with {BENCHMARK} beta attributed\",",
+            "+                         \"benchmark\": f\"zero-return cash, with {benchmark} beta attributed\",",
+            "-    rows = walk_forward(visible, spec, validation, COST_BPS)"
+          ]
+        },
+        {
+          "path": "src/quant/learning/sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Sequential evidence on live shadow returns (t-SPRT).",
+            "+A shadow track record cannot *confirm* a modest Sharpe quickly (about",
+            "+(2/SR)^2 years), but a sequential probability ratio test can stop early in",
+            "+H0: annual Sharpe = 0        H1: annual Sharpe = ``alternative_sharpe``",
+            "+The daily return scale is unknown, so returns are standardised by the running",
+            "+``MIN_OBSERVATIONS`` returns.",
+            "+The function is pure: the same return history always yields the same verdict,",
+            "+from __future__ import annotations",
+            "+import math",
+            "+import statistics",
+            "+from typing import Any",
+            "+ALPHA = 0.05   # P(accept H1 | H0 true)",
+            "+#: Backtest Sharpe is shrunk before it becomes the live alternative",
+            "+def alternative_sharpe(validated_sharpe: float | None) -> float:"
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        return self.root / \"var\"",
+            "+        return self.root / self.state"
+          ]
+        },
+        {
+          "path": "tests/test_futures_prototype.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Synthetic inputs below are *test fixtures* shaped like the pysystemtrade files;",
+            "+from __future__ import annotations",
+            "+import csv",
+            "+import math",
+            "+import tempfile",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+from quant.dataplane.futures import MAX_STALE_SESSIONS, build_futures_panel",
+            "+from quant.dataplane.panel import PricePanel",
+            "+from quant.desk.profiles import DEFAULT_PROFILE, FUTURES_PROFILE, profile_for",
+            "+from quant.factory.evaluate import falsify, summarize, walk_forward",
+            "+from quant.factory.lanes import (FUTURES_DATASET, FUTURES_PRIOR_LAB_TRIALS, baseline_spec,",
+            "+from quant.factory.signals import (BASELINE_FAMILY, TREND_FAMILY, StrategySpec,",
+            "+from quant.paths import QuantPaths"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 373,
+      "ordinal": 1090,
+      "sha": "44c793405c46e92ef91115419b89605fac0841a8",
+      "files": [
+        {
+          "path": "CHIEF_BRIEF.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - caveat: returns are in each contract's local currency; P&L currency translation (second order for a margined futures position) is not modelled",
+            "+  - caveat: index excludes collateral interest: every return is an excess return over cash",
+            "+  - caveat: roll costs use the repository's current spread and commission estimates for the whole history, which likely understates early-2000s costs",
+            "+  - caveat: sessions are the trading days of SP500; a contract trading on a day SP500 did not trade accrues that move to the next session (no return is lost, it is re-timed)"
+          ]
+        },
+        {
+          "path": "PROTOTYPE_FUTURES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Data | A fully collateralised excess-return index per contract, derived from a pinned pysystemtrade snapshot. The Book's `quantity x price` is therefore a real notional. Roll costs (2 half-spreads + 2 commissions) are charged. `carry_ann` is recorded point-in-time. Stale bars are forward-filled for at most 5 sessions and flagged. There is a mech",
+            "+| Research Factory | Pre-registered lanes with 3 expressions each, without a grid. The prior lab trials are charged to the multiple-testing budget. | `factory/lanes.py`, `factory/workers.py` |",
+            "+| Research Factory | Falsification is family-specific. For time-series families, the test \"beta < 0.15\" is replaced by two tests: beat long-only risk parity, and keep equity beta below 0.5. The other tests are unchanged: 2x costs, both subperiods, t-stat corrected for the number of trials, concentration. | `factory/evaluate.py` |",
+            "+| Desk | A per-market profile. Futures use directional limits (gross 4x, net 2x, single line 0.6x) and cost 0.5 + 1.5 bp. The drawdown throttle, drawdown halt and NAV floor are unchanged. | `desk/profiles.py` |",
+            "+| Book | Every mark records the cumulative P&L of each sleeve. `sleeve_returns()` rebuilds the daily P&L of each strategy. | `book/ledger.py` |",
+            "+| Learning | A t-SPRT with plug-in sigma. It tests each sleeve's own shadow P&L every month and **drives the lifecycle**: promotion, DECAYING, or RETIRED. Before this change, the `shadow` field of strategies was never populated. | `learning/sequential.py`, `clock._review_live_evidence` |",
+            "+   - economic and research integrity;",
+            "+### 4.1 Economic red team: its findings and what was done",
+            "+| E1 | HIGH | The lab had already seen the whole futures history, including the validation and shadow windows. They are therefore not a pristine out-of-sample test. | `pristine_after = 2024-03-28` is recorded in the lane, the ticket and the strategy evidence. The lifecycle can only act on shadow returns **after** that date. The full series is stil",
+            "+| E2 | HIGH (sign) | The roll cost was subtracted from the index, which **credited** it to short positions (a bias of 26-30 bp/yr in the strategy's favour). | The index now excludes roll costs. They are published in a `roll_cost` column and charged on **\\|w\\|** in research (`walk_forward`) and on \\|notional\\| at the Desk (`CapitalDesk._charge_roll",
+            "+| E3 | MED | The test \"beats long-only risk parity\" was a point comparison against a weak baseline. | A new test requires the alpha of the strategy regressed on the baseline to have t ≥ 2. |",
+            "+| E4 | MED | The SPRT is effectively inert at a Sharpe of 0.5 (decades to reach a decision). | The expected time to a decision is now published, and the SPRT is documented as **monitoring**. A decision only uses pristine data. |",
+            "+| E7 | LOW | The flat 4 bp cost undercharged expensive commodities. | A per-contract `cost_bps` feature is added. Research and the Desk both charge max(uniform cost, contract cost). |"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/futures_excess_return_daily.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/futures_excess_return_daily.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"derivation\": \"excess-return index per instrument: back-adjusted daily change divided by the held contract's previous price, minus two half-spreads and two commissions on each roll (see quant.dataplane.futures)\",",
+            "+    \"derivation\": \"excess-return index per instrument: back-adjusted daily change divided by the held contract's previous price; roll costs (two half-spreads and two commissions) published as the roll_cost feature and charged on absolute positions downstream; cost_bps is the one-way half-spread plus commission at that day's price (see quant.datapl"
+          ]
+        },
+        {
+          "path": "data/datasets/futures_excess_return_daily_broad.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/futures_excess_return_daily_broad.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"adapter\": \"pysystemtrade_futures_excess_return\",",
+            "+    \"returns are in each contract's local currency; P&L currency translation (second order for a margined futures position) is not modelled\",",
+            "+    \"index excludes collateral interest: every return is an excess return over cash\",",
+            "+    \"roll costs use the repository's current spread and commission estimates for the whole history, which likely understates early-2000s costs\",",
+            "+    \"sessions are the trading days of SP500; a contract trading on a day SP500 did not trade accrues that move to the next session (no return is lost, it is re-timed)\",",
+            "+  \"dataset_id\": \"futures_excess_return_daily_broad\",",
+            "+  \"path\": \"data/datasets/futures_excess_return_daily_broad.csv.gz\",",
+            "+    \"derivation\": \"excess-return index per instrument: back-adjusted daily change divided by the held contract's previous price; roll costs (two half-spreads and two commissions) published as the roll_cost feature and charged on absolute positions downstream; cost_bps is the one-way half-spread plus commission at that day's price (see quant.datapl",
+            "+    \"information_available_at\": \"the close of the dated session\",",
+            "+    \"passed\": true,"
+          ]
+        },
+        {
+          "path": "scripts/quant.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        from quant.dataplane.futures import FUTURES_BENCHMARK, FUTURES_BROAD_DATASET",
+            "+        from quant.dataplane.ingest import metadata_path  # noqa: F401  (documented path)",
+            "+        import json as _json"
+          ]
+        },
+        {
+          "path": "src/quant/book/ledger.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def apply_charge(self, strategy_id: str, amount: float, date: str,",
+            "+            return {\"amount\": 0.0, \"operation_id\": operation_id, \"replayed\": True}",
+            "+            strategy_id, {\"realized_pnl\": 0.0, \"costs\": 0.0, \"fills\": 0.0, \"notional\": 0.0})",
+            "+        bucket[\"costs\"] += amount",
+            "+        bucket[f\"{kind}_costs\"] = bucket.get(f\"{kind}_costs\", 0.0) + amount",
+            "+        return {\"amount\": amount, \"operation_id\": operation_id, \"replayed\": False,",
+            "-            pnl = (point.get(\"sleeve_pnl\") or {}).get(strategy_id)",
+            "-            if pnl is None:",
+            "+            if \"sleeve_pnl\" not in point:",
+            "+            pnl = point[\"sleeve_pnl\"].get(strategy_id)",
+            "+            if pnl is not None and previous is not None and previous[1] > 0 and (",
+            "-            previous = (pnl, float(point[\"nav\"]))",
+            "+            previous = (pnl if pnl is not None else 0.0, float(point[\"nav\"]))"
+          ]
+        },
+        {
+          "path": "src/quant/clock.py",
+          "patch_present": true,
+          "excerpt": [
+            "-            return panel.split(WINDOWS, symbols=self.universe)[\"SHADOW\"]",
+            "+            return panel.split(WINDOWS, symbols=self.calendar)[\"SHADOW\"]",
+            "-            series = ledger.sleeve_returns(definition.strategy_id, since=review.get(\"since\"))",
+            "+            full = ledger.sleeve_returns(definition.strategy_id, since=review.get(\"since\"))",
+            "+            # whole series is still tested and reported, labelled as monitoring.",
+            "-            verdict = sequential_test([value for _, value in series],",
+            "-                                      alternative_sharpe(validated))",
+            "+            alternative = alternative_sharpe(validated)",
+            "+            monitoring = sequential_test([value for _, value in full], alternative)",
+            "+            verdict = sequential_test([value for _, value in series], alternative)",
+            "-            definition.shadow.update({\"sessions\": len(series), \"net_pnl\": pnl,",
+            "+            definition.shadow.update({\"sessions\": len(full), \"net_pnl\": pnl,"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/futures.py",
+          "patch_present": true,
+          "excerpt": [
+            "-``r_t = (A_t - A_{t-1}) / P_{t-1} - roll_cost_t``    ``X_t = X_{t-1} * (1 + r_t)``",
+            "-``roll_cost`` charges two half-spreads plus two commissions whenever the held",
+            "-contract changes. ``X`` is positive, its percentage move is the economic return",
+            "-exactly what the existing Book, RISK and research code already assume.",
+            "+is positive, its percentage move is the economic return per unit of notional,",
+            "+existing Book, RISK and research code already assume.",
+            "+Roll costs are *not* inside ``X``: a cost subtracted from an index is credited",
+            "+``roll_cost`` feature (two half-spreads plus two commissions, as a fraction of",
+            "+FUTURES_BROAD_DATASET = \"futures_excess_return_daily_broad\"",
+            "+def select_broad_universe(checkout: Path, start: str = BROAD_START) -> list[str]:",
+            "+    import datetime as dt",
+            "+    return chosen",
+            "+def _scale_glitches(rows: dict[str, dict[str, Any]]) -> list[str]:",
+            "+    return found"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/ingest.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .futures import (FUTURES_DATASET, FUTURES_UNIVERSE, build_futures_panel,",
+            "+from .futures import (BROAD_START, FUTURES_BENCHMARK, FUTURES_BROAD_DATASET,",
+            "-    \"\"\"Derive and register the futures excess-return panel.",
+            "+    \"\"\"Derive and register a futures excess-return panel.",
+            "+                                                cost_feature=True)",
+            "+        panel, provenance = build_futures_panel(checkout, cost_feature=True)"
+          ]
+        },
+        {
+          "path": "src/quant/desk/desk.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def _charge_rolls(self, panel: PricePanel, date: str, next_date: str,",
+            "+        for authority, snapshot in decision_ledgers.items():",
+            "+            ledger = self.capital if authority == self.capital.state.authority else self.evaluation",
+            "+                    rate = (panel.feature(next_date, symbol, \"roll_cost\")",
+            "+        return total"
+          ]
+        },
+        {
+          "path": "src/quant/desk/execution.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        # A panel may carry the instrument's own one-way cost estimate. The fill",
+            "+        # never costs less than it (research charges the same floor).",
+            "+        own = panel.feature(signal_date, symbol, \"cost_bps\") if panel.has(signal_date, symbol) else None"
+          ]
+        },
+        {
+          "path": "src/quant/desk/profiles.py",
+          "patch_present": true,
+          "excerpt": [
+            "+FUTURES_BROAD_DATASET = \"futures_excess_return_daily_broad\"",
+            "-    return FUTURES_PROFILE if dataset_id == FUTURES_DATASET else DEFAULT_PROFILE",
+            "+        return FUTURES_PROFILE",
+            "+    return DEFAULT_PROFILE"
+          ]
+        },
+        {
+          "path": "src/quant/factory/evaluate.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        cost = 0.0",
+            "+            cost = _rebalance_cost(visible, date, target, held, drift, cost_bps)",
+            "+            cost += abs(weight) * (visible.feature(exit_date, symbol, \"roll_cost\") or 0.0)",
+            "-        cost = turnover * cost_bps / 10_000.0",
+            "+def _rebalance_cost(panel: PricePanel, date: str, target: dict[str, float],",
+            "+                    held: dict[str, float], drift: float, cost_bps: float) -> float:",
+            "+    \"\"\"Cost of one rebalance as a fraction of capital.",
+            "+    When the panel carries an instrument's own one-way cost (``cost_bps``",
+            "+    research cost, so an illiquid contract is never researched at a liquid",
+            "+    one's price. Without the feature this is exactly ``drift * cost_bps``.",
+            "+    owned = {symbol: panel.feature(date, symbol, \"cost_bps\")",
+            "+        return drift * cost_bps / 10_000.0",
+            "+        total += traded * max(cost_bps, owned.get(symbol) or 0.0)",
+            "+    return total / 10_000.0"
+          ]
+        },
+        {
+          "path": "src/quant/factory/lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "-#: charged to the multiple-testing budget so the lab's look at the data is not",
+            "+#: multiple-testing budget so earlier looks are not laundered into \"3 trials\".",
+            "+             max_cost_sharpe: float = 0.0) -> StrategySpec:",
+            "+                        calendar_symbol=calendar_symbol, max_cost_sharpe=max_cost_sharpe)",
+            "-    return _ts_spec(spec.universe, spec.dataset_id, 0.0, 0.0, family=BASELINE_FAMILY)",
+            "+    return _ts_spec(spec.universe, spec.dataset_id, 0.0, 0.0, family=BASELINE_FAMILY,",
+            "+                    max_cost_sharpe=spec.max_cost_sharpe)",
+            "+FUTURES_BROAD_DATASET = \"futures_excess_return_daily_broad\"",
+            "+#: 3 expressions of the narrow lane, whose rejection motivated this one.",
+            "+#: superseded run 3), the first broad run at uniform 4bp costs 3 (the audit",
+            "+#: found 52 of 144 contracts cost more) and the per-instrument-cost run 3",
+            "+#: (superseded by the red-team roll-cost fix).",
+            "+#: Carver (2015): never spend more than about a third of a realistic Sharpe",
+            "+#: (~0.4) on costs."
+          ]
+        },
+        {
+          "path": "src/quant/factory/signals.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    #: expected annual trading cost, in Sharpe units, is at most this value",
+            "+    #: (0 disables the rule). Uses that date's own cost and volatility.",
+            "+    max_cost_sharpe: float = 0.0",
+            "-                    f\"_v{self.vol_target:g}_h{self.holding_days}_b{self.no_trade_band:g}\")",
+            "+                    f\"_v{self.vol_target:g}_h{self.holding_days}_b{self.no_trade_band:g}\"",
+            "+                    + (f\"_sl{self.max_cost_sharpe:g}\" if self.max_cost_sharpe else \"\"))",
+            "+        if spec.max_cost_sharpe > 0:",
+            "+            own = panel.feature(asof, symbol, \"cost_bps\")",
+            "+            if own is None or ASSUMED_TRADES_PER_YEAR * own / 10_000.0 / annual_vol > spec.max_cost_sharpe:",
+            "+                continue  # too expensive to trade at this speed, or cost unknown"
+          ]
+        },
+        {
+          "path": "src/quant/factory/workers.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    declared = panel.split(WINDOWS, symbols=universe)",
+            "+    declared = panel.split(WINDOWS, symbols=definition.get(\"calendar\", universe))",
+            "+                             \"pristine_after\": definition.get(\"pristine_after\"),",
+            "+                             \"prior_trials_charged\": definition.get(\"prior_trials\", 0),",
+            "+    prior = definition.get(\"prior_trials\", 0)",
+            "+    if prior:",
+            "+        # Expressions evaluated on this data outside the registry (exploratory",
+            "+        # lab, superseded runs) are a property of the dataset, reserved once",
+            "+        # however many lanes declare them.",
+            "+        context.strategies.record_trials(dataset_key, prior,",
+            "+                                         experiment_key=f\"{dataset_key}:prior-trials\")",
+            "-        dataset_key, len(definition[\"grid\"]) + definition.get(\"prior_trials\", 0),",
+            "-        experiment_key=experiment_key)",
+            "+        dataset_key, len(definition[\"grid\"]), experiment_key=experiment_key)"
+          ]
+        },
+        {
+          "path": "src/quant/learning/sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    # (drift mu^2/2 per session). At a Sharpe of 0.5 this is decades: the test"
+          ]
+        },
+        {
+          "path": "tests/test_futures_prototype.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from quant.factory.lanes import (FUTURES_DATASET, FUTURES_PRIOR_LAB_TRIALS, baseline_spec,",
+            "+from quant.factory.lanes import (FUTURES_BROAD_DATASET, FUTURES_BROAD_PRIOR_TRIALS,",
+            "-def _weekdays(start_year: int, count: int) -> list[str]:",
+            "+def _weekdays(start_year: int, count: int) -> list[str]:  # noqa: D401",
+            "+                                                    cost_feature=True)",
+            "-        roll_return = a[10] / a[9] - 1.0",
+            "-        self.assertAlmostEqual(roll_return, 1.0 / 109.0 - 2 * 0.5 / 109.0, places=9)",
+            "-        self.assertEqual(panel.feature(dates[10], \"A\", \"roll\"), 1.0)",
+            "+        # roll day: the index carries the market move only; the roll cost (two",
+            "+        self.assertAlmostEqual(a[10] / a[9] - 1.0, 1.0 / 109.0, places=9)",
+            "+        self.assertAlmostEqual(panel.feature(dates[10], \"A\", \"roll_cost\"), 2 * 0.5 / 109.0)",
+            "+        self.assertIsNone(panel.feature(dates[9], \"A\", \"roll_cost\"))",
+            "+        self.assertAlmostEqual(panel.feature(dates[0], \"A\", \"cost_bps\"),",
+            "+class RollCostTests(unittest.TestCase):"
+          ]
+        }
+      ]
+    }
+  ]
+}
