@@ -1,0 +1,912 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 598,
+      "ordinal": 1315,
+      "sha": "cef9eac69236b76dbaef7689868905ef9ddcea2a",
+      "title": "\"research(agent7): checkpoint 3 — synthesis, latency rails, decay-aware gate, self-audit, data + scripts\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent7_data/m1_hlp_periods.json",
+          "patch_present": true,
+          "excerpt": [
+            "+[[\"2023-05-17\", 7714.5892189999995, 82331.181599, 0.09370191304400885, 7.000000289351852], [\"2023-05-24\", 13442.577743999998, 120596.774808, 0.11146714135101614, 7.0000028125], [\"2023-05-31\", 9371.235547000004, 571933.361253, 0.01638518782410133, 7.00805525462963], [\"2023-06-07\", -18485.590202000003, 1613983.129449, -0.011453397414575718, 6.991943460648148], [\"2023-06-21\", 8220.158668, 1953686.489069, 0.0042075116524541226, 13.999999074074074], [\"2023-07-05\", 29885.765219, 1671759.674129, 0.017"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m2_rebate_pool_by_recipient.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+date,total_usd,dominant_recipient_usd,all_other_recipients_usd,recipients,top10_share_ex_dominant\r",
+            "+2026-04-01,915293,768759,146534,5203,20.5\r",
+            "+2026-04-15,1035744,813647,222097,7125,19.3\r",
+            "+2026-05-01,1686916,710490,976426,7470,81.8\r"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m3_box_office_anchors.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+event_id,friday,event_volume_usd,bracket,won,p_thu18,p_fri14,p_sat14,p_sun14,p_mon18\r",
+            "+902783,2023-11-10,156613,>$55 million 3-day weekend?,0,0.14,0.05,0.05,0.012,0.0015\r",
+            "+902783,2023-11-10,156613,>$65 million 3-day weekend?,0,0.0295,0.0095,0.009,0.006,0.002\r",
+            "+902783,2023-11-10,156613,>$75 million 3-day weekend?,0,0.0105,0.01,0.004,0.0105,0.002\r"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m4_weather_nyc_london_anchors.csv",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m5_settlement_summary.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"2025-01\": {\"n_markets\": 116, \"markets_with_0999\": 114, \"p0999\": [1615, 1321441.0912149998, 1322.756514999928, 7.33266, 1, 834, 2.14375], \"p0995_0998\": [597, 376177.8077578887, 844.7485511109571, 0, 0, 414, 2.8644444444444446]}, \"2025-04\": {\"n_markets\": 200, \"markets_with_0999\": 168, \"p0999\": [2933, 1215468.8265309916, 1197.495071006964, 19171.250559, 6, 2131, 2.6575], \"p0995_0998\": [1036, 376740.08589544956, 756.9960255498426, 994.9779110000001, 10, 628, 11.755277777777778]}, \"2025-07\": {\"n_m"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m6_tweet_count_monthly_volume.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+month,events,gamma_volume_usd\r",
+            "+2024-04,1,12766\r",
+            "+2024-05,4,1502911\r",
+            "+2024-06,4,539499\r"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m7_wallet_monthly_userpnl.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"b00k13(polymm)\": {\"first\": \"2026-01-07\", \"deltas\": {\"2026-01\": 2009.6726, \"2026-02\": 2450.928, \"2026-03\": 367.0698000000002, \"2026-04\": 133.14760000000024, \"2026-05\": -0.2897000000002663, \"2026-06\": 26.097200000000157, \"2026-07\": 701.8554999999997, \"2026-08\": -42.49659999999949, \"2026-09\": 282.7465999999995}}, \"gopfan2\": {\"first\": \"2024-11-28\", \"deltas\": {\"2024-11\": 232757.28, \"2024-12\": 98884.68999999997, \"2025-01\": 86588.09000000003, \"2025-02\": 83287.09999999998, \"2025-03\": 113729.740000000"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m8_numerai_rounds.json",
+          "patch_present": true,
+          "excerpt": [
+            "+[{\"openTime\": \"2021-02-06T18:00:00Z\", \"payoutFactor\": \"1.000000000000000000\", \"payoutMultipliers\": [{\"displayName\": \"corr20\", \"multiplier\": 1.0}, {\"displayName\": \"mmc\", \"multiplier\": 0.0}], \"roundNumber\": 250, \"roundResolved\": true, \"totalAtStake\": 241369.48614720732, \"totalPayout\": 1630.0674236739749}, {\"openTime\": \"2021-03-13T18:00:00Z\", \"payoutFactor\": \"1.000000000000000000\", \"payoutMultipliers\": [{\"displayName\": \"corr20\", \"multiplier\": 1.0}, {\"displayName\": \"mmc\", \"multiplier\": 0.0}], \"roun"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/measurement_outputs.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+elasticity of median return to AV -0.98",
+            "+sat14 fav return trend spearman -0.143 z -1.47; sd 0.580; events/week 2.16",
+            "+YoY same months (Feb-Sep), per city and anchor: median winner price 2025 vs 2026, mean brier, fav hit, fav return",
+            "+Quarterly favourite return at D_00 and Dm1_12 (both cities)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/box.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,datetime as dt,re,concurrent.futures as cf,time",
+            "+from zoneinfo import ZoneInfo",
+            "+def get(u,tries=4):",
+            "+            return json.load(urllib.request.urlopen(r,timeout=60))"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/box_analyze.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, math, statistics as st, datetime as dt, collections, random",
+            "+def rank(v):",
+            "+    return r",
+            "+def spearman(x, y):"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/hlp.py",
+          "patch_present": true,
+          "excerpt": [
+            "+# M1: HLP vault period returns, half-year summary, quarterly half-life fit.",
+            "+import json, math, statistics as st, datetime as dt, urllib.request, collections",
+            "+pn = [(int(t), float(x)) for t, x in p[\"pnlHistory\"]]",
+            "+print(\"elasticity of median return to AV %.2f\" % (sum((a - ma) * (y - my) for a, y in zip(lav, ys)) / sum((a - ma) ** 2 for a in lav)))"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/nmr.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import requests,json,time,concurrent.futures as cf",
+            "+def f(n):",
+            "+            return d['data']['roundDetails']",
+            "+import collections"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/rebate_by_recipient.py",
+          "patch_present": true,
+          "excerpt": [
+            "+# Inputs: Agent 6's decay_series.json (block windows per date), rpc.py (public Polygon RPC helpers).",
+            "+import json, collections, urllib.request, datetime as dt",
+            "+from rpc import logs_range, TRANSFER, PUSD, REBATE_EOA, pad",
+            "+    b0, b1 = d[day][\"blocks\"]"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/rpc.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import requests, json, time",
+            "+def call(method, params, tries=4):",
+            "+            if \"result\" in j: return j[\"result\"]",
+            "+    raise RuntimeError(f\"{method} failed: {last}\")"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/settle_sample.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,time,datetime as dt,concurrent.futures as cf,random,re",
+            "+def get(u,tries=5):",
+            "+            r=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}); return json.load(urllib.request.urlopen(r,timeout=60))",
+            "+    return None"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/settle_split.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, glob, statistics as st",
+            "+    def agg(sel):",
+            "+        return n, notl, g, l, losers, len(buyers), (st.median(holds) if holds else None)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/tweets_and_wallets.py",
+          "patch_present": true,
+          "excerpt": [
+            "+# M7: monthly user-pnl deltas and weather-only realized P&L for already-public wallets (named in A1/A3/A4).",
+            "+import json, urllib.request, time, re, collections, datetime as dt",
+            "+def get(u):",
+            "+            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={\"User-Agent\": \"Mozilla/5.0\"}), timeout=60))"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/wx2.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,time,datetime as dt,re,concurrent.futures as cf",
+            "+from zoneinfo import ZoneInfo",
+            "+def get(u,tries=5):",
+            "+            return json.load(urllib.request.urlopen(r,timeout=60))"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/wx_analyze.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, math, statistics as st, collections, random",
+            "+def metrics(e, a):",
+            "+        return None",
+            "+        return None"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/wx_list.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,time,collections",
+            "+def get(u,tries=5):",
+            "+            return json.load(urllib.request.urlopen(r,timeout=60))",
+            "+    return []"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Files: `agent7_data/m1_hlp_periods.json`, `m2_rebate_pool_by_recipient.csv`, `m3_box_office_anchors.csv`, `m4_weather_nyc_london_anchors.csv`, `m5_settlement_summary.json`, `m6_tweet_count_monthly_volume.csv`, `m7_wallet_monthly_userpnl.json`, `m8_numerai_rounds.json`, and `measurement_outputs.txt` (printed results of the analysis scripts). Scripts: `agent7_data/scripts/` (`hlp.py`, `rebate_by_recipient.py` + `rpc.py`, `box.py` + `box_analyze.py`, `wx_list.py` + `wx2.py` + `wx_analyze.py`, `set",
+            "+| B polymm | I/IV | Yes (code + wallet) | 2026-06-06 | 2026-02/03 | ≤ 0 | No | Yes, speed-contested | ≥ 1–3 mo, not paper-measurable | 0 now | **C** |",
+            "+| H HLP | II | Yes | 2023-05-10 (by design) | 2024H2 | 14–18 mo to decay; 24–36 to cash-like | Episodic only | Yes (delegated) | ≥ 12–24 mo | < 0.5 | **C** |",
+            "+| I Kalshi maker | II | Yes (aggregate) | 2026-01 | none (gross) | ≥ 5 mo (RC) | Yes | No (US-only) | weeks | N/A (access) | **H** |"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| E7-D | Settlement liquidity 0.999 | A DURABLE_BEYOND_VALIDATION (premium tick-floored; economics tail-dominated) |",
+            "+| E7-I | Kalshi maker economics | H (US-only) |",
+            "+| E7-K | Metaculus AI benchmark | E CURRENTLY_DECAYING_BUT_STILL_TESTABLE |",
+            "+| X1–X7 | 39.59 M$ arb (G), closed-P&L stars (G), HL small MM (H), HL user vaults (G), passive LP (G), mentions (C), funding carry (C) | — |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 599,
+      "ordinal": 1316,
+      "sha": "0f2fa0d821746781c26929d43e5f52f4d9243f56",
+      "title": "\"research(agent7): self-audit corrections (disclosure-vs-decay counts, fill count, commit spans, table hygiene)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Causal attribution.** PUBLICATION_DATE: niche 2025-05-07 (16★ analysis repo, same month as the decay onset), broad 2025-12-30; first-cohort DECAY_START ≈ 2025-04/05 (favourite bias already −7% in 2025Q2; named-wallet P&L fades from 2025-05); SIMULTANEOUS: first-quarter learning by other participants; later market expansion, fee (2026-03-30), ladder and template changes. Broad publication cannot have caused the first-cohort decay; a 16★ repo is not plausibly causal either (LOW). For the 2026 w",
+            "-Illustration on current candidates (not decisions): settlement (1–2 vs ≥ 12 months) passes; Numerai v3 passes (3–5 vs 8–24, in NMR); box office passes **only** replay-first; weather sits in the middle branch (6–8 vs 3–12 on the lower-to-central range), which is the Weather rail's own design decision; NegRisk, polymm-type MM, tweet counts and HLP fail.",
+            "+Illustration on current candidates (not decisions): settlement (1–2 vs ≥ 12 months) passes; Numerai v3 passes on the central estimate and is borderline on the lower bound (L_val 3–5 months vs regime lifetime 8–24, median ≈ 12; in NMR); box office passes **only** replay-first; weather sits in the middle branch (6–8 vs 3–12 on the lower-to-central range), which is the Weather rail's own design decision; NegRisk, polymm-type MM, tweet counts and HLP fail."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-3. Decay onset preceded the first detailed public disclosure in 6 of 6 measurable competitive cases (median lead ≈ 6 months, range 2–11): disclosure is lagging/endogenous; no case shows publication-caused decay.",
+            "+3. In 5 measurable competitive cases, decay onset preceded (4) or coincided with (1, weather vs a niche 16★ repo) the first detailed public disclosure; median lead ≈ 6 months (range 2–11) where it preceded. Disclosure is lagging/endogenous; no case shows publication-caused decay (funding carry was public for years before decaying)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 600,
+      "ordinal": 1317,
+      "sha": "10c025dca8bb082c5c9c8e012a427a90189bc5fd",
+      "title": "\"research(agent7): apply independent integrity review — weather filter and onset, tweet timing, statuses (NegRisk H, carry F), box-office decay UNKNOWN, settlement wording, archived outputs\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent7_data/m3_box_office_event_counts.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+end_month,events_tagged_box_office,gamma_volume_usd\r",
+            "+none,1,185502\r",
+            "+2023-11,4,401905\r",
+            "+2023-12,3,104257\r"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/m7_weather_strict.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"gopfan2\": {\"2024-08\": [265.82, 2], \"2024-09\": [26952.09, 8], \"2024-10\": [14728.77, 14], \"2024-11\": [17761.27, 3], \"2024-12\": [20375.66, 9], \"2025-01\": [42889.42, 21], \"2025-02\": [84642.74, 8], \"2025-03\": [9827.98, 10], \"2025-04\": [6781.77, 15], \"2025-05\": [3062.84, 13], \"2025-06\": [871.42, 4], \"2025-07\": [-61.32, 3], \"2025-08\": [4776.57, 10], \"2025-09\": [8604.15, 5], \"2025-10\": [3864.66, 6], \"2025-11\": [17360.6, 17], \"2025-12\": [2639.21, 4], \"2026-01\": [16160.47, 4], \"2026-02\": [142.35, 2], \""
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/measurement_outputs.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+## M2 rebate_by_recipient.py (per-date decomposition is in m2_rebate_pool_by_recipient.csv; dominant-recipient history below)",
+            "+date,total_usd,dominant_recipient_usd,all_other_recipients_usd,recipients,top10_share_ex_dominant\r",
+            "+2026-04-01,915293,768759,146534,5203,20.5\r",
+            "+2026-04-15,1035744,813647,222097,7125,19.3\r"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/rebate_by_recipient.py",
+          "patch_present": true,
+          "excerpt": [
+            "-import json, collections, urllib.request, datetime as dt",
+            "-from rpc import logs_range, TRANSFER, PUSD, REBATE_EOA, pad",
+            "+import json, collections, urllib.request, datetime as dt, sys",
+            "+    from rpc import logs_range, TRANSFER, PUSD, REBATE_EOA, pad"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/tweets_and_wallets.py",
+          "patch_present": true,
+          "excerpt": [
+            "+WX = re.compile(r\"\\btemperature\\b|°[CF]|\\bweather\\b|\\brain(fall)?\\b|\\bsnow(fall)?\\b|\\bhurricanes?\\b|\\bheat ?wave\\b|\\bhottest\\b|\\bdegrees\\b|\\bnamed storms\\b\", re.I)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_data/scripts/wx_analyze.py",
+          "patch_present": true,
+          "excerpt": [
+            "+",
+            "+# bucket-level calibration error (ECE) at D 00:00 local, 7 price bins",
+            "+bins = [0, 0.05, 0.15, 0.3, 0.5, 0.7, 0.9, 1.0001]",
+            "+print('\\nquarter | n buckets | ECE at D_00 | per-bin mean price:hit rate(n)')"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Files: `agent7_data/m1_hlp_periods.json`, `m2_rebate_pool_by_recipient.csv`, `m3_box_office_anchors.csv`, `m4_weather_nyc_london_anchors.csv`, `m5_settlement_summary.json`, `m6_tweet_count_monthly_volume.csv`, `m7_wallet_monthly_userpnl.json`, `m8_numerai_rounds.json`, and `measurement_outputs.txt` (printed results of the analysis scripts). Scripts: `agent7_data/scripts/` (`hlp.py`, `rebate_by_recipient.py` + `rpc.py`, `box.py` + `box_analyze.py`, `wx_list.py` + `wx2.py` + `wx_analyze.py`, `set",
+            "+Files: `agent7_data/m1_hlp_periods.json`, `m2_rebate_pool_by_recipient.csv`, `m3_box_office_anchors.csv`, `m3_box_office_event_counts.csv`, `m7_weather_strict.json`, `m4_weather_nyc_london_anchors.csv`, `m5_settlement_summary.json`, `m6_tweet_count_monthly_volume.csv`, `m7_wallet_monthly_userpnl.json`, `m8_numerai_rounds.json`, and `measurement_outputs.txt` (printed results of the analysis scripts). Scripts: `agent7_data/scripts/` (`hlp.py`, `rebate_by_recipient.py` + `rpc.py`, `box.py` + `box_",
+            "-**Median discovery lag ≈ 20 months; in 5 of 8 dated cases the principal decay had already happened before Quant found the edge.** This is a structural property of receipt-first discovery (it conditions on visible success), not a flaw of any one agent. It is the single most important timing fact for Quant: *the binding constraint is often not validation speed after discovery, but how late in an edge's life discovery occurs.*",
+            "+**Median discovery lag ≈ 24 months (range 9–55); in 5 of 8 dated cases the principal decay had already happened before Quant found the edge.** This is a structural property of receipt-first discovery (it conditions on visible success), not a flaw of any one agent. It is the single most important timing fact for Quant: *the binding constraint is often not validation speed after discovery, but how late in an edge's life discovery occurs.*"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| E7-D | Settlement liquidity 0.999 | A DURABLE_BEYOND_VALIDATION (premium tick-floored; economics tail-dominated) |",
+            "-| X1–X7 | 39.59 M$ arb (G), closed-P&L stars (G), HL small MM (H), HL user vaults (G), passive LP (G), mentions (C), funding carry (C) | — |",
+            "+| X1–X7 | 39.59 M$ arb (G), closed-P&L stars (G), HL small MM (H), HL user vaults (G), passive LP (G), mentions (C), funding carry (F) | — |",
+            "-2. Receipt-first discovery is late: median edge age at discovery ≈ 20 months; principal decay already happened before discovery in 5 of 8 dated cases."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 601,
+      "ordinal": 1318,
+      "sha": "594a3b7ea8eb1a4ec3b9ed350f7db8dcdf967454",
+      "title": "\"audit(weather_forward): Astra independent V2 re-audit\"",
+      "files": [
+        {
+          "path": "research/weather_forward/ASTRA_WEATHER_V2_INDEPENDENT_REAUDIT_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## 1. Executive verdict",
+            "+ASTRA_WEATHER_V2_REAUDIT = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION",
+            "+EXPERIMENT_FEASIBILITY_V2 = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION",
+            "+PRIMARY_BLOCKER = D4 structured upper bound can issue a materially false economic exclusion inside a pre-t0 GO region."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 602,
+      "ordinal": 1319,
+      "sha": "7d95c00abccfbc805c0d8abca65a6b93268741a2",
+      "title": "\"audit(weather_forward): record Astra V2 re-audit state\"",
+      "files": [
+        {
+          "path": "research/weather_forward/ASTRA_WEATHER_V2_REAUDIT_STATE_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+STATUS = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION",
+            "+ASTRA_WEATHER_V2_REAUDIT = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION",
+            "+EXPERIMENT_FEASIBILITY_V2 = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION",
+            "+D4_STRUCTURED_BOUND = BLOCKED_FALSE_ECONOMIC_EXCLUSION"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 603,
+      "ordinal": 1320,
+      "sha": "1633ef111614729991908a245a38c9ea1a1bee7b",
+      "title": "\"data: feeds 2026-09-29T21:04Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 3, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-29T21:04:36+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T21:04:36+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T21:04:36+00:00\", \"record\": {\"last_remaining\": 492, \"plan\": [[\"soccer_korea_kleague1\", \"anchor\"], [\"soccer_mexico_ligamx\", \"anchor\"]], \"used_month\": 8, \"used_today\": 4}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/requests/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T21:04:36+00:00|soccer_korea_kleague1\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T21:04:36+00:00\", \"record\": {\"charged\": false, \"events\": 0, \"fetched_at\": \"2026-09-29T21:04:36+00:00\", \"last_cost\": 0, \"reason\": \"anchor\", \"remaining\": 492, \"sport\": \"soccer_korea_kleague1\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/soccer_korea_kleague1/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 8}}",
+            "+{\"key\": \"2026-09-29T21:04:36+00:00|soccer_mexico_ligamx\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T21:04:36+00:00\", \"record\": {\"charged\": true, \"events\": 0, \"fetched_at\": \"2026-09-29T21:04:36+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 491, \"sport\": \"soccer_mexico_ligamx\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/soccer_mexico_ligamx/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 9}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 604,
+      "ordinal": 1321,
+      "sha": "05836143a249f5571a29403727c6d90df2c8b7c8",
+      "title": "\"research(weather_forward): V2 D4 repair R1 — assumption-free tail supremum in the exclusion bound\"",
+      "files": [
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-STATUS                        = DONE (V2 spec, manifest, delta, power table, synthetic sim, this state: committed and pushed)",
+            "-WEATHER_FORWARD_SPEC_V2       = READY_FOR_INDEPENDENT_REAUDIT",
+            "+ASTRA_WEATHER_V2_REAUDIT      = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION",
+            "+WEATHER_FORWARD_SPEC_V2_D4_REPAIR = READY_FOR_ASTRA_D4_RECHECK"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-WEATHER_FORWARD_SPEC_V2  = READY_FOR_INDEPENDENT_REAUDIT   (section 27)",
+            "+WEATHER_FORWARD_SPEC_V2  = AUDITED @94b59348 → ASTRA_WEATHER_V2_REAUDIT = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION (@7d95c00)",
+            "+WEATHER_FORWARD_SPEC_V2_D4_REPAIR = READY_FOR_ASTRA_D4_RECHECK   (D4 repair R1: sections 8.5, 17.3, 17.6; section 27)",
+            "+EXPERIMENT_FEASIBILITY_V2 = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION   (Astra's verdict on V2@94b5934; only Astra may change it)"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-WEATHER_FORWARD_SPEC_V2  = READY_FOR_INDEPENDENT_REAUDIT",
+            "+WEATHER_FORWARD_SPEC_V2  = AUDITED @94b59348; ASTRA_WEATHER_V2_REAUDIT = BLOCKED_D4_STRUCTURED_BOUND_FALSE_ECONOMIC_EXCLUSION (@7d95c00)",
+            "+WEATHER_FORWARD_SPEC_V2_D4_REPAIR = READY_FOR_ASTRA_D4_RECHECK   (rows marked D4-R1 below; section C)",
+            "-| ALPHA | 0.05 one-sided; T1a, T1b at 0.025 each (Bonferroni); T2 at 0.05 unconditionally (no gate); NEG at 0.025; structured bound 0.025 core + 0.025 tail; joint claims by intersection-union | CHANGED | 6.3 |"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-V2     = WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md (+ manifest, state, power table, synthetic sim)",
+            "+V2     = WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md (+ manifest, state, power table, synthetic sim); audited @94b59348",
+            "+**D4.d D4 REPAIR R1 — exclusion bound and rejection rule (after Astra V2 re-audit @7d95c00; delta V2@94b5934 → V2-R1)**"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Cells: `P(T2 rejects) / P(U < θ_ERT) / P(U < θ_PCE)`. These are core-only bounds; with lottery legs the structured bound makes `P(U < θ_ERT) ≈ 0` (section 4). At σ_eff = 1, a true θ = 0.02 is confirmed 18% and excluded 5% of the time: the ERT band is unresolved by construction.",
+            "+Cells: `P(T2 rejects) / P(U < θ_ERT) / P(U < θ_PCE)`. These are core-only bounds; with lottery legs the exclusion bound makes `P(U < θ_ERT) ≈ 0` (section 4; after D4 repair R1 exactly 0 whenever `M_tail` alone exceeds the threshold). At σ_eff = 1, a true θ = 0.02 is confirmed 18% and excluded 5% of the time: the ERT band is unresolved by construction.",
+            "-Script: `WEATHER_FORWARD_V2_SYNTHETIC_SIM_2026-09-29.py`. Design per replication: 120 dates, Poisson(35) trades/date, 48 stations with gamma(2, 1) activity, 5-date blocks; price mixes **M00** (95% core c ~ U(0.35, 0.80), 5% mid c ~ U(0.04, 0.35), no tail), **M05** (5% tail, 5% mid), **M16** (16% tail log-U(0.002, 0.04), Fable's mix); capital 50 USD w.p. 0.68 else U(10, 50); true dependence latent Gaussian (date, station, station-day cell) = **TRUE** (0.05, 0.05, 0.10), **STRESS** (0.15, 0.15, 0",
+            "+Script: `WEATHER_FORWARD_V2_SYNTHETIC_SIM_2026-09-29.py`. Design per replication: 120 dates, Poisson(35) trades/date, 48 stations with gamma(2, 1) activity, 5-date blocks; price mixes **M00** (95% core c ~ U(0.35, 0.80), 5% mid c ~ U(0.04, 0.35), no tail), **M05** (5% tail, 5% mid), **M16** (16% tail log-U(0.002, 0.04), Fable's mix); capital 50 USD w.p. 0.68 else U(10, 50); true dependence latent Gaussian (date, station, station-day cell) = **TRUE** (0.05, 0.05, 0.10), **STRESS** (0.15, 0.15, 0"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V2_SYNTHETIC_SIM_2026-09-29.py",
+          "patch_present": true,
+          "excerpt": [
+            "+  python3 WEATHER_FORWARD_V2_SYNTHETIC_SIM_2026-09-29.py d4           # run D: D4 repair R1 validation (power table 4.5)",
+            "+exact frozen numerical contract (LAMBDA_RANGE, MU_RANGE, BISECTION_ITERS; Astra MP1). Runs A/B in the power table",
+            "+def retired_sup(ok, lo, hi, log):",
+            "+        return hi"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 605,
+      "ordinal": 1322,
+      "sha": "020ec60444e0425ce01a59d5db91c5f0a397f814",
+      "title": "\"checkpoint(weather_forward): V2 D4 repair R1 resume checkpoint (phase ledger, authority SHAs, run D evidence)\"",
+      "files": [
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+STATUS               = WEATHER_FORWARD_SPEC_V2_D4_REPAIR = READY_FOR_ASTRA_D4_RECHECK",
+            "+2. Verify the authority chain (section 2): `git merge-base --is-ancestor <sha> HEAD` for 726070a, e1cf4ca, 5760ffa, 94b59348, 7d95c00.",
+            "+## 2. Authority chain (immutable; never modify these objects)",
+            "+| V1 frozen spec | claude/intelligent-gates-msidml | 726070a199957a6fc05515ebb3027e945028fddc |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 606,
+      "ordinal": 1323,
+      "sha": "ea4d54f585a3a5f2c822e9bfb102cc64aa85402e",
+      "title": "\"research(settlement-liquidity): CKPT-0 resume surface, source probes, resumable enumerator\"",
+      "files": [
+        {
+          "path": "research/settlement_liquidity/.gitignore",
+          "patch_present": true,
+          "excerpt": [
+            "+data/raw/",
+            "+__pycache__/"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/SETTLEMENT_LIQUIDITY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+SETTLEMENT_LIQUIDITY_S2 = PENDING   (one of: SURVIVES_FALSIFICATION | REJECTED_NET | REJECTED_FILL_ACCESS |",
+            "+                                     REJECTED_BOTH | INDETERMINATE_DETERMINATION | INDETERMINATE_QUEUE)",
+            "+only costs re-fetch time (all APIs are public and free).",
+            "+| S3 | freeze protocol (before any economics) | `PROTOCOL_PREDECLARED_2026-09-29.md` | TODO (CKPT-1) |"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/common.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import datetime as dt",
+            "+import gzip",
+            "+import json",
+            "+import os"
+          ]
+        },
+        {
+          "path": "research/settlement_liquidity/scripts/s01_enumerate_markets.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import datetime as dt",
+            "+import json",
+            "+import os",
+            "+import sys"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 607,
+      "ordinal": 1324,
+      "sha": "e9dbf1153fcf68524cc8401fac6edd69879dccd5",
+      "title": "\"research(box-office): CP1 — frozen universe, news archives, pre-registration, resume protocol\"",
+      "files": [
+        {
+          "path": "research/box_office/BOX_OFFICE_REPLAY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| CP5 | Report + final state + verdict | `BOX_OFFICE_STRICT_TIMESTAMP_REPLAY_2026-09-30.md`, this file | TODO |"
+          ]
+        },
+        {
+          "path": "research/box_office/PREREGISTRATION_BOX_OFFICE_REPLAY_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Frozen: 2026-09-29 ~22:55 UTC, committed **before** trades were joined to information releases or any return was computed.",
+            "+## 2. Public information releases (point-in-time)",
+            "+| Lane | Signal (latest release available at anchor) | Entry anchor | Fallback |",
+            "+Every entry is held to resolution (primary economics). A mark-to-next-anchor absorption diagnostic is reported but not used for the verdict."
+          ]
+        },
+        {
+          "path": "research/box_office/data/deadline_bo.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/events_full.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/variety_bo.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/scripts/build_universe.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,time,re,datetime as dt,concurrent.futures as cf",
+            "+def get(u,tries=6):",
+            "+            return json.load(urllib.request.urlopen(r,timeout=60))",
+            "+    raise RuntimeError(u)"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/fetch_events.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,time",
+            "+def get(u,tries=5):",
+            "+            return json.load(urllib.request.urlopen(r,timeout=60))",
+            "+    raise RuntimeError(u)"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/fetch_news.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,urllib.request,time,sys",
+            "+def get(u,tries=6):",
+            "+            return json.load(resp), resp.headers",
+            "+            if e.code==400: return [],{}"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/parse_universe.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,re,datetime as dt,collections",
+            "+def num(s):",
+            "+    return float(s)*mult",
+            "+def bounds(g):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 608,
+      "ordinal": 1325,
+      "sha": "24d2342fcff8fd78a769a9ecaf7551ab2578e2ef",
+      "title": "\"checkpoint(weather_forward): mark P3 push verified; D4 repair R1 ready for Astra recheck\"",
+      "files": [
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V2_RESUME_CHECKPOINT_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| P3 | this checkpoint file committed; push; verify remote == local | IN PROGRESS | the commit adding this file |",
+            "-| P4 | final report to the user (≤ 10 lines): branch, exact SHA, repair, exclusion semantics, D4 bound status, reproductions, files, D1–D12 carry-forward, next action | PENDING | — |",
+            "+| P3 | this checkpoint file committed; push; verify remote == local | DONE | 020ec60444e0425ce01a59d5db91c5f0a397f814 (pushed; remote == local verified; Astra files and North Star unchanged) |",
+            "+| P4 | final report to the user (≤ 10 lines): branch, exact SHA, repair, exclusion semantics, D4 bound status, reproductions, files, D1–D12 carry-forward, next action | DONE with the commit that marks this row | recheck target = branch tip (scientific content identical to 0583614) |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 609,
+      "ordinal": 1326,
+      "sha": "9c08f7e02ad85e696bb83730a0600e71e6a7d3f3",
+      "title": "\"research(box-office): CP2 — contemporaneous taker trades (compact window)\"",
+      "files": [
+        {
+          "path": "research/box_office/BOX_OFFICE_REPLAY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-PHASE: CP1 — universe + news archives + pre-registration frozen; replay not yet run",
+            "+PHASE: CP2 done — PIT release extraction (CP3) next",
+            "-| CP2 | Contemporaneous taker trades for every bracket of U1+U2 (data-api `/trades`, takerOnly) | `data/trades_u.json.gz` | TODO |",
+            "+| CP2 | Contemporaneous taker trades for every bracket (1,000 markets, 454,188 taker trades; 396,692 within Wed..Tue windows; 2 Avatar brackets hit the 10k offset cap but cover the weekend) | `data/trades_window.json.gz` (compact [ts, side, outcomeIndex, price, size]); full pull in scratch, re-runnable via `scripts/fetch_trades.py` | DONE |"
+          ]
+        },
+        {
+          "path": "research/box_office/data/trades_window.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/universe_raw.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/scripts/compact_trades.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,datetime as dt"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/fetch_trades.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,urllib.request,time,concurrent.futures as cf,os",
+            "+def get(u,tries=6):",
+            "+            return json.load(urllib.request.urlopen(r,timeout=90))",
+            "+    raise RuntimeError(u)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 610,
+      "ordinal": 1327,
+      "sha": "acc469ce17ca0cd266b920f5ead783fd91420b3d",
+      "title": "\"research(box-office): CP3 in progress — lane-tagged PIT digests, extraction protocol addendum (pre-P&L)\"",
+      "files": [
+        {
+          "path": "research/box_office/PREREGISTRATION_BOX_OFFICE_REPLAY_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "+",
+            "+## Addendum 1: value-extraction protocol (frozen 2026-09-29 ~23:45 UTC, still before any P&L)",
+            "+",
+            "+This addendum makes §2–§3 operational; it changes none of their rules."
+          ]
+        },
+        {
+          "path": "research/box_office/data/digest.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part0.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part1.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part2.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part3.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part4.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part5.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/film_weekends.json",
+          "patch_present": true,
+          "excerpt": [
+            "+\"film\": \"Return to Silent Hill\",",
+            "+\"film\": \"Ready or Not 2: Here I Come\","
+          ]
+        },
+        {
+          "path": "research/box_office/data/pit_candidates.csv",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/scripts/digest.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,html,re,datetime as dt,collections,sys",
+            "+from sections import split,txt,flat,UTC",
+            "+def norm(s): return s.replace('’',\"'\").replace('‘',\"'\").replace('“','\"').replace('”','\"').replace('–','-').replace('—','-')",
+            "+def key(film):"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/digest_lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,html,re,datetime as dt,sys",
+            "+from sections import split,txt,flat",
+            "+from zoneinfo import ZoneInfo",
+            "+def norm(s): return s.replace('’',\"'\").replace('‘',\"'\").replace('“','\"').replace('”','\"').replace('–','-').replace('—','-')"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/extract.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,html,re,datetime as dt,csv,sys",
+            "+from sections import split,txt,flat,UTC,PT",
+            "+from digest import norm,key   # reuses film key logic (digest.py rebuilds digest when imported; harmless)",
+            "+BAD=re.compile(r'(?i)(preview|friday|today|saturday|sunday|monday|global|ww\\b|worldwide|overseas|international|offshore|abroad|cume|total|running|budget|cost|net\\b|production|spend|imax|plf|per theater|average|week\\b|wk\\b|to date|lifetime|year|ytd)')"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/sections.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,html,re,datetime as dt,collections",
+            "+from zoneinfo import ZoneInfo",
+            "+def txt(p):",
+            "+    return t"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/view.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import csv,datetime as dt,sys",
+            "+from zoneinfo import ZoneInfo",
+            "+def anchors(w):",
+            "+    return {'A':mk(F,16),'B':mk(F+dt.timedelta(1),9),'C':mk(F+dt.timedelta(1),16),'D':mk(F+dt.timedelta(2),16)}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 611,
+      "ordinal": 1328,
+      "sha": "3d83adfeb427cb85f72ed5a4c1e8a25666183a82",
+      "title": "\"research(box-office): fix digest writer (truncation bug), lane-A Friday-only window, replay engine\"",
+      "files": [
+        {
+          "path": "research/box_office/BOX_OFFICE_REPLAY_STATE_2026-09-30.md",
+          "patch_present": true,
+          "excerpt": [
+            "-PHASE: CP2 done — PIT release extraction (CP3) next",
+            "+PHASE: CP3 in progress — adjudication of dated figures (parallel workers) + replay engine (CP4 code)",
+            "-| CP3 | PIT info table: per film-weekend × release, with value, source, availability time and strictness flag | `data/pit_releases.csv` | TODO |",
+            "+| CP3 | PIT info table. Done so far: `scripts/sections.py` (Deadline label splitter, availability = end of the labelled PT window), `scripts/digest_lanes.py` → `data/digest_part0..5.txt`, 153 film-weekends (86 OPEN, 67 NTH) in `data/film_weekends.json`. Adjudicated figures go to `data/adjudicated_part01,2,3,4,5.csv` (one row per film-weekend × lane). If a part file is missing after a cut, re-adjudicate that digest part with the rules in pre-reg Addendum 1 | `data/adjudicated_part*.csv` → `data/"
+          ]
+        },
+        {
+          "path": "research/box_office/data/digest_part0.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part1.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part2.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part3.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part4.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/data/digest_part5.txt",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/box_office/scripts/digest_lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "-    prev={'A':None,'B':A['A'],'C':A['B'],'D':A['C']}",
+            "+    fri0=A['A'].replace(hour=0)",
+            "+    prev={'A':fri0,'B':A['A'],'C':A['B'],'D':A['C']}",
+            "-        if pub<=A[l] and (prev[l] is None or pub>prev[l]):"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/replay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,gzip,csv,datetime as dt,random,math,statistics as st,sys,collections",
+            "+from zoneinfo import ZoneInfo",
+            "+def anchors(w):",
+            "+    return {'A':mk(F,16),'B':mk(F+dt.timedelta(1),9),'C':mk(F+dt.timedelta(1),16),'D':mk(F+dt.timedelta(2),16),'X':mk(F+dt.timedelta(3),18)}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 612,
+      "ordinal": 1329,
+      "sha": "4258f4d8f21963bb01d12dc84e857f6f67aa1349",
+      "title": "\"research(box-office): market-only absorption/volume diagnostic, PIT merge script\"",
+      "files": [
+        {
+          "path": "research/box_office/data/absorption_market_only.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"U1_2025Q4\": {",
+            "+  \"winner_price_median\": {",
+            "+   \"D\": 0.968,"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/absorption.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Market-only diagnostics (no information signal): winner-bracket executable YES price at anchors A-D,",
+            "+import json,gzip,datetime as dt,statistics as st,collections,sys",
+            "+from zoneinfo import ZoneInfo",
+            "+def anchors(w):"
+          ]
+        },
+        {
+          "path": "research/box_office/scripts/merge_pit.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import csv,json,glob,collections",
+            "+def nk(s): return s.replace('’',\"'\").replace('–','-').strip()"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 613,
+      "ordinal": 1330,
+      "sha": "374d5af1177421647da54b1b9a6cfa9b79c429af",
+      "title": "\"research(box-office): CP3 partial — adjudicated part0\"",
+      "files": [
+        {
+          "path": "research/box_office/data/adjudicated_part0.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2025-10-24,Regretting You,OPEN,B,11.4,10.8,12,RANGE,D,1236596417,FRIDAY PM,LABEL,\"the second weekend of Universal/Blumhouse's Black Phone 2 (3,460 theaters) each looking at $10.8M-$12M\",\"shared range stated for three films (Springsteen, Regretting You, Black Phone 2 wk2)\"\r",
+            "+2025-10-31,Black to the Future,OPEN,A,,,,,,,,,,NO_RELEASE; no source blocks in digest\r",
+            "+2025-10-31,Black to the Future,OPEN,B,,,,,,,,,,NO_RELEASE; no source blocks in digest\r",
+            "+2025-10-31,Black to the Future,OPEN,C,,,,,,,,,,NO_RELEASE; no source blocks in digest\r"
+          ]
+        }
+      ]
+    }
+  ]
+}
