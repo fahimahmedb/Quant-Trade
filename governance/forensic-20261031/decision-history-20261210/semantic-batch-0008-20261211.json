@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned patch scanned programmatically, excerpts retained; not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "40406f4e1667da77e42b06c5988d75db8c68885b",
+  "commit_review": {
+    "count": 12,
+    "cumulative_count": 243,
+    "rows": [
+      {
+        "sha": "fa2dbe827e7f0a8012bb1d869c1dfe86ef1cea97",
+        "utc": "2026-09-15T06:39:22Z",
+        "parents": "a4b3841db85cdde1ee4a142ee253f7cd61322e3f",
+        "title": "fix(recorders): fail fast on proof network failure",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "src/quant/recorders/recorder.py",
+              "patch_chars": 1743,
+              "added_lines": 12,
+              "removed_lines": 3,
+              "added_excerpt": [
+                "+        timeout_seconds: float = 10.0,",
+                "+        attempted = captured = successful = failed = duplicates = 0",
+                "+            return RecorderRunSummary(run_id, attempted, captured, successful, failed, duplicates, gaps, \"IDLE\")"
+              ],
+              "removed_excerpt": [
+                "-    def run_once(self, specs: Iterable[EndpointSpec], *, timeout_seconds: float = 10.0) -> RecorderRunSummary:",
+                "-        captured = successful = failed = duplicates = 0",
+                "-            return RecorderRunSummary(run_id, len(plan), captured, successful, failed, duplicates, gaps, \"IDLE\")"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "3f2dd0742045a2c52bf0356658ed5dfc60f86808",
+        "utc": "2026-09-15T06:39:40Z",
+        "parents": "fa2dbe827e7f0a8012bb1d869c1dfe86ef1cea97",
+        "title": "fix(recorders): keep live proof bounded on network failure",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "scripts/record_forward_market.py",
+              "patch_chars": 626,
+              "added_lines": 5,
+              "removed_lines": 1,
+              "added_excerpt": [
+                "+        timeout_seconds=args.timeout,",
+                "+        stop_on_fetch_error=args.proof,"
+              ],
+              "removed_excerpt": [
+                "-    summary = ForwardRecorder(store).run_once(plan, timeout_seconds=args.timeout)"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "c9344735f484955f9737574dabc718979e9b95bf",
+        "utc": "2026-09-15T06:40:04Z",
+        "parents": "3f2dd0742045a2c52bf0356658ed5dfc60f86808",
+        "title": "test(recorders): prove bounded fail-fast network behavior",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "tests/test_forward_recorder_restart.py",
+              "patch_chars": 1197,
+              "added_lines": 14,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+    def test_stop_on_fetch_error_bounds_proof_attempt_and_returns_idle(self):",
+                "+            EndpointSpec(\"second\", \"test\", \"spot\", \"ETHUSDT\", \"server_time\", \"https://public.invalid/time2\"),",
+                "+            store = AtomicCaptureStore(tmp)",
+                "+            self.assertEqual((summary.attempted, summary.captured, summary.failed), (1, 0, 1))",
+                "+            self.assertEqual(len(transport.bodies), 1)",
+                "+            self.assertEqual(store.load_state().mode, \"IDLE\")"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "87bd049574ec41fe9d22b2ffcfdfc06ec7b7166a",
+        "utc": "2026-09-15T06:40:48Z",
+        "parents": "c9344735f484955f9737574dabc718979e9b95bf",
+        "title": "docs(recorders): update exact Builder D verification status",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "src/quant/recorders/BUILDER_D_STATUS.md",
+              "patch_chars": 2910,
+              "added_lines": 8,
+              "removed_lines": 2,
+              "added_excerpt": [
+                "+- JSON schemas and deterministic restart/storage/public-plan/proof tests;",
+                "+- fail-closed `--proof` mode that requires the complete 14-source BTCUSDT+ETHUSDT public plan, fresh captures from the current proof run, HTTP 2xx, exact persisted raw SHA-256, parser version, endpoint provenance, UTC timestamps and monotonic timing;",
+                "+- proof-mode fail-fast on the first network fetch error so a DNS/network outage cannot turn the required short run into a long sequence of repeated failures.",
+                "+The deterministic Builder D suite currently passes **17/17** targeted `test_forward_recorder_*` tests, including restart recovery, state-lag reconciliation, raw replay/deduplication, polling gaps, clock regression, HTTP/fetch errors, credential-header absence, proof rejection of stale captures, proof rejection of non-2xx responses, proof rejection of corrupted raw bytes and bounded fail-fast behavior.",
+                "+Direct public-network attempts from the available execution runtime fail DNS resolution for the configured Binance public hosts with `Temporary failure in name resolution`.",
+                "+The exact proof path is fail-closed: on a fresh store it attempted one public source, captured zero responses, recorded one `fetch_error`, returned the durable state to `IDLE`, and reported `live_provenance_proof.proof == \"FAIL\"` with zero verified sources. No prior capture can satisfy a later failed proof run because every source must advance its durable sequence during that proof invocation.",
+                "+Accordingly, the mandate's live-public-collection Definition of Done is **not** claimed as satisfied. Synthetic fixtures, web documentation, cached captures, or mocked responses are not substituted for this requirement."
+              ],
+              "removed_excerpt": [
+                "-A real short public run was attempted from the available execution runtime. DNS resolution failed for both configured public Binance hosts with `Temporary failure in name resolution`. The recorder correctly ledgered the fetch failures and returned to `IDLE`, but no public response bytes were captured.",
+                "-Accordingly, the mandate's live-public-collection Definition of Done is **not** claimed as satisfied. Synthetic fixtures, web documentation, or mocked responses are not substituted for this requirement."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "9b78f22c55e9dad77c0c22290965f6a5af64f515",
+        "utc": "2026-09-15T21:04:42Z",
+        "parents": "311f05db750201bbf87e5a5ca26520df5ee9c2b9",
+        "title": "ci: harden SEC acquisition against transient 403s",
+        "refs": "project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": ".github/workflows/sec-form4-census-proof.yml",
+              "patch_chars": 2588,
+              "added_lines": 21,
+              "removed_lines": 8,
+              "added_excerpt": [
+                "+            echo \"SEC acquisition/proof attempt ${attempt}/3\"",
+                "+            if test -f artifacts/sec_form4_census/provenance_manifest.json; then",
+                "+              python3 scripts/sec_form4_census.py --verify-source-hashes --workers 2 --rate-per-second 2 || census_rc=$?",
+                "+              python3 scripts/sec_form4_census.py --generate-calendar --probe-price-coverage --workers 2 --rate-per-second 2 || census_rc=$?",
+                "+            if test \"$census_rc\" -eq 0 && python3 scripts/sec_form4_proof.py --check; then",
+                "+              echo \"SEC acquisition/proof incomplete; preserving cache/checkpoint and backing off before retry\"",
+                "+          python3 scripts/sec_form4_census.py --verify-source-hashes --workers 2 --rate-per-second 2",
+                "+          python3 scripts/sec_form4_census.py --raw-dir var/sec_form4_raw --output-dir /tmp/sec-no-price --workers 2 --rate-per-second 2"
+              ],
+              "removed_excerpt": [
+                "-          if test -f artifacts/sec_form4_census/provenance_manifest.json; then",
+                "-            python3 scripts/sec_form4_census.py --verify-source-hashes --workers 12 --rate-per-second 8",
+                "-            python3 scripts/sec_form4_census.py --generate-calendar --probe-price-coverage --workers 12 --rate-per-second 8",
+                "-          python3 scripts/sec_form4_proof.py --check",
+                "-          python3 scripts/sec_form4_census.py --verify-source-hashes --workers 12 --rate-per-second 8",
+                "-          python3 scripts/sec_form4_census.py --raw-dir var/sec_form4_raw --output-dir /tmp/sec-no-price --workers 12 --rate-per-second 8"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "7107165cc070139ecb8fa46084421976c083bcc5",
+        "utc": "2026-09-15T21:15:56Z",
+        "parents": "37f298423ca4a100c1c633da2c3c6c2641d8dd8e",
+        "title": "docs: add Blue Team cross-conversation handoff memory",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "handoff/QUANT_BLUE_HANDOFF_2026-09-15.md",
+              "patch_chars": 44782,
+              "added_lines": 621,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+**Authority:** this is a continuity document, not a replacement for `QUANT_NORTH_STAR.md`, frozen experiment specs, certified artifacts, or future decision-register clauses.  ",
+                "+Read this document first, then re-read `QUANT_NORTH_STAR.md` before making any important recommendation. Do not infer that a Builder claim, CI green state, paper backtest, or LLM output is certified evidence. Treat the statuses below as the latest Blue continuity state, but independently verify repository facts that can move.",
+                "+2. respect the current decision-status map below;",
+                "+3. do **not** reopen decisions marked closed unless a genuine contradiction or new evidence requires it;",
+                "+4. continue the remaining decisions one by one, without silently converting open topics into “Blue positions”;",
+                "+5. before any implementation based on the D09/D10 governance corpus, submit the consolidated reasoning to Astra for one-shot adversarial review;",
+                "+6. no code mutation from the audit corpus until Astra returns and Blue explicitly decides the action.",
+                "+## 1. North Star architecture that must remain intact",
+                "+Human boundaries are credentials, paid resources, irreversible external actions, capital authority, genuine ambiguity and strategic milestones. Discovery can be permissive; capital must be selective. `NO_TRADE` is first-class. Wide/cheap deterministic scan should precede narrow/deep expensive reasoning.",
+                "+- Agent claim is not evidence. Independent reproducible proof is evidence.",
+                "+- Builder A actor: A1 SEC Form 4 V2-A1.",
+                "+- Builder B actor: B1 Research Factory Core, then B2 Passive Forward Market Recorder."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "d64f72e029d3b13fa24477e920d229ca1dd3615b",
+        "utc": "2026-09-15T21:53:39Z",
+        "parents": "7107165cc070139ecb8fa46084421976c083bcc5",
+        "title": "governance: checkpoint D05/D07 feasibility controls",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D07_GOVERNANCE_PACKET_2026-09-15.md",
+              "patch_chars": 26197,
+              "added_lines": 601,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE D05/D07 Governance Packet — 2026-09-15",
+                "+**Branch:** `blue/d05-d07-governance-2026-09-15`  ",
+                "+**Status:** BLUE GOVERNANCE CHECKPOINT — frozen by the Git commit containing this file.",
+                "+This packet records the current Blue decisions governing the Form 4 feasibility lane before any D05-A empirical execution. It is subordinate to `QUANT_NORTH_STAR.md`, frozen scientific contracts, certified artifacts and the decision register. If this packet conflicts with the North Star, the North Star wins.",
+                "+The objective is not to maximize research activity. It is to preserve a clean path toward economic learning about a genuine, capturable edge while preventing coverage, geometry, identity or denominator choices from adapting to observed outcomes.",
+                "+# 1. D07_OPEN_SPACE_BOUNDARY — FROZEN",
+                "+Bound exhaustively the design space D07 may choose after D05-A.",
+                "+Once D05-A has executed, the boundary cannot expand without invalidating the authority of any D05-A metric whose design-invariance no longer holds.",
+                "+`BOUNDARY_BEFORE_VALUES`",
+                "+The boundary is built only from:",
+                "+- closed Blue decisions;",
+                "+- outcomes;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "fc884ebe0318bd15c5431cdb416ff1d006115591",
+        "utc": "2026-09-15T21:56:39Z",
+        "parents": "d64f72e029d3b13fa24477e920d229ca1dd3615b",
+        "title": "governance: add canonical D07 open-space boundary",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D07_OPEN_SPACE_BOUNDARY.md",
+              "patch_chars": 9482,
+              "added_lines": 137,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D07_OPEN_SPACE_BOUNDARY",
+                "+**Purpose:** exhaustively bound the design space D07 may choose after D05-A.",
+                "+Once D05-A has executed, this boundary cannot expand without invalidating the authority of any D05-A metric whose design-invariance no longer holds.",
+                "+## 1. Admissible information before freeze",
+                "+This boundary is built only from:",
+                "+- closed Blue decisions;",
+                "+- public source-structure documentation: schemas, fields, granularity and documented semantics.",
+                "+It must not use empirical target-corpus distributions such as resolution rates, event counts, issuer concentration, temporal distributions, clustering frequency, observed price coverage, outcomes or exploratory resolver runs.",
+                "+Source structure is admissible before freeze. Distribution of values is a D05-A measurement.",
+                "+**Invariant:** `BOUNDARY_BEFORE_VALUES`",
+                "+## 2. Dimensions already closed",
+                "+The following are closed and outside D07:"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "3ed4579b4ed68bf2e20ac7c3048b9201cefc47c3",
+        "utc": "2026-09-15T21:56:58Z",
+        "parents": "fc884ebe0318bd15c5431cdb416ff1d006115591",
+        "title": "governance: add canonical D05 unit taxonomy",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05_OBSERVATION_UNIT_TAXONOMY.md",
+              "patch_chars": 9339,
+              "added_lines": 193,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05 OBSERVATION UNIT TAXONOMY",
+                "+**Status:** CLOSED  ",
+                "+**Prerequisite:** `D07_OPEN_SPACE_BOUNDARY` frozen before D05-A execution.",
+                "+4. `D07_DESIGN_DERIVED` (U3)",
+                "+`UNIT + DENOMINATOR + STRATA + MAPPING + TRANSFORM`.",
+                "+### `D05-A`",
+                "+The metric is D07-invariant **and** explicitly authorized in the frozen D05-A inspection surface.",
+                "+### `D05-B`",
+                "+The metric depends on at least one still-open D07 choice.",
+                "+### `OUT_OF_PASS`",
+                "+The metric is D07-invariant but the metric, stratum, crossing of strata, transform or visible output was not pre-authorized in the current D05-A pass.",
+                "+`OUT_OF_PASS` is not D05-B. It may become D05-A in a later recorded pass. D05-B must wait for D07."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "5430604efdd8d36d7050db285cc757659234c121",
+        "utc": "2026-09-15T21:57:22Z",
+        "parents": "3ed4579b4ed68bf2e20ac7c3048b9201cefc47c3",
+        "title": "governance: add canonical representativeness failure register",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05_REPRESENTATIVENESS_FAILURE_MODE_REGISTER.md",
+              "patch_chars": 13805,
+              "added_lines": 321,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05 REPRESENTATIVENESS FAILURE-MODE REGISTER",
+                "+**Status:** CLOSED  ",
+                "+**Purpose:** derive the minimal D05-A inspection surface from ex-ante representativeness failure modes.",
+                "+The register is written before inspection of D05-A values.",
+                "+## 1. Line schema",
+                "+Each failure mode records `FAILURE_MODE`, `CAUSAL_MECHANISM`, `THREATENED_PROPERTY`, `DETECTABILITY_CLASS`, `MINIMAL_OBSERVABLE_UNIT`, `MINIMAL_STRATUM`, `REQUIRED_CONTROL`, `ADMISSIBLE_OUTPUT` and `POSSIBLE_VERDICT`.",
+                "+The failure mode leaves a measurable trace inside the observed population.",
+                "+#### `EXTERNAL_RECONCILIATION_REQUIRED`",
+                "+The observed population cannot prove its own completeness; an external reference/invariant is required.",
+                "+Even admissible controls cannot establish the necessary completeness/representativeness.",
+                "+## 2. FM-01 — Technical source availability failure",
+                "+### Failure mode"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "6dd669dcc58ff2779e036159132c8e7ddeee7294",
+        "utc": "2026-09-15T21:57:49Z",
+        "parents": "5430604efdd8d36d7050db285cc757659234c121",
+        "title": "governance: add canonical denominator reconciliation contract",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05_DENOMINATOR_RECONCILIATION_CONTRACT.md",
+              "patch_chars": 15078,
+              "added_lines": 323,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05 DENOMINATOR RECONCILIATION CONTRACT",
+                "+**Important distinction:** this file freezes the **reconciliation rule**. It does **not** freeze the expected population itself.",
+                "+1. `RECONCILIATION_RULE_HASH` — this canonical rule file / repository state;",
+                "+A rule commit is not a substitute for the manifest hash.",
+                "+The contract certifies completeness of Quant's denominator relative to the official public EDGAR index under a pre-frozen projection.",
+                "+These properties must never be conflated.",
+                "+`OFFICIAL_SEC_PUBLIC_EDGAR_INDEX`",
+                "+Payload bytes may arrive through SEC bulk quarterly archives, direct SEC archive download, API, cache acquired earlier or another authorized SEC transport.",
+                "+Strong denominator verdict:",
+                "+`DENOMINATOR_CERTIFIED_RELATIVE_TO_SEC_PUBLIC_INDEX`",
+                "+> Quant can deterministically reconstruct the expected public-filing population according to the official SEC index and the frozen projection.",
+                "+`SEC_UNIVERSE_ABSOLUTE_COMPLETENESS`."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "1700611ad56104a2e4fde6ff72ce886d43a55958",
+        "utc": "2026-09-15T21:58:08Z",
+        "parents": "6dd669dcc58ff2779e036159132c8e7ddeee7294",
+        "title": "governance: make checkpoint an index of canonical rule artifacts",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D07_GOVERNANCE_PACKET_2026-09-15.md",
+              "patch_chars": 31990,
+              "added_lines": 125,
+              "removed_lines": 397,
+              "added_excerpt": [
+                "+# BLUE D05/D07 Governance Checkpoint — 2026-09-15",
+                "+The Git commit containing this checkpoint freezes the **governance rules as repository content**. It does **not** by itself freeze any empirical population, dataset or expected-accession manifest.",
+                "+For the denominator contract specifically:",
+                "+- the canonical contract file freezes the **projection and reconciliation rule**;",
+                "+- a future independently built and hashed SEC-index manifest will freeze the **realized expected population**;",
+                "+- the manifest must be hashed before any payload join result or mismatch is observed.",
+                "+The following files are canonical for the current Blue D05/D07 state:",
+                "+1. `governance/D07_OPEN_SPACE_BOUNDARY.md`",
+                "+2. `governance/D05_OBSERVATION_UNIT_TAXONOMY.md`",
+                "+3. `governance/D05_REPRESENTATIVENESS_FAILURE_MODE_REGISTER.md`",
+                "+4. `governance/D05_DENOMINATOR_RECONCILIATION_CONTRACT.md`",
+                "+All remain subordinate to `QUANT_NORTH_STAR.md`, closed Blue decisions, frozen scientific contracts and certified artifacts."
+              ],
+              "removed_excerpt": [
+                "-# BLUE D05/D07 Governance Packet — 2026-09-15",
+                "-**Branch:** `blue/d05-d07-governance-2026-09-15`  ",
+                "-**Status:** BLUE GOVERNANCE CHECKPOINT — frozen by the Git commit containing this file.",
+                "-This packet records the current Blue decisions governing the Form 4 feasibility lane before any D05-A empirical execution. It is subordinate to `QUANT_NORTH_STAR.md`, frozen scientific contracts, certified artifacts and the decision register. If this packet conflicts with the North Star, the North Star wins.",
+                "-The objective is not to maximize research activity. It is to preserve a clean path toward economic learning about a genuine, capturable edge while preventing coverage, geometry, identity or denominator choices from adapting to observed outcomes.",
+                "-# 1. D07_OPEN_SPACE_BOUNDARY — FROZEN",
+                "-Bound exhaustively the design space D07 may choose after D05-A.",
+                "-Once D05-A has executed, the boundary cannot expand without invalidating the authority of any D05-A metric whose design-invariance no longer holds.",
+                "-`BOUNDARY_BEFORE_VALUES`",
+                "-The boundary is built only from:",
+                "-Source structure is admissible before freeze. Value distributions are D05-A measurements.",
+                "-## 1.2 Dimensions already closed"
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "6cb7b542f1293284ebbe7229fc6040574c073d41",
+    "next_index_line": 245
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep triage separate from manually adjudicated 219-prefix. Missing patch flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
