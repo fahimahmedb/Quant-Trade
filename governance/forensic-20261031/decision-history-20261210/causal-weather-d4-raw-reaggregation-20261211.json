@@ -1,0 +1,220 @@
+{
+  "schema": "quant.history.causal-weather/v1",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "ref": "92c2f706d2ac75af9ae9710061c60df520234410",
+      "path": "research/weather_forward/astra_d4_c2_recheck_2026-09-30/out_confirm_refine.jsonl",
+      "blob": "c8e502822c8ca672e02fd7a1bd545515d0668719"
+    },
+    {
+      "ref": "1b6f63d5d1b944e9bb264f9c35dd3b10aaa174f3",
+      "path": "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_RUN_J_P1_VERIFY_OUTPUT_2026-10-02.jsonl",
+      "blob": "d8870d7537deeeaca547463276043cdffc2716a4"
+    },
+    {
+      "ref": "aec8cfc25bcdc3644b76d215b11572a1a6a32754",
+      "path": "research/weather_forward/WEATHER_FORWARD_V2_D4_C3_P1_CONSTANTS_2026-10-02.json",
+      "blob": "60155c7ae44281fe103c8ee60ab8d02ab19281c2"
+    }
+  ],
+  "method": "Independent arithmetic reaggregation of exact committed synthetic result rows and algebraic counterexample; not a new Monte Carlo simulation, real-data backtest or PNL.",
+  "confirm": [
+    {
+      "case": "REFINE cat date96 m=17 cap=thin th0=0.1 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.4266,
+      "mean_of_reported_chunks": 0.42666000000000004,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0035,
+      "recalculated_se": 0.003497230618646703,
+      "se_agrees": true,
+      "reported_ci": [
+        0.4198,
+        0.4335
+      ],
+      "nominal_size_multiple": 8.531999999999998,
+      "reported_lower_above_nominal": true
+    },
+    {
+      "case": "REFINE cat date96 m=17 cap=thin th0=0.05 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.2652,
+      "mean_of_reported_chunks": 0.26522,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0031,
+      "recalculated_se": 0.003121449663217397,
+      "se_agrees": true,
+      "reported_ci": [
+        0.2591,
+        0.2714
+      ],
+      "nominal_size_multiple": 5.303999999999999,
+      "reported_lower_above_nominal": true
+    },
+    {
+      "case": "REFINE cat date96 m=35 cap=thin th0=0.08 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.1764,
+      "mean_of_reported_chunks": 0.17636000000000002,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0027,
+      "recalculated_se": 0.002695209082798587,
+      "se_agrees": true,
+      "reported_ci": [
+        0.1711,
+        0.1816
+      ],
+      "nominal_size_multiple": 3.528,
+      "reported_lower_above_nominal": true
+    },
+    {
+      "case": "REFINE cat date96 m=17 cap=full th0=0.05 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.1245,
+      "mean_of_reported_chunks": 0.12456,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0023,
+      "recalculated_se": 0.00233452082877836,
+      "se_agrees": true,
+      "reported_ci": [
+        0.12,
+        0.1291
+      ],
+      "nominal_size_multiple": 2.4899999999999998,
+      "reported_lower_above_nominal": true
+    },
+    {
+      "case": "REFINE cat date96 m=35 cap=full th0=0.03 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.0387,
+      "mean_of_reported_chunks": 0.038720000000000004,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0014,
+      "recalculated_se": 0.0013638605133957065,
+      "se_agrees": true,
+      "reported_ci": [
+        0.036,
+        0.0414
+      ],
+      "nominal_size_multiple": 0.7739999999999999,
+      "reported_lower_above_nominal": false
+    },
+    {
+      "case": "REFINE cat template48 m=17 cap=full th0=0.04 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.0599,
+      "mean_of_reported_chunks": 0.059919999999999994,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0017,
+      "recalculated_se": 0.0016779748210268236,
+      "se_agrees": true,
+      "reported_ci": [
+        0.0566,
+        0.0632
+      ],
+      "nominal_size_multiple": 1.198,
+      "reported_lower_above_nominal": true
+    },
+    {
+      "case": "REFINE cat dateM m=17 cap=full th0=0.04 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.0424,
+      "mean_of_reported_chunks": 0.042420000000000006,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0014,
+      "recalculated_se": 0.0014248199886301427,
+      "se_agrees": true,
+      "reported_ci": [
+        0.0396,
+        0.0452
+      ],
+      "nominal_size_multiple": 0.848,
+      "reported_lower_above_nominal": false
+    },
+    {
+      "case": "REFINE cat dateM m=35 cap=full th0=0.02 thP=-0.005",
+      "reps": 20000,
+      "true_theta": -0.005,
+      "reported_false_positive": 0.0259,
+      "mean_of_reported_chunks": 0.02582,
+      "chunk_mean_agrees": true,
+      "reported_se": 0.0011,
+      "recalculated_se": 0.0011231471408502092,
+      "se_agrees": true,
+      "reported_ci": [
+        0.0237,
+        0.028
+      ],
+      "nominal_size_multiple": 0.5179999999999999,
+      "reported_lower_above_nominal": false
+    }
+  ],
+  "stats": {
+    "rows": 256,
+    "unique_plan_index": 256,
+    "go_cells": 160,
+    "go_replicates": 3200000,
+    "verify_cells": 96,
+    "verify_replicates": 1920000,
+    "old_go": 2308409,
+    "new_go": 0,
+    "new_theta_pass": 859900,
+    "new_kappa_pass": 0,
+    "min_se_kappa_q05": 0.00702,
+    "min_se_kappa_median": 0.00704,
+    "max_m": 96,
+    "min_m": 8,
+    "price_laws": [
+      "mid",
+      "favmix",
+      "fav",
+      "fav80",
+      "fav85",
+      "pm89",
+      "tail1",
+      "tail3",
+      "wide",
+      "low"
+    ],
+    "old_go_rate": 0.7213778125
+  },
+  "constants": {
+    "z_eff": 7.2,
+    "se_kappa_ceiling": 0.005,
+    "lambda_theta": 2.15,
+    "lambda_kappa": 1.8,
+    "max_R_theta": 7.193399602074174,
+    "max_R_kappa": 11.85353472745481,
+    "unattainable_t2": [],
+    "unattainable_neg": []
+  },
+  "algebra": {
+    "C_total": 35385,
+    "N_total": -2005.5,
+    "theta": -0.05667655786350148,
+    "eps": {
+      "date": 0.008333333333333333,
+      "trade": 0.045304388862671074,
+      "cost": 0.142433234421365
+    },
+    "bound": {
+      "date": 0.09083333333333335,
+      "trade": 0.05016517225106182,
+      "cost": -0.05667655786350148
+    },
+    "cost_bound_equals_truth": true,
+    "date_overestimates": true,
+    "trade_overestimates": true
+  },
+  "interpretation": "5 of eight reported false-confirmation scenarios exceed alpha with lower MC bound above 0.05 (count computed from rows); original prospective claim invalid under specified simulation. New stricter GO gate has zero passes in all 160 simulated readiness cells; this is design infeasibility for tested laws, not universal impossibility or market proof. Cost mass rather than dates or trade count is required for transport bound.",
+  "limits": "Simulation rows may share assumptions, designs and seeds; summed replications are row-level counts, not independent market observations. Rounded reported statistics checked within precision. No current trading authority or code change.",
+  "aboveAlpha": 5
+}
