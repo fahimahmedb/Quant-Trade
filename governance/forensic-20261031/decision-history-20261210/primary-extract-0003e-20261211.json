@@ -1,0 +1,684 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 342,
+      "ordinal": 1059,
+      "sha": "ad1b4d318c9e3657326e81b94cb9710b3953ffcd",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ACTIVATION_SEAL_CORRECTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B ACTIVATION SEAL CORRECTION — 2026-09-21",
+            "+`handoff/BLUE_GATE_B_ACTIVATION_SEAL_HOST_RELAY_2026-09-21.md`",
+            "+`GATE_B_ACTIVATION_SEAL_PREP = READY_FOR_OWNER_HOST_SEAL_RELAY`",
+            "+`GATE_B_ACTIVATION_SEAL_PREP = BLOCKED_MISSING_CONCRETE_ROUTE1_MUTATION_PACK`",
+            "+This is a pre-seal completeness blocker, not a repository run-authority defect and not",
+            "+It explicitly states that the later concrete activation must seal exact bytes/digests for:",
+            "+The prior seal handoff did not bind those concrete executable artifacts.",
+            "+mutation authority, but section 8 actually wrote a materially smaller envelope and used",
+            "+feasibility references in places where the accepted F5 authority requires concrete",
+            "+Therefore sealing that envelope would overstate the authority actually bound.",
+            "+`operator/gate-b-f5-route1-host-evidence-closure-2026-09-21@17d692beaa8013101670c0c0164c9bb204f471d9`",
+            "+`handoff/OPERATOR_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 343,
+      "ordinal": 1060,
+      "sha": "6e4f37d77d8ddb7cab4e53133e6c8570d3e9fc25",
+      "files": [
+        {
+          "path": "handoff/BUILDER_GATE_B_ROUTE1_CONCRETE_MUTATION_PACK_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE-B ROUTE-1 CONCRETE MUTATION PACK MISSION — 2026-09-21",
+            "+`builder/gate-b-route1-concrete-mutation-pack-2026-09-21`",
+            "+Route 1 is already accepted as feasible.",
+            "+existing reserved run's Blue activation must seal.",
+            "+GATE_B_RUN_ID =",
+            "+gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+GATE_B_ATTEMPT_NUMBER = 1",
+            "+RUN_RESERVATION_DIGEST =",
+            "+gate-b-host-relay-preseal-2026-09-21-initial-epoch",
+            "+Authority storage:",
+            "+`/var/lib/quant-p0-qualification/gate-b-authority`",
+            "+The run remains reserved, unsealed and unconsumed."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 344,
+      "ordinal": 1061,
+      "sha": "ee093a1a4380db10b4a67897c69b91372030d238",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "patch_present": true,
+          "excerpt": [
+            "-> This block is the current routing/context authority for this file.",
+            "-> current state when they conflict with this block.",
+            "-> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "-> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "-> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "-> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "->   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "-> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE",
+            "-> RAIL_B_BRANCH = parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "-> S11_METHODS_CHALLENGE = COMPLETE",
+            "-> S11_METHODS_VERDICT = BLOCKED_MAX_4_INDEPENDENT_COMPONENTS",
+            "-> SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 345,
+      "ordinal": 1062,
+      "sha": "3caadf6629ebc291716fd87afb1ddeb1363bbc1e",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-> This block is the current routing/context authority for this file.",
+            "-> current state when they conflict with this block.",
+            "-> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "-> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "-> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "-> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "->   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "-> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE",
+            "-> RAIL_B_BRANCH = parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "-> S11_METHODS_CHALLENGE = COMPLETE",
+            "-> S11_METHODS_VERDICT = BLOCKED_MAX_4_INDEPENDENT_COMPONENTS",
+            "-> SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 346,
+      "ordinal": 1063,
+      "sha": "acd1db4656a3b4ca2cff0f256e633640ee4ae53f",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": [
+            "-> This block is the current routing/context authority for this file.",
+            "-> current state when they conflict with this block.",
+            "-> RAIL_A = GATE_B_POST_ASTRA_CONVERGENCE",
+            "-> RAIL_A_BRANCH = blue/gate-b-post-astra-convergence-2026-09-21",
+            "-> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "-> RAIL_A_EXIT = POST_ASTRA_GATE_B_CONVERGENCE =",
+            "->   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "-> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE",
+            "-> RAIL_B_BRANCH = parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "-> S11_METHODS_CHALLENGE = COMPLETE",
+            "-> S11_METHODS_VERDICT = BLOCKED_MAX_4_INDEPENDENT_COMPONENTS",
+            "-> SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 347,
+      "ordinal": 1064,
+      "sha": "93b2e3e45204e92b5424fc208397106828463541",
+      "files": [
+        {
+          "path": "governance/GITHUB_BRANCH_HYGIENE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+### Gate-B repository authority",
+            "+  - superseded by `blue/gate-b-run-reservation-host-relay-preseal-2026-09-21`.",
+            "+  - active implementation was `builder/gate-b-lock-path-identity-repair-2026-09-21`.",
+            "+  - checkpoint refs superseded by later Gate-A generations.",
+            "+used as project authority:",
+            "+is not part of the current two-rail authority and should be treated as historical"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 348,
+      "ordinal": 1065,
+      "sha": "bd061dcd5a2a75b37119ee3eb65edafd16a58544",
+      "files": [
+        {
+          "path": "handoff/BLUE_FIRST_VERTICAL_BUILDER_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`",
+            "+M2_RESEARCH_ECONOMIC_BOUNDARY = GREEN",
+            "+   `economic_size.run_lane_entry`;",
+            "+   multi-cohort scientific geometry matures.",
+            "+economic-edge proof.",
+            "+## 3. Independent review gate",
+            "+`BLUE_FIRST_VERTICAL_BUILDER_RECEPTION = PASS_TO_ONE_INDEPENDENT_ASTRA_REVIEW`",
+            "+GATE_B_STATE_UNCHANGED = TRUE",
+            "+## 6. Economic alignment",
+            "+ECONOMIC_PROGRESS =",
+            "+The complete first traceable economic vertical is implemented and ready for one independent falsification pass.",
+            "+REMAINING_BLOCKER ="
+          ]
+        }
+      ]
+    },
+    {
+      "line": 349,
+      "ordinal": 1066,
+      "sha": "8688226d927468d74c05db959711735c27f6e947",
+      "files": [
+        {
+          "path": "handoff/ASTRA_FIRST_VERTICAL_INDEPENDENT_REVIEW_MISSION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+economic vertical.",
+            "+Blue reception authority:",
+            "+## 1. Verify authority first",
+            "+### A. Selective-import identity",
+            "+### B. Cohort / one-look",
+            "+### F. Research -> Economic -> SHADOW",
+            "+### G. SIZE / costs / Risk",
+            "+### J. End-to-end economics",
+            "+   `economic_size.run_lane_entry`;",
+            "+Block only if they contradict the frozen build scope or allow false-positive authority,",
+            "+`ASTRA_FIRST_VERTICAL_REVIEW = PASS_REPOSITORY_EVIDENCE`",
+            "+`ASTRA_FIRST_VERTICAL_REVIEW = BLOCKED_<EXACT_REPRODUCED_REASON>`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 350,
+      "ordinal": 1067,
+      "sha": "929cba23282007b39520b2c3d33ff0a5281a0b5b",
+      "files": [
+        {
+          "path": "governance/gate_b_route1/GATE_B_ROUTE1_MUTATION_PACK_2026-09-21.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"activation_statement\":\"This artifact does not seal, consume, or reference by digest any specific activation. It defines the exact mutation bytes/operands that a future one-use activation for run_id gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811 attempt_number 1 must bind before Gate-B runtime mutation is authorized. No activation is consumed by thi"
+          ]
+        },
+        {
+          "path": "governance/gate_b_route1/quant-gate-b-egress-guard.service",
+          "patch_present": true,
+          "excerpt": [
+            "+# quant-gate-b-egress-guard.service",
+            "+# schema: quant-gate-b-route1-mutation-pack/v1",
+            "+# run_id: gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+# One-shot unit that loads ONLY the exact sealed nft rules file",
+            "+# (/etc/quant/gate-b/quant-gate-b-egress.nft) and becomes active only if the",
+            "+# Operator rollback sequence after the collector service is already stopped",
+            "+Description=Quant Gate-B run-scoped TCP/443 egress-deny guard (gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811 attempt 1)",
+            "+Documentation=file:///etc/quant/gate-b/quant-gate-b-egress.nft",
+            "+ExecStart=/usr/sbin/nft -f /etc/quant/gate-b/quant-gate-b-egress.nft",
+            "+ExecStartPost=/usr/sbin/nft list table inet quant_gate_b",
+            "+ExecStop=/usr/sbin/nft delete table inet quant_gate_b"
+          ]
+        },
+        {
+          "path": "governance/gate_b_route1/quant-gate-b-egress.nft",
+          "patch_present": true,
+          "excerpt": [
+            "+# quant-gate-b-egress.nft",
+            "+# schema: quant-gate-b-route1-mutation-pack/v1",
+            "+# run_id: gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+# IPv4 and IPv6, for the duration of the run-scoped Gate-B destructive lifecycle",
+            "+# jump target, or accept rule that can bypass this table for TCP/443 egress.",
+            "+table inet quant_gate_b {"
+          ]
+        },
+        {
+          "path": "governance/gate_b_route1/var-lib-quant-p0.synthetic.mount.unit",
+          "patch_present": true,
+          "excerpt": [
+            "+# schema: quant-gate-b-route1-mutation-pack/v1",
+            "+# run_id: gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+Description=Quant Gate-B run-scoped synthetic state reservoir for /var/lib/quant-p0 (gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811 attempt 1)",
+            "+Requires=quant-gate-b-egress-guard.service mnt-quant\\x2ddata.mount",
+            "+After=quant-gate-b-egress-guard.service mnt-quant\\x2ddata.mount",
+            "+What=/mnt/quant-data/gate-b-synthetic/gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811/state"
+          ]
+        },
+        {
+          "path": "handoff/BUILDER_GATE_B_ROUTE1_CONCRETE_MUTATION_PACK_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BUILDER — GATE-B ROUTE-1 CONCRETE MUTATION PACK — 2026-09-21",
+            "+Branch: `builder/gate-b-route1-concrete-mutation-pack-2026-09-21`",
+            "+GATE_B_RUN_ID = gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+GATE_B_ATTEMPT_NUMBER = 1",
+            "+RUN_RESERVATION_DIGEST = sha256:97dac3e09e453dae189111c6f6d014aa2b426dea532bae6ae51de016c37ed8bc",
+            "+REVOCATION_REFERENCE = gate-b-host-relay-preseal-2026-09-21-initial-epoch",
+            "+No `Registry.reserve()`, `seal_activation()`, or `consume_activation()` call was made from",
+            "+A governance/gate_b_route1/quant-gate-b-egress.nft",
+            "+A governance/gate_b_route1/quant-gate-b-egress-guard.service",
+            "+A governance/gate_b_route1/var-lib-quant-p0.synthetic.mount.unit",
+            "+A governance/gate_b_route1/GATE_B_ROUTE1_MUTATION_PACK_2026-09-21.json",
+            "+A handoff/BUILDER_GATE_B_ROUTE1_CONCRETE_MUTATION_PACK_2026-09-21.md"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 351,
+      "ordinal": 1068,
+      "sha": "05a9f57ef6fd0af0f4e085ba6c83623819287a34",
+      "files": [
+        {
+          "path": "governance/BLUE_THREE_TIER_PRODUCTIZATION_CHALLENGE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — CHALLENGE: THREE-TIER PRODUCTIZATION / FIRST FAST ECONOMIC LANE — 2026-09-21",
+            "+declares t0, or grants any real-capital authority.",
+            "+   252 entry sessions per cohort, one-look, pooled post-merge `G>=10`).",
+            "+cohort length or the one-look rule to obtain an earlier answer is forbidden and",
+            "+is exactly the false-alpha failure mode Quant exists to avoid.",
+            "+real error and three unpriced costs.",
+            "+### C1. The current binding constraint is not Form-4 (blocking)",
+            "+RAIL A  GATE_B = NOT_STARTED / t0 = NOT_DECLARED",
+            "+        blocker = ACTIVATION_SEAL_PREP missing concrete Route-1 mutation pack",
+            "+RAIL B  BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW",
+            "+`governance/BLUE_WORK_ALLOCATION_PRE_GREEN_TO_ECONOMIC_LOOP_2026-09-21.md`",
+            "+for the same reviewer and the same Research/Economic surfaces that Rail B is"
+          ]
+        },
+        {
+          "path": "governance/FAST_VERTICAL_V1_PREREGISTRATION_TEMPLATE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+the protocol is observed**. An unfilled field blocks admission. Filling a field",
+            "+ALPHA_SHARE_DRAWN =",
+            "+## 2. Economic hypothesis",
+            "+State the economic mechanism in one paragraph: who is on the other side, why",
+            "+MINIMUM_ECONOMICALLY_USEFUL_EFFECT (net, after all of the above) =",
+            "+## 6. Power derivation (mandatory)",
+            "+## 7. Stopping rule and looks",
+            "+LOOK_SCHEDULE     = (fixed in advance)",
+            "+No unscheduled look. No extension after an unfavourable look."
+          ]
+        },
+        {
+          "path": "governance/QUANT_CAPITAL_EXPOSURE_LADDER_V1_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`REAL_CAPITAL_AUTHORITY = NOT_GRANTED`",
+            "+SMALL_CAPITAL first stage where P&L is an economic objective",
+            "+aggregates across sleeves; attribution stays per sleeve.",
+            "+  research assumed. If realized cost exceeds the assumed envelope, the sleeve",
+            "+  is falsified on frictions and returns to research, not to a larger size.",
+            "+May establish (falsifying power):",
+            "+`edge · Sharpe · hit rate · expected return`",
+            "+A canary P&L series is underpowered by construction. Citing it as evidence of",
+            "+before the mechanisms would assert a capability the system does not have."
+          ]
+        },
+        {
+          "path": "governance/RESEARCH_LINEAGE_REGISTRY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+A **lineage** is a frozen research protocol plus every cohort and look taken",
+            "+DESIGN        = repeated frozen 252-entry-session cohorts",
+            "+STOPPING      = first fully matured cohort with pooled post-merge G >= 10;",
+            "+LOOKS         = one-look",
+            "+lower `G`, change `K_max`, shorten cohorts, add looks or alter influence spans.",
+            "+ADMISSION_GATE= later of (Rail A t0 declared) and (Rail B vertical integrated)",
+            "+2. **Power derivation**: the minimum economically useful effect after realistic",
+            "+   lineage's declared alpha and power. Speed must be justified as",
+            "+   must pass Data Plane provenance rules before being cited.",
+            "+4. Declared stopping rule and look schedule, fixed in advance.",
+            "+6. Alpha budget drawn from the family-wise budget in §3.",
+            "+ALLOCATION                    = each lane draws its alpha share at admission"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_FIRST_FAST_ECONOMIC_LANE_ROADMAP_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — ROADMAP: FIRST FAST ECONOMIC LANE — 2026-09-21",
+            "+RAIL A  close ACTIVATION_SEAL_PREP -> Gate B -> t0",
+            "+Gate: `t0 DECLARED` **and** `RAIL_B_VERTICAL_INTEGRATED`, whichever is later.",
+            "+Forward -> Research -> Economic -> SIZE -> RISK -> simulated FILLS -> BOOK -> Learning",
+            "+information-timeline violation, and a populated Book with per-sleeve",
+            "+Gate: Phase 1 exit criteria met.",
+            "+2  complete the power derivation (§6) — this is the admission test",
+            "+3  draw the alpha share from the family-wise budget",
+            "+5  begin accrual; no unscheduled looks",
+            "+If the power derivation does not show a materially shorter time to decision",
+            "+weeks        FAST_VERTICAL_V1 candidate proposed and power-tested"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 352,
+      "ordinal": 1069,
+      "sha": "264f31aebf93d03e5418cfa46cc9af4004aa28ab",
+      "files": [
+        {
+          "path": "handoff/ASTRA_FIRST_VERTICAL_INDEPENDENT_REVIEW_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+ASTRA_FIRST_VERTICAL_REVIEW = BLOCKED_REUSE_AS_IS_IMPORT_IDENTITY_DIVERGENCE_NOT_ADAPT_RECLASSIFIED",
+            "+One reviewer cycle. One reproduced blocker, in attack domain A",
+            "+(selective-import identity). Domains B–J reproduced clean, and all eleven",
+            "+## 1. Bound authority",
+            "+  (workflow \"SEC P0 pre-t0 gate\", run_number 676, head_sha 5c8b5b71..., event push)",
+            "+the full `economics/` package (19 files).",
+            "+{__init__,forward_adapter,econ_bridge}.py`, `desk/economic_size.py` (+460),",
+            "+`test_m2_research_economic_boundary.py`, `test_m3_size_risk_fills_book.py`,",
+            "+  -> 35/35 checks passed, 0 [FAIL], exit 0",
+            "+whose assertions are ASTRA's own, not the Builder's, driving the real call",
+            "+`astra_look.py`, `astra_label.py`):",
+            "+science one-look / cohort / qualification / coordinate / D19   17 of 18 checks"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 353,
+      "ordinal": 1070,
+      "sha": "edd13079050681fea82e5e812794dc9d43647e63",
+      "files": [
+        {
+          "path": "governance/BLUE_THREE_TIER_ADVERSARIAL_REVIEW_DECISIONS_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+returned blocking findings. The packet has been amended; this file records what",
+            "+## 1. Blocking correction — the speed law was wrong",
+            "+return leaves `t(T) = IR_NET_ANN * sqrt(T_years)`; the units-per-month term",
+            "+Required decision time at power 0.80, required `t ~ 2.97`:",
+            "+### D1 — Phase-1 gate: `RAIL_B_VERTICAL_INTEGRATED` alone",
+            "+evidence on a currently blocked data item parks weeks of work behind it, and",
+            "+that must not be replayed twice. Form-4 accrual remains gated on `t0 DECLARED`,",
+            "+and Phase 2 lane admission retains the later-of gate.",
+            "+### D2 — 2 concurrent lanes, mFDR alpha-investing",
+            "+a multi-year factory whose loss is economic and proportional.",
+            "+ALPHA_WEALTH_W0 = 0.025              PER_LANE_BID = min(W/2, 0.010)",
+            "+Alpha refunds only on a rejection that survives forward confirmation: a churning"
+          ]
+        },
+        {
+          "path": "governance/BLUE_THREE_TIER_PRODUCTIZATION_CHALLENGE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-1. Confirm the T1 gate: does the fast lane start at t0, or at Rail-B",
+            "-   proposes 3 concurrent, alpha budget split at admission).",
+            "+reviews, which also produced a blocking correction to this document's own §2",
+            "+D1 Phase-1 gate            = RAIL_B_VERTICAL_INTEGRATED alone (not later-of)",
+            "+D2 concurrent lanes        = 2, mFDR 0.05 alpha-investing (not 3, not FWER)"
+          ]
+        },
+        {
+          "path": "governance/FAST_VERTICAL_V1_PREREGISTRATION_TEMPLATE_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+INDEPENDENT_UNIT          = one non-overlapping holding-period return of the",
+            "+POWER_SOURCE              = FORWARD_ONLY | PREREGISTERED_PIT_HISTORY | BOTH",
+            "+PIT_WINDOW (if used)      =   (declared before any look)",
+            "+it — if the lane cannot honestly claim that, it must buy its power from",
+            "+is required before any exposure above `PAPER`. Where `POWER_SOURCE` is"
+          ]
+        },
+        {
+          "path": "governance/QUANT_CAPITAL_EXPOSURE_LADDER_V1_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-any further promotion anywhere in the system.",
+            "+any further promotion of the affected sleeve.",
+            "-restart/idempotency invariant violated -> whole desk to PAPER",
+            "+restart/idempotency invariant violated -> HALT ALL SLEEVES; no sleeve may",
+            "+                                          promote until the invariant is",
+            "+                                          re-proven",
+            "-Absence of evidence of decay is not evidence of persistence. A sleeve with no",
+            "-live decay monitor may not hold a stage above `PAPER`.",
+            "+The last line is a halt, not a stage write. An earlier draft read \"whole desk to",
+            "+`PAPER`\", which contradicted §1 (the unit that occupies a stage is a sleeve,",
+            "+never the system) and would have performed a state mutation during exactly the",
+            "+condition in which state mutation is untrustworthy."
+          ]
+        },
+        {
+          "path": "governance/RESEARCH_LINEAGE_REGISTRY_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-2. **Power derivation**: the minimum economically useful effect after realistic",
+            "-   lineage's declared alpha and power. Speed must be justified as",
+            "+2. **Power derivation** (formula corrected 2026-09-21, see §6):",
+            "+INDEPENDENT_UNIT = one non-overlapping holding-period return of the",
+            "+product. The error concept is economic and proportional, so:",
+            "-ALLOCATION                    = each lane draws its alpha share at admission",
+            "-UNSPENT_BUDGET                = does NOT return on lane termination",
+            "+ERROR_CRITERION               = mFDR <= 0.05 via alpha-investing",
+            "+ALPHA_WEALTH_W0               = 0.025",
+            "-A lane that terminates does not refund its alpha. This is what prevents",
+            "-churning lanes until one passes.",
+            "+Alpha is refunded only on a *verified* rejection that survives forward"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_FIRST_FAST_ECONOMIC_LANE_ROADMAP_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Gate: `t0 DECLARED` **and** `RAIL_B_VERTICAL_INTEGRATED`, whichever is later.",
+            "+Gate: `RAIL_B_VERTICAL_INTEGRATED` **alone** (decided 2026-09-21).",
+            "+Form-4 *capture*, and gating runtime continuity on a currently blocked data item",
+            "+replayed twice. Form-4 accrual stays gated on `t0 DECLARED`; only Phase 1 is",
+            "-Gate: Phase 1 exit criteria met.",
+            "+Gate: Phase 1 exit criteria met **and** `t0 DECLARED` (the later-of gate is",
+            "+                      envelope, expected cost. Buildable now against execution.py.",
+            "+1-3 months   most candidates rejected AT ADMISSION on the power test alone —",
+            "+             draws power from pre-registered point-in-time history",
+            "+The window widened from `6-18` to `12-24 months` because the corrected power law"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 354,
+      "ordinal": 1071,
+      "sha": "738c4a5425e19a353302edd3e7059d0c96c27e9c",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_ROUTE1_MUTATION_PACK_RECEPTION_2026-09-21.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — GATE-B ROUTE-1 MUTATION PACK RECEPTION — 2026-09-21",
+            "+`builder/gate-b-route1-concrete-mutation-pack-2026-09-21@929cba23282007b39520b2c3d33ff0a5281a0b5b`",
+            "+`GATE_B_ROUTE1_CONCRETE_MUTATION_PACK = READY_FOR_BLUE_SEAL_INTEGRATION`",
+            "+quant-gate-b-egress.nft",
+            "+quant-gate-b-egress-guard.service",
+            "+GATE_B_ROUTE1_MUTATION_PACK_2026-09-21.json",
+            "+GATE_B_RUN_ID = gate-b-31f4fa2e-e697-4c3a-b00e-98626f867811",
+            "+GATE_B_ATTEMPT_NUMBER = 1",
+            "+ACTIVATION_SEALED = FALSE",
+            "+GATE_B_MUTATION_AUTHORIZED = FALSE",
+            "+GATE_B = NOT_STARTED",
+            "+`BLUE_ROUTE1_PACK_RECEPTION = PASS_TO_FINAL_SEAL_INTEGRATION`"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 355,
+      "ordinal": 1072,
+      "sha": "2e8d9315fea640f91d993bfab831ef5aa6a50187",
+      "files": [
+        {
+          "path": "governance/QUANT_ENJOYMENT_METRICS_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+M3 ECONOMIC      realised_net_pnl and IR_post (sizing doc §3)",
+            "+## 2. Marginal lane cost — the central number",
+            "+MARGINAL_LANE_COST = builder-days from proposal to terminal state",
+            "+CURRENT  ~3 weeks (estimated: template, power test, harness, review)"
+          ]
+        },
+        {
+          "path": "governance/QUANT_EVIDENCE_PROPORTIONAL_SIZING_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`SUPERSEDES = discrete stage gates of QUANT_CAPITAL_EXPOSURE_LADDER_V1 §1-2`",
+            "+                                                   Form-4 rigour, one-look, G>=10",
+            "+                                                   no claim asserted",
+            "+At `f = 0.02` of Kelly the economic cost of being wrong is second-order",
+            "+EXECUTION INFORMATION (slippage, rejects, partials, latency, borrow)",
+            "+So the first real order carries **full execution-information value at",
+            "+quadratically negligible economic cost**. This is the entire argument for real",
+            "+LIVE_MINIMAL     a venue connection exists; f is whatever §3 returns",
+            "+Continuity applies to the *edge* term only. These are caps, not gates:",
+            "+underpowered by construction and §3 already prices that through `T`."
+          ]
+        },
+        {
+          "path": "governance/QUANT_LANE_PORTFOLIO_DOCTRINE_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Lanes are different. Distinct economic mechanisms are independent in a way that",
+            "+NEW  minimise the marginal cost of proposing, testing and killing a lane",
+            "+Independence is asserted, not assumed: lane pairs whose realized shadow returns",
+            "+Frequency is bounded by cost. **Therefore execution quality is the binding",
+            "+constraint on economic speed**, not research throughput. This is the load-",
+            "+## 3. Cost reduction is a lane with deterministic proof",
+            "+COST_LANE  own budget, own owner, own metrics",
+            "+           it raises the feasible f in §2, therefore raises IR in every lane",
+            "+Data Plane — never by a lane. A lane may cite it; no lane may fund or gate it.",
+            "+More lanes without alpha accounting. Counting correlated lanes as independent."
+          ]
+        },
+        {
+          "path": "handoff/BLUE_ECONOMIC_ACCELERATION_PROGRAMME.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — ECONOMIC ACCELERATION PROGRAMME — 2026-09-21",
+            "+W1  TIME-TO-VALUE METRICS          ~3 days    unblocks judging everything else",
+            "+W3  MARGINAL LANE COST 3wk -> 3d   ~3 weeks   7x epistemic throughput",
+            "+W4  ORDER_INTENT_RECORD            ~1 week    precondition P1; raises feasible",
+            "+W5  COST LANE                      ongoing    deterministic payoff, days",
+            "+  -> W4+W6 raise feasible frequency and unlock preconditions",
+            "+     negligible economic cost (sizing doc §4)",
+            "+  -> economic value accrues on its own clock, reported not chased",
+            "+It does not shorten `sqrt(T)`. It raises `IR` through frequency, lowers the",
+            "+marginal cost of evidence, and starts real execution learning at a size whose"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 356,
+      "ordinal": 1073,
+      "sha": "14909a991fa19780f9a1d72a4492e907222c397b",
+      "files": [
+        {
+          "path": "governance/QUANT_ENJOYMENT_METRICS_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+M2 EPISTEMIC     lanes_terminated_per_builder_week, GATED",
+            "+                 GAMING RISK: the cheapest way to raise M2 is to propose",
+            "+                 trivially underpowered lanes that die fast — which is",
+            "+                 GATE: a lane counts toward M2 only if its pre-registered",
+            "+                 minimum detectable effect is below the economically useful",
+            "+                 threshold declared in its §5. An underpowered lane counts",
+            "+                 zero, and its alpha bid is still spent.",
+            "-CURRENT  ~3 weeks (estimated: template, power test, harness, review)",
+            "+counting an underpowered lane toward M2. Quoting the 3-day marginal lane cost"
+          ]
+        },
+        {
+          "path": "governance/QUANT_EVIDENCE_PROPORTIONAL_SIZING_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+v_eff       NOT 1/T. The plug-in 1/T assumes IID Gaussian returns and ignores",
+            "+            Newey-West or block-bootstrap effective variance. Fat tails and",
+            "+            autocorrelation in strategy returns can make the true estimator",
+            "+tau         NOT asserted. Calibrate empirically from this factory's own",
+            "+Read the table honestly: two years of a *perfect-looking* track record",
+            "+the same conclusion the corrected power law reached from the other direction.",
+            "+## 4. Early real exposure is an information purchase, not an investment",
+            "+**That argument is wrong, because it omits fixed costs.** With `C_fix` per",
+            "-At `f = 0.02` of Kelly the economic cost of being wrong is second-order",
+            "+Fixed cost per unit of deployed capital scales as `1/f`, so it dominates the",
+            "+quadratic risk term entirely at small `f`. Break-even requires",
+            "+A break-even above `1.0x` is unreachable: it asks for more than the whole"
+          ]
+        },
+        {
+          "path": "governance/QUANT_LANE_PORTFOLIO_DOCTRINE_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Lanes are different. Distinct economic mechanisms are independent in a way that",
+            "-NEW  minimise the marginal cost of proposing, testing and killing a lane",
+            "-Independence is asserted, not assumed: lane pairs whose realized shadow returns",
+            "+microstructure/cost, perhaps one or two more. \"25 lanes\" would in practice be",
+            "+REAL strategy returns, never at the count of lane labels.",
+            "+### 1.1 The programme is alpha-bounded before it is idea-bounded",
+            "+Under the multiplicity regime already adopted (`W0 = 0.025`,",
+            "+lane 5  bid 0.00094  BELOW USABLE POWER -> ADMISSION_CLOSED",
+            "+re-capitalises alpha wealth explicitly, or the programme admits four lanes at a",
+            "-Frequency is bounded by cost. **Therefore execution quality is the binding",
+            "-constraint on economic speed**, not research throughput. This is the load-",
+            "+BINDING CONSTRAINT = IC decay and cost, jointly"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_ECONOMIC_ACCELERATION_CONVERGENCE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# BLUE — ECONOMIC ACCELERATION: CONVERGENCE NOTE — 2026-09-21",
+            "+## 1. Three routes to fast economic value were proposed. All three are closed.",
+            "+    and the adopted alpha-wealth process funds FOUR lanes, not twenty-five",
+            "+    fixed costs scale as 1/f and dominate the quadratic risk term",
+            "+EPISTEMIC VALUE       weeks-to-months. Cheap lane death. Bounded now by alpha",
+            "+COST REDUCTION        days. Deterministic payoff, no sqrt(T). Raises feasible",
+            "+EXECUTION REALITY     purchased, not earned. An explicit information budget",
+            "+                      years before economic deployment is defensible.",
+            "+Operational and epistemic value arrive in weeks and were never gated on edge.",
+            "+Execution reality is bought as R&D at a stated loss. **Economic value at small",
+            "+C1  ALPHA WEALTH vs LANE AMBITION",
+            "+    OWNER DECISION: re-capitalise alpha wealth explicitly, or accept 4-at-a-time"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 357,
+      "ordinal": 1074,
+      "sha": "fcc2bf38694004701e28246c086522deea443e5d",
+      "files": [
+        {
+          "path": "governance/QUANT_EVIDENCE_PROPORTIONAL_SIZING_V1.md",
+          "patch_present": true,
+          "excerpt": [
+            "+FUNDING_SOURCE = INFORMATION | ECONOMIC     immutable once written",
+            "+INFORMATION records  MAY     feed slippage(size), reject/latency/borrow stats,",
+            "+ECONOMIC records     require f >= f_breakeven and positive posterior EV",
+            "+minimal-size information-budget P&L into the very calibration that decides",
+            "+P2 realized-fill ingest (venue adapter), FUNDING_SOURCE propagated to the fill",
+            "+   with every FUNDING_SOURCE=INFORMATION record EXCLUDED from that history"
+          ]
+        },
+        {
+          "path": "handoff/BLUE_ECONOMIC_ACCELERATION_CONVERGENCE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+INFORMATION-BUDGET LAUNDERING",
+            "+The separation of information-budget from economic P&L was a stated refusal",
+            "+order-intent time, is immutable, propagates to the fill and the Book",
+            "+attribution bucket, and INFORMATION records are excluded from tau/v_eff",
+            "+Iteration 3 review found no remaining blocking defect, and independently"
+          ]
+        }
+      ]
+    }
+  ]
+}
