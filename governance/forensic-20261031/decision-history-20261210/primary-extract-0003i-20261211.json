@@ -1,0 +1,4055 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 406,
+      "ordinal": 1123,
+      "sha": "bf1be8de486df9cc7e991de1bbfd01eae84b9572",
+      "files": [
+        {
+          "path": "research/fast_rail/h004/config.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-004 frozen design. Written and committed BEFORE any outcome or P&L was looked at.",
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+# contracts with >= 12 months of listings). Chosen before looking at outcomes.",
+            "+# verdict fee, and require the result to survive 2x that fee.",
+            "+def sampled_dates(step: int = SAMPLE_STEP_DAYS) -> list[dt.date]:",
+            "+    return out"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 407,
+      "ordinal": 1124,
+      "sha": "3d9b0f5cd74f9916471d36df3bc64779e3ed8637",
+      "files": [
+        {
+          "path": ".gitignore",
+          "patch_present": true,
+          "excerpt": [
+            "+.claude/worktrees/"
+          ]
+        },
+        {
+          "path": "CHIEF_BRIEF.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Latest lesson: xs_momentum_l21_z0.5_h5_b0.05 was rejected out of sample (-6.08% net). The signal was gross-negative (-1.37%), so the hypothesis itself is wrong here, not merely too expensive to trade. Its t-statistic of -0.39 is far below the 3.20 required after 36 expressions were tried on this dataset, so the result is indistinguishable from search luck. Market beta was -0.062 against a benchma",
+            "+Latest lesson: xs_momentum_l21_z0.5_h5_b0.05 was rejected out of sample (-5.56% net). The signal was gross-negative (-0.78%), so the hypothesis itself is wrong here, not merely too expensive to trade. Its t-statistic of -0.35 is far below the 3.20 required after 36 expressions were tried on this dataset, so the result is indistinguishable from search luck. Market beta was -0.058 against a benchma"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/calendars/fomc_scheduled.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2027-01-27",
+            "+2027-03-17",
+            "+2027-04-28",
+            "+2027-06-09",
+            "+2027-07-28",
+            "+2027-09-15",
+            "+2027-10-27",
+            "+2027-12-08"
+          ]
+        },
+        {
+          "path": "data/datasets/us_calendar_legs_daily.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/datasets/us_calendar_legs_daily.csv.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "-  \"fingerprint\": \"sha256:29bc4d1820540d4bd5ef3b2d16d9fe5406a44db2830390493c066e2d8668ab3b\",",
+            "+  \"fingerprint\": \"sha256:36928a7b313ca8993b171f6ef56e939332cc0ddc76ad009115018f9eab9041da\",",
+            "-  \"ingested_at\": \"2026-09-25T10:54:53.093186+00:00\",",
+            "+  \"ingested_at\": \"2026-09-25T13:55:01.095278+00:00\",",
+            "-  \"last_date\": \"2026-09-11\",",
+            "+  \"last_date\": \"2026-09-21\",",
+            "-  \"refreshed_at\": \"2026-09-25T10:54:53.266390+00:00\",",
+            "-  \"rows\": 10056,",
+            "-  \"source\": \"derived from us_sector_etf_daily (sha256:f108a6f41552afdb42100d3188d7194006de1aae6a27bd7722330818e6dcb6d1) and the scheduled FOMC calendar (82 decision days)\",",
+            "+  \"refreshed_at\": \"2026-09-25T13:55:01.265249+00:00\",",
+            "+  \"rows\": 10080,",
+            "+  \"source\": \"derived from us_sector_etf_daily (sha256:7f510dccab22aef3bcd34e57f6c8f0f6d6ba8490519e2615ce8a41591cb837ee) and the scheduled FOMC calendar (90 decision days)\",",
+            "-    \"aligned_dates\": 2514,",
+            "+    \"aligned_dates\": 2520,"
+          ]
+        },
+        {
+          "path": "data/datasets/us_sector_etf_daily.csv",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-09-14,GLD,391.890015,395.899994,390.959991,392.839996,392.839996,7435100\r",
+            "+2026-09-14,SPY,759.000000,763.520020,757.929993,760.880005,760.879981,43992400\r",
+            "+2026-09-14,TLT,80.820000,81.360001,80.459999,80.930000,80.930001,33740100\r",
+            "+2026-09-14,XLB,50.680000,50.810001,50.340000,50.490002,50.490004,11410300\r",
+            "+2026-09-14,XLE,65.959999,66.050003,64.180000,64.529999,64.529995,47236500\r",
+            "+2026-09-14,XLF,57.340000,57.570000,56.759998,57.029999,57.030001,38162400\r",
+            "+2026-09-14,XLI,168.669998,170.139999,168.339996,169.929993,169.929983,7359400\r",
+            "+2026-09-14,XLK,183.000000,185.600006,182.080002,184.279999,184.279999,8532300\r",
+            "+2026-09-14,XLP,84.379997,84.889999,84.250000,84.419998,84.419995,10520300\r",
+            "+2026-09-14,XLU,42.380001,42.439999,41.750000,41.820000,41.819997,23581300\r",
+            "+2026-09-14,XLV,168.009995,168.770004,167.029999,167.750000,167.750003,9414400\r",
+            "+2026-09-14,XLY,112.309998,113.279999,112.110001,112.849998,112.850001,5276300\r",
+            "+2026-09-15,GLD,393.109985,395.309998,391.809998,394.149994,394.149994,6705500\r",
+            "+2026-09-15,SPY,760.119995,760.349976,756.150024,757.390015,757.390013,46195000\r"
+          ]
+        },
+        {
+          "path": "data/datasets/us_sector_etf_daily.meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"prices are consolidated daily bars, not the venue-level quotes an execution model would eventually need\"",
+            "+    \"prices are consolidated daily bars, not the venue-level quotes an execution model would eventually need\",",
+            "+    \"sessions after the original snapshot were appended from data/feeds (Yahoo chart API via the data-feeds workflow), adj_close rebased at the seam\"",
+            "-  \"fingerprint\": \"sha256:f108a6f41552afdb42100d3188d7194006de1aae6a27bd7722330818e6dcb6d1\",",
+            "+  \"fingerprint\": \"sha256:7f510dccab22aef3bcd34e57f6c8f0f6d6ba8490519e2615ce8a41591cb837ee\",",
+            "-  \"last_date\": \"2026-09-11\",",
+            "+  \"last_date\": \"2026-09-21\",",
+            "-  \"refreshed_at\": \"2026-09-13T20:56:50.163428+00:00\",",
+            "-  \"rows\": 30168,",
+            "+  \"refreshed_at\": \"2026-09-25T13:55:00.025583+00:00\",",
+            "+  \"rows\": 30240,",
+            "-    \"aligned_dates\": 2514,",
+            "+    \"aligned_dates\": 2520,",
+            "-      \"GLD\": 2514,"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 408,
+      "ordinal": 1125,
+      "sha": "d2f8284159c057a017dd428efc40a503e0f8b760",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/manifest.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"hypothesis\": \"H-004\",",
+            "+ \"dataset_key\": \"kalshi_trades_daily_series\",",
+            "+ \"base_url\": \"https://api.elections.kalshi.com/trade-api/v2\",",
+            "+ \"sample_step_days\": 7,",
+            "+ \"window\": [",
+            "+  \"2025-09-25\",",
+            "+  \"2026-09-23\"",
+            "+ ],",
+            "+ \"written_at\": \"2026-09-25T14:17:56.355132+00:00\",",
+            "+ \"files\": {",
+            "+  \"markets.jsonl.gz\": {",
+            "+   \"sha256\": \"f62c6ac4f410ce4c7ea7c985aa5dec85faca60c4fb9a3d39c48f212c0a70160b\",",
+            "+   \"bytes\": 94180"
+          ]
+        },
+        {
+          "path": "data/fast_rail/h004/markets.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXEURUSD.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHAUS.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHCHI.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHDEN.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHLAX.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHMIA.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHNY.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHPHIL.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXINX.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXNASDAQ100.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXUSDJPY.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXWTI.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h004/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# H-004 result: REJECT (signal)",
+            "+Verdict on the best discovery expression (weather/settlement) in validation:",
+            "+**Queue-priority caveat**: being the counterparty of every print overstates what a new maker would earn. A newcomer sits at the back of the queue and gets a selected subset of fills, which is more toxic. A pass would only ever have been a \"measurement CANDIDATE\". This test failed even before that haircut."
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/fetch.py",
+          "patch_present": true,
+          "excerpt": [
+            "+under the published basic-tier read limit and 429s back off (never bypassed).",
+            "+from __future__ import annotations",
+            "+import argparse",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import hashlib",
+            "+import json",
+            "+import os",
+            "+import re",
+            "+import sys",
+            "+import threading",
+            "+import time",
+            "+import urllib.error",
+            "+import urllib.request"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/h004.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Measurement only. Pure functions (tested offline) + ``main`` that reads the",
+            "+from __future__ import annotations",
+            "+import bisect",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import json",
+            "+import math",
+            "+import statistics",
+            "+import sys",
+            "+from dataclasses import dataclass, field",
+            "+from pathlib import Path",
+            "+import h004_config as config  # noqa: E402",
+            "+def maker_sign(taker_side: str) -> int:",
+            "+        return 1"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/h004_config.py",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h004/results.json",
+          "patch_present": true,
+          "excerpt": [
+            "+ \"verdict\": \"REJECT\""
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h004.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline adversarial tests for fast-rail H-004 (Kalshi maker P&L measurement).",
+            "+All fixture numbers are INVENTED for testing and are not market data.",
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+import importlib.util",
+            "+import sys",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+_spec = importlib.util.spec_from_file_location(\"h004_analysis\", _DIR / \"h004.py\")",
+            "+h = importlib.util.module_from_spec(_spec)",
+            "+import h004_config as config  # noqa: E402",
+            "+class MarkoutReference(unittest.TestCase):",
+            "+    def test_never_uses_prints_before_t_plus_300(self):",
+            "+        self.assertAlmostEqual(ref, 0.65)  # only [300, 600): 0.60 and 0.70, equal weights"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 409,
+      "ordinal": 1126,
+      "sha": "50458ecf002110bc33a169488feebd82bf323aa4",
+      "files": [
+        {
+          "path": "governance/CLEANUP_MANIFEST_EXECUTED_2026-09-25.md",
+          "patch_present": true,
+          "excerpt": [
+            "+`governance/LINKED_DOC_BRANCH_DEPENDENCIES_2026-09-25.md` recense les 55 chemins cités mais absents de cette branche. Deux ne survivent que sur des branches listées SUPERSEDED (supprimables) dans `governance/GITHUB_BRANCH_HYGIENE_2026-09-21.md` : `handoff/ASTRA_GATE_A_V2_INDEPENDENT_AUDIT_2026-09-20.md` et `handoff/BLUE_GATE_A_V2_AUDIT_CHECKPOINT_2026-09-20.md`. Cela contredit la phrase « their a"
+          ]
+        },
+        {
+          "path": "governance/LINKED_DOC_BRANCH_DEPENDENCIES_2026-09-25.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Purpose: before any optional branch-ref deletion, know which cited documents would then survive only as unreachable commits. This file changes no authority and deletes nothing.",
+            "+| SUPERSEDED_ONLY | `handoff/ASTRA_GATE_A_V2_INDEPENDENT_AUDIT_2026-09-20.md` | `357b0e5` | `astra/checkpoint-gate-a-v2-independent-audit-2026-09-20` | `archive/handoff/ASTRA_GATE_A_V3_MISSION_2026-09-20.md`, `archive/handoff/BLUE_MASTER_CONSOLIDATION_2026-09-20.md`, `archive/handoff/BLUE_MASTER_ORCHESTRATOR_2026-09-20.md` |",
+            "+| SUPERSEDED_ONLY | `handoff/BLUE_GATE_A_V2_AUDIT_CHECKPOINT_2026-09-20.md` | `4678c29` | `blue/checkpoint-gate-a-v2-audit-2026-09-20` | `archive/handoff/BLUE_MASTER_ORCHESTRATOR_2026-09-20.md` |",
+            "+| HISTORICAL | `governance/BLUE_P0_GATE_A_EVIDENCE_MATRIX_2026-09-20.md` | `59c229d` | `blue/long-horizon-research-2026-09-20` | `handoff/BLUE_CONTEXT_REACQUISITION_2026-09-20.md` |",
+            "+| HISTORICAL | `handoff/ASTRA_GATE_A_V3_CHECKPOINT_2026-09-20.md` | `b55e4c4` | `astra/p0-gate-a-v3-independent-audit-2026-09-20` | `archive/handoff/BLUE_GATE_A_V3_POST_ASTRA_RECEPTION_2026-09-20.md` |",
+            "+| HISTORICAL | `handoff/ASTRA_GATE_A_V3_INDEPENDENT_AUDIT_2026-09-20.md` | `33995d0` | `astra/p0-gate-a-v3-independent-audit-2026-09-20` | `archive/governance/BRANCH_AUTHORITY_REGISTRY_2026-09-20.md`, `archive/handoff/ASTRA_GATE_A_V3_MISSION_2026-09-20.md`, `archive/handoff/BLUE_GATE_A_V3_POST_ASTRA_RECEPTION_2026-09-20.md` |",
+            "+| HISTORICAL | `handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_MISSION_2026-09-21.md` | `b73d8a0` | `astra/gate-b-evidence-schema-false-pass-recheck-2026-09-21` | `handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md` |",
+            "+| HISTORICAL | `handoff/ASTRA_GATE_B_RUN_AUTHORITY_MECHANISMS_RECHECK_2026-09-21.md` | `41c3f29` | `astra/gate-b-run-authority-mechanisms-recheck-2026-09-21` | `handoff/BLUE_CONTEXT_REACQUISITION_F11_2026-09-21.md`, `handoff/BLUE_PROJECT_GOVERNANCE_CHECKPOINT_2026-09-21.md` |",
+            "+| HISTORICAL | `handoff/ASTRA_GATE_B_V4_TRANSITION_PREACTIVATION_REVIEW_2026-09-21.md` | `aff6b7a` | `astra/gate-b-v4-transition-independent-preactivation-review-2026-09-21` | `handoff/ASTRA_GATE_B_EVIDENCE_SCHEMA_FALSE_PASS_RECHECK_2026-09-21.md` |",
+            "+| HISTORICAL | `handoff/BUILDER_GATE_B_RUN_AUTHORITY_RETENTION_PRESTAGE_2026-09-21.md` | `51a2b90` | `builder/gate-b-run-authority-retention-prestage-2026-09-21` | `governance/BLUE_GATE_B_RUN_AUTHORITY_MECHANISMS_SPEC_2026-09-21.md` |",
+            "+| HISTORICAL | `handoff/BUILDER_P0_EFFECTIVE_UNIT_DIGEST_STABILITY_V4_CHECKPOINT_2026-09-20.md` | `b10cde0` | `builder/p0-effective-unit-digest-stability-v4-2026-09-20` | `archive/handoff/BLUE_GATE_A_V4_BUILDER_RECEPTION_PENDING_2026-09-20.md`, `archive/handoff/BLUE_GATE_A_V4_RECEPTION_2026-09-20.md` |",
+            "+| HISTORICAL | `handoff/BUILDER_P0_EFFECTIVE_UNIT_DIGEST_STABILITY_V4_HANDOFF_2026-09-20.md` | `b10cde0` | `builder/p0-effective-unit-digest-stability-v4-2026-09-20` | `archive/handoff/BLUE_GATE_A_V4_BUILDER_RECEPTION_PENDING_2026-09-20.md`, `archive/handoff/BLUE_GATE_A_V4_RECEPTION_2026-09-20.md` |",
+            "+| HISTORICAL | `handoff/CLAUDE_ECONOMIC_QUESTION_FALSIFICATION_MAP_2026-09-21.md` | `7a41152` | `parallel/claude-economic-question-falsification-map-2026-09-21` | `handoff/BLUE_ECONOMIC_QUESTION_MAP_RECEPTION_2026-09-21.md` |",
+            "+| HISTORICAL | `handoff/PARALLEL_WAVE1_CODEX_2026-09-19.md` | `738a587` | `parallel/codex-wave1-economic-system-2026-09-19` | `archive/handoff/BLUE_MASTER_PROJECT_CHECKPOINT_2026-09-20.md` |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 410,
+      "ordinal": 1127,
+      "sha": "084b17f5136ae40207147cea24cc93d60475074b",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/manifest.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_0G.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_2Z.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AAVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ACE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ADA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AERO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AI16Z.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AIXBT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ALGO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ALT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ANIME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APEX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ARB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ARK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ASTER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ATOM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AVAX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AVNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AXS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AZTEC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BABY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BADGER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BANANA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BCH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BERA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BIGTIME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BIO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLAST.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLUR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLZ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BNB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BOME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BRETT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BSV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CAKE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CANTO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CASHCAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CATI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CELO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CFX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CHILLGUY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CHIP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_COMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CRV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CYBER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DASH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOGE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOOD.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DYDX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DYM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_EIGEN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ENA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ENS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETHFI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FARTCOIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FET.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FIL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FOGO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FRIEND.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FTM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FTT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FXS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GALA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GAS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GMT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GMX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GOAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRAM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRASS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRIFFAIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HBAR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HEMI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HMSTR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HPOS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HYPE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HYPER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ICP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ILV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IMX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_INIT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_INJ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IOTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JELLY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JTO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JUP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_KAITO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_KAS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LAUNCHCOIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LAYER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LDO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LINEA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LINK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LISTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LIT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LOOM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MANTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MATIC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MAV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MAVIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEGA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MELANIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MERL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MET.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEW.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MINA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MKR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MON.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MOODENG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MORPHO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MOVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MYRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEAR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEIROETH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NFTI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NIL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NTRN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NXPC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OGN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OMNI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ONDO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ORBS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ORDI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PANDORA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PAXG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PENDLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PENGU.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PEOPLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PIXEL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PNUT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POLYX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PONS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POPCAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PROMPT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PROVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PUMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PURR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PYTH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RDNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RENDER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_REQ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RESOLV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_REZ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RLB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RNDR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RSR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RUNE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_S.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SAGA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SAND.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SCR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SEI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SHIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SKR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SKY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SNX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SOL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SOPH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SPX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STABLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STBL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STRAX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STRK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUPER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUSHI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SYRUP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TAO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TNSR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TON.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRUMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TST.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TURBO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UMA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UNI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UNIBOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USELESS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USUAL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VINE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VIRTUAL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VVV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_W.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WCT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WIF.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WLD.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WLFI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XAI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XLM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XMR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XPL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XRP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_YGG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_YZY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEREBRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZETA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZORA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kBONK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kDOGS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kFLOKI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kLUNC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kNEIRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kPEPE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kSHIB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AAVE_1689638400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AAVE_1689638400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ACE_1702944000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ACE_1702944000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ADA_1698019200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ADA_1698019200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI16Z_1735776000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI16Z_1735776000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AIXBT_1735776000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AIXBT_1735776000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI_1708387200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI_1708387200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALGO_1733356800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALGO_1733356800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALT_1706227200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALT_1706227200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ANIME_1737504000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ANIME_1737504000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APE_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APT_1688169600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APT_1688169600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARB_1679616000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARK_1696636800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARK_1696636800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AR_1709164800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AR_1709164800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AVAX_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BABY_1744502400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BABY_1744502400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BADGER_1699574400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BADGER_1699574400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BANANA_1694822400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BANANA_1694822400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BCH_1688169600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BCH_1688169600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BERA_1738886400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BERA_1738886400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIGTIME_1697068800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIGTIME_1697068800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIO_1735948800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIO_1735948800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLAST_1719446400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLAST_1719446400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLUR_1697673600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLUR_1697673600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLZ_1694563200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLZ_1694563200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BNB_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BNT_1696809600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BNT_1696809600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BOME_1710547200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BOME_1710547200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BRETT_1718150400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BRETT_1718150400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BSV_1697846400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BSV_1697846400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p10.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p11.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p12.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p13.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p14.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p15.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 411,
+      "ordinal": 1128,
+      "sha": "e7af92732998367622bc9d0bdbe116ae24720120",
+      "files": [
+        {
+          "path": "data/fast_rail/h004/manifest.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"hypothesis\": \"H-004\",",
+            "+ \"dataset_key\": \"kalshi_trades_daily_series\",",
+            "+ \"base_url\": \"https://api.elections.kalshi.com/trade-api/v2\",",
+            "+ \"sample_step_days\": 7,",
+            "+ \"window\": [",
+            "+  \"2025-09-25\",",
+            "+  \"2026-09-23\"",
+            "+ ],",
+            "+ \"written_at\": \"2026-09-25T14:17:56.355132+00:00\",",
+            "+ \"files\": {",
+            "+  \"markets.jsonl.gz\": {",
+            "+   \"sha256\": \"f62c6ac4f410ce4c7ea7c985aa5dec85faca60c4fb9a3d39c48f212c0a70160b\",",
+            "+   \"bytes\": 94180"
+          ]
+        },
+        {
+          "path": "data/fast_rail/h004/markets.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXEURUSD.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHAUS.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHCHI.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHDEN.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHLAX.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHMIA.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHNY.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXHIGHPHIL.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXINX.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXNASDAQ100.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXUSDJPY.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h004/trades_KXWTI.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h004/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# H-004 result: REJECT (signal)",
+            "+Verdict on the best discovery expression (weather/settlement) in validation:",
+            "+**Queue-priority caveat**: being the counterparty of every print overstates what a new maker would earn. A newcomer sits at the back of the queue and gets a selected subset of fills, which is more toxic. A pass would only ever have been a \"measurement CANDIDATE\". This test failed even before that haircut."
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/fetch.py",
+          "patch_present": true,
+          "excerpt": [
+            "+under the published basic-tier read limit and 429s back off (never bypassed).",
+            "+from __future__ import annotations",
+            "+import argparse",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import hashlib",
+            "+import json",
+            "+import os",
+            "+import re",
+            "+import sys",
+            "+import threading",
+            "+import time",
+            "+import urllib.error",
+            "+import urllib.request"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/h004.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Measurement only. Pure functions (tested offline) + ``main`` that reads the",
+            "+from __future__ import annotations",
+            "+import bisect",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import json",
+            "+import math",
+            "+import statistics",
+            "+import sys",
+            "+from dataclasses import dataclass, field",
+            "+from pathlib import Path",
+            "+import h004_config as config  # noqa: E402",
+            "+def maker_sign(taker_side: str) -> int:",
+            "+        return 1"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/h004_config.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-004 frozen design. Written and committed BEFORE any outcome or P&L was looked at.",
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+# contracts with >= 12 months of listings). Chosen before looking at outcomes.",
+            "+# verdict fee, and require the result to survive 2x that fee.",
+            "+def sampled_dates(step: int = SAMPLE_STEP_DAYS) -> list[dt.date]:",
+            "+    return out"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h004/results.json",
+          "patch_present": true,
+          "excerpt": [
+            "+ \"verdict\": \"REJECT\""
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h004.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline adversarial tests for fast-rail H-004 (Kalshi maker P&L measurement).",
+            "+All fixture numbers are INVENTED for testing and are not market data.",
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+import importlib.util",
+            "+import sys",
+            "+import unittest",
+            "+from pathlib import Path",
+            "+_spec = importlib.util.spec_from_file_location(\"h004_analysis\", _DIR / \"h004.py\")",
+            "+h = importlib.util.module_from_spec(_spec)",
+            "+import h004_config as config  # noqa: E402",
+            "+class MarkoutReference(unittest.TestCase):",
+            "+    def test_never_uses_prints_before_t_plus_300(self):",
+            "+        self.assertAlmostEqual(ref, 0.65)  # only [300, 600): 0.60 and 0.70, equal weights"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 412,
+      "ordinal": 1129,
+      "sha": "d05d7df5fb593ec0fb5f7a33262746070fa449c3",
+      "files": [
+        {
+          "path": "data/fast_rail/h005/manifest.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_0G.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_2Z.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AAVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ACE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ADA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AERO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AI16Z.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AIXBT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ALGO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ALT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ANIME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APEX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_APT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ARB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ARK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ASTER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ATOM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AVAX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AVNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AXS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_AZTEC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BABY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BADGER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BANANA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BCH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BERA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BIGTIME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BIO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLAST.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLUR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BLZ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BNB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BOME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BRETT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BSV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_BTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CAKE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CANTO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CASHCAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CATI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CELO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CFX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CHILLGUY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CHIP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_COMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CRV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_CYBER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DASH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOGE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOOD.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DYDX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_DYM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_EIGEN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ENA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ENS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ETHFI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FARTCOIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FET.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FIL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FOGO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FRIEND.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FTM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FTT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_FXS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GALA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GAS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GMT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GMX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GOAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRAM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRASS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_GRIFFAIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HBAR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HEMI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HMSTR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HPOS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HYPE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_HYPER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ICP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ILV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IMX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_INIT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_INJ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IOTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_IP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JELLY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JTO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_JUP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_KAITO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_KAS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LAUNCHCOIN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LAYER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LDO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LINEA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LINK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LISTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LIT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LOOM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_LTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MANTA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MATIC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MAV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MAVIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEGA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MELANIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEME.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MERL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MET.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MEW.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MINA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MKR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MON.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MOODENG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MORPHO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MOVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_MYRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEAR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEIROETH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NEO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NFTI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NIL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NTRN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_NXPC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OGN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OMNI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ONDO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ORBS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ORDI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_OX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PANDORA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PAXG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PENDLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PENGU.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PEOPLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PIXEL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PNUT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POLYX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PONS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_POPCAT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PROMPT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PROVE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PUMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PURR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_PYTH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RDNT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RENDER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_REQ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RESOLV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_REZ.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RLB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RNDR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RSR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_RUNE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_S.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SAGA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SAND.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SCR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SEI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SHIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SKR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SKY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SNX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SOL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SOPH.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SPX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STABLE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STBL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STRAX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STRK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_STX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUPER.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SUSHI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_SYRUP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TAO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TIA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TNSR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TON.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRUMP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TRX.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TST.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_TURBO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UMA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UNI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_UNIBOT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USELESS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USTC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_USUAL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VINE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VIRTUAL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_VVV.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_W.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WCT.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WIF.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WLD.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_WLFI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XAI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XLM.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XMR.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XPL.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_XRP.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_YGG.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_YZY.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEN.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZEREBRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZETA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZORA.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_ZRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kBONK.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kDOGS.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kFLOKI.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kLUNC.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kNEIRO.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kPEPE.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/candles_kSHIB.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AAVE_1689638400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AAVE_1689638400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ACE_1702944000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ACE_1702944000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ADA_1698019200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ADA_1698019200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI16Z_1735776000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI16Z_1735776000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AIXBT_1735776000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AIXBT_1735776000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI_1708387200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AI_1708387200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALGO_1733356800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALGO_1733356800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALT_1706227200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ALT_1706227200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ANIME_1737504000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ANIME_1737504000000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APE_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APT_1688169600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_APT_1688169600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARB_1679616000000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARK_1696636800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_ARK_1696636800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AR_1709164800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AR_1709164800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_AVAX_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BABY_1744502400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BABY_1744502400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BADGER_1699574400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BADGER_1699574400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BANANA_1694822400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BANANA_1694822400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BCH_1688169600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BCH_1688169600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BERA_1738886400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BERA_1738886400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIGTIME_1697068800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIGTIME_1697068800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIO_1735948800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BIO_1735948800000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLAST_1719446400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLAST_1719446400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLUR_1697673600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLUR_1697673600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLZ_1694563200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BLZ_1694563200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BNB_1678060800000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BNT_1696809600000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BNT_1696809600000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BOME_1710547200000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BOME_1710547200000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BRETT_1718150400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BRETT_1718150400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BSV_1697846400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BSV_1697846400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p0.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p1.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p10.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p11.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p12.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p13.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p14.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p15.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h005/raw/funding_BTC_1677974400000_p16.json.gz",
+          "patch_present": false,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 413,
+      "ordinal": 1130,
+      "sha": "3c46d090885fc2202665669099657e43e7a018f2",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-004\", \"at\": \"2026-09-25T16:30:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"net\": {\"sr\": null, \"alpha_t\": -0.55, \"required_t\": 2.498, \"n\": 105, \"cost_bps\": null, \"mean_c_per_contract\": -0.1}, \"reason\": \"signal: discovery t 4.87 did not persist; validation halves -0.13c/-0.06c, top-decile 92%; adverse selection eats ~94% of half-spread (weather 300s markout 0.15c vs 2.55c)\", \"trials_cons",
+            "+{\"id\": \"H-005\", \"at\": \"2026-09-25T16:30:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"net\": {\"sr\": null, \"alpha_t\": 0.86, \"required_t\": 2.638, \"n\": 69, \"cost_bps\": 15, \"mean_per_event\": 0.0641}, \"reason\": \"signal: clustered t 0.86; halves -2.7%/+15.2%; top-10% events = 98% of P&L; squeeze tail GRASS -262%; normalised restatement of the agent's previous line\", \"trials_consumed\": 6, \"commit\": \"084b"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 414,
+      "ordinal": 1131,
+      "sha": "29aaa2a4b43ebc1bcca196eb0a062129f8509fe1",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h003/MANIFEST.json",
+          "patch_present": true,
+          "excerpt": [
+            "+ \"candle_lookback_h\": 49,"
+          ]
+        },
+        {
+          "path": "data/fast_rail/h003/events.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h003/markets.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h003/PREREG.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## Aggregation / split / verdict"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Mechanical verdict: CANDIDATE (all pre-registered gates pass). Integrity flag: NOT credible yet —"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/analyze.py",
+          "patch_present": true,
+          "excerpt": [
+            "+the last 15% is split off by close time and never passed to any return code.",
+            "+from __future__ import annotations",
+            "+import gzip",
+            "+import json",
+            "+import math",
+            "+import os",
+            "+import statistics",
+            "+import sys",
+            "+from collections import defaultdict",
+            "+from typing import Any",
+            "+from quant.factory.evaluate import required_t_statistic  # noqa: E402",
+            "+from quant.factory.sportsfair import kalshi_taker_fee  # noqa: E402",
+            "+def select_candle(candles: list[list], entry_ts: int, max_stale_s: int = MAX_STALE_S) -> list | None:",
+            "+    \"\"\"Latest candle that CLOSED at or before entry_ts (and not staler than max_stale_s).\"\"\""
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/diagnose.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json",
+            "+import math",
+            "+import os",
+            "+import sys",
+            "+import analyze as a  # noqa: E402",
+            "+def contracts(events, thr, hours):",
+            "+    return out",
+            "+def main():"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/fetch.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Public, unauthenticated Kalshi API. Paced requests with backoff on 429; no bypass.",
+            "+Resumable: markets already in markets.jsonl.gz are skipped.",
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import hashlib",
+            "+import http.client",
+            "+import json",
+            "+import os",
+            "+import sys",
+            "+import threading",
+            "+import time",
+            "+from concurrent.futures import ThreadPoolExecutor",
+            "+import urllib.error"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/results.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"tests\": {",
+            "+ \"verdict\": \"CANDIDATE\""
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h003.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Adversarial offline tests for H-003 (Kalshi favourite-longshot NO buyer).",
+            "+import importlib.util",
+            "+import os",
+            "+import unittest",
+            "+_spec = importlib.util.spec_from_file_location(\"h003_analyze\", _PATH)",
+            "+h003 = importlib.util.module_from_spec(_spec)",
+            "+def market(ticker, event, close_ts, result, candles, series=\"S1\"):  # invented",
+            "+    return {\"ticker\": ticker, \"event_ticker\": event, \"series\": series, \"close_ts\": close_ts,",
+            "+class CandleSelection(unittest.TestCase):",
+            "+    def test_never_uses_candle_closing_after_entry(self):",
+            "+        self.assertEqual(chosen[0], entry - 2 * H)",
+            "+        self.assertIsNone(h003.no_entry_price(chosen, 0.05))",
+            "+    def test_candle_closing_exactly_at_entry_is_allowed(self):",
+            "+        self.assertEqual(h003.select_candle(candles, entry)[0], entry)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 415,
+      "ordinal": 1132,
+      "sha": "18713d75695ea6b6085dc23340f85d87b3dfcc8d",
+      "files": [
+        {
+          "path": "data/fast_rail/h003/MANIFEST.json",
+          "patch_present": true,
+          "excerpt": [
+            "+ \"candle_lookback_h\": 49,"
+          ]
+        },
+        {
+          "path": "data/fast_rail/h003/events.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h003/markets.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h003/PREREG.md",
+          "patch_present": true,
+          "excerpt": [
+            "+## Aggregation / split / verdict"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Mechanical verdict: CANDIDATE (all pre-registered gates pass). Integrity flag: NOT credible yet —"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/analyze.py",
+          "patch_present": true,
+          "excerpt": [
+            "+the last 15% is split off by close time and never passed to any return code.",
+            "+from __future__ import annotations",
+            "+import gzip",
+            "+import json",
+            "+import math",
+            "+import os",
+            "+import statistics",
+            "+import sys",
+            "+from collections import defaultdict",
+            "+from typing import Any",
+            "+from quant.factory.evaluate import required_t_statistic  # noqa: E402",
+            "+from quant.factory.sportsfair import kalshi_taker_fee  # noqa: E402",
+            "+def select_candle(candles: list[list], entry_ts: int, max_stale_s: int = MAX_STALE_S) -> list | None:",
+            "+    \"\"\"Latest candle that CLOSED at or before entry_ts (and not staler than max_stale_s).\"\"\""
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/diagnose.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json",
+            "+import math",
+            "+import os",
+            "+import sys",
+            "+import analyze as a  # noqa: E402",
+            "+def contracts(events, thr, hours):",
+            "+    return out",
+            "+def main():"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/fetch.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Public, unauthenticated Kalshi API. Paced requests with backoff on 429; no bypass.",
+            "+Resumable: markets already in markets.jsonl.gz are skipped.",
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import hashlib",
+            "+import http.client",
+            "+import json",
+            "+import os",
+            "+import sys",
+            "+import threading",
+            "+import time",
+            "+from concurrent.futures import ThreadPoolExecutor",
+            "+import urllib.error"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h003/results.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"tests\": {",
+            "+ \"verdict\": \"CANDIDATE\""
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h003.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Adversarial offline tests for H-003 (Kalshi favourite-longshot NO buyer).",
+            "+import importlib.util",
+            "+import os",
+            "+import unittest",
+            "+_spec = importlib.util.spec_from_file_location(\"h003_analyze\", _PATH)",
+            "+h003 = importlib.util.module_from_spec(_spec)",
+            "+def market(ticker, event, close_ts, result, candles, series=\"S1\"):  # invented",
+            "+    return {\"ticker\": ticker, \"event_ticker\": event, \"series\": series, \"close_ts\": close_ts,",
+            "+class CandleSelection(unittest.TestCase):",
+            "+    def test_never_uses_candle_closing_after_entry(self):",
+            "+        self.assertEqual(chosen[0], entry - 2 * H)",
+            "+        self.assertIsNone(h003.no_entry_price(chosen, 0.05))",
+            "+    def test_candle_closing_exactly_at_entry_is_allowed(self):",
+            "+        self.assertEqual(h003.select_candle(candles, entry)[0], entry)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 416,
+      "ordinal": 1133,
+      "sha": "626ac0cbe5cdcb6c28f9078b431856a16c8b04be",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-003\", \"at\": \"2026-09-25T17:30:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"net\": {\"sr\": null, \"alpha_t\": 7.15, \"required_t\": 2.638, \"n\": 34, \"cost_bps\": null, \"mean_per_event\": 0.0109, \"net_at_2x_fees\": 0.0008}, \"reason\": \"signal: mechanical gates pass but the t-stat is degenerate (0 YES losses in 48 contracts; t measures price dispersion). Binomial test vs break-even loss rate 0.72%: "
+          ]
+        }
+      ]
+    },
+    {
+      "line": 417,
+      "ordinal": 1134,
+      "sha": "40f08435bdbc08de88af282c2312e6f6766c90b2",
+      "files": [
+        {
+          "path": "governance/FAST_RAIL_BUILDER_PROMPT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# proposition corrigée et adoptée par Blue (bd19712 : 10 invariants, Gate C, section Rail C) :"
+          ]
+        },
+        {
+          "path": "prompts/2_BUILDER_RAIL_RAPIDE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# proposition corrigée et adoptée par Blue (bd19712 : 10 invariants, Gate C, section Rail C) :"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 418,
+      "ordinal": 1135,
+      "sha": "a7a5cbf75b9fb68a4f951b7501c5641b3841daea",
+      "files": [
+        {
+          "path": "CLAUDE_CURRENT_MISSION.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "governance/CLEANUP_MANIFEST_PROPOSED.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `governance/BLUE_GATE_B_ACTIVATION_TEMPLATE_CANDIDATE_2026-09-21.md` | Candidate; replaced by BLUE_GATE_B_ACTIVATION_TEMPLATE_2026-09-21.md |",
+            "+| `governance/BLUE_GATE_B_F5_ROUTE1_HOST_EVIDENCE_CLOSURE_2026-09-21.md` | Closure mission; result in BLUE_GATE_B_F5_ROUTE1_RECEPTION_2026-09-21.md |",
+            "+| `governance/BLUE_GATE_B_F5_ROUTE1_HOST_FEASIBILITY_SPEC_2026-09-21.md` | Feasibility spec closed; result in BLUE_GATE_B_F5_ROUTE1_RECEPTION_2026-09-21.md |",
+            "+| `governance/BLUE_GATE_B_PARALLEL_PREPARATION_DISPATCH_2026-09-21.md` | Closed dispatch; state now in CURRENT_GOVERNANCE_STATE_2026-09-20.md |",
+            "+| `governance/BLUE_GATE_B_TO_T0_ENTRANCE_BINDING_SPEC_2026-09-21.md` | Pre-hybrid P14D binding; replaced by TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_2026-09-21.md |",
+            "+| `governance/BLUE_P0_POST_ASTRA_GREEN_EXECUTION_CONTROL_PLAN_2026-09-21.md` | Replaced by BLUE_GATE_B_FINAL_ACTIVATION_CONVERGENCE_PACK_2026-09-21.md |",
+            "+| `governance/BLUE_ROUTE_B_Q_DOMAIN_STABILITY_UNDERPOWERED_CHECKPOINT_ADDENDUM_2026-09-17.md` | q-domain replaced by BLUE_ROUTE_B_LIQUIDITY_BREACH_FREQUENCY_CHECKPOINT_ADDENDUM_2026-09-17.md |",
+            "+| `governance/BLUE_TARGET_HOST_RUNBOOK_RECONCILIATION_PLAN_2026-09-21.md` | Reconciled into TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md |",
+            "+| `governance/BLUE_WORK_ALLOCATION_PRE_GREEN_TO_ECONOMIC_LOOP_2026-09-21.md` | Allocation replaced by CURRENT_GOVERNANCE_STATE_2026-09-20.md rails |",
+            "+| `governance/BRANCH_AUTHORITY_REGISTRY_2026-09-20.md` | Replaced by BRANCH_AUTHORITY_REGISTRY_2026-09-21.md |",
+            "+| `governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md` | Current branch routing in GITHUB_BRANCH_HYGIENE_2026-09-21.md |",
+            "+| `governance/D05A_D09_Q_DOMAIN_VALUE_STABILITY_AND_UNDERPOWERED_PROTOCOL_AMENDMENT_2026-09-17.md` | q-selection retired by D05A_D09_LIQUIDITY_BREACH_FREQUENCY_AND_Q_SELECTION_RETIREMENT_AMENDMENT |",
+            "+| `governance/D08_EXTERNAL_LOWER_BOUND_TRANSPORT_CONTRACT.md` | Self-marked superseded; Route A retired by BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md |",
+            "+| `governance/D08_POWER_FLOOR_OUTCOME_TRANSFORM_BOUNDARY.md` | Self-marked superseded; Route A retired by BLUE_POWER_ROUTE_B_DECISION_2026-09-17.md |"
+          ]
+        },
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": [
+            "+",
+            "+## 9. Rail C — recherche rapide (paper/shadow)",
+            "+",
+            "+Adopté le 2026-09-25 : `governance/TWO_SPEED_RESEARCH_PROPOSAL.md` (ACCEPTÉE).",
+            "+"
+          ]
+        },
+        {
+          "path": "governance/FAST_RAIL_BUILDER_PROMPT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Tu ne produis pas de gouvernance. Tu produis des **verdicts** (hypothèse → test → conclusion) et des **stratégies en shadow**.",
+            "+PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+3. `PLUG_IN_DATA.md` et `PROTOTYPE_FUTURES.md` : ce qui est branché, les verdicts, les leçons de red team.",
+            "+1. **Timeline causale unique.** Un signal au jour D n'utilise que des données observées avant la décision de D. La recherche et le Desk passent par le même code (`walk_forward` / Desk). Aucun objet de backtest plus favorable que la stratégie exécutable.",
+            "+4. **Frictions réelles.** Spread, frais, funding, roll et impact via le profil du Desk. Verdict net de coûts, avec la comparaison au bêta et à la baseline (alpha t).",
+            "+5. **Book idempotent.** Crash puis replay : aucun double fill, cash ou P&L. Chaque nouvelle mutation d'état a son test de redémarrage.",
+            "+| `CANDIDATE` | Validation : t de l'alpha net ≥ `required_t_statistic`, signe stable sur les deux moitiés, pas de concentration (test existant), capacité ≥ 10 k$ |",
+            "+| `FORWARD_PASS` | t-SPRT accepté sur le forward pristine, avec N ≥ N déclaré. **Stop : transfert au rail sûr** |",
+            "+| `REJECT` / `FILTERED` / `BLOCKED` | Motif obligatoire : signal, coûts, capacité, données, conformité |",
+            "+Une piste qui ne peut **pas** entrer en `SHADOW` parce que les données forward sont inaccessibles s'arrête à `CANDIDATE` et est marquée `BLOCKED(data)`, avec la ressource manquante.",
+            "+  > « Pour l'hypothèse H-xxx (texte du registre joint) : (1) construire ou étendre le jeu de données point-in-time requis, avec provenance, sans rien fabriquer ; (2) déclarer la lane et sa grille dans `lanes.py`, avec `prior_trials` et `pristine_after` ; (3) exécuter discovery puis validation avec le protocole existant ; (4) écrire les tests adversariaux du mode d'échec propre à cette piste ; (5)",
+            "+Règle : tout constat HIGH est corrigé **dans l'itération**, avec un test de régression. Les essais sont re-comptés et le verdict re-calculé. Un constat MED peut être reporté seulement s'il est écrit dans l'état.",
+            "+   PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+2. Mets à jour le registre (statut et verdict de chaque hypothèse) et **réécris** `FAST_RAIL_STATE.md`."
+          ]
+        },
+        {
+          "path": "governance/TWO_SPEED_RESEARCH_PROPOSAL.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Elle ne modifie ni `QUANT_NORTH_STAR.md`, ni la frontière paper/shadow, ni aucun gel existant (Gate A V4, P0, première verticale).",
+            "+| Idées testées sur des données forward (jamais vues) | 0 |",
+            "+| Blocage actuel | un « Route-1 mutation pack » de la Gate B, sans lien avec l'économie |",
+            "+| Périmètre | P0 / Form 4, Gate A / B / C, hôte cible, première verticale, `src/quant/dataplane/sec/`, `deploy/`, `handoff/*.json`, SHA figés, tout passage au capital réel | Recherche papier/shadow sur tout autre jeu de données ou marché, hors périmètre du rail sûr |",
+            "+| Preuves | Sceaux, digests, revues Astra indépendantes | Tests, journal d'essais, red team par vague |",
+            "+3. **Comptabilité des essais** : chaque expression testée est déclarée *avant* de toucher les données et comptée dans le budget de tests multiples du jeu de données (mécanisme `prior_trials` existant). Un essai non déclaré invalide le résultat.",
+            "+4. **Coûts réalistes** : spread, frais, funding et roll imputés. Le verdict est établi net de coûts.",
+            "+| `CANDIDATE` | Validation hors échantillon : t de l'alpha net ≥ seuil corrigé du nombre d'essais, stabilité par sous-période, coûts inclus | Le builder, après la red team de la vague | Un slot de shadow |",
+            "+| `FORWARD_PASS` | Test séquentiel (t-SPRT) accepté sur des données forward *pristine*, avec au moins N événements indépendants (N déclaré à l'entrée en `SHADOW`) | Automatique, puis audit indépendant | — |",
+            "+| Hypothèses testées par semaine (discovery → verdict) | Vitesse de recherche |",
+            "+| Délai attendu jusqu'au verdict par candidat (`expected_sessions_to_accept_if_true`) | Priorisation |",
+            "+1. **Transfert** : un candidat atteint `FORWARD_PASS`. On s'arrête pour la décision du propriétaire.",
+            "+3. **Épuisement** : il ne reste dans le backlog aucune hypothèse testable avec les données accessibles, et chaque idée restante demande une ressource payante ou une clé.",
+            "+Un échec de test, une hypothèse rejetée ou un agent en panne **ne sont pas** des conditions d'arrêt."
+          ]
+        },
+        {
+          "path": "prompts/1_BLUE_ADOPTION_DEUX_VITESSES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - la règle « aucune autorité de capital ; transfert au rail sûr sur `FORWARD_PASS` » ;"
+          ]
+        },
+        {
+          "path": "prompts/1b_BLUE_ADOPTION_REVERIFICATION.md",
+          "patch_present": true,
+          "excerpt": [
+            "+1. Aucun fichier existant n'est modifié par rapport à `bd061dc`, en dehors des 3 nouveaux documents de proposition et de `prompts/` : North Star, `REAL_CAPITAL_AUTHORIZED = FALSE`, V4, P0, première verticale, Gate B (`git diff --stat bd061dc origin/claude/new-session-kfwf1b`).",
+            "+2. Le périmètre du rail sûr (§2 de la proposition et §1 du prompt builder) nomme bien `src/quant/dataplane/sec/`, `deploy/`, `handoff/*.json`, P0, les Gates A, B et C, l'hôte cible, la première verticale et les SHA figés, et le rail rapide les exclut.",
+            "+4. Le rail rapide ne peut jamais produire d'autorisation de capital. Il s'arrête à `FORWARD_PASS` avec un dossier de transfert, et c'est le propriétaire qui décide.",
+            "+  - dans `governance/TWO_SPEED_RESEARCH_PROPOSAL.md`, passe le statut de `PROPOSÉE` à `ACCEPTÉE — <date>` et coche les deux premières cases du §9, ainsi que la case du budget ;",
+            "+    - la règle « aucune autorité de capital ; transfert au rail sûr sur `FORWARD_PASS`, décision du propriétaire » ;"
+          ]
+        },
+        {
+          "path": "prompts/2_BUILDER_RAIL_RAPIDE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Tu ne produis pas de gouvernance. Tu produis des **verdicts** (hypothèse → test → conclusion) et des **stratégies en shadow**.",
+            "+PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+3. `PLUG_IN_DATA.md` et `PROTOTYPE_FUTURES.md` : ce qui est branché, les verdicts, les leçons de red team.",
+            "+1. **Timeline causale unique.** Un signal au jour D n'utilise que des données observées avant la décision de D. La recherche et le Desk passent par le même code (`walk_forward` / Desk). Aucun objet de backtest plus favorable que la stratégie exécutable.",
+            "+4. **Frictions réelles.** Spread, frais, funding, roll et impact via le profil du Desk. Verdict net de coûts, avec la comparaison au bêta et à la baseline (alpha t).",
+            "+5. **Book idempotent.** Crash puis replay : aucun double fill, cash ou P&L. Chaque nouvelle mutation d'état a son test de redémarrage.",
+            "+| `CANDIDATE` | Validation : t de l'alpha net ≥ `required_t_statistic`, signe stable sur les deux moitiés, pas de concentration (test existant), capacité ≥ 10 k$ |",
+            "+| `FORWARD_PASS` | t-SPRT accepté sur le forward pristine, avec N ≥ N déclaré. **Stop : transfert au rail sûr** |",
+            "+| `REJECT` / `FILTERED` / `BLOCKED` | Motif obligatoire : signal, coûts, capacité, données, conformité |",
+            "+Une piste qui ne peut **pas** entrer en `SHADOW` parce que les données forward sont inaccessibles s'arrête à `CANDIDATE` et est marquée `BLOCKED(data)`, avec la ressource manquante.",
+            "+  > « Pour l'hypothèse H-xxx (texte du registre joint) : (1) construire ou étendre le jeu de données point-in-time requis, avec provenance, sans rien fabriquer ; (2) déclarer la lane et sa grille dans `lanes.py`, avec `prior_trials` et `pristine_after` ; (3) exécuter discovery puis validation avec le protocole existant ; (4) écrire les tests adversariaux du mode d'échec propre à cette piste ; (5)",
+            "+Règle : tout constat HIGH est corrigé **dans l'itération**, avec un test de régression. Les essais sont re-comptés et le verdict re-calculé. Un constat MED peut être reporté seulement s'il est écrit dans l'état.",
+            "+   PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+2. Mets à jour le registre (statut et verdict de chaque hypothèse) et **réécris** `FAST_RAIL_STATE.md`."
+          ]
+        },
+        {
+          "path": "prompts/3_MENAGE_ARCHIVAGE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+   S'il est cité par du code, un test, la CI, un script ou un JSON, **ne le déplace pas** et note-le dans le rapport.",
+            "+   PYTHONPATH=src python3 -m unittest discover -s tests -q"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 419,
+      "ordinal": 1136,
+      "sha": "9c0f3b90f1050a22648e7e179dd9f71bf2031921",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Branche : `claude/new-session-0ydmkg` (imposée par la session). Base : prototype futures + two-speed-cleanup. 446 tests OK.",
+            "+1. `git checkout claude/new-session-0ydmkg && PYTHONPATH=src python3 -m unittest discover -s tests -q`",
+            "+2. Finir H-002 : `git apply research/fast_rail/h002/WIP_2026-09-25.patch`. Le patch contient le signal avec hystérésis, la lane, `--market`, le script builder et les tests, sans état vérifié. Ensuite :",
+            "+   - vérifier que le suite de tests passe ;",
+            "+   - noter le verdict au registre.",
+            "-## BLOCKED",
+            "+## Verdicts de l'itération 1",
+            "+| H-001 | BLOCKED | — | données : `ODDS_API_KEY` absente |",
+            "+| H-003 | REJECT | +1,09 %/évt, t 7,15 (dégénéré), seuil 2,64, N=34 | 0 perte sur 48 contrats : test binomial p=0,71 ; ≈0 à 2x frais ; quotes jusqu'à 24h périmées |",
+            "+| H-004 | REJECT | −0,10 c/contrat, t −0,55, seuil 2,50, N=105 | la sélection adverse mange ~94 % du demi-spread |",
+            "+| H-005 | REJECT | +6,4 %/évt, t clusterisé 0,86, seuil 2,64, N=69 | moitiés −2,7/+15,2 % ; top 10 % = 98 % ; squeeze (GRASS −262 %) |",
+            "+BLOCKED :",
+            "+Les edges « faciles » des marchés de prédiction disparaissent en validation (sélection adverse, biais longshot non significatif). Un t élevé sans aucune perte est un artefact : exiger un test binomial pour les paris à gain asymétrique."
+          ]
+        },
+        {
+          "path": "research/fast_rail/h002/WIP_2026-09-25.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+@@ -155,7 +155,7 @@ def main() -> None:",
+            "+@@ -231,6 +231,13 @@ def main() -> None:",
+            "+@@ -285,6 +292,7 @@ def main() -> None:",
+            "+ def profile_for(dataset_id: str) -> DeskProfile:",
+            "+         return PERP_PROFILE",
+            "+         return CALENDAR_PROFILE",
+            "+@@ -273,9 +273,57 @@ def perp_lane_definitions(universe: list[str], dataset_id: str) -> dict[str, dic",
+            "+ def lane_definitions(universe: list[str], dataset_id: str) -> dict[str, dict[str, Any]]:",
+            "+         return perp_lane_definitions(universe, dataset_id)",
+            "+         return calendar_lane_definitions(universe, dataset_id)",
+            "+     #: expected annual trading cost, in Sharpe units, is at most this value",
+            "+     #: (0 disables the rule). Uses that date's own cost and volatility.",
+            "+     max_cost_sharpe: float = 0.0",
+            "+     def to_dict(self) -> dict[str, Any]:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 420,
+      "ordinal": 1137,
+      "sha": "a72b372ce7675421ba99fe813b3d330db5db7535",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| H-001 | BLOCKED | — | données : `ODDS_API_KEY` absente |"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-25T18:00:00Z\", \"event\": \"unblocked\", \"level\": \"IDEA\", \"reason\": \"owner supplied an Odds API key (free tier: 500 requests/month; Pinnacle h2h for soccer_epl verified, 1 request used). The free tier has no historical odds, so H-001 is forward-only: Pinnacle snapshots vs Polymarket/Kalshi prices at the same timestamp, collected by the relay. The key is NOT stored in th"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 421,
+      "ordinal": 1138,
+      "sha": "3a9d0bdffed4afe75e5a7abcc72e39b069fcc99c",
+      "files": [
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-006\", \"at\": \"2026-09-25T18:20:00Z\", \"event\": \"declared\", \"title\": \"Pinnacle pre-match no-vig fair value (football-data.co.uk PSH/PSD/PSA) vs Polymarket soccer match prices\", \"mechanism\": \"Polymarket soccer prices are set by recreational/crypto flow; Pinnacle's pre-match line aggregates sharp limits. Buying Polymarket outcomes priced below Pinnacle's no-vig probability earns the recreati"
+          ]
+        }
+      ]
+    }
+  ]
+}
