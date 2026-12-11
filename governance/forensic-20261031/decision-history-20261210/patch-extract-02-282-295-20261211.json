@@ -1,0 +1,465 @@
+{
+  "schema": "quant.history.patch-extract/v1",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "source_ref": "aec526510cd6d2908f54f9aac00d49150e488916",
+  "start": 282,
+  "end": 295,
+  "metrics": {
+    "rows": 14,
+    "patch": 14,
+    "metadata": 0,
+    "failed": 0,
+    "paths": 14
+  },
+  "records": [
+    {
+      "line": 282,
+      "ordinal": 999,
+      "sha": "11d0ba0880b18bf25af060652d7ef34a84c27bed",
+      "index_record": "\"11d0ba0880b18bf25af060652d7ef34a84c27bed\",\"2026-09-21T16:27:04Z\",\"62b124f6fc08495693b368b787831029894542a6\",\"governance: route after F11 closure and economic-map reception in NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1524,
+          "visible_additions": 55,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+## CURRENT TWO-RAIL OVERRIDE — F11 CLOSED / S11 ONLY — 2026-09-21",
+            "+F11_REPOSITORY_DEFECT = CLOSED",
+            "+ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+proceed through the already-prepared Gate-B activation/convergence authority.",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_S11_DEPENDENCE_INTERVAL",
+            "+S11 independent methods challenge is already dispatched:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## CURRENT TWO-RAIL OVERRIDE — F11 CLOSED / S11 ONLY — 2026-09-21",
+            "+### Rail A"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 283,
+      "ordinal": 1000,
+      "sha": "cd9c0e8ec5d4d944970a04faf36a1fc8d1713647",
+      "index_record": "\"cd9c0e8ec5d4d944970a04faf36a1fc8d1713647\",\"2026-09-21T16:27:06Z\",\"11d0ba0880b18bf25af060652d7ef34a84c27bed\",\"governance: route after F11 closure and economic-map reception in BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1752,
+          "visible_additions": 55,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+## CURRENT TWO-RAIL OVERRIDE — F11 CLOSED / S11 ONLY — 2026-09-21",
+            "+F11_REPOSITORY_DEFECT = CLOSED",
+            "+ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+proceed through the already-prepared Gate-B activation/convergence authority.",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_S11_DEPENDENCE_INTERVAL",
+            "+S11 independent methods challenge is already dispatched:"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## CURRENT TWO-RAIL OVERRIDE — F11 CLOSED / S11 ONLY — 2026-09-21",
+            "+### Rail A"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 284,
+      "ordinal": 1001,
+      "sha": "7080288b5c88cf70b9b908837f5fc859255d571a",
+      "index_record": "\"7080288b5c88cf70b9b908837f5fc859255d571a\",\"2026-09-21T16:29:53Z\",\"b851113b44083d38739088efdf17e8aff65b672e\",\"S11: dependence/interval challenge delivery — BLOCKED\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_S11_DEPENDENCE_INTERVAL_CHALLENGE_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 15810,
+          "visible_additions": 207,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+# CLAUDE — S11 DEPENDENCE / INTERVAL INDEPENDENT METHODS CHALLENGE — DELIVERY — 2026-09-21",
+            "+## 1. Authority read",
+            "+§§9–12 (decision table S01–S17, §10.4 O4/interval procedure, §11 unresolved",
+            "+§13 confirms S11 is the sole open blocker and adds no new interval constraint.",
+            "+analysis in the actual candidate mechanics, not a paraphrase. Pinned economic",
+            "+sessions, so the cohort admits at most `floor(251/80)+1 = 4` disjoint components"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# CLAUDE — S11 DEPENDENCE / INTERVAL INDEPENDENT METHODS CHALLENGE — DELIVERY — 2026-09-21",
+            "+ROLE: independent scientific-methods reviewer (not Blue, not Product, not the prior"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 285,
+      "ordinal": 1002,
+      "sha": "4de999e1788ccbf1417baf82e2d34576564fe7e4",
+      "index_record": "\"4de999e1788ccbf1417baf82e2d34576564fe7e4\",\"2026-09-21T16:32:15Z\",\"cd9c0e8ec5d4d944970a04faf36a1fc8d1713647\",\"governance: receive S11 blocker as cohort information geometry\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_S11_METHODS_CHALLENGE_RECEPTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5035,
+          "visible_additions": 160,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+# BLUE — S11 METHODS CHALLENGE RECEPTION / COHORT-DESIGN BLOCKER — 2026-09-21",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21`",
+            "+`handoff/CLAUDE_S11_DEPENDENCE_INTERVAL_CHALLENGE_2026-09-21.md`",
+            "+Reviewer verdict:",
+            "+`S11_BLOCKED_MAX_4_INDEPENDENT_COMPONENTS_INSUFFICIENT_FOR_ANY_ESTABLISHED_INTERVAL_METHOD`",
+            "+currently frozen 252-entry-session cohort."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — S11 METHODS CHALLENGE RECEPTION / COHORT-DESIGN BLOCKER — 2026-09-21",
+            "+## 0. Received independent delivery"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 286,
+      "ordinal": 1003,
+      "sha": "917417ef61bb6f13a15e7c6d8745d161e48af338",
+      "index_record": "\"917417ef61bb6f13a15e7c6d8745d161e48af338\",\"2026-09-21T16:33:08Z\",\"4de999e1788ccbf1417baf82e2d34576564fe7e4\",\"governance: route S11 blocker as cohort information geometry in NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1444,
+          "visible_additions": 40,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+## S11 FINAL METHODS VERDICT — COHORT INFORMATION GEOMETRY BLOCKER — 2026-09-21",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21@7080288b5c88cf70b9b908837f5fc859255d571a`",
+            "+Verdict:",
+            "+`S11_BLOCKED_MAX_4_INDEPENDENT_COMPONENTS_INSUFFICIENT_FOR_ANY_ESTABLISHED_INTERVAL_METHOD`",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY",
+            "+Do not dispatch another interval-method review on the same 252-entry-session geometry."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## S11 FINAL METHODS VERDICT — COHORT INFORMATION GEOMETRY BLOCKER — 2026-09-21",
+            "+Independent reviewer:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 287,
+      "ordinal": 1004,
+      "sha": "b13fa8b4f676d28ecad417136e62e84a1993ed69",
+      "index_record": "\"b13fa8b4f676d28ecad417136e62e84a1993ed69\",\"2026-09-21T16:33:11Z\",\"917417ef61bb6f13a15e7c6d8745d161e48af338\",\"governance: route S11 blocker as cohort information geometry in BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1444,
+          "visible_additions": 40,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+## S11 FINAL METHODS VERDICT — COHORT INFORMATION GEOMETRY BLOCKER — 2026-09-21",
+            "+`parallel/claude-s11-dependence-interval-challenge-2026-09-21@7080288b5c88cf70b9b908837f5fc859255d571a`",
+            "+Verdict:",
+            "+`S11_BLOCKED_MAX_4_INDEPENDENT_COMPONENTS_INSUFFICIENT_FOR_ANY_ESTABLISHED_INTERVAL_METHOD`",
+            "+SCIENCE_SPEC_STATE = PARTIALLY_CLOSED / BLOCKED_COHORT_INFORMATION_GEOMETRY",
+            "+Do not dispatch another interval-method review on the same 252-entry-session geometry."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## S11 FINAL METHODS VERDICT — COHORT INFORMATION GEOMETRY BLOCKER — 2026-09-21",
+            "+Independent reviewer:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 288,
+      "ordinal": 1005,
+      "sha": "a06bcefcaa8c3ddf3e879dff39f6583c2d89f400",
+      "index_record": "\"a06bcefcaa8c3ddf3e879dff39f6583c2d89f400\",\"2026-09-21T16:39:04Z\",\"b13fa8b4f676d28ecad417136e62e84a1993ed69\",\"mission: dispatch post-Astra Gate-B convergence\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_POST_ASTRA_CONVERGENCE_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3580,
+          "visible_additions": 110,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+REPOSITORY-SIDE CONVERGENCE + READ-ONLY AUTHORITY REBIND PREPARATION",
+            "+NO ACTIVATION SEAL/CONSUME YET.",
+            "+REMAINING_BLOCKER =",
+            "+ECONOMIC_PROGRESS = close the repository/governance boundary so P0 can proceed to the already-prepared Gate-B execution path without reopening F11.",
+            "+REMAINING_BLOCKER = exact post-Astra convergence and any real authority drift.",
+            "+EXIT_CONDITION = POST_ASTRA_GATE_B_CONVERGENCE is either READY_FOR_TARGET_HOST_READ_ONLY_REBIND or BLOCKED_<EXACT_REASON>."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B POST-ASTRA CONVERGENCE MISSION — 2026-09-21",
+            "+ROLE:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 289,
+      "ordinal": 1006,
+      "sha": "58ce1f570131448e639cace47ee4f5d8e890458d",
+      "index_record": "\"58ce1f570131448e639cace47ee4f5d8e890458d\",\"2026-09-21T16:39:06Z\",\"b13fa8b4f676d28ecad417136e62e84a1993ed69\",\"mission: dispatch first-slice cohort geometry design\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/CLAUDE_FIRST_SLICE_COHORT_GEOMETRY_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5033,
+          "visible_additions": 145,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+# CLAUDE — FIRST-SLICE COHORT GEOMETRY / TIME-TO-EVIDENCE MISSION — 2026-09-21",
+            "+SCIENTIFIC DESIGN REVIEWER / COHORT GEOMETRY ARCHITECT",
+            "+parallel/claude-first-slice-cohort-geometry-2026-09-21",
+            "+REMAINING_BLOCKER =",
+            "+REMAINING_BLOCKER = current 252-session geometry yields at most about four independent temporal evidence units.",
+            "+EXIT_CONDITION = one exact implementable cohort geometry is selected for spec freeze, or one irreducible blocker is stated."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# CLAUDE — FIRST-SLICE COHORT GEOMETRY / TIME-TO-EVIDENCE MISSION — 2026-09-21",
+            "+ROLE:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 290,
+      "ordinal": 1007,
+      "sha": "7000ec340f124b81c67bdb8760977cb8b2a65c0e",
+      "index_record": "\"7000ec340f124b81c67bdb8760977cb8b2a65c0e\",\"2026-09-21T16:42:01Z\",\"b13fa8b4f676d28ecad417136e62e84a1993ed69\",\"governance: prepend current two-rail override to BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1958,
+          "visible_additions": 45,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT OVERRIDE — 2026-09-21**",
+            "+> This block is the current routing/context authority for this file."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 291,
+      "ordinal": 1008,
+      "sha": "a3ea9dd7b65b9536114884aba17d4273626155ad",
+      "index_record": "\"a3ea9dd7b65b9536114884aba17d4273626155ad\",\"2026-09-21T16:42:07Z\",\"7000ec340f124b81c67bdb8760977cb8b2a65c0e\",\"governance: prepend current two-rail override to BLUE_NEW_CONVERSATION_RESUME_PROMPT_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_NEW_CONVERSATION_RESUME_PROMPT_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1940,
+          "visible_additions": 45,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT OVERRIDE — 2026-09-21**",
+            "+> This block is the current routing/context authority for this file."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 292,
+      "ordinal": 1009,
+      "sha": "d4004758358e6dfea0c8f951b34ffde3f439a842",
+      "index_record": "\"d4004758358e6dfea0c8f951b34ffde3f439a842\",\"2026-09-21T16:42:11Z\",\"a3ea9dd7b65b9536114884aba17d4273626155ad\",\"governance: prepend current two-rail override to CURRENT_GOVERNANCE_STATE_2026-09-20.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2010,
+          "visible_additions": 45,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT OVERRIDE — 2026-09-21**",
+            "+> This block is the current routing/context authority for this file."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 293,
+      "ordinal": 1010,
+      "sha": "bcee49636cbedefb6f13226ec73fb0c392725b04",
+      "index_record": "\"bcee49636cbedefb6f13226ec73fb0c392725b04\",\"2026-09-21T16:42:18Z\",\"d4004758358e6dfea0c8f951b34ffde3f439a842\",\"governance: prepend current two-rail override to BRANCH_AUTHORITY_REGISTRY_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1886,
+          "visible_additions": 45,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT OVERRIDE — 2026-09-21**",
+            "+> This block is the current routing/context authority for this file."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 294,
+      "ordinal": 1011,
+      "sha": "19d708b07bed5fc06924a01a123a47902d3bc9e2",
+      "index_record": "\"19d708b07bed5fc06924a01a123a47902d3bc9e2\",\"2026-09-21T16:42:25Z\",\"bcee49636cbedefb6f13226ec73fb0c392725b04\",\"governance: prepend current two-rail override to NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1963,
+          "visible_additions": 45,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT OVERRIDE — 2026-09-21**",
+            "+> This block is the current routing/context authority for this file."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 295,
+      "ordinal": 1012,
+      "sha": "eb30e53f624958f1e950afbdbcb126c78be6377a",
+      "index_record": "\"eb30e53f624958f1e950afbdbcb126c78be6377a\",\"2026-09-21T16:42:32Z\",\"19d708b07bed5fc06924a01a123a47902d3bc9e2\",\"governance: prepend current two-rail override to BLUE_MASTER_V2_STATE_2026-09-20.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1901,
+          "visible_additions": 45,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+> This block is the current routing/context authority for this file.",
+            "+> current state when they conflict with this block.",
+            "+> F11_REPOSITORY_DEFECT = CLOSED",
+            "+> ASTRA_GATE_B_F11_RECHECK = PASS_REPOSITORY_EVIDENCE",
+            "+>   READY_FOR_TARGET_HOST_READ_ONLY_REBIND | BLOCKED_<EXACT_REASON>",
+            "+> RAIL_B = FIRST_SLICE_COHORT_INFORMATION_GEOMETRY_CLOSURE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+> **CURRENT OVERRIDE — 2026-09-21**",
+            "+> This block is the current routing/context authority for this file."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    }
+  ],
+  "limits": "Automated extraction of each individual commit response, not exhaustive diff or human semantic certification. Historical claims in excerpts not fresh execution. No current authority or code change."
+}
