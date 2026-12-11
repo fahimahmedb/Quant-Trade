@@ -1,0 +1,946 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 518,
+      "ordinal": 1235,
+      "sha": "a1869c966d9c6cec0ec7c06abd31ca9f90a37d3d",
+      "title": "\"fast-rail: iteration 2 — event-indexed t-SPRT for SHADOW_DIRECT (declared H1, alpha schedule, horizon INCONCLUSIVE, sigma floor fixing HIGH rare-loss false acceptance)\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Étape 1 FAITE** : `event_sequential_test` (H1 par observation, sans borne ; alpha ; horizon → INCONCLUSIVE), `shadow_direct_alpha(k)`, `binary_payoff_sigma`. Constat HIGH RT-2026-09-29-01 corrigé : un plancher de σ déclaré est obligatoire (8 tests)."
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"RT-2026-09-29-01\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"scope\": \"learning/sequential.event_sequential_test (SHADOW_DIRECT prerequisite)\", \"finding\": \"plug-in sigma collapses on rare-loss statistics before the first loss: false acceptance 11.7% (favourite p=0.9) and 12% (NO at 97c) at alpha 2.5%, 400 events, 3000 seeded sims\", \"fix\": \"sigma_floor = declared sigma of the statistic (raise-only at calibration; binary_payoff_sigma(p) for binary P&L): false "
+          ]
+        },
+        {
+          "path": "src/quant/learning/sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def event_sequential_test(values: list[float], h1_effect_over_sigma: float, alpha: float,",
+            "+    with no annualisation and no clamp, unlike ``alternative_sharpe``. Sigma is",
+            "+    crossing after ``min_observations`` events (a monitored test decides once);",
+            "+    events are ignored. Pure: the same history always gives the same verdict."
+          ]
+        },
+        {
+          "path": "tests/test_event_sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import random",
+            "+import unittest",
+            "+from quant.learning.sequential import (binary_payoff_sigma, event_sequential_test, sequential_test,"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 519,
+      "ordinal": 1236,
+      "sha": "e28523b373bda8aac629d4402009a5d6b9cf6355",
+      "title": "\"research: B6 historical diagnostic — INCONCLUSIVE (t 1.47 < 2.24), forward SHADOW_DIRECT next\"",
+      "files": [
+        {
+          "path": "research/praticiens/b6/backtest_historique.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import duckdb, json, glob, re, math, os, statistics as st, collections, datetime as dt, sys",
+            "+from quant.factory.evaluate import required_t_statistic",
+            "+                         take=price + fee < fair, pnl=((1.0 if won else 0.0) - price - fee) / (price + fee),",
+            "+def tstat(sel):"
+          ]
+        },
+        {
+          "path": "research/praticiens/b6/resultat_run1_metadonnees_hf.json",
+          "patch_present": true,
+          "excerpt": [
+            "+   \"mean_pnl_per_$\": -0.0074,",
+            "+   \"mean_pnl_per_$\": -0.0194,",
+            "+   \"mean_pnl_per_$\": 0.0067,",
+            "+   \"mean_pnl_per_$\": 0.3229,",
+            "+   \"mean_pnl_per_$\": 0.2391,",
+            "+   \"mean_pnl_per_$\": 0.3963,",
+            "+ \"verdict\": \"INCONCLUSIVE -> forward SHADOW_DIRECT\""
+          ]
+        },
+        {
+          "path": "research/praticiens/b6/resultat_run2_resolutions_officielles.json",
+          "patch_present": true,
+          "excerpt": [
+            "+   \"mean_pnl_per_$\": 0.0205,",
+            "+   \"mean_pnl_per_$\": 0.0259,",
+            "+   \"mean_pnl_per_$\": 0.0143,",
+            "+   \"mean_pnl_per_$\": 0.1414,",
+            "+   \"mean_pnl_per_$\": 0.0514,",
+            "+   \"mean_pnl_per_$\": 0.3722,",
+            "+ \"verdict\": \"INCONCLUSIVE -> forward SHADOW_DIRECT\""
+          ]
+        },
+        {
+          "path": "research/praticiens/b6/telecharger_donnees.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import duckdb, subprocess, json, os, io, zipfile, datetime as dt, concurrent.futures as cf, time",
+            "+def get(e):",
+            "+    if os.path.exists(p): return 0",
+            "+            d=json.loads(out); assert 'data' in d"
+          ]
+        },
+        {
+          "path": "research/praticiens/b6/telecharger_resolutions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import duckdb, subprocess, json, concurrent.futures as cf, time",
+            "+def get(b):",
+            "+            d=json.loads(out); return {x['conditionId']:{'op':x.get('outcomePrices'),'closed':x.get('closed'),'uma':x.get('umaResolutionStatus'),'outcomes':x.get('outcomes')} for x in d}",
+            "+    return {}"
+          ]
+        },
+        {
+          "path": "research/praticiens/declarations_registre.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"P7-B6\", \"proposed_id\": \"H-014\", \"at\": \"2026-09-29T09:48:48Z\", \"event\": \"historical_result\", \"protocol_commit\": \"0389c1c\", \"runs\": {\"run1\": \"metadata outcome_prices of the HF dataset: 63,191 of 70,628 markets without a 0/1 outcome (data artefact); A: 1,495 trades, -0.74 %/$, t -0.57; kept for the record\", \"run2\": \"official resolutions from gamma-api (all 70,628 markets closed); same code and parameters\"}, \"result_run2\": {\"A\": {\"trades\": 8005, \"clusters\": 2838, \"mean_pnl_per_dollar\": 0.02"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 520,
+      "ordinal": 1237,
+      "sha": "4077c64415fa7c2d4dba29792017ee8e270eb1b0",
+      "title": "\"fast-rail: iteration 2 — H-001 corrected enters SHADOW_DIRECT (k=1, alpha 0.025): net-of-fee CLV per match, exact 2026 venue fees, Kalshi priority, venue-settled P&L proxy, automated forward eval in the full data run\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* Entry (one expression, source parameters): power devig of the same-run Pinnacle",
+            "+* Test: ``event_sequential_test`` (alpha = shadow_direct_alpha(1)), H1 = source",
+            "+* Proxy rule: FORWARD_PASS also needs a positive mean net paper P&L on the same bets",
+            "+from __future__ import annotations"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"shadow_direct\", \"k\": 1, \"alpha\": 0.025, \"expression\": \"power devig of the same-run Pinnacle snapshot; buy an outcome where fee_per_contract < fair - ask and fair - ask - fee >= 0.02; Kalshi priority when both venues qualify in one run; one bet per (match, outcome)\", \"statistic\": \"NET CLV per match in probability points = p_close(power devig, last pre-kickoff Pinnacle snapshot) - ask - fee, 2026 venue fees with per-order rounding on a decla"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            import forward as h001_forward",
+            "+            report[\"h001_forward_eval\"] = {\"status\": \"OK\", \"verdict\": status[\"status\"],",
+            "+        except Exception as exc:  # noqa: BLE001 - reported, not raised"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import sys",
+            "+import unittest",
+            "+from datetime import datetime, timezone"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 521,
+      "ordinal": 1238,
+      "sha": "922897e78df61bd47a908a3e4be0ca2a764f2ac0",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Étape 1 FAITE** : `event_sequential_test` (H1 par observation, sans borne ; alpha ; horizon → INCONCLUSIVE), `shadow_direct_alpha(k)`, `binary_payoff_sigma`. Constat HIGH RT-2026-09-29-01 corrigé : un plancher de σ déclaré est obligatoire (8 tests).",
+            "+**Portée (propriétaire, 2026-09-27)** : phase de test. On teste TOUT en papier/shadow, sur toutes les venues, sans se limiter à ce qui est déployable. Restent en vigueur : invariants du §3, économie des essais, aucun capital et aucun ordre réels. Les σ sont des hypothèses, à calibrer après 2 semaines de forward.",
+            "-   - (b) H-006, foot Pinnacle (football-data) contre Polymarket : pré-enregistré, 4 essais. À ramener à 1 expression (power, 0,02) selon la règle 2 avant exécution, ou à marquer UNDERPOWERED.",
+            "+   - (b) H-006, foot Pinnacle contre Polymarket : **REJECT** (PUISSANCE et CONCENTRATION). 1 essai."
+          ]
+        },
+        {
+          "path": "PLUG_IN_DATA.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| `calendar` : veille de FOMC, fin de mois | `us_calendar_legs_daily`, dérivé de l'ETF | Oui (Yahoo, puis dérivation) | **Premier trade papier sur donnée nouvelle** : jambe overnight SPY, MOC du 2026-09-15 → MOO du 2026-09-16 (jour de FOMC), +0,26 % |",
+            "+| `calendar` : veille de FOMC, fin de mois | `us_calendar_legs_daily`, dérivé de l'ETF | Oui (Yahoo, puis dérivation) | Trade papier du 2026-09-15 → 09-16 (FOMC), +0,26 %, **non prospectif** : il précède le 1er commit de la lane (2026-09-25) ; il est exclu du forward et du t-SPRT (invariant 6) |"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h006/dataset.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/fast_rail/h006/manifest.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "governance/FAST_RAIL_BUILDER_PROMPT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `SHADOW_DIRECT` | Hypothèse UNDERPOWERED, une expression aux paramètres fixés par la source, déclarée (statistique, H1 = effet source × 0,5, horizon) avant la première décision forward ; α = 0,05/(k·(k+1)), 5 ouvertes au plus, 0 essai historique. Conditions complètes : §4 de `governance/TWO_SPEED_RESEARCH_PROPOSAL.md` |"
+          ]
+        },
+        {
+          "path": "governance/TWO_SPEED_RESEARCH_PROPOSAL.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `SHADOW_DIRECT` | Hypothèse UNDERPOWERED à une expression, paramètres fixés par la source ; entrée en `SHADOW` sans `CANDIDATE`, jugée par le seul t-SPRT forward (conditions ci-dessous) | Le builder, dans les conditions ci-dessous | Un slot de shadow, 0 essai historique |",
+            "+**`SHADOW_DIRECT`** (amendement du 2026-09-27) : entrée en `SHADOW` sans passer par `CANDIDATE`, si toutes ces conditions sont réunies.",
+            "+   - la statistique de test (P&L net, CLV, markouts…) ;",
+            "+5. **Statistique proxy.** Si la statistique de test n'est pas le P&L net (CLV, markouts), `FORWARD_PASS` exige en plus un P&L net papier positif sur la même période."
+          ]
+        },
+        {
+          "path": "prompts/11_BUILDER_REPRISE_AUTONOME.md",
+          "patch_present": true,
+          "excerpt": [
+            "+PYTHONPATH=src python3 -m unittest discover -s tests -q",
+            "+## 3. Ordre de travail (dans cet ordre ; passe au suivant dès qu'un point est BLOCKED)",
+            "+   - H1 déclaré par observation (effet/σ), sans la borne [0,5 ; 2,0] de alternative_sharpe ;",
+            "+   - paramètre alpha ;"
+          ]
+        },
+        {
+          "path": "prompts/2_BUILDER_RAIL_RAPIDE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| `SHADOW_DIRECT` | Hypothèse UNDERPOWERED, une expression aux paramètres fixés par la source, déclarée (statistique, H1 = effet source × 0,5, horizon) avant la première décision forward ; α = 0,05/(k·(k+1)), 5 ouvertes au plus, 0 essai historique. Conditions complètes : §4 de `governance/TWO_SPEED_RESEARCH_PROPOSAL.md` |"
+          ]
+        },
+        {
+          "path": "prompts/6_PISTES_CHALLENGE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| # | Piste | Mécanisme | Puissance (t attendu, 1 essai, seuil 1,96) | Données | Verdict |",
+            "+| 1 | **Consensus sharp (Pinnacle + autres books sharp de l'Odds API, marge retirée par power/Shin) contre sport Polymarket/Kalshi**, taker seulement si écart > frais + 1 % | Les takers sport perdent (maker +1,12 % sur 43,6 M de trades) ; Pinnacle est la référence sharp | **Très forte si on juge sur la CLV** (écart entre prix d'entrée et juste valeur de clôture, σ de quelques %) : t ≈ 7 sur 200 paris. Sur le P&L seul, il faut des milliers de paris | Odds API (clé fournie, 500 req/mois : cibler ",
+            "+| 3 | **Base perp-spot hors bornes de no-arbitrage** (He-Manela-Ross-von Wachter), règle et coûts retail de l'article, archives Binance 2020 → aujourd'hui | Demande de levier retail qui paie le funding ; SR 1,8 sur BTC avec coûts retail, **en déclin** | SR récent probablement ≈ 1 : sur 2,5 ans de validation, t ≈ 1,6 → **UNDERPOWERED** en historique | data.binance.vision (200, frais) | Candidat **SHADOW_DIRECT** si Blue l'adopte ; sinon, attendre |",
+            "+| — | Fin de mois pension, veille de FOMC | Flux forcés | Forward seulement : 12 et 8 événements par an, donc SPRT lent (des années) | Déjà là | Ne rien retester |"
+          ]
+        },
+        {
+          "path": "prompts/7_RECHERCHE_PRATICIENS.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Découvrir **comment les petits opérateurs (1 à 10 personnes, capital de 10 k$ à 5 M$) qui gagnent durablement de l'argent sur les marchés y parviennent vraiment**, en 2024-2026, sur des niches accessibles à un système papier/shadow qui dispose de données publiques gratuites. Tu dois en tirer des **hypothèses testables**, chacune avec son mécanisme économique, ses données et une estimation de puissance statistique.",
+            "+Déjà testées et rejetées sur nos données :",
+            "+6. **Industrie** : rapports Keyrock, Kaiko, Galaxy, Paradigm, Wintermute ; interviews de fondateurs de petits fonds ; podcasts (Flirting with Models, Top Traders Unplugged, Chat With Traders), avec les passages retranscrits.",
+            "+2. **Tableau des pistes classées** (au moins 10 évaluées, au plus 6 recommandées) : mécanisme | qui perd | preuve (A/B/C, nombre de sources) | décroissance | expected_t historique | faisable en forward (délai) | données | capacité | verdict (TESTER / FORWARD SEULEMENT / REJETER)."
+          ]
+        },
+        {
+          "path": "prompts/8_ORDRE_B_RECHERCHE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+1. PÉRIMÈTRE : on est en phase de test. On teste TOUT en papier/shadow, sur tous les marchés et toutes les venues, sans se limiter à ce qui serait déployable aujourd'hui. L'accès réel sera traité plus tard, séparément. Restent en vigueur : invariants du §3, règles d'économie des essais, aucun capital réel, aucun ordre réel.",
+            "+   - R1, rente maker par catégorie sur Kalshi, hors échantillon publié : TESTER, avec calcul de puissance d'abord. Au règlement il faut environ 8 600 événements, donc UNDERPOWERED en dessous. En markouts, environ 38 marchés suffisent : privilégie les markouts.",
+            "+   L'étude confirme les rejets : carry funding, déblocages de tokens, merger arb, mention markets, longshot Polymarket, copy-trading. Ne les teste pas."
+          ]
+        },
+        {
+          "path": "prompts/9_BLUE_SHADOW_DIRECT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Tu es **Blue**, gouverneur de Quant. Ta tâche est unique et bornée : **statuer sur l'amendement `SHADOW_DIRECT`** de l'échelle de preuve du rail rapide et, s'il passe les vérifications, l'inscrire. La décision de principe vient du propriétaire ; ton rôle est de la vérifier et de l'écrire.",
+            "+Aujourd'hui, l'échelle (§4 de la proposition) exige de passer par `CANDIDATE`, c'est-à-dire une validation historique, avant `SHADOW`. Or plusieurs hypothèses sont **UNDERPOWERED en historique** : l'historique ne peut pas trancher, même si l'edge est réel. C'est le cas de H-008 (funding HL contre CEX), de H-009 (adjudications du Trésor, `expected_t` 0,99 < 1,96) et des pistes R2 à R4 de l'étude praticiens. Ces hypothèses ne peuvent donc jamais être observées, ou poussent le builder à brûler des",
+            "+> **`SHADOW_DIRECT`** (amendement du <date>) : entrée en `SHADOW` sans passer par `CANDIDATE`, si toutes ces conditions sont réunies.",
+            "+>    - la statistique de test (P&L net, CLV, markouts…) ;"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* Entry (one expression, source parameters): power devig of the same-run Pinnacle",
+            "+* Test: ``event_sequential_test`` (alpha = shadow_direct_alpha(1)), H1 = source",
+            "+* Proxy rule: FORWARD_PASS also needs a positive mean net paper P&L on the same bets",
+            "+from __future__ import annotations"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h006/__init__.py",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h006/analysis.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-006 single expression: devig=power, edge_threshold=0.02. Pure functions, tested offline.",
+            "+Cost model (assumption, stated): buy = price + half_spread (0.01) + taker fee per share,",
+            "+(sports_fees_v2 rate 0.03, exponent 1; 0 for fee-free markets). Costs x2 doubles both terms.",
+            "+from __future__ import annotations"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h006/build.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Pure functions (tested offline) + loaders over data/fast_rail/h006/raw/.",
+            "+from __future__ import annotations",
+            "+import csv",
+            "+import datetime as dt"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h006/fetch.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import datetime as dt",
+            "+import gzip",
+            "+import hashlib"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h006/results.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"pnl_mean_match\": 0.02429409469995214,",
+            "+  \"pnl_t\": 0.12245212307275949",
+            "+  \"devig\": \"power\",",
+            "+  \"pnl_mean_match\": -0.05514403292181069,",
+            "+  \"pnl_t\": -0.113919222072859",
+            "+ \"validation_2x_costs\": {",
+            "+  \"pnl_mean_match\": -0.3902439024390244,",
+            "+  \"pnl_t\": -0.64"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h006/run.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import gzip",
+            "+import hashlib",
+            "+import json"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"RT-2026-09-27-01\", \"at\": \"2026-09-27T08:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"invariant\": 6, \"finding\": \"pristine_after predated the lanes' first commit: calendar 2026-09-11 vs 2026-09-25 (FOMC 2026-09-16 counted as forward), perp HL-BY 2025-05-15 vs 2026-09-25, futures 2024-03-28 vs 2026-09-24, HL-dYdX 2026-09-25 vs 2026-09-27; ETF lanes had no pristine_after (whole shadow series moved the lifecycle)\", \"fix\": \"pristine_after >= LANE_DECLARED_ON (first commit) for every lan",
+            "+{\"id\": \"H-006\", \"at\": \"2026-09-27T09:00:00Z\", \"event\": \"amended\", \"reason\": \"before any data touched: grid reduced to ONE expression (devig=power, edge_threshold=0.02) per trial-economy rule 2; trials 4 -> 1. Primary KPI = CLV (Polymarket entry price vs football-data Pinnacle CLOSING no-vig PSCH/PSCD/PSCA), net P&L as confirmation (owner rule for H-001 applies to its historical twin). Power (to be confirmed with actual counts): P&L expected_t ~0.3 (UNDERPOWERED); CLV expected_t ~8 with effect 2",
+            "+{\"id\": \"H-010\", \"at\": \"2026-09-27T10:00:00Z\", \"event\": \"declared\", \"source\": \"research/practitioners_2026-09-27 (claude/new-session-kfwf1b) R1\", \"title\": \"Kalshi maker rent by category, out of published sample (replication)\", \"mechanism\": \"Takers pay the spread and over-buy YES (60.9% of volume vs 32.5% YES settlements, S87); makers earn +1.91c/contract single-name, +0.82c broad (Bartlett-O'Hara 2026-04); maker-taker gap by category S30: Sports 2.23pp, Entertainment 4.79pp, World Events 7.32pp.",
+            "+{\"id\": \"H-011\", \"at\": \"2026-09-27T10:00:00Z\", \"event\": \"declared\", \"source\": \"research/practitioners_2026-09-27 (claude/new-session-kfwf1b) R2\", \"title\": \"Paper maker on niche sports around the sharp no-vig fair value (Polymarket + Kalshi) \\u2014 FORWARD ONLY\", \"mechanism\": \"Polymarket winners are makers specialised in niche sports (S22, S38-S41); sport takers lose 1.11% (S30). Quoting around a sharp fair value earns the spread without taking outcome risk.\", \"expression\": \"for each match of the",
+            "+{\"id\": \"H-012\", \"at\": \"2026-09-27T10:00:00Z\", \"event\": \"declared\", \"source\": \"research/practitioners_2026-09-27 (claude/new-session-kfwf1b) R3\", \"title\": \"Paper pricing of Kalshi RFQ combos (no correlation model), judged on combo CLV \\u2014 FORWARD ONLY\", \"mechanism\": \"Retail buys multi-leg lotteries and loses 19c/$ on combos (S67); combo maker fees raised the average markup 0.64% -> 2.76% (S68); only one of 13 quoters prices correlation (S66).\", \"expression\": \"quote = product of sharp no-vig l",
+            "+{\"id\": \"H-012\", \"at\": \"2026-09-27T10:00:00Z\", \"event\": \"verdict\", \"level\": \"BLOCKED\", \"net\": null, \"reason\": \"access: Kalshi /communications/rfqs and /communications/quotes return 401 token_authentication_failure without a member API key (probed 2026-09-27); whether a member sees the FULL RFQ flow cannot be verified without an account (S66 observes it through the authenticated API). Owner action: Kalshi account + API key (read-only use). 0 trials.\", \"commit\": null}",
+            "+{\"id\": \"H-013\", \"at\": \"2026-09-27T10:00:00Z\", \"event\": \"declared\", \"source\": \"research/practitioners_2026-09-27 (claude/new-session-kfwf1b) R4\", \"title\": \"Liquidity rewards as a separate P&L line of H-011's paper book (Kalshi LIP, Polymarket rewards) \\u2014 FORWARD ONLY\", \"mechanism\": \"Venues pay two-sided depth: Polymarket quadratic score sampled 1/min, two-sided outside [0.10, 0.90] (S16); Kalshi LIP 1-1000$/market/day, snapshot 1/s, until 2027-01-01 (S35).\", \"expression\": \"for each H-011 pap",
+            "+{\"id\": \"SCOPE\", \"at\": \"2026-09-27T10:00:00Z\", \"event\": \"note\", \"reason\": \"owner 2026-09-27: test phase \\u2014 test EVERYTHING in paper/shadow on all markets and venues regardless of present deployability; real access handled later and separately; invariants \\u00a73, trial-economy rules, no real capital and no real orders remain in force. Study confirms do-not-test: funding carry, token unlocks, merger arb, mention markets, Polymarket longshot, copy-trading. Sigmas are hypotheses: calibrate afte",
+            "+{\"id\": \"H-006\", \"at\": \"2026-09-27T17:30:00Z\", \"event\": \"power\", \"matchable_matches\": 1263, \"by_league_season\": {\"E0_2425\": 374, \"E0_2526\": 209, \"D1_2425\": 12, \"D1_2526\": 147, \"F1_2425\": 2, \"F1_2526\": 132, \"I1_2425\": 16, \"I1_2526\": 193, \"SP1_2425\": 17, \"SP1_2526\": 161}, \"span\": \"2024-08-16..2026-01-14 (football-data stopped Pinnacle PS*/PSC* mid-Jan 2026; Polymarket non-EPL match events sparse before 2025-08)\", \"effect_clv\": 0.02, \"sigma_clv\": 0.04, \"validation_bets\": 227, \"expected_t\": 7.54, \"r",
+            "+{\"id\": \"H-006\", \"at\": \"2026-09-27T22:15:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"cause\": \"POWER+CONCENTRATION\", \"net\": {\"clv_mean\": 0.0215, \"clv_t_clustered\": 2.51, \"required_t\": 1.96, \"n_bets\": 3, \"n_matches\": 378, \"pnl_mean_match\": -0.055, \"clv_t_at_2x_costs\": 0.75}, \"reason\": \"validation: only 3 bets triggered in 378 matches (power assumed ~227): the 2-point edge vs Pinnacle pre-match almost never appears once Polymarket soccer is liquid (validation 2025-10..2025-12). CLV t 2.51 on 3 be",
+            "+{\"id\": \"RT-2026-09-29-01\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"scope\": \"learning/sequential.event_sequential_test (SHADOW_DIRECT prerequisite)\", \"finding\": \"plug-in sigma collapses on rare-loss statistics before the first loss: false acceptance 11.7% (favourite p=0.9) and 12% (NO at 97c) at alpha 2.5%, 400 events, 3000 seeded sims\", \"fix\": \"sigma_floor = declared sigma of the statistic (raise-only at calibration; binary_payoff_sigma(p) for binary P&L): false ",
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"shadow_direct\", \"k\": 1, \"alpha\": 0.025, \"expression\": \"power devig of the same-run Pinnacle snapshot; buy an outcome where fee_per_contract < fair - ask and fair - ask - fee >= 0.02; Kalshi priority when both venues qualify in one run; one bet per (match, outcome)\", \"statistic\": \"NET CLV per match in probability points = p_close(power devig, last pre-kickoff Pinnacle snapshot) - ask - fee, 2026 venue fees with per-order rounding on a decla"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/agent-ac9a307db8faaf614.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+diff --git a/tests/test_fast_rail_h010.py b/tests/test_fast_rail_h010.py"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/agent-ae1e43ef74c5516a4.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+@@ -178,12 +178,29 @@ def _collect(out: Path, now: datetime, only: set[str] | None = None) -> dict:",
+            "+     def odds():",
+            "+ The API key is read from ``ODDS_API_KEY`` and never written: stored URLs pass through",
+            "+ from __future__ import annotations"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/events_index.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/index_checkpoint.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"cursor\": \"CgYIoIuf1QYSFUtYR09MRDE1TS0yNlNFUDE0MDAxNQ\", \"pages\": 337, \"events_scanned\": 67400, \"kept\": {\"Sports\": 36517, \"Entertainment\": 702, \"World\": 1}}"
+          ]
+        },
+        {
+          "path": "research/practitioners_2026-09-27/REPORT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+**Périmètre** : petits opérateurs (1-10 personnes, 10 k$-5 M$), 2024-2026, données publiques gratuites. Les pistes déjà testées ou rejetées (§1 du brief) ne sont pas reproposées, sauf fait nouveau signalé.",
+            "+**Colonne juridiction** : « Accès légal depuis les USA (compte réel) : oui / non / par État / à vérifier ». Le coordinateur a fixé cette juridiction en remplacement des versions France puis Maroc. C'est une information de classement, pas un filtre de la recherche papier. Aucun contournement n'est proposé (VPN, prête-nom, fausse résidence). Les conditions KYC sont signalées, car le séjour peut être temporaire.",
+            "+   - Le bot esports de kacho est passé de 2 506 $/mois à 180 $/mois après l'arrivée des frais et des concurrents (S59).",
+            "+Mais les contrats **sport** sont contestés **État par État** : scission entre le 3e Circuit (pour Kalshi) et le 9e Circuit (contre, 2026-08-28), poursuites de NV, NJ, MD, OH, NY, UT, WA, MA, MI, et pénal en AZ (S96). L'accès réel au sport dépend donc de l'État de résidence. Hyperliquid est interdit aux US persons par ses CGU (S98, S99), et le Polymarket international l'est aussi (S09).",
+            "+| # | Piste | Mécanisme | Qui perd | Preuve (grade, nb sources) | Décroissance | expected_t historique | Forward (délai) | Données | Capacité | Accès légal USA (compte réel) | Verdict |",
+            "+| R1 | **Rente maker par catégorie, hors échantillon publié (Kalshi)** | Les makers encaissent spread + surplus YES | Takers impatients, acheteurs de YES | A ×5 (S30, S34, S86, S87, S22) | Inversion 2024 (S30) ; frais makers depuis avr. 2025 (S34) | Règlement : 0,94 (2 000 événements) à 1,89 (8 000) → **UNDERPOWERED** au niveau événement si n < 8 600 ; markouts : n = 38 suffit | Continu (données publiques) | Kalshi `GET /historical/trades` (taker_side), gratuit (S88) | Diagnostic, non tradé | L",
+            "+| R2 | **Maker papier sur sport de niche, juste valeur sharp (PM et Kalshi)** | Coter autour du consensus sharp sans marge ; les takers paient le spread | Takers sport retail | A ×4 (S22, S30, S37-S41), B ×2 (S59, S13) ; contre : S53, S94, S59 | Forte (S59, S83) | 0,22 (1 mois hors échantillon) → **UNDERPOWERED** | **t ≈ 1,96 en ~300 marchés, ≈ 2,7 en 600 (2-3 mois)** | Carnet PM/Kalshi en WebSocket (forward) + Odds API | 10-50 k$ (S81 : profondeur faible) | Kalshi : oui, sport **par État** (S9",
+            "+| R3 | **Pricing papier des combos (RFQ Kalshi) contre produit corrélé des jambes sharp** | Le retail paie 19 ¢/$ ; les makers majorent de 2,76 % | Acheteurs de parlays | B ×3 (S66-S68), A ×1 (S69) ; contre : S68, S82, S94 | Majoration × 4 après les frais du 2026-08-20 (S68) | n.d. (historique RFQ non public) | CLV combo : **n ≈ 580 combos (< 1 semaine)** ; P&L : 181 000 → UNDERPOWERED | Flux RFQ : **authentification requise** (S92) → à vérifier | Grande (68 M$/j de taker combos, S68) | Oui : t",
+            "+| 5 | Mention markets (fréquence historique des mots) | Base rate issu des transcripts contre prix | Acheteurs de YES | C ×1 (S51) ; contre : S76 (manipulation par l'orateur) | Inconnue | 0,32 (≈ 300 appels) → UNDERPOWERED | Plusieurs années | Transcripts (sources gratuites non vérifiées) + Kalshi | Faible (84 k$ misés sur Coinbase, S76) | Oui (Kalshi, KYC US) | **REJETER** (C + manipulable) |",
+            "+| 6 | Merger arb, petits deals (EDGAR) | Prime de liquidité et de risque de rupture | Actionnaires cibles qui vendent tôt | A ×2 (S49, S77), B ×1 (S70) ; contre : S49, S91 | −400 bp depuis 2002 (S49) | 1,11 (220 deals 2021-26) → UNDERPOWERED ; 17 ans pour t = 1,96 | Non (≈ 40 deals/an) | EDGAR gratuit, prix quotidiens | 1-20 M$ | Oui (actions US via courtier SEC/FINRA, par ex. IBKR) ; pas de source ouverte | **REJETER** (puissance) |",
+            "+| 10 | Dépôt dans le vault HLP | MM de plateforme + liquidations | Traders liquidés | A (S44) | 41 % des profits sur < 2 semaines | ≈ 2 événements/an → non testable | — | API vaultDetails | Grande | Non (S98, S99) | **REJETER** (bêta d'événements) |",
+            "+| 12 | « Nothing ever happens » : NO partout hors sport | 73 % des marchés résolvent NO | — | C (S60) | — | Backtest avec anticipation ; −5 % en réel | — | — | — | PM international : non | **REJETER** |"
+          ]
+        },
+        {
+          "path": "research/practitioners_2026-09-27/SOURCES.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| S03 | https://github.com/hummingbot/hummingbot/issues?q=is%3Aissue+loss+OR+losing+OR+profit | 2 | B | #8457 ordres acceptés perdus pendant une coupure réseau → position non suivie ; #8462 ordre de clôture Kalshi qui ouvre une position ; #8413 funding HL affiché 1,79e+11 % |",
+            "+| S04 | https://github.com/hummingbot/hummingbot/issues?q=is%3Aissue+funding+rate+arb | 2 | B | #7295 « Double fill on hyperliquid_perpetual after stopping strategy » ; #7591 PnL net non mis à jour ; #8162 « Funding rate Arb v2 strategy not working » (fermé 2026-08-03) ; #7301 calcul incorrect |",
+            "+| S05 | https://github.com/freqtrade/freqtrade/issues?q=is%3Aissue+dry-run+live+difference | 2 | B | #12675 comportement incohérent backtest vs dry-run ; #11815 incohérence quand le calcul est long ; #12440 données dry-run ≠ bourse |",
+            "+| S07 | https://github.com/Lisandro79/BeatTheBookie | 2 | B | 658 étoiles ; « We would definitely bet on these games if the bookies did not block our accounts » ; 880 494 matchs 2000-2015 |"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            import forward as h001_forward",
+            "+            report[\"h001_forward_eval\"] = {\"status\": \"OK\", \"verdict\": status[\"status\"],",
+            "+        except Exception as exc:  # noqa: BLE001 - reported, not raised"
+          ]
+        },
+        {
+          "path": "src/quant/clock.py",
+          "patch_present": true,
+          "excerpt": [
+            "-from .factory.lanes import FOLLOWUP, WINDOWS, lane_definitions  # noqa: E402",
+            "+from .factory.lanes import FOLLOWUP, WINDOWS, declared_pristine_after, lane_definitions  # noqa: E402"
+          ]
+        },
+        {
+          "path": "src/quant/factory/lanes.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        # A lane without its own forward date (the sector-ETF lanes) is gated",
+            "+    return definitions",
+            "+def declared_pristine_after(dataset_id: str, strategy_id: str) -> str | None:",
+            "+            return max(definition.get(\"pristine_after\") or LANE_DECLARED_ON[name],"
+          ]
+        },
+        {
+          "path": "src/quant/learning/sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def event_sequential_test(values: list[float], h1_effect_over_sigma: float, alpha: float,",
+            "+    with no annualisation and no clamp, unlike ``alternative_sharpe``. Sigma is",
+            "+    crossing after ``min_observations`` events (a monitored test decides once);",
+            "+    events are ignored. Pure: the same history always gives the same verdict."
+          ]
+        },
+        {
+          "path": "tests/test_event_sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import random",
+            "+import unittest",
+            "+from quant.learning.sequential import (binary_payoff_sigma, event_sequential_test, sequential_test,"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+from __future__ import annotations",
+            "+import sys",
+            "+import unittest",
+            "+from datetime import datetime, timezone"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h002.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        self.assertEqual(definition[\"pristine_after\"], \"2026-09-25\")",
+            "+        self.assertEqual(definition[\"pristine_after\"], \"2026-09-27\")  # first commit of the lane (invariant 6)"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h006.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-006 offline tests on invented, labelled fixtures (no network, no real market data).\"\"\"",
+            "+import datetime as dt",
+            "+import sys",
+            "+import unittest"
+          ]
+        },
+        {
+          "path": "tests/test_pristine_after_invariant.py",
+          "patch_present": true,
+          "excerpt": [
+            "+FOMC trade counted as prospective evidence. These tests fail if any lane's",
+            "+from __future__ import annotations",
+            "+import subprocess",
+            "+import unittest"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 522,
+      "ordinal": 1239,
+      "sha": "5c7afeb78c3c791b64d2ff409403b7684f359ca4",
+      "title": "\"research: declare the B6 forward SHADOW_DIRECT protocol before the first snapshot\"",
+      "files": [
+        {
+          "path": "research/praticiens/declarations_registre.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"P7-B6\", \"proposed_id\": \"H-014\", \"at\": \"2026-09-29T09:55:30Z\", \"event\": \"forward_protocol_declared\", \"status\": \"SHADOW_DIRECT\", \"collector\": \"src/quant/dataplane/b6_relay.py + lane 'b6' in scripts/fetch_feeds.py (data relay, claude/data-feeds-6vr22g)\", \"evaluator\": \"scripts/b6_shadow_eval.py\", \"decision\": \"first snapshot 40-60 min before expiry with a Hyperliquid mid and a closed hourly DVOL candle; p* = N(d2), sigma = DVOL/100 over the remaining minutes; buy the side whose best ask + ra"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 523,
+      "ordinal": 1240,
+      "sha": "09b0974a38d705182e97f46ed4f5db17833f9266",
+      "title": "\"research: B6 relay lane patch (collector, shadow evaluator, offline tests) for claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "research/praticiens/b6/relais_b6.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+ from quant.dataplane import connectors as c  # noqa: E402",
+            "+ from quant.dataplane.adapters import DataUnavailable  # noqa: E402",
+            "+@@ -181,9 +181,12 @@ def _collect(out: Path, now: datetime, only: set[str] | None = None) -> dict:",
+            "+diff --git a/tests/test_b6_relay.py b/tests/test_b6_relay.py"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 524,
+      "ordinal": 1241,
+      "sha": "45a59b855a2a8d00322941f3eb085cfb30f6d457",
+      "title": "\"fast-rail H-014: inventory (metadata only) of Polymarket crypto above-K events\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h014/INVENTORY.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"h014_inventory_metadata_only\": true,",
+            "+ \"fetched_at\": \"2026-09-29\",",
+            "+ \"source\": \"gamma-api.polymarket.com/events?series_id=<id>&closed=true\","
+          ]
+        }
+      ]
+    },
+    {
+      "line": 525,
+      "ordinal": 1242,
+      "sha": "14c542d7f22c6da791a5a9e17d99ae070d70ae24",
+      "title": "\"fast-rail H-014: declared + UNDERPOWERED verdict (expected_t 0.36 < 1.96)\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h014/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# H-014 Polymarket crypto \"above K\" vs DVOL digital fair value: UNDERPOWERED",
+            "+Verdict: UNDERPOWERED (cause POWER). No Polymarket price or outcome was fetched. No dataset was built.",
+            "+## Power",
+            "+Caveat: hourly events are heavily cross-correlated (same spot path across strikes), which is why one unit per resolution hour is used. Multiple bets per unit would raise per-unit sigma above 1.0 and lower expected_t further."
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:00:00Z\", \"event\": \"declared\", \"title\": \"Polymarket BTC/ETH hourly 'above K' digitals vs DVOL digital fair value N(d2)\", \"mechanism\": \"Retail-priced digitals may deviate from a lognormal digital fair value using implied vol; buy the side whose fair value exceeds ask+fee by >= 2 points.\", \"data\": [\"polymarket gamma/clob (hourly series 11372 BTC, 11373 ETH; daily series 45 as fallback)\", \"deribit DVOL (BTC, ETH)\", \"binance.vision klines 1m (resolution source)\"]",
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:05:00Z\", \"event\": \"verdict\", \"level\": \"UNDERPOWERED\", \"cause\": \"POWER\", \"reason\": \"expected_t 0.36 < 1.96: 1-point effect needs ~38,416 validation units; the whole available history (4,429 hourly resolution hours, ~1,329 validation units) is ~29x too small. No Polymarket price or outcome was touched. Lead may decide SHADOW_DIRECT (forward, sequential test with sigma floor).\"}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 526,
+      "ordinal": 1243,
+      "sha": "0e390c6aeddf58afc10d820cb09fc55b8e390d8e",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "files": [
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-009\", \"at\": \"2026-09-29T10:30:00Z\", \"event\": \"shadow_direct_decision\", \"decision\": \"NOT_ENTERED\", \"reason\": \"formal SHADOW_DIRECT conditions hold (1 expression, source params, UNDERPOWERED documented) but at k=2 (alpha 0.0083) H1 = 7.5bp/94bp = 0.080 sigma per event needs ~1488 10y auctions to accept if true (~12/yr => >124 years): no achievable verdict, and entering would consume k (alpha budget is never refunded) for later entries. Collection not needed.\", \"trials_consumed\": 0}",
+            "+{\"id\": \"H-008\", \"at\": \"2026-09-29T10:30:00Z\", \"event\": \"shadow_direct_decision\", \"decision\": \"NOT_ENTERED\", \"reason\": \"funding carry is on the do-not-test list (prompt 11 / order 10; practitioners study: carry SR 6.45 -> negative in 2025); forward-only daily evidence at a realistic SR~1 needs years to decide; not worth an alpha slot.\", \"trials_consumed\": 0}",
+            "+{\"id\": \"H-013\", \"at\": \"2026-09-29T10:45:00Z\", \"event\": \"verdict\", \"level\": \"FILTERED\", \"reason\": \"prompt 11 (order 10): R4/LIP rewards as an edge is on the do-not-test list; reward snapshots removed from the scheduled collection (code kept, callable with --only). 0 trials.\", \"commit\": null}"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/agent-a0bb689f20f30d293.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+ {\"id\": \"H-006\", \"at\": \"2026-09-27T22:15:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"cause\": \"POWER+CONCENTRATION\", \"net\": {\"clv_mean\": 0.0215, \"clv_t_clustered\": 2.51, \"required_t\": 1.96, \"n_bets\": 3, \"n_matches\": 378, \"pnl_mean_match\": -0.055, \"clv_t_at_2x_costs\": 0.75}, \"reason\": \"validation: only 3 bets triggered in 378 matches (power assumed ~227): the 2-point edge vs Pinnacle pre-match almost never appears once Polymarket soccer is liquid (validation 2025-10..2025-12). CLV t 2.51 on 3 b",
+            "+ {\"id\": \"RT-2026-09-29-01\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"scope\": \"learning/sequential.event_sequential_test (SHADOW_DIRECT prerequisite)\", \"finding\": \"plug-in sigma collapses on rare-loss statistics before the first loss: false acceptance 11.7% (favourite p=0.9) and 12% (NO at 97c) at alpha 2.5%, 400 events, 3000 seeded sims\", \"fix\": \"sigma_floor = declared sigma of the statistic (raise-only at calibration; binary_payoff_sigma(p) for binary P&L): false",
+            "+ {\"id\": \"H-001\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"shadow_direct\", \"k\": 1, \"alpha\": 0.025, \"expression\": \"power devig of the same-run Pinnacle snapshot; buy an outcome where fee_per_contract < fair - ask and fair - ask - fee >= 0.02; Kalshi priority when both venues qualify in one run; one bet per (match, outcome)\", \"statistic\": \"NET CLV per match in probability points = p_close(power devig, last pre-kickoff Pinnacle snapshot) - ask - fee, 2026 venue fees with per-order rounding on a decl"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def sports_fills():",
+            "+    def sports_rewards():"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+name against the Odds API's own ``/v4/sports`` listing (free, no quota cost) whenever",
+            "+per-sport, so adding niche sports only competes for the existing budget, never raises",
+            "+  = ``min(14*30, 430)`` = 420/month -- the daily cap is already binding over a",
+            "+  coverage, best case for spend): H-001's 2 sports at 12h anchor cost up to"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h011_h013_collector.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for H-011's R2 (trades) and H-013's R4 (rewards) collectors, both",
+            "+from __future__ import annotations",
+            "+import sys",
+            "+import tempfile"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h011_planner.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for H-011's niche-league extension of the H-001 planner.",
+            "+from __future__ import annotations",
+            "+import sys",
+            "+import tempfile"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 527,
+      "ordinal": 1244,
+      "sha": "e9d92c34f719bce46e9953088d110401ddb1400f",
+      "title": "\"fast-rail: iteration 2 — H-011 collector finished (niche leagues in the Odds planner, post-kickoff trade tapes); R4/LIP rewards removed from collection (do-not-test); H-009/H-008 not entered in SHADOW_DIRECT (no achievable verdict / carry)\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    # by prompt 11 (do-not-test). Kept callable via ``--only sports_rewards``."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 528,
+      "ordinal": 1245,
+      "sha": "8b08e093e1d450d9ed8f81235d054c50c5800bc1",
+      "title": "\"fast-rail: merge H-014 (B6 hourly crypto above-K vs DVOL) — UNDERPOWERED (expected_t 0.36), not entered in SHADOW_DIRECT (no sourced effect)\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h014/INVENTORY.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"h014_inventory_metadata_only\": true,",
+            "+ \"fetched_at\": \"2026-09-29\",",
+            "+ \"source\": \"gamma-api.polymarket.com/events?series_id=<id>&closed=true\","
+          ]
+        },
+        {
+          "path": "research/fast_rail/h014/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# H-014 Polymarket crypto \"above K\" vs DVOL digital fair value: UNDERPOWERED",
+            "+Verdict: UNDERPOWERED (cause POWER). No Polymarket price or outcome was fetched. No dataset was built.",
+            "+## Power",
+            "+Caveat: hourly events are heavily cross-correlated (same spot path across strikes), which is why one unit per resolution hour is used. Multiple bets per unit would raise per-unit sigma above 1.0 and lower expected_t further."
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:00:00Z\", \"event\": \"declared\", \"title\": \"Polymarket BTC/ETH hourly 'above K' digitals vs DVOL digital fair value N(d2)\", \"mechanism\": \"Retail-priced digitals may deviate from a lognormal digital fair value using implied vol; buy the side whose fair value exceeds ask+fee by >= 2 points.\", \"data\": [\"polymarket gamma/clob (hourly series 11372 BTC, 11373 ETH; daily series 45 as fallback)\", \"deribit DVOL (BTC, ETH)\", \"binance.vision klines 1m (resolution source)\"]",
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:05:00Z\", \"event\": \"verdict\", \"level\": \"UNDERPOWERED\", \"cause\": \"POWER\", \"reason\": \"expected_t 0.36 < 1.96: 1-point effect needs ~38,416 validation units; the whole available history (4,429 hourly resolution hours, ~1,329 validation units) is ~29x too small. No Polymarket price or outcome was touched. Lead may decide SHADOW_DIRECT (forward, sequential test with sigma floor).\"}",
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:00:00Z\", \"event\": \"shadow_direct_decision\", \"decision\": \"NOT_ENTERED\", \"reason\": \"SHADOW_DIRECT condition 1 unmet: no cited source effect (the 1-point effect was our assumption). On net P&L (sigma ~1 per contract) h1=0.005 would need ~290k hourly events (>30 years). A low-variance statistic (gap to fair at T-5 min, sigma ~0.1 assumed) would decide in ~3-4 months IF a sourced effect >= 1 point existed: flagged for the 2026-10-05 review, not entered (entering "
+          ]
+        }
+      ]
+    },
+    {
+      "line": 529,
+      "ordinal": 1246,
+      "sha": "ae51f9161bef38529849c6f9369dcc8506c38863",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h014/INVENTORY.json",
+          "patch_present": true,
+          "excerpt": [
+            "+{",
+            "+ \"h014_inventory_metadata_only\": true,",
+            "+ \"fetched_at\": \"2026-09-29\",",
+            "+ \"source\": \"gamma-api.polymarket.com/events?series_id=<id>&closed=true\","
+          ]
+        },
+        {
+          "path": "research/fast_rail/h014/RESULT.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# H-014 Polymarket crypto \"above K\" vs DVOL digital fair value: UNDERPOWERED",
+            "+Verdict: UNDERPOWERED (cause POWER). No Polymarket price or outcome was fetched. No dataset was built.",
+            "+## Power",
+            "+Caveat: hourly events are heavily cross-correlated (same spot path across strikes), which is why one unit per resolution hour is used. Multiple bets per unit would raise per-unit sigma above 1.0 and lower expected_t further."
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-009\", \"at\": \"2026-09-29T10:30:00Z\", \"event\": \"shadow_direct_decision\", \"decision\": \"NOT_ENTERED\", \"reason\": \"formal SHADOW_DIRECT conditions hold (1 expression, source params, UNDERPOWERED documented) but at k=2 (alpha 0.0083) H1 = 7.5bp/94bp = 0.080 sigma per event needs ~1488 10y auctions to accept if true (~12/yr => >124 years): no achievable verdict, and entering would consume k (alpha budget is never refunded) for later entries. Collection not needed.\", \"trials_consumed\": 0}",
+            "+{\"id\": \"H-008\", \"at\": \"2026-09-29T10:30:00Z\", \"event\": \"shadow_direct_decision\", \"decision\": \"NOT_ENTERED\", \"reason\": \"funding carry is on the do-not-test list (prompt 11 / order 10; practitioners study: carry SR 6.45 -> negative in 2025); forward-only daily evidence at a realistic SR~1 needs years to decide; not worth an alpha slot.\", \"trials_consumed\": 0}",
+            "+{\"id\": \"H-013\", \"at\": \"2026-09-29T10:45:00Z\", \"event\": \"verdict\", \"level\": \"FILTERED\", \"reason\": \"prompt 11 (order 10): R4/LIP rewards as an edge is on the do-not-test list; reward snapshots removed from the scheduled collection (code kept, callable with --only). 0 trials.\", \"commit\": null}",
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:00:00Z\", \"event\": \"declared\", \"title\": \"Polymarket BTC/ETH hourly 'above K' digitals vs DVOL digital fair value N(d2)\", \"mechanism\": \"Retail-priced digitals may deviate from a lognormal digital fair value using implied vol; buy the side whose fair value exceeds ask+fee by >= 2 points.\", \"data\": [\"polymarket gamma/clob (hourly series 11372 BTC, 11373 ETH; daily series 45 as fallback)\", \"deribit DVOL (BTC, ETH)\", \"binance.vision klines 1m (resolution source)\"]",
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:05:00Z\", \"event\": \"verdict\", \"level\": \"UNDERPOWERED\", \"cause\": \"POWER\", \"reason\": \"expected_t 0.36 < 1.96: 1-point effect needs ~38,416 validation units; the whole available history (4,429 hourly resolution hours, ~1,329 validation units) is ~29x too small. No Polymarket price or outcome was touched. Lead may decide SHADOW_DIRECT (forward, sequential test with sigma floor).\"}",
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T11:00:00Z\", \"event\": \"shadow_direct_decision\", \"decision\": \"NOT_ENTERED\", \"reason\": \"SHADOW_DIRECT condition 1 unmet: no cited source effect (the 1-point effect was our assumption). On net P&L (sigma ~1 per contract) h1=0.005 would need ~290k hourly events (>30 years). A low-variance statistic (gap to fair at T-5 min, sigma ~0.1 assumed) would decide in ~3-4 months IF a sourced effect >= 1 point existed: flagged for the 2026-10-05 review, not entered (entering "
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/agent-a0bb689f20f30d293.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+ {\"id\": \"H-006\", \"at\": \"2026-09-27T22:15:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"cause\": \"POWER+CONCENTRATION\", \"net\": {\"clv_mean\": 0.0215, \"clv_t_clustered\": 2.51, \"required_t\": 1.96, \"n_bets\": 3, \"n_matches\": 378, \"pnl_mean_match\": -0.055, \"clv_t_at_2x_costs\": 0.75}, \"reason\": \"validation: only 3 bets triggered in 378 matches (power assumed ~227): the 2-point edge vs Pinnacle pre-match almost never appears once Polymarket soccer is liquid (validation 2025-10..2025-12). CLV t 2.51 on 3 b",
+            "+ {\"id\": \"RT-2026-09-29-01\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"scope\": \"learning/sequential.event_sequential_test (SHADOW_DIRECT prerequisite)\", \"finding\": \"plug-in sigma collapses on rare-loss statistics before the first loss: false acceptance 11.7% (favourite p=0.9) and 12% (NO at 97c) at alpha 2.5%, 400 events, 3000 seeded sims\", \"fix\": \"sigma_floor = declared sigma of the statistic (raise-only at calibration; binary_payoff_sigma(p) for binary P&L): false",
+            "+ {\"id\": \"H-001\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"shadow_direct\", \"k\": 1, \"alpha\": 0.025, \"expression\": \"power devig of the same-run Pinnacle snapshot; buy an outcome where fee_per_contract < fair - ask and fair - ask - fee >= 0.02; Kalshi priority when both venues qualify in one run; one bet per (match, outcome)\", \"statistic\": \"NET CLV per match in probability points = p_close(power devig, last pre-kickoff Pinnacle snapshot) - ask - fee, 2026 venue fees with per-order rounding on a decl"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def sports_fills():",
+            "+    def sports_rewards():",
+            "+    # by prompt 11 (do-not-test). Kept callable via ``--only sports_rewards``."
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+name against the Odds API's own ``/v4/sports`` listing (free, no quota cost) whenever",
+            "+per-sport, so adding niche sports only competes for the existing budget, never raises",
+            "+  = ``min(14*30, 430)`` = 420/month -- the daily cap is already binding over a",
+            "+  coverage, best case for spend): H-001's 2 sports at 12h anchor cost up to"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h011_h013_collector.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for H-011's R2 (trades) and H-013's R4 (rewards) collectors, both",
+            "+from __future__ import annotations",
+            "+import sys",
+            "+import tempfile"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h011_planner.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Offline tests for H-011's niche-league extension of the H-001 planner.",
+            "+from __future__ import annotations",
+            "+import sys",
+            "+import tempfile"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 530,
+      "ordinal": 1247,
+      "sha": "1e6dfbefefafe62c36f196c3df466c950854c5cf",
+      "title": "\"fast-rail: iteration 2 — state rewrite (SHADOW_DIRECT H-001 open, B6/H-008/H-009 decisions, H-010 resume path), H-010 index snapshot\"",
+      "files": [
+        {
+          "path": "research/fast_rail/wip/h010_index/events_index.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/index_checkpoint.json",
+          "patch_present": true,
+          "excerpt": [
+            "-{\"cursor\": \"CgYIoIuf1QYSFUtYR09MRDE1TS0yNlNFUDE0MDAxNQ\", \"pages\": 337, \"events_scanned\": 67400, \"kept\": {\"Sports\": 36517, \"Entertainment\": 702, \"World\": 1}}",
+            "+{\"cursor\": \"CgYIwPTM1AYSGUtYRVBMMUhCVFRTLTI2QVVHMjlCT1VFVkU\", \"pages\": 712, \"events_scanned\": 142400, \"kept\": {\"Sports\": 81217, \"Entertainment\": 970, \"World\": 2}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 531,
+      "ordinal": 1248,
+      "sha": "f495dfa83560963367f76c42fc1d765f03dda9ae",
+      "title": "\"fast-rail: iteration 2 — FAST_RAIL_STATE rewrite\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-**Étape 1 FAITE** : `event_sequential_test` (H1 par observation, sans borne ; alpha ; horizon → INCONCLUSIVE), `shadow_direct_alpha(k)`, `binary_payoff_sigma`. Constat HIGH RT-2026-09-29-01 corrigé : un plancher de σ déclaré est obligatoire (8 tests).",
+            "-**Portée (propriétaire, 2026-09-27)** : phase de test. On teste TOUT en papier/shadow, sur toutes les venues, sans se limiter à ce qui est déployable. Restent en vigueur : invariants du §3, économie des essais, aucun capital et aucun ordre réels. Les σ sont des hypothèses, à calibrer après 2 semaines de forward.",
+            "+Portée : phase de test, TOUT en papier/shadow, toutes venues. Aucun capital ni ordre réel. Les σ déclarés ne peuvent qu'être relevés.",
+            "-1. Calcul de puissance AVANT toute déclaration : `expected_t` contre `required_t`. Si c'est insuffisant : UNDERPOWERED, sans consommer d'essai. Grille : 1 expression par défaut, 3 au plus."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 532,
+      "ordinal": 1249,
+      "sha": "03194fd90075a032921996a028e39e531c85e8ef",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "files": [
+        {
+          "path": "research/fast_rail/wip/agent-a0bb689f20f30d293.patch",
+          "patch_present": true,
+          "excerpt": [
+            "- {\"id\": \"H-006\", \"at\": \"2026-09-27T22:15:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"cause\": \"POWER+CONCENTRATION\", \"net\": {\"clv_mean\": 0.0215, \"clv_t_clustered\": 2.51, \"required_t\": 1.96, \"n_bets\": 3, \"n_matches\": 378, \"pnl_mean_match\": -0.055, \"clv_t_at_2x_costs\": 0.75}, \"reason\": \"validation: only 3 bets triggered in 378 matches (power assumed ~227): the 2-point edge vs Pinnacle pre-match almost never appears once Polymarket soccer is liquid (validation 2025-10..2025-12). CLV t 2.51 on 3 b",
+            "- {\"id\": \"RT-2026-09-29-01\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"scope\": \"learning/sequential.event_sequential_test (SHADOW_DIRECT prerequisite)\", \"finding\": \"plug-in sigma collapses on rare-loss statistics before the first loss: false acceptance 11.7% (favourite p=0.9) and 12% (NO at 97c) at alpha 2.5%, 400 events, 3000 seeded sims\", \"fix\": \"sigma_floor = declared sigma of the statistic (raise-only at calibration; binary_payoff_sigma(p) for binary P&L): false",
+            "- {\"id\": \"H-001\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"shadow_direct\", \"k\": 1, \"alpha\": 0.025, \"expression\": \"power devig of the same-run Pinnacle snapshot; buy an outcome where fee_per_contract < fair - ask and fair - ask - fee >= 0.02; Kalshi priority when both venues qualify in one run; one bet per (match, outcome)\", \"statistic\": \"NET CLV per match in probability points = p_close(power devig, last pre-kickoff Pinnacle snapshot) - ask - fee, 2026 venue fees with per-order rounding on a decl"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 533,
+      "ordinal": 1250,
+      "sha": "63e6c1822e6412324d6d1a1bc2ed6a5036b8d1db",
+      "title": "\"fast-rail: iteration 2 — H-001 SHADOW_DIRECT amended before any forward decision after independent red teams (3 HIGH fixed: venue-CLV statistic, frozen/sticky proxy gate, uncounted Odds API charges)\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-1. **Red team H-001 SHADOW_DIRECT** : 2 agents en cours (économie, runtime). Tout HIGH doit être corrigé avant le 1er pari forward, vers le 3 octobre (EPL le 10/10, prix relevés à J-7).",
+            "+1. **Red team H-001 faite**, 3 HIGH corrigés (RT-2026-09-29-02). Statistique amendée avant tout forward : CLV mesurée sur le prix de la venue elle-même (Pinnacle ne fait que sélectionner). H1 0,095σ, ≈ 806 matchs, horizon 1 500. MED encore ouverts : profondeur Kalshi, workflow `if: always()`, taille des shards.",
+            "-| H-001 corrigée (Pinnacle vs Kalshi/PM) | 1 / 0,025 | CLV nette de frais par match ; proxy P&L > 0 | 2026-09-29T12:00Z | 0 (prochain match EPL le 10/10) | CONTINUE ; ≈ 202 matchs attendus si H1 est vraie ; horizon 1 000 |",
+            "+| H-001 corrigée (Pinnacle vs Kalshi/PM) | 1 / 0,025 | CLV nette de frais mesurée sur la venue, par match ; proxy P&L > 0 (≥ 30 paris réglés, figé à l'arrêt) | 2026-09-29T14:00Z | 0 | CONTINUE ; ≈ 806 matchs attendus si H1 est vraie |"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/clv.py",
+          "patch_present": true,
+          "excerpt": [
+            "-POLYMARKET_FEE_RATE = 0.03",
+            "+POLYMARKET_FEE_RATE = 0.05   # S17 sports rate (diagnostic module; forward.py is authoritative)"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* Statistic (per match, primary; amended 2026-09-29 after the economic red team):",
+            "+import os",
+            "-        return value if value in (0.0, 1.0) else None",
+            "+        return value if value in (0.0, 0.5, 1.0) else None"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T11:15:00Z\", \"event\": \"shadow_direct_amended\", \"k\": 1, \"alpha\": 0.025, \"reason\": \"amended BEFORE any forward decision (0 forward matches, no bet yet) after the independent red teams: the Pinnacle-close CLV was >= the 2-point entry gap by construction (econ HIGH)\", \"statistic\": \"NET VENUE CLV per match = venue mid at its last quote strictly after entry and before kickoff - ask - fee (H0 mean = -fee < 0); Pinnacle only selects; Pinnacle CLV kept as diagnostic\", \"h",
+            "+{\"id\": \"RT-2026-09-29-02\", \"at\": \"2026-09-29T11:15:00Z\", \"event\": \"red_team\", \"scope\": \"H-001 SHADOW_DIRECT (economic + runtime, independent agents)\", \"high\": [\"econ: statistic positive by construction -> FIXED (venue CLV)\", \"econ: proxy P&L gate optional-stopping and sign-only on few bets -> FIXED (frozen at stop, >=30 settled, sticky)\", \"runtime: Odds API requests failing with timeout/bad JSON were charged but not counted -> FIXED (ledger row, charged)\"], \"med_fixed\": [\"odds lane stamped at i"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        yield from h001_relay.collect(out, now, sports=h001_relay.ALL_SPORTS,",
+            "+        # Stamp at the lane's own start (it runs after slower lanes in a full run): a",
+            "+        # run-start stamp could label an in-play snapshot \"pre-kickoff\" (runtime red team).",
+            "+        lane_now = datetime.now(timezone.utc).replace(microsecond=0)"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        return [], meta",
+            "+        return [], meta"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json",
+            "+        self.assertEqual(f._settlement(pm, lambda url: rows), 0.5)      # void settles at 0.5",
+            "-    def test_proxy_rule_requires_positive_pnl(self):",
+            "+    def _book(self, venue_close_mid, pnl_value, n=500):"
+          ]
+        }
+      ]
+    }
+  ]
+}
