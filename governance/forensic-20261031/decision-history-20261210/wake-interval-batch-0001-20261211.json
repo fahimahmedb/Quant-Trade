@@ -1,0 +1,4797 @@
+{
+  "scope": "Net interval comparison, not exact per-commit path attribution; membership from frozen index and ancestor/count check. Do not add these to per-commit structural coverage.",
+  "groups_total": 34,
+  "missing_wake_title_rows": 421,
+  "groups": [
+    {
+      "first": "6731e672780398ed2ea47e02110105cc2ca180cf",
+      "last": "7ab43f9ae70eff28eecfc06f9a3b763020d6919f",
+      "base": "be5baeb6861732543e59ef56c3b9cddb8d37ebb2",
+      "n": 157,
+      "dates": [
+        "2026-10-31T13:40:06Z",
+        "2026-11-01T15:40:05Z"
+      ],
+      "rows": [
+        {
+          "sha": "6731e672780398ed2ea47e02110105cc2ca180cf",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 734
+        },
+        {
+          "sha": "bda680be57a7934921b9fc8507cbf243b97befcd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 743
+        },
+        {
+          "sha": "f3db8541c5f7b17072ad34b99a5898d9a84ae858",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 746
+        },
+        {
+          "sha": "32b7c6098afe8c86ed79c3c04f24762a7063dd18",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 748
+        },
+        {
+          "sha": "ef81390806063d4d57685f9b77d957e80e3ef6b2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 751
+        },
+        {
+          "sha": "4644706b92ae5a2655dc1b056313050b73533f6f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 755
+        },
+        {
+          "sha": "64ab9113a736c80e3a79afeefdcfa7bbae39df9f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 760
+        },
+        {
+          "sha": "610083a90bdab7e941241af267ec77eca782403b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 777
+        },
+        {
+          "sha": "cbc557ec1969e3d852d2611df2391d315b6345ee",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 794
+        },
+        {
+          "sha": "902f9ffe996d1d4cc965a1f03dc2eb55c3387ffb",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 805
+        },
+        {
+          "sha": "e83873c3241f23706ec8965b0a248367741d36ea",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 820
+        },
+        {
+          "sha": "12ad255d6427599c326f9d6721b2d8034d82862b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 829
+        },
+        {
+          "sha": "33b67e0f8d45fd5bb41e280c2ad5571181cdc2c1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 834
+        },
+        {
+          "sha": "212f68964c37a954dfb2375429086c14a4f6dc61",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 846
+        },
+        {
+          "sha": "e8929a8c3094d74cda09d67bc57b45a61863ae04",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 862
+        },
+        {
+          "sha": "6bceec75210007540d08e226ed03de39c80b561b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 876
+        },
+        {
+          "sha": "84c3fe2126435a6ef277d579cdff0f540484cbd7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 877
+        },
+        {
+          "sha": "a8dcd82c5e246cf3d735c9d580b72897f173449d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 878
+        },
+        {
+          "sha": "5fbf09a15c386e3bab602373ebfb6a4b3ef6b131",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 879
+        },
+        {
+          "sha": "b745eccf2fcf70a9d4cdb18c9b9606c442b5a394",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 880
+        },
+        {
+          "sha": "120652cc67276873ba4aa5557c9f2a3ce4ea6059",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 881
+        },
+        {
+          "sha": "822d53bd579de3298179985fa00721e28ddaebeb",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 882
+        },
+        {
+          "sha": "19c4111d55e0d1dc9f809371b443cde00caa9264",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 883
+        },
+        {
+          "sha": "d12599fe02255b69ff20c55391242bb7859934a8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 884
+        },
+        {
+          "sha": "acf465bc724e7a878832f870d469c75e24c14be2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 885
+        },
+        {
+          "sha": "55b536d4b7b5a15e127151a4e1b58fb6102efbda",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 886
+        },
+        {
+          "sha": "1b25b7c2835aacb5afecfbc5e67c9c234547d0ea",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 887
+        },
+        {
+          "sha": "7e53b3d8b53091e4015f5904b56002bb0eec799f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 888
+        },
+        {
+          "sha": "157790596063fa76ccb31a9f6c19d6135e088cd3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 889
+        },
+        {
+          "sha": "bf76fc38a682d46bb98f0cd6b73f9de188c65272",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 890
+        },
+        {
+          "sha": "3318882d1960bbe9a55ba24f300769ddc29986a8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 891
+        },
+        {
+          "sha": "198b2a36a7cc5894e086c3722fa584affc67e1bb",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 893
+        },
+        {
+          "sha": "3c143614ecfbbedba928f0d0bc0015c3a6841b1f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 894
+        },
+        {
+          "sha": "b4088a15871e4d0834cc9103e3ef5d8787747bc6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 895
+        },
+        {
+          "sha": "dbc338759264adbc0c6f20366e294bf600b87c0e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 896
+        },
+        {
+          "sha": "0391e599bd3a5d0642438f6906cfee7b5cc99e30",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 897
+        },
+        {
+          "sha": "aa49f8ab53363d57265eb42386e64e68c110f7fd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 898
+        },
+        {
+          "sha": "147bade21453d6ff922818ff21969bb1a35fdb62",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 899
+        },
+        {
+          "sha": "5761f9bb9accef459b6a2dad13fb6e1e28db0cd3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 900
+        },
+        {
+          "sha": "e549f54f34dee0ec5ae73b191da342610fc4932f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 901
+        },
+        {
+          "sha": "26e73dd3382f462d6c5b163637b071f05d12e619",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 902
+        },
+        {
+          "sha": "791c0324e96afcd4bdbd9fa161945432c4b6a8d9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 903
+        },
+        {
+          "sha": "1aef9e4b9e898014e0dab90430232da6ce2eff6c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 904
+        },
+        {
+          "sha": "02a34c4fa989ca1eba73a5750d5e3f526a100a3d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 905
+        },
+        {
+          "sha": "febcdb08dc0cf08e1d4e185ba655a59847f361c8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 906
+        },
+        {
+          "sha": "f4a69860f14d7cbb33be487ba8c1c0e7b75e37e8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 907
+        },
+        {
+          "sha": "123032c4518deab4a75c0cd68cc787d11ecd6652",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 908
+        },
+        {
+          "sha": "dfef8a2f71d236ccbc6b5a7d6814ed0e141187f8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 909
+        },
+        {
+          "sha": "4ba72174fd608b915acd0416671972c34fb2a8b4",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 910
+        },
+        {
+          "sha": "c1d3b14329f1e24f838800a8ffe042cb31d05e4c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 911
+        },
+        {
+          "sha": "20a8b6e99fe1970961cab22d6c8a319f38595ead",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 912
+        },
+        {
+          "sha": "8bf059830f839a4f7cbfe079e42a4164d5874c7e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 913
+        },
+        {
+          "sha": "899cff52aa1b09af161fa625f2e77a5a3ac98be8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 914
+        },
+        {
+          "sha": "ecd710e031ad95004fc6f3d304561a2244f000c4",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 915
+        },
+        {
+          "sha": "5810ea542277869e5a60c5f0743ff4a910aa20d8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 916
+        },
+        {
+          "sha": "7ab0c8aa34d956e1cf61be743a92d0664ac214f7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 917
+        },
+        {
+          "sha": "f27fe84f558a91df96620d050829c8fe14fc9c80",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 919
+        },
+        {
+          "sha": "ffac719f12edbe36b697e0cc3eac010955073b4e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 920
+        },
+        {
+          "sha": "04ec17d55ee1b7eee0f3a9fe324b6c3b745d657c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 921
+        },
+        {
+          "sha": "f6b49f52a140e5873c2587e02f540e8f508e7924",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 922
+        },
+        {
+          "sha": "58911594c3b8650e021ea7c46f5b1d6e97a77e09",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 923
+        },
+        {
+          "sha": "fec9afe393902ac35e49c75848ca6ce2db7f8520",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 7,
+          "line": 924
+        },
+        {
+          "sha": "1c1d29a70e0c0244ee406d7466f6fb7c42125ecc",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 2
+        },
+        {
+          "sha": "06295c95317baf15750213cd86959f0c15a08e0c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 3
+        },
+        {
+          "sha": "806f4fdcf361ce0e0d8526f1880aaffa69148444",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 4
+        },
+        {
+          "sha": "dd59483dedfa6f3768e5243a2b42ceb2c95e51de",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 5
+        },
+        {
+          "sha": "8310b3c158cb88306ed64c40f18a5f2154a024b6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 6
+        },
+        {
+          "sha": "ecef7c50cb061cb148e65e2163ae659cd9c3e631",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 7
+        },
+        {
+          "sha": "1b5e1caa81397f67817c9979545d5e6511559f2b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 8
+        },
+        {
+          "sha": "1361d7b9184f03ada2f484e421ff7e39179abcdf",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 9
+        },
+        {
+          "sha": "922daca673c8377fe6c00915851a3331f2f2af02",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 10
+        },
+        {
+          "sha": "6f1a04c63737f2640edb89410752422d177efaea",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 11
+        },
+        {
+          "sha": "57fd3420fd41f8cdb8b4366474d4bde53d1d8da6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 12
+        },
+        {
+          "sha": "fc66fa067eb8d5e58cdffd3727fd23474d371553",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 13
+        },
+        {
+          "sha": "97320702038c266f99e671ff8300b54ffc742e37",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 15
+        },
+        {
+          "sha": "717cb1263da57003ded96c26e7e29a16d0d1bdfd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 17
+        },
+        {
+          "sha": "889621842962e75d2c3982f31c73cb3b6ef17fc0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 20
+        },
+        {
+          "sha": "55d15418d361dfacf36a137afb1aa8e53b37b49e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 24
+        },
+        {
+          "sha": "f21307146ed071d2ed5e15102e9cf4d85e82fc6e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 28
+        },
+        {
+          "sha": "4631d22265a93c60eef52ce1c7e478a4f7a85ec5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 34
+        },
+        {
+          "sha": "56a5abe2d9da66cafdcc7ce9905c1b0e3de8caa2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 37
+        },
+        {
+          "sha": "ab3798257e64091f6a29282e064ebc5636a6067e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 38
+        },
+        {
+          "sha": "e1169bcf784e7a0874246fd32578a5551e5fad2e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 39
+        },
+        {
+          "sha": "dc63daf4c93dbce85bbefa290454a4c07c1f2868",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 41
+        },
+        {
+          "sha": "c6fe17aadc941c728c8eab76d654962be085d408",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 52
+        },
+        {
+          "sha": "4344be5d8ee62f0ec68a48237abd387775f29da4",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 70
+        },
+        {
+          "sha": "928ccc4c58096d3c58fa6eb6992fd88c4474c1fe",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 78
+        },
+        {
+          "sha": "7fe0b2fa133a170f7872b56260b45c0ee39040a0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 91
+        },
+        {
+          "sha": "ada8c8feb465ec4d4c8045faa140a1f68f08de98",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 98
+        },
+        {
+          "sha": "8aea7392f087836d86882934a813780249e85fdd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 100
+        },
+        {
+          "sha": "a2b5e5617f092b6a9d765c277f0f2c005cde94c7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 111
+        },
+        {
+          "sha": "df9dce8f88cbf0bfa9acb2387a836ce933d19173",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 119
+        },
+        {
+          "sha": "bc143b9ea261167c8ed92c1fb65cd706b1ecc6e5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 130
+        },
+        {
+          "sha": "d9b0d08ccaf32209165e75db3ae05540433a78ce",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 135
+        },
+        {
+          "sha": "3624d658b2fecd43ca8a209a9646704d0f62e9fe",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 136
+        },
+        {
+          "sha": "1e5d7a29e1100f9dd5cdbca2eb2022c690ed2340",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 137
+        },
+        {
+          "sha": "8d02b4b0e0954d8beac83d3ed55949610c2b5091",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 138
+        },
+        {
+          "sha": "cd59a38fc055d4020f68642f17b86950f7e92317",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 139
+        },
+        {
+          "sha": "e506978282e710784018620cdf071045ecadabad",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 140
+        },
+        {
+          "sha": "8861f81a070cf20204ac99cd6122bc5b3b1ecb24",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 149
+        },
+        {
+          "sha": "327aea88f3f44dfab68b492aa2285550e39f81db",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 157
+        },
+        {
+          "sha": "3c72783ad9b19cce03d114e9470079b3a6aa0545",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 166
+        },
+        {
+          "sha": "d1dd9d1af055be33f3900f5f49a09f756d9ab282",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 169
+        },
+        {
+          "sha": "61a8fcdbd4aa44bb9956b14804c28b9dccd70295",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 170
+        },
+        {
+          "sha": "036c3d854f8879d5813052abeee820226cc80bd2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 171
+        },
+        {
+          "sha": "5d3818931de72a065d986bd8245836b0c59fa444",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 172
+        },
+        {
+          "sha": "729adc5bb9d2b1d9043f81b5fd600cc153f95f88",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 173
+        },
+        {
+          "sha": "75c1a9673e7e57bf9ae26c922154e1a689aac9c6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 174
+        },
+        {
+          "sha": "e83ae4848b8e0165c9aa20f762d439267d762c45",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 175
+        },
+        {
+          "sha": "6394225b0eeb663d08cf576b0f5cec128627a163",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 176
+        },
+        {
+          "sha": "d71ab69815687a3ae01f64241a4b33cef772887a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 177
+        },
+        {
+          "sha": "68a9b3fafeb4210cc18d518131ae6abad897bc19",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 178
+        },
+        {
+          "sha": "5953327253175610449a46d7cd37bcb332df70a6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 179
+        },
+        {
+          "sha": "335962fa3afe98e59d62896605f5a977803ccc8c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 180
+        },
+        {
+          "sha": "9a0f55e82d1298c809fdf184b801acfe5c379782",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 181
+        },
+        {
+          "sha": "ab31ff6f139bc1b079cbd941d6d21b43c03e6d2d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 182
+        },
+        {
+          "sha": "28abb4682298ebcb3d8808433f003a07d6f54b32",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 183
+        },
+        {
+          "sha": "2cec3ce83d60fdeb32bd816c5168f396829bef43",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 184
+        },
+        {
+          "sha": "bcfd58223388afac8c63f4dd9ded2d1bfc9ae6fc",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 185
+        },
+        {
+          "sha": "b3f11f6d42b99e2093a47816641f37e7e27e6dbc",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 186
+        },
+        {
+          "sha": "57440e79d36106c30ab29d81d809ca008de86bb2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 187
+        },
+        {
+          "sha": "6fc15aaec7e015c584ffa843311aa10eb8eb126c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 189
+        },
+        {
+          "sha": "90fbffbda5487c1e6315b975d690515a0a9596ee",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 190
+        },
+        {
+          "sha": "394a11061835926cec2ec2f8a568cf9baf7d818a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 191
+        },
+        {
+          "sha": "e2ddc1c9e15afa969ee6a1e7aee0c9f33669ab99",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 192
+        },
+        {
+          "sha": "54d9e0b75c70819e8d6f4b76a8d8e6f3c27acbe5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 193
+        },
+        {
+          "sha": "5ac23646be2658ff0e1424d0d1c4386ac6f47759",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 194
+        },
+        {
+          "sha": "1bec34b7da81108c8baee2a2341f96b2e769c955",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 195
+        },
+        {
+          "sha": "7909a7e04a4864c093c39ec08857aa5dfdf48c2d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 196
+        },
+        {
+          "sha": "3bed998f56c45cc841675d4a6f4257ce411a9ecf",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 197
+        },
+        {
+          "sha": "ac42fd09b367114a82b7acb4158baa26de334036",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 198
+        },
+        {
+          "sha": "9c37d9ee0ca05f4c4f4fba4ec8b89f6e6f1f876a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 199
+        },
+        {
+          "sha": "a24a7e46d3fc01c88000de087d0db06989c71fc0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 200
+        },
+        {
+          "sha": "da4c4b13f1c8a624fd0eb95db55ff38dd9fda400",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 201
+        },
+        {
+          "sha": "31a31d21e43d22aa33126b9cac5f4b7d3c3a9af0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 202
+        },
+        {
+          "sha": "0e17688e57cdaddddd1f7e98f73ddcf63e54fe1e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 203
+        },
+        {
+          "sha": "12bdeffc542f811c1a60b74bdc3e508c2ab0df24",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 204
+        },
+        {
+          "sha": "092c79e019cb8004cb830a89b7a442a29197d8a7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 205
+        },
+        {
+          "sha": "5ba9e43de1951f6f908790d16a8ce5bfa76cb343",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 206
+        },
+        {
+          "sha": "c4785b5111d45d9b1b0632600b955d43b09c3509",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 207
+        },
+        {
+          "sha": "4c1b8cefd4217fe844aeba61d064e6a06caf9ff7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 208
+        },
+        {
+          "sha": "8930ee43802c89b65260d5e7edb2e0cc5c9f9827",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 209
+        },
+        {
+          "sha": "75011fe2287543fa6efd5b2ab5623af9b0fc948c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 214
+        },
+        {
+          "sha": "d531b1e06509f95753c27de53793c139e20f2b09",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 236
+        },
+        {
+          "sha": "2e2d55460fc7fa21f69f7b98d3d1afefde03f81e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 250
+        },
+        {
+          "sha": "539d49d651804919720d3951ec70659998770207",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 266
+        },
+        {
+          "sha": "c4583efa29ee3c3456a889694cc884550c0f6468",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 267
+        },
+        {
+          "sha": "a4c7a2e91200344c030a389bfe9dda108cd4a97f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 268
+        },
+        {
+          "sha": "898aaa86522622895f653fc740d541f34aece9de",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 269
+        },
+        {
+          "sha": "52d7270cb92a612c01d7811460495e454fbb42c9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 277
+        },
+        {
+          "sha": "2271eb45c940b3694d99b53f36a3048eb64bc5ce",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 286
+        },
+        {
+          "sha": "c59560eae50606ed03daf579b30ad4a4518f80f9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 299
+        },
+        {
+          "sha": "7362e88d943adc5b770ed35611d916891bfcf858",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 307
+        },
+        {
+          "sha": "0950ac0dcb9e4b196bb5b4a4eb5c856a331961e1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 311
+        },
+        {
+          "sha": "cbb7ccadc1af3af5298c196d11c1630fe7b1e28b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 312
+        },
+        {
+          "sha": "b8171ecac172f868831b3c6978f0167a154ce926",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 330
+        },
+        {
+          "sha": "7ab43f9ae70eff28eecfc06f9a3b763020d6919f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 351
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 157,
+        "behind": 0,
+        "total": 157,
+        "too_large": null,
+        "base": "be5baeb6861732543e59ef56c3b9cddb8d37ebb2",
+        "merge_base": "be5baeb6861732543e59ef56c3b9cddb8d37ebb2",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T134006Z-7c53352903.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T135016Z-6c22a4e927.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T140016Z-21af2df92a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T141007Z-6341f53a60.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T142017Z-b1bc26b41a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T143006Z-3319c5fa07.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T144006Z-d0d8ae7bd7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T145024Z-27a4134cba.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T150018Z-7496fa97d5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T151015Z-c904063d4b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T152008Z-0c62649563.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T153016Z-efa5fce15c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T154018Z-c8cd601230.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T155006Z-30da152d53.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T160006Z-725ccac812.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T161016Z-d2cf41a452.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T162023Z-d654099422.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T163016Z-90082b4a30.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T164013Z-fe4d08bd0a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T165015Z-21f980ee28.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T170006Z-63415ad342.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T171026Z-53bd4664f7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T172012Z-c51bd300d7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T173026Z-cad2787dee.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T174006Z-af1d45e5ad.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T175016Z-dbb1aae2eb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T180018Z-6ecd52011e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T181012Z-a1900e5eb9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T182026Z-8e9ef9f0ed.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T183016Z-6727a8e227.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T184006Z-070c8cb853.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T185016Z-0e6cf9ca45.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T190023Z-19c62217a8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T191016Z-d3613707b5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T192016Z-54d2394a0d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T193013Z-501e52707e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T194014Z-3396fc47e5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T195006Z-3d7fd3b43b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T200016Z-b14f286aca.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T201006Z-4a1bda2973.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T202023Z-47ce3c7ac8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T203016Z-61f1a2cf00.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T204021Z-17ea294bb9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T205025Z-56b16c6440.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T210006Z-fbd334fa01.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T211025Z-72968d211e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T212025Z-794dda1c76.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T213016Z-30cd6ec055.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T214025Z-1dc72c23ba.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T215015Z-83bbcdc7bc.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T220008Z-27625b1219.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T221022Z-5d7ad803a2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T222016Z-645ee46f4d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T223014Z-2d394cbea4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T224022Z-93afc72afb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T225014Z-c74d8754ab.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T230015Z-3307133929.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T231022Z-a441b222a5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T232016Z-4def56b9ab.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T233016Z-0170a6b522.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T234027Z-4553515087.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261031T235015Z-a718b10d58.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T000013Z-d13d573335.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T001016Z-ca214cba2b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T002006Z-e7696cbbdd.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T003007Z-4e7164f56c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T004024Z-2b2df7f9b5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T005022Z-4a20e9ff58.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T010006Z-e09b66b66e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T011020Z-caca134257.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T012012Z-61e1e40264.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T013016Z-6accf4432b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T014006Z-d0e6dd8c00.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T015023Z-ebd68fbc04.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T020006Z-df4542d72a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T021016Z-281d4f7802.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T022007Z-d7dee1ad0a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T023025Z-6687361735.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T024016Z-caa01716ac.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T025016Z-e6d1058ca8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T030007Z-b21852baa2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T031016Z-3edf757790.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T032006Z-c5ad1a2fb9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T033006Z-46659d4353.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T034017Z-423af60086.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T035024Z-9c718e9d43.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T040013Z-11a4e4312a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T041018Z-f9d256a311.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T042016Z-cf7abbdb9f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T043007Z-4b2d379a8b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T044016Z-6a72952036.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T045016Z-f8fcde9079.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T050016Z-72ab68ff70.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T051023Z-ba73519002.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T052024Z-cfbd47bcff.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T053016Z-4c9b9be97f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T054006Z-8068bc18d7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T055023Z-1cfa83e2e3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T060016Z-9309ce0fdd.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T061016Z-22c3086889.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T062006Z-f2f35a05e6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T063006Z-d53ef1a362.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T064016Z-53fa42ed1a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T065013Z-65d2c10142.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T070008Z-2402158a7e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T071006Z-9d58df9b67.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T072016Z-8d0ab2e69d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T073016Z-05ad417b21.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T074025Z-4c7e44c896.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T075006Z-9d39527a14.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T080013Z-8114b88640.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T081018Z-d92e4d225f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T082007Z-92e1d81ace.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T083015Z-d7220c0ef1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T084024Z-f588f4458b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T085016Z-68eed48075.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T090011Z-4bc5b96fb9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T091011Z-df8aa81ab3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T092007Z-72734258f5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T093015Z-693fa3cd0f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T094024Z-549d1f2722.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T095008Z-e92f504abb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T100023Z-77f59eea7e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T101006Z-dc971f2046.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T102006Z-e31f2b64ad.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T103018Z-28af6b311a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T104006Z-688a66ab82.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T105006Z-2c975ec8f3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T110022Z-3f3a7fe9b5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T111016Z-43dd43f0fb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T112024Z-b4ca386556.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T113014Z-4e6d83832a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T114006Z-ce072036f1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T115013Z-be500571bc.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T120008Z-46bd8eeab9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T121006Z-18c2efebd2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T122008Z-f5b1793ff1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T123011Z-7e72bbc6f4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T124016Z-3190602f70.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T125006Z-828cbc35e3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T130021Z-cd517edde0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T131023Z-4ead75d3e1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T132006Z-753cb5161e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T133024Z-7e2bdc20a8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T134015Z-66f521c369.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T135008Z-23a1e1c5a9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T140014Z-bb0b795472.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T141027Z-038ec74dc0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T142016Z-c638176816.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T143016Z-a3bd4230f7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T144024Z-c6944f2471.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T145017Z-2531c162b4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T150009Z-b20d244551.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T151016Z-667f5a1280.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T152006Z-ce80de1b3b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T153020Z-2afde78fb7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T154005Z-24a3808219.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 157
+      }
+    },
+    {
+      "first": "6f5274ffd9d2e8d90a04ff7746c276335e55cf64",
+      "last": "3ff41b39fbf7ec28ca7147b526b584ee75acfbe3",
+      "base": "fa04cd7c08bdf85637850cf929fce82a92a6c2d6",
+      "n": 63,
+      "dates": [
+        "2026-11-02T08:30:06Z",
+        "2026-11-02T18:50:17Z"
+      ],
+      "rows": [
+        {
+          "sha": "6f5274ffd9d2e8d90a04ff7746c276335e55cf64",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 504
+        },
+        {
+          "sha": "502ae22da87e84e098fd70e40a90ea8b71dbcc5f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 505
+        },
+        {
+          "sha": "ae535d7e5e3ce316a8c934c7e2cc9a76afa7cfcd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 506
+        },
+        {
+          "sha": "387eda47360772e1ecd68983b7e7195c3e2da830",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 507
+        },
+        {
+          "sha": "81a945714168385b8cf39e3bb3d4acc9ec2975ba",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 508
+        },
+        {
+          "sha": "0aeab2b6a80ee1b48eaf646080bd8cdec59d7b28",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 509
+        },
+        {
+          "sha": "91b4447c2507d4b2981a4d743769af8ed8e21487",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 510
+        },
+        {
+          "sha": "a64185fda22529be183b81534ac67e3e7f14fcf7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 511
+        },
+        {
+          "sha": "f89f18b8a6f5c75449f3cea8c61202552e292dc0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 512
+        },
+        {
+          "sha": "f70acf4919b2a6448ed8fa1ce07d461a183ad129",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 513
+        },
+        {
+          "sha": "0802ba2caa5b2cf58617b3db56a960b729b23c72",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 514
+        },
+        {
+          "sha": "b3db880254ff52bac5379035610b83a48edc021a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 515
+        },
+        {
+          "sha": "7bf01ce480f978742f86725989a3950ccc79134e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 516
+        },
+        {
+          "sha": "24a1fe2cc2350e5d81e057902d47e5de876a8f79",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 517
+        },
+        {
+          "sha": "058b2710ca3a78ffa27e2a06230f35d2817bc557",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 518
+        },
+        {
+          "sha": "6edd368cfe6ded5e2b3b2b99181a3a3d937b0ad2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 519
+        },
+        {
+          "sha": "81bce08ed9124a82068184f341c65cbce7a6b5e9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 520
+        },
+        {
+          "sha": "ca53332ed4fe3620896df16611559f67b759569e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 521
+        },
+        {
+          "sha": "2aa426783bb2a94327ee4946ff141c4197c51deb",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 522
+        },
+        {
+          "sha": "175e44453c04c724dc4b123356c771492104f288",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 523
+        },
+        {
+          "sha": "ab9578b924f85c30b32191a2f900e99ef1ba64d6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 524
+        },
+        {
+          "sha": "3b359cfc128d93b06e1b6180a381a5c246e683b1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 525
+        },
+        {
+          "sha": "0727003d6d147c35ee5bc47add96c93378e662e0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 526
+        },
+        {
+          "sha": "8b5c683911bad933930b5f1bee3a277a0b649ea0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 527
+        },
+        {
+          "sha": "59c10981042a197d36272d6bb561dcf05f69814b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 528
+        },
+        {
+          "sha": "078907d8e00707d86c139f2d375f492a4c7d55d1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 529
+        },
+        {
+          "sha": "cb44ffd5142f7f29e2c01463cef4d621650ebc18",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 530
+        },
+        {
+          "sha": "4d12f55f4afb5e3ba6ee025327534ad9b33f6eaa",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 531
+        },
+        {
+          "sha": "0f35eb00b7a9b4f4e333f02cc00ede54590f312b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 532
+        },
+        {
+          "sha": "148122018b882bcafaad3d03af16d18dcd6699a4",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 533
+        },
+        {
+          "sha": "2926f69f9d541ae298065d7b2655adf38da9922e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 534
+        },
+        {
+          "sha": "a33dfa97dda22c430435adf655e6685a531fc6a9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 535
+        },
+        {
+          "sha": "6504ce429bc45eeab7c88cb2ded8fe65e6d747d0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 536
+        },
+        {
+          "sha": "6a5cd300711d5553ca2944932b135da4faa8daf2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 537
+        },
+        {
+          "sha": "b3577b197e36f19a789591010b6940b2fd62dc73",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 538
+        },
+        {
+          "sha": "f86e5c4e67d6003303e950b4fb811abc2f7b55b4",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 539
+        },
+        {
+          "sha": "06f93f3598771ca1019db366e9b4ac5159591e3c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 540
+        },
+        {
+          "sha": "33359e564e2c0b26c7d9785e473975d6c9002330",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 541
+        },
+        {
+          "sha": "65d8d8b0456753847195df48cf3c10508f87adc0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 542
+        },
+        {
+          "sha": "7622fd90726a2762d3c9133ffb03c51bf6dc0e63",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 543
+        },
+        {
+          "sha": "a6a5f5e937889f0654a03b5e42abbcc3369e6cb0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 544
+        },
+        {
+          "sha": "8383c10923d6a1ee0f5c3cd5856e58a35f1aa517",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 545
+        },
+        {
+          "sha": "45b219ca491f3a3498afb8070b736334812da67d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 546
+        },
+        {
+          "sha": "41d9cb3f358b93450213f5ed8e1c949868eaed53",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 547
+        },
+        {
+          "sha": "ce2dc3d7945f1b598964b3dfe4437fbcde720ca3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 548
+        },
+        {
+          "sha": "5bb7ebe0025e3b440606c693779a386a67ffabda",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 549
+        },
+        {
+          "sha": "f6c01fc638b735e25e2483f4c2cd166900c0f0d8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 550
+        },
+        {
+          "sha": "15d4808268be1a94205eb9a48ea6d4da8ec976d3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 551
+        },
+        {
+          "sha": "e805d4ece244f1a999b4649779a701ca853bc543",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 552
+        },
+        {
+          "sha": "f8c8318e437f49e3a48d9809052b842702395ff3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 553
+        },
+        {
+          "sha": "25c38583e1119130b7642cc5b51ff78bdb0106c8",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 554
+        },
+        {
+          "sha": "f1d42a7db5386e58c4f7208d26087ba2aa2c931d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 555
+        },
+        {
+          "sha": "20172ba884a04eee970a81fc4ce714c9ef9580f5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 556
+        },
+        {
+          "sha": "8cb70395a2daff08ccda02bf68be49150dc412f6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 557
+        },
+        {
+          "sha": "324d505a022f9e78d308ae7eefdf71ad6b057b74",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 558
+        },
+        {
+          "sha": "fa20ed6694077c25eb0bc5297971614e1d486419",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 559
+        },
+        {
+          "sha": "ed1cd279feb61cd8773f6214a96724e368665c65",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 560
+        },
+        {
+          "sha": "b9ebcddcac89d1aa71276c2fa3bc974816b4d641",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 561
+        },
+        {
+          "sha": "d32d5fa8dca1fa77a27b113a64e84597c9280ddb",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 562
+        },
+        {
+          "sha": "a13a27c36973beb34e977df32771963add32fb91",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 563
+        },
+        {
+          "sha": "532ff21f0e397b2df11867419234eaf54b0563f1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 564
+        },
+        {
+          "sha": "76e3cbecd49e8f6d90bb91c5af9506d409bc25b0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 565
+        },
+        {
+          "sha": "3ff41b39fbf7ec28ca7147b526b584ee75acfbe3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 566
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 63,
+        "behind": 0,
+        "total": 63,
+        "too_large": null,
+        "base": "fa04cd7c08bdf85637850cf929fce82a92a6c2d6",
+        "merge_base": "fa04cd7c08bdf85637850cf929fce82a92a6c2d6",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T083006Z-0ab909722f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T084008Z-4712447bb6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T085004Z-0b2b74a674.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T090023Z-9ea1688c54.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T091015Z-590b9308f9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T092021Z-15032c8fa0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T093023Z-d2d985eeb4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T094024Z-e92b19d6a8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T095022Z-bc7e66af44.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T100006Z-f4162eb82c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T101013Z-3eb1d8e991.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T102014Z-12f989c88c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T103016Z-0e64077c37.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T104013Z-74ecdb44c3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T105016Z-4c2b1d8bf0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T110016Z-d386fc72a6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T111025Z-cec97755c6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T112015Z-05a8b29498.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T113006Z-78a9f1ae9d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T114008Z-4cae98d967.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T115016Z-94a5465bbd.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T120006Z-22d79bebc7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T121016Z-1ad76f837a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T122015Z-54c74416fb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T123015Z-db1620705b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T124020Z-a9205abc3e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T125015Z-0e3be4b0ec.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T130022Z-659117808f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T131016Z-1a8c742fd3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T132016Z-ca866c44d8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T133025Z-ec30c16f77.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T134023Z-e27a7e31f4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T135016Z-ec0c82f42b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T140006Z-bf02927bdb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T141018Z-6b8c98b503.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T142006Z-e4d81f59f0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T143006Z-649d2891c9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T144015Z-af3c0a6a80.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T145012Z-104eb848b1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T150006Z-8dea98d1cd.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T151008Z-15a168658d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T152016Z-c86d98dff8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T153016Z-75fc29903b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T154022Z-a993f753d2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T155006Z-9691dfefb8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T160023Z-ab2032107f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T161006Z-322e9831f5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T162006Z-0c16489934.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T163018Z-2801d23fa7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T164006Z-34ccb68dda.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T165016Z-384fcd9419.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T170012Z-e2f93c9d4a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T171014Z-994bdfd098.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T172024Z-ab8b71c41c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T173012Z-06c29b1377.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T174006Z-aba0cb0a32.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T175015Z-bcbfb53375.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T180006Z-67c4f1864a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T181018Z-b8f16fadc9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T182024Z-23f1ba00cb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T183016Z-41f27fc4e2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T184016Z-6e3f7bfe6e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T185017Z-f0b6018f25.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 63
+      }
+    },
+    {
+      "first": "cdca72dc57f0a6bdff13074956ccb1b7ccc190e7",
+      "last": "8fcd25aa4bd78574e2b97c1721de3cbd60b4f818",
+      "base": "1800723221809180afa58f64db43a28bf4a75829",
+      "n": 59,
+      "dates": [
+        "2026-11-01T15:50:22Z",
+        "2026-11-02T01:30:14Z"
+      ],
+      "rows": [
+        {
+          "sha": "cdca72dc57f0a6bdff13074956ccb1b7ccc190e7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 360
+        },
+        {
+          "sha": "b5be51b01ed6efc16ebddbfa624a65eb7c9c25e7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 361
+        },
+        {
+          "sha": "94fd5cad4c49b39805c0a33f9a4efcba812a4b24",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 362
+        },
+        {
+          "sha": "42c5a1ef05a992b756302510e22b49f8c7ee8eba",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 363
+        },
+        {
+          "sha": "2098ff67bd1ceda8349a94d7c243369c0a7f0f67",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 365
+        },
+        {
+          "sha": "9c9d5908a02a077012fe6e341ac3dc3811576de2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 366
+        },
+        {
+          "sha": "2613853bcb486c7aa63a32dc2d09bda9ce9a0bc6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 368
+        },
+        {
+          "sha": "71e3f28d1e162152c93931b15cef993af6199632",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 369
+        },
+        {
+          "sha": "0d5e7e1f6f5daee7ad90b3fae12d9380c6bafae3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 372
+        },
+        {
+          "sha": "e081761c2ef39f089b75459f04a25208ad3d7dd3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 375
+        },
+        {
+          "sha": "2dd52b0c6ef6e15febaeaa49ea4492bc98b71733",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 377
+        },
+        {
+          "sha": "2f82147b6b7846f24089d6da781dc16b85f31948",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 378
+        },
+        {
+          "sha": "438bd363bb4ecb336b6a01bc37f915d7de2e7054",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 379
+        },
+        {
+          "sha": "72e72c029c89f098e187fc12e1ba747d1cff61b5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 380
+        },
+        {
+          "sha": "7690920edbe3954ee4037d27c4468f3249901fd6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 381
+        },
+        {
+          "sha": "fae477374596cad3f453cb74a5914f3f1d0eb275",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 382
+        },
+        {
+          "sha": "e1bcb5d9bca94947e7b28992db0090d760e7109c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 383
+        },
+        {
+          "sha": "233b397288ff1e07ee677f62af02156c20cd7d01",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 384
+        },
+        {
+          "sha": "9eb01f4d793e0903f63621f77c0b7ec3af96c3ba",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 385
+        },
+        {
+          "sha": "0426e1b9e735ecff442dff19ea753f905d6b0790",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 386
+        },
+        {
+          "sha": "b4cf0daa4a8f2738051d81e7e0eb7177b4e16dd2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 388
+        },
+        {
+          "sha": "8659ea5d8267adf2b3bfa2954a22323870309241",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 391
+        },
+        {
+          "sha": "0c5a949c3cd8034ea63b0711e0d03695fcb887fd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 392
+        },
+        {
+          "sha": "0a03256ff5003169514f62e3f72953360df3ab11",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 393
+        },
+        {
+          "sha": "5d63ed21bed4bf5a8ff673029acb3dccb16460be",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 394
+        },
+        {
+          "sha": "2790d7556c23678931adcce4fcf930bd3e82521d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 395
+        },
+        {
+          "sha": "035607101f49d034a31624f238192587c3284a95",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 396
+        },
+        {
+          "sha": "d31c2780ad5a1737eb31db9a7fdd437114a070ca",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 397
+        },
+        {
+          "sha": "2a00eedab78cca371331f48ff002d065186a2f9d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 398
+        },
+        {
+          "sha": "6f420217201e9aacaf947280fcfa7d5306fe3604",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 399
+        },
+        {
+          "sha": "b5521310971573220178fa9c329c9e21a99a67d1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 400
+        },
+        {
+          "sha": "c6ea1d2fa9003d944004f64ece82153d99edc21a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 402
+        },
+        {
+          "sha": "ecea71cdfbfc67a7a5700354df551f6f0b5ca071",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 403
+        },
+        {
+          "sha": "4db3ee81562e41af80421e9067529bba8042874a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 404
+        },
+        {
+          "sha": "bff0b78c37a05cac1e79ac3a576e8558970eb236",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 405
+        },
+        {
+          "sha": "b6c1aed78c78452879bd16e88c40a1c166b0038b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 406
+        },
+        {
+          "sha": "b0ae1b051b3d2f1b22651fe91e9d4d0ce1ca9824",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 407
+        },
+        {
+          "sha": "a32a5259c30eb5baa173eea363b66e0dafd049da",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 408
+        },
+        {
+          "sha": "1e42c4c79947088cf7aadaa748e6dacfc2f7c73a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 409
+        },
+        {
+          "sha": "1c77c739e7159e7e603f719565f40c337765b38e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 410
+        },
+        {
+          "sha": "ec54e0858bf24083a6fc18e5cf31b70ea5f7d1ff",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 411
+        },
+        {
+          "sha": "a0c598c99f6da514bc6b4008d8aca4d72714678e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 412
+        },
+        {
+          "sha": "1178c459fd021b0e0bad5fbcc8bcd33803235772",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 413
+        },
+        {
+          "sha": "75231d02134c1ce4ccbba36e358e2cf57e9b6e40",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 414
+        },
+        {
+          "sha": "da883a402a4853e5f85a9f1f2cd73db126840908",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 415
+        },
+        {
+          "sha": "ef0b4f953cefd1dc61bffea31a5abcbcec830497",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 416
+        },
+        {
+          "sha": "f87243e78b4825dd3f98687eb7cc31276ea1e545",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 417
+        },
+        {
+          "sha": "6159c2c05694bbd12c70638fe571c92c0738da7c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 419
+        },
+        {
+          "sha": "bc4933584664e1c5e9ecee092c9dc66665106262",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 422
+        },
+        {
+          "sha": "e967997a620016b78fc343115572eb9344469a36",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 428
+        },
+        {
+          "sha": "473b3e9ad2f639ac7e68262fc9067fcac3a53a9f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 430
+        },
+        {
+          "sha": "2b4574ddc5c6fd8b2a881edfa700d3e9df8c4462",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 432
+        },
+        {
+          "sha": "1d236d1e6ada71e42b6a3aa086186034612e290b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 434
+        },
+        {
+          "sha": "5a6defadfead67a58cc8ed407b106f1c91b45e1f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 435
+        },
+        {
+          "sha": "41bf08008e271f607e404d0125375f51296e345b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 436
+        },
+        {
+          "sha": "a30f1acb11f2521b3da2202deedda3862e7a00db",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 437
+        },
+        {
+          "sha": "e18f08ffe30bcb00d134939b27b2a3b6f5526d17",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 439
+        },
+        {
+          "sha": "887f54a711b9aacb85a6a74a6e49482ac1a10e74",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 440
+        },
+        {
+          "sha": "8fcd25aa4bd78574e2b97c1721de3cbd60b4f818",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 441
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 59,
+        "behind": 0,
+        "total": 59,
+        "too_large": null,
+        "base": "1800723221809180afa58f64db43a28bf4a75829",
+        "merge_base": "1800723221809180afa58f64db43a28bf4a75829",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T155022Z-c2df8e93e6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T160016Z-91e9919df7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T161017Z-928306a63b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T162006Z-208fc58ce6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T163014Z-192bc0b919.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T164021Z-794b00922e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T165006Z-1df5744126.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T170014Z-4a53a52cd9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T171026Z-402eb47db0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T172016Z-fe6d01bb18.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T173006Z-508c5872bc.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T174006Z-09b8417620.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T175016Z-1891baf56c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T180013Z-6bdddde3b3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T181022Z-eab28bf094.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T182006Z-c9653210e5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T183016Z-3517e986ea.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T184017Z-325ddd0fb4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T185022Z-9f647d70d3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T190013Z-a929df835e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T191008Z-26b4b3f3d7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T192024Z-5f6efa2254.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T193017Z-63b2e72cfb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T194026Z-d18be2a157.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T195026Z-21d47b0b87.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T200022Z-06937ec1a0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T201024Z-48517b46b0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T202007Z-14d8d18487.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T203014Z-56055703d8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T204017Z-4b799d0925.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T205014Z-cdb71b8d90.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T210006Z-972369e992.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T211014Z-d9feb64f60.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T212016Z-ae7e3761a8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T213004Z-70ae8715ae.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T214015Z-7b73043fc3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T215007Z-3cfd5c5c92.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T220007Z-3d690eadfb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T221017Z-ac54e68a51.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T222017Z-7d43b58d1c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T223026Z-14d7012dfb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T224025Z-03765d8ab9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T225006Z-df503102ad.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T230018Z-f4e1c72229.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T231024Z-2d69ca85c7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T232019Z-d78292d0c4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T233021Z-e64b6a7731.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T234007Z-0ea67835ca.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261101T235014Z-2397992ceb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T000006Z-10d5180313.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T001016Z-16e13dc4cb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T002016Z-a7fff7e0cf.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T003016Z-61eb84e378.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T004008Z-88a5c869df.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T005007Z-c3837f15fb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T010006Z-289a1ef1eb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T011008Z-5fb50fd5b0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T012012Z-c1916366cb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T013014Z-1cf57127fc.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 59
+      }
+    },
+    {
+      "first": "3e6c415e763ee8a46bfb3c705a54d1d001c545bf",
+      "last": "755c2fbe646a485970bd2df38985d5ec9d95fee7",
+      "base": "11c506acb722384f9b7bc0d2032530cbb5bd9e27",
+      "n": 37,
+      "dates": [
+        "2026-11-02T19:00:21Z",
+        "2026-11-03T01:00:16Z"
+      ],
+      "rows": [
+        {
+          "sha": "3e6c415e763ee8a46bfb3c705a54d1d001c545bf",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 568
+        },
+        {
+          "sha": "0dc6422a59abd414df4677def61c42f2fde4b08c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 569
+        },
+        {
+          "sha": "a9a711387bf409de527ffeddfd94e9c61973333a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 570
+        },
+        {
+          "sha": "1dbe302015c08773d3d66c854f2e0891db4001af",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 571
+        },
+        {
+          "sha": "0bac8d9dd47f1450639000016603411e54ad303f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 572
+        },
+        {
+          "sha": "fbc51ff6630caa5f00844c9484b1b94ad314a69c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 573
+        },
+        {
+          "sha": "e11ed7a5c49fa59d991bd92bb238f0417afafe58",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 574
+        },
+        {
+          "sha": "1d8a39c4e50c39b3db20a4bbc2cf2defe294c9eb",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 575
+        },
+        {
+          "sha": "d62b6e6308597d3553e0cff05dc840cb09936c68",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 576
+        },
+        {
+          "sha": "dc1ecffd77c12da7406572d6f3213d905dd4fd47",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 577
+        },
+        {
+          "sha": "5acd232ded883937be8d238d136418e5122c21ad",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 578
+        },
+        {
+          "sha": "63bba25b76b9824dde1c3009dcd13e9a840c1cf4",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 579
+        },
+        {
+          "sha": "f929f7c2bdd02f3afea32c226262fddc3fc56dbc",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 580
+        },
+        {
+          "sha": "9d18508166e82380e7d3f47bc79ba8e2c61e1808",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 581
+        },
+        {
+          "sha": "9293c79b85521336146094e9c40aaf0b4a8e6c89",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 582
+        },
+        {
+          "sha": "88ff4bc323c865477054172f6a733c3b6e343d3e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 583
+        },
+        {
+          "sha": "a7e30628d3ca3d14289d8f3d35da62abca020b8c",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 584
+        },
+        {
+          "sha": "7381edb79ef9dfef3cb55111883b226e58ac47d9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 585
+        },
+        {
+          "sha": "c1834bb18449d2bf22e4515b3a756e94f60f787a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 586
+        },
+        {
+          "sha": "afc83a2eb12d64090f45dac02faf84b7dd00ac6a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 587
+        },
+        {
+          "sha": "632c25e82471d12721e81c6b33028448714e3f16",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 588
+        },
+        {
+          "sha": "e61779d7ec38e65d50cf8684333da9f414dc92b3",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 589
+        },
+        {
+          "sha": "e7a76c33335d02a91def7bcddaf0574758c3b44d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 590
+        },
+        {
+          "sha": "2274053bdccbd5ec4b3e90a0398b0ed1166414dd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 591
+        },
+        {
+          "sha": "a4e477e3b373b61c70e950013886b3ea6989a536",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 592
+        },
+        {
+          "sha": "303d894bd36c60ca464bde9cdeb7adc0bfacc0df",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 593
+        },
+        {
+          "sha": "801936b2bf6994f51a928745fdefb3c06d1fb595",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 594
+        },
+        {
+          "sha": "9e161911ff9f80c713531c34d2b8869c7cee8d05",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 595
+        },
+        {
+          "sha": "0c19f84b7d6a6394f09ee72bad2c11d512f7a88e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 596
+        },
+        {
+          "sha": "3fc591a014d51879c122d5faad852f14fceee152",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 597
+        },
+        {
+          "sha": "757c6b15dd3c75eefcc247dd7c2d95a4def46bb5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 598
+        },
+        {
+          "sha": "34f22707966b8a0116c1716bca36354babd3c640",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 599
+        },
+        {
+          "sha": "8b77e1aa682bd610165111be45a507b9d5f4c7bd",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 600
+        },
+        {
+          "sha": "1ea4306e61a34aa99d34c124a943b96f3a31fa4e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 601
+        },
+        {
+          "sha": "12ca5b06edc1d4eec97f75aa4654988708c8f123",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 602
+        },
+        {
+          "sha": "11d05c7c35f40b33e9fbc43452b2774e9b827e1b",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 603
+        },
+        {
+          "sha": "755c2fbe646a485970bd2df38985d5ec9d95fee7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 604
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 37,
+        "behind": 0,
+        "total": 37,
+        "too_large": null,
+        "base": "11c506acb722384f9b7bc0d2032530cbb5bd9e27",
+        "merge_base": "11c506acb722384f9b7bc0d2032530cbb5bd9e27",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T190021Z-bea8288cb9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T191006Z-e73594eb1b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T192016Z-27f3e9f631.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T193006Z-be64331a4f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T194006Z-e1bda96d19.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T195006Z-89db0c4209.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T200016Z-eecd351a01.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T201006Z-b1c5d7c70b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T202006Z-8a7a1ffe92.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T203022Z-4b7f503c35.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T204007Z-b09c6b675f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T205006Z-90e2c8b5bd.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T210021Z-d849dfe4b8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T211006Z-d7bbeb3cf2.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T212023Z-309783330e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T213022Z-14950b7d41.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T214006Z-8302c662d0.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T215025Z-6ca6bb3ba8.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T220021Z-4d9f6f7025.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T221006Z-20b586f02a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T222006Z-7ed9fb7752.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T223023Z-5ce7fd2cff.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T224006Z-459792bbba.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T225016Z-f1f3e37576.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T230025Z-db5caa12c3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T231008Z-75ae1854a1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T232008Z-7f8b64b72f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T233014Z-4e88635f72.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T234016Z-6cdb8e4d78.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T235024Z-0416c83954.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T000025Z-9dabd571fa.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T001006Z-db58fdf458.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T002011Z-d97eb87b5f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T003008Z-93407c2f9a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T004016Z-0045d79300.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T005026Z-abf5f47080.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T010016Z-7b0258dbb7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 37
+      }
+    },
+    {
+      "first": "62cbe1ac675219e13fe2560817d1d04c604eb3d2",
+      "last": "f29a7f845fa3c70cec9f68d7826fc0742b8018e0",
+      "base": "affb70fcad3e5ba2d837bcd7a934802f49ca30f4",
+      "n": 27,
+      "dates": [
+        "2026-11-02T04:00:25Z",
+        "2026-11-02T08:20:08Z"
+      ],
+      "rows": [
+        {
+          "sha": "62cbe1ac675219e13fe2560817d1d04c604eb3d2",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 476
+        },
+        {
+          "sha": "ce6c7c6b6b72727b02d35c08d6d99d4e59532e1e",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 477
+        },
+        {
+          "sha": "8a64e9bec9521c7d00bfab3825f28f91cb30fc51",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 478
+        },
+        {
+          "sha": "774e5731bbcb9938017e802a472a2275efdcd2b9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 479
+        },
+        {
+          "sha": "ece1eb46e2ea5dae2073c5f3e87eebbe5804d68d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 480
+        },
+        {
+          "sha": "a13ba2a16ef31b1e3e4330f9d4e51e2a9c119b15",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 481
+        },
+        {
+          "sha": "4a1c3f2a127dc35aab727d61f056b49cf2d5bda1",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 482
+        },
+        {
+          "sha": "fed90cecd4f72010bb4ab959066a6c759a801127",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 483
+        },
+        {
+          "sha": "c049602d52c41a6333c94ecaaffcca809bfebc32",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 484
+        },
+        {
+          "sha": "141254ad3d86f921d0673b6bf1ce1e43c85d5051",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 485
+        },
+        {
+          "sha": "e3d4acbaf237e964d408919a7b39114b337a6f58",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 486
+        },
+        {
+          "sha": "6e54edeb7df4c80889c1d931d4d576ff2ed0c1ba",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 487
+        },
+        {
+          "sha": "1f78c91d647c69bc0c62f1cbbda661c21e4982cf",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 488
+        },
+        {
+          "sha": "135813e3869403405daf624a47c68e2979eb3c83",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 489
+        },
+        {
+          "sha": "9e3698abc15aafe2c53fe0e601b62c43a0c48641",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 490
+        },
+        {
+          "sha": "0e52bbc5be23883d674ecdcdc15b94a7c8638836",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 491
+        },
+        {
+          "sha": "a8389e0330ddac6a281418f36748d090ba5df549",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 492
+        },
+        {
+          "sha": "7cffb1f6d3b6843b2fad13a298181192b38fbbff",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 493
+        },
+        {
+          "sha": "fea4984737b7c9b3bd5fa9ebbd4aaff540cf42ca",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 494
+        },
+        {
+          "sha": "6bae19d64a28ba70af9ae7c613dfa432c3665565",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 495
+        },
+        {
+          "sha": "170f51d7627749e619f7dc9067fca34210a90bd6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 496
+        },
+        {
+          "sha": "478aac5daf7ed64239295ae82e699a2c49a4554a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 497
+        },
+        {
+          "sha": "3c4dcbd265fa6587ac6bd4424f606c67fd29faf6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 498
+        },
+        {
+          "sha": "35de5fab3b03ec1aba482152cbaf5eb22651bdf6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 499
+        },
+        {
+          "sha": "d9224c2cfa9a9302758f82a849b966fceead9db6",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 500
+        },
+        {
+          "sha": "14e457a7b9099e6c525ee56ee493f5c934bf928f",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 501
+        },
+        {
+          "sha": "f29a7f845fa3c70cec9f68d7826fc0742b8018e0",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 502
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 27,
+        "behind": 0,
+        "total": 27,
+        "too_large": null,
+        "base": "affb70fcad3e5ba2d837bcd7a934802f49ca30f4",
+        "merge_base": "affb70fcad3e5ba2d837bcd7a934802f49ca30f4",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T040025Z-51b1bd49e9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T041013Z-5acb762ddc.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T042025Z-f615c69291.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T043011Z-1121248c61.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T044016Z-35b68c886f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T045012Z-a13288b7ae.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T050016Z-2d7138f2a5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T051006Z-911338504f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T052008Z-f14010ba73.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T053016Z-d770dfed10.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T054023Z-e62f561306.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T055016Z-264b1ee0df.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T060025Z-d2c1d549e4.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T061015Z-6d69eafea6.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T062022Z-3836b97511.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T063016Z-f5550f8b53.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T064014Z-06f12196c9.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T065014Z-a7e079f525.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T070022Z-a50ada7b54.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T071013Z-8bae4fbbac.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T072016Z-682def8a3e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T073006Z-b415af220b.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T074016Z-7e3920e073.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T075006Z-345f639cdb.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T080006Z-629dc8fdc7.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T081014Z-bae512f4c3.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T082008Z-063a04bb6c.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 27
+      }
+    },
+    {
+      "first": "9c40b89c2c6a6b2a9d154f1d32660b2c4e6bfc38",
+      "last": "068fec2e721d936d623fdb743bdc55420fb481c3",
+      "base": "5d967c2b9f10d0725a4f2c8da3eb6d0055cded23",
+      "n": 21,
+      "dates": [
+        "2026-11-03T20:20:22Z",
+        "2026-11-03T23:40:08Z"
+      ],
+      "rows": [
+        {
+          "sha": "9c40b89c2c6a6b2a9d154f1d32660b2c4e6bfc38",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 670
+        },
+        {
+          "sha": "8b744f0ec4e2dc4e42dab9999d6fafafac79fa5e",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 671
+        },
+        {
+          "sha": "cf454518d7fbc867ad35452f36f5c585dc5340ba",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 672
+        },
+        {
+          "sha": "678ca9cd5b97b3e7fa5ed9d869916f9a2231d224",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 673
+        },
+        {
+          "sha": "9ac2d0b0e7fa02fe499fdaa019d6b8300cd7efc8",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 674
+        },
+        {
+          "sha": "68254d19b39db9dc16f1e90a01de2e6cd3328e5e",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 675
+        },
+        {
+          "sha": "88db228ab452dfae74be3b27a46c6437d9a6a2ff",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 676
+        },
+        {
+          "sha": "d96f0be1301fa439cf2493c263dde645344d579b",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 677
+        },
+        {
+          "sha": "e7bc9674a2add2f32d93023718f4d2a44dfb7eea",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 678
+        },
+        {
+          "sha": "0aa2e18809206504c34c9bb2913cf8e7a8d54e2f",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 679
+        },
+        {
+          "sha": "c80d87e446565ed68b087bfd03393f71783de192",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 680
+        },
+        {
+          "sha": "b37f3dc997c20e88e2bc1e12a90099eb3367edd2",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 681
+        },
+        {
+          "sha": "0684d426e68750cf3c717ed5e29ea6c5871713a6",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 682
+        },
+        {
+          "sha": "4d723d658e27c40fd8c1e6ecf8b0bafad02ff5df",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 683
+        },
+        {
+          "sha": "bafcf431cd09f01b555e6a31b5b975848bf45bf1",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 684
+        },
+        {
+          "sha": "42fa91e4e40e34f49105f2ba464ca1edb64eeb39",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 685
+        },
+        {
+          "sha": "becae6811ed931d8c0ad90d8b00367e39417dff8",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 686
+        },
+        {
+          "sha": "0d74748d0dc1cb8a8ad3ea8b6b2ea09240e3b0b4",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 687
+        },
+        {
+          "sha": "2eb5f5c1823ec9a5c80532f4821ce56915e1d481",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 688
+        },
+        {
+          "sha": "b0853a7bf2d8365f6ff68a92de431168443b5618",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 689
+        },
+        {
+          "sha": "068fec2e721d936d623fdb743bdc55420fb481c3",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 690
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 21,
+        "behind": 0,
+        "total": 21,
+        "too_large": null,
+        "base": "5d967c2b9f10d0725a4f2c8da3eb6d0055cded23",
+        "merge_base": "5d967c2b9f10d0725a4f2c8da3eb6d0055cded23",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T202022Z-c4aea82d15.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T203015Z-ef7e4f0fb1.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T204016Z-0cd8b99b2d.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T205015Z-605767c416.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T210016Z-b6dbccccce.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T211008Z-d067751a58.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T212008Z-50f6dd7e3b.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T213021Z-272ea7d339.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T214016Z-8d98b191ac.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T215016Z-0e182f250a.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T220025Z-57570e2a14.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T221016Z-a5e8249a67.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T222022Z-76af0595a2.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T223024Z-0afc1e8a45.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T224018Z-ab3b3a05cc.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T225008Z-3903f66f09.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T230006Z-7a2f511d99.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T231006Z-0a6b4863c0.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T232016Z-774f72dc2e.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T233006Z-841aa86787.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T234008Z-2fd5394bb8.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 21
+      }
+    },
+    {
+      "first": "be8a62f800d012db41f62724d48ef991d4d656f6",
+      "last": "b05cff877e1e63411c13e864e522cade76b9ef7c",
+      "base": "38441f2a9406ca44df8390c494216c522f569380",
+      "n": 11,
+      "dates": [
+        "2026-11-03T23:50:24Z",
+        "2026-11-04T01:30:16Z"
+      ],
+      "rows": [
+        {
+          "sha": "be8a62f800d012db41f62724d48ef991d4d656f6",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 692
+        },
+        {
+          "sha": "1fd3c8180cf328a0c50dbf099907ac723f3098da",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 693
+        },
+        {
+          "sha": "d69bb297af581f0c8ce3728b19ec3d1a5541cc95",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 694
+        },
+        {
+          "sha": "7ae57ae5a8c29be83b1b0aeb94646f867315f36e",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 695
+        },
+        {
+          "sha": "9ae9ad7736a7b7ca58e459d7249b98395411b824",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 696
+        },
+        {
+          "sha": "b0a678956aea7b903a773bce277b0acdb3eb849e",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 697
+        },
+        {
+          "sha": "548aa2bd969b9fd5cc0da7bd153f738e9addae8a",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 698
+        },
+        {
+          "sha": "769335569cceafd20ad9fc30e7576ce68054563a",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 699
+        },
+        {
+          "sha": "5345b5c654730741fb443bf231d40630bde57c13",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 700
+        },
+        {
+          "sha": "b4ea4cc4d3a1febd03f3a79658252cafcda00b3f",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 701
+        },
+        {
+          "sha": "b05cff877e1e63411c13e864e522cade76b9ef7c",
+          "title": "Research OS bounded wake NOOP_SEARCH_SPACE_INCOMPLETE [skip ci]",
+          "shard": 8,
+          "line": 702
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 11,
+        "behind": 0,
+        "total": 11,
+        "too_large": null,
+        "base": "38441f2a9406ca44df8390c494216c522f569380",
+        "merge_base": "38441f2a9406ca44df8390c494216c522f569380",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261103T235024Z-2172b1773d.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T000006Z-d86d62b38f.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T001006Z-bfd9aa2222.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T002025Z-2962cce04d.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T003006Z-3583144592.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T004012Z-f4b47cbafb.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T005015Z-0a9169411b.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T010006Z-5c2923403e.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T011015Z-790606d433.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T012016Z-fc0e70b22b.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261104T013016Z-e58130adc3.json",
+            "status": "added",
+            "additions": 78,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 11
+      }
+    },
+    {
+      "first": "03d393bd13dd8d3bdff3148365305058dbc0e9e5",
+      "last": "3f69179d6859c954ebb65bc668ae1002ceb92ca9",
+      "base": "26f34e1aee25c03bd9a22e2eeae069c69019c5c3",
+      "n": 7,
+      "dates": [
+        "2026-11-02T02:50:14Z",
+        "2026-11-02T03:50:23Z"
+      ],
+      "rows": [
+        {
+          "sha": "03d393bd13dd8d3bdff3148365305058dbc0e9e5",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 466
+        },
+        {
+          "sha": "8748964ef4f2941e3b419469dd06be7f8ec7a078",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 467
+        },
+        {
+          "sha": "f002c61af319b0ef8dd41d4788068bef0f5b589d",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 468
+        },
+        {
+          "sha": "08ee5e758d85f67ed63665eea775a60940a5ced7",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 469
+        },
+        {
+          "sha": "868c131c8c1b9dc81dd77255c6fd285ca467f081",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 470
+        },
+        {
+          "sha": "f7060d4076120e8a84c853ac0b1a90e5546e4a7a",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 471
+        },
+        {
+          "sha": "3f69179d6859c954ebb65bc668ae1002ceb92ca9",
+          "title": "Research OS bounded wake NOOP_FRONTIER_EXHAUSTED [skip ci]",
+          "shard": 8,
+          "line": 472
+        }
+      ],
+      "compare": {
+        "status": "ahead",
+        "ahead": 7,
+        "behind": 0,
+        "total": 7,
+        "too_large": null,
+        "base": "26f34e1aee25c03bd9a22e2eeae069c69019c5c3",
+        "merge_base": "26f34e1aee25c03bd9a22e2eeae069c69019c5c3",
+        "files": [
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T025014Z-e2b478d090.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T030006Z-c6b58a0a1a.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T031025Z-d10fd4352e.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T032016Z-fc5e7ed57f.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T033023Z-fda24d2ce1.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T034025Z-480f0993e5.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          },
+          {
+            "path": "research/research_os/runtime/worker_wakes/20261102T035023Z-384170a86d.json",
+            "status": "added",
+            "additions": 67,
+            "deletions": 0
+          }
+        ],
+        "all_wake_adds": true,
+        "net_file_count": 7
+      }
+    }
+  ],
+  "source_index_blobs": [
+    "89541df0a15a2f31bd8c1ba23205cb8f23664458",
+    "087611267ac12a2fce66a9e3d9d2e4522bcea838",
+    "c846ed073c0778d79a533d1e93caad958b5f174e"
+  ],
+  "source_coverage_receipt": "edfa6d23dda3b8860ed646f9151032085a38a915"
+}
