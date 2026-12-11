@@ -1,0 +1,679 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 582,
+      "ordinal": 1299,
+      "sha": "501093d1f6760201a5d81e638e74aa16ff75c3a8",
+      "title": "\"research(agent4): survivorship section, loser fields, verification scripts, state DONE\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_scripts/analyze_deep.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,datetime,collections,statistics",
+            "+def ym(ts): return datetime.datetime.utcfromtimestamp(int(ts)).strftime(\"%Y-%m\")",
+            "+    up=w[\"user_pnl\"]; ",
+            "+        v12=[p for t,p in pts if t and int(t)>=cut]; pnl12=(last-v12[0]) if v12 else None"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/classes.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import re",
+            "+def classify(t):",
+            "+        if re.search(rx, tl): return name",
+            "+    return \"OTHER\""
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/pm_deep.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, re, sys, time, urllib.request, collections, datetime",
+            "+def get(url, tries=3):",
+            "+            with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=40) as r: return json.load(r)",
+            "+    return {\"_err\":str(err)}"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/pm_positions.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, sys, time, urllib.request, datetime",
+            "+def get(url, tries=4):",
+            "+            with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=40) as r: return json.load(r)",
+            "+    return {\"_err\":str(err)}"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/pm_receipts.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, re, sys, time, urllib.request, collections, datetime",
+            "+def get(url, tries=3):",
+            "+                return json.load(r)",
+            "+    return {\"_err\":str(err)}"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/pm_surv.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, sys, time, urllib.request, collections",
+            "+def get(url, tries=3):",
+            "+            with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=40) as r: return json.load(r)",
+            "+    return {\"_err\":str(err)}"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/surv_report.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,statistics",
+            "+S=json.load(open(\"pm_surv.json\")); P=json.load(open(\"pm_positions_surv.json\")); U=json.load(open(\"pm_userpnl_surv.json\"))",
+            "+def q(v,k): ",
+            "+    v=sorted(v); return round(v[min(len(v)-1,int(len(v)*k))]) if v else None",
+            "+        dead=p[\"dead\"][\"cashPnl\"] if p else None; live=p[\"live\"][\"cashPnl\"] if p else None",
+            "+    lines.append(f\"- Whole-wallet user-pnl over 12 months (all families, V): losers {neg_u}/{len(u12)} ({round(100*neg_u/len(u12)) if u12 else None} %), quartiles = {q(u12,.1)} / {q(u12,.25)} / {q(u12,.5)} / {q(u12,.75)} / {q(u12,.9)} $, sum {round(sum(u12)):,} $.\")",
+            "+out=\"## 4. Survivorship sample (losers of the same mechanism)\\n\\nMethod (V): every wallet that traded in three September-2026 box-office events (Forgotten Island, Heart of the Beast, Primetime opening weekends) and in the September-2026 monthly tweet-count event was enumerated from `trades`; the 70 most active per family were pulled (`closed-positions` up to 300, `positions` for unredeemed losers, `user-pnl` 12 m). Selection is by activity, not by P&L, so it includes losers; it still over-weigh"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_scripts/surv_userpnl.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json,time,urllib.request,datetime",
+            "+def get(u,tries=4):",
+            "+            with urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=40) as r: return json.load(r)",
+            "+    return None"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| LOSERS | see §4: sample of the 70 most active participants of three September-2026 events, corrected for unredeemed losers and cross-checked with user-pnl |",
+            "+| LOSERS | §4 (V): of the 70 most active participants in three September-2026 box-office events, 34 % have a negative 12-month whole-wallet user-pnl (median +11.5 k$); family-corrected box-office P&L negative for 5/70 (lower bound), median +1.4 k$, P90 +28 k$ |",
+            "+| LOSERS | §4 (V): of the 70 most active participants in the September-2026 monthly tweet event, 46 % have a negative 12-month whole-wallet user-pnl (median +74 $); family-corrected tweet P&L negative for 11/67 (lower bound), median +1.6 k$; 42 % of raw closed gains were unbooked losses. Public secondary case: \"sb911\", celebrated in April–May 2026 for +106 k$ in one month on cheap buckets, now shows −31.4 k$ lifetime on its public profile (S, polymarket.com/@sb911, 2026-09-29) |",
+            "+Method (V): every wallet that traded in three September-2026 box-office events (Forgotten Island, Heart of the Beast, Primetime opening weekends) and in the September-2026 monthly tweet-count event was enumerated from `trades`; the 70 most active per family were pulled (`closed-positions` up to 300, `positions` for unredeemed losers, `user-pnl` 12 m). Selection is by activity, not by P&L, so it includes losers; it still over-weights active accounts."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-SOURCES_CHECKED: QUANT_NORTH_STAR.md; agent1/2/3 reports; data-api.polymarket.com leaderboard categories (WEATHER, POLITICS, SPORTS, CRYPTO, CULTURE, ECONOMICS, TECH, FINANCE, MENTIONS); closed-positions per wallet; news.polymarket.com/p/tweet-quant; polymarket.com/@sb911; arXiv 2503.14316; ferraijv TSA bot blog; arXiv 2603.03152 (search only)",
+            "+SOURCES_CHECKED: data-api trades/positions/closed-positions for 25 specialist + 118 sampled wallets; user-pnl-api for 143 wallets; gamma events (tweets, box office, RT, AI model, Spotify, mentions) with feeSchedule; Deadline/GoldDerby weekend estimates (S); Polymarket Tweet Quant newsletter (S); QUANT_NORTH_STAR.md; agent1/2/3 reports; data-api.polymarket.com leaderboard categories (WEATHER, POLITICS, SPORTS, CRYPTO, CULTURE, ECONOMICS, TECH, FINANCE, MENTIONS); closed-positions per wallet; new",
+            "-NEXT_ACTION: survivorship sample (positions + user-pnl chain running) → write cards C1 C2 C3 C4 C6 → self-attack → commit+push"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 583,
+      "ordinal": 1300,
+      "sha": "1a51e0d783db178f7c9f16a48e27f9427b6aa2ff",
+      "title": "\"research(recus/agent5): S2 live slices, synthesis, terminal statuses, final report\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_fragmentation.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| COUNTERFACTUAL OPPORTUNITIES INCLUDED? | Not in the 39.59 M$ itself, but the missing NegRisk legs are **priced counterfactually** from VWAPs carried forward up to 5,000 blocks, or set to 0 when a token stops trading (P) | No in the 1.12 M$. The market-state analysis counts episodes only, with no $ figure (P) |",
+            "+| COUNTERFACTUAL OPPORTUNITIES INCLUDED? | Not in the 39.59 M$ itself, but the missing NegRisk legs are **priced counterfactually** from VWAPs carried forward up to 5,000 blocks, or set to 0 when a token stops trading (P) | No in the 1.12 M$. The market-state analysis is kept separate: episodes (CLOB) plus a 5,185 $ benchmark (FPMM, maximum executable gap per event) (P) |",
+            "+| MECHANISM | Once the real event is decided, the claim is still not redeemable until UMA finalizes (2 h minimum if undisputed). Holders who want their cash immediately sell into bids at 0.999 because the **0.001 tick** allows no better price. The buyer earns 0.1–0.2% over a few hours (P, Gebele & Matthes, App. 9.3: \"settlement-liquidity trade\"). **Distinct from the rejected \"favorites > 90¢\"** (a bet before the event is decided): here the outcome is known, and the only risk left is settlement/",
+            "-| RECEIPT | (P) Gebele & Matthes 2026, arXiv 2605.31431, Table 6: top 10 identified liquidity providers, e.g. `0x751a…` **+23,616 $ over 34,994 trades** (median 0.04 $/trade, median hold 1.06 h); top-10 total ≈ **104 k$**. Median APY per trade 6.22%. Sample from inception to 31 Dec 2025, \"latest 1,500 trades per market\", **disputes excluded**. (V) Live slice today: 300 binary markets (volume ≥ 1 k$) closed 29/09/2026 between 15:07 and 16:39 UTC → **5,692 BUY fills at ≥ 0.995 in the 24 h before "
+          ]
+        }
+      ]
+    },
+    {
+      "line": 584,
+      "ordinal": 1301,
+      "sha": "dba671d5dc65b237158855df6be87c98d424237e",
+      "title": "\"research(recus/agent5): audit fix — #8 fetch was capped (account still active); add complete-lifetime cash check of #5\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+STRUCTURAL_RECEIPT_SEARCH = VALID_SMALL_PLAYER_CANDIDATES_FOUND   (economically marginal: <= ~90 EUR/month at 5k EUR)",
+            "-  950-block windows, basket = min leg quantity, missing low-probability NegRisk legs imputed,",
+            "-  inputs acquired ≤5 blocks before; complete baskets formed ≤10 min).",
+            "+  - `agent2_profits_mesures.md` (`claude/gallant-cerf-e0rpao`)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent5_structural_fragmentation.md",
+          "patch_present": true,
+          "excerpt": [
+            "-   and 134,257 sales of the returned YES.",
+            "-   at 46,926 $ today (`/positions`). Maximum lifetime economic result: **≤ 62.1 k$**.",
+            "-   Saguillo attributes **468,392 $** of \"realized profit\" to it. The realized cash is **31×",
+            "-   (user-pnl 10.8 k$, leaderboard 15.6 k$) agree with this reconstruction for this account."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 585,
+      "ordinal": 1302,
+      "sha": "490c9ca637b3914529b79a63fc71b6ac2ca65000",
+      "title": "\"research(agent6): checkpoint — Polymarket reward cohort design, frames, scripts, partial results\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent6_data/frame_2026-09-29.csv",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/frame_A_2026-04-15.csv",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/frame_B_2026-07-01.csv",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/results_A.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/results_B_partial_checkpoint.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0xa7cc00c563726032007221e827bbf7fdb6d7644e\", \"d0_reward\": 0.3787, \"pnl_start\": 19866.002, \"pnl_start_missing\": false, \"pnl_end\": 11991.499, \"pnl_marks\": [19866.002, 11343.263, 38097.4, 11991.499], \"pnl_last\": 12560.862, \"series_first\": 1760572800, \"series_last\": 1790697600, \"rewards\": 70.9782, \"rebates\": 382.9616, \"rewards_m\": [13.8533, 23.451900000000002, 33.673], \"rebates_m\": [57.4998, 77.86479999999999, 247.59699999999998], \"reward_status\": \"complete\"",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x8964b58c08b784ecfe1d9344223692263d130bec\", \"d0_reward\": 0.9497, \"pnl_start\": 31066.127, \"pnl_start_missing\": false, \"pnl_end\": 34298.047, \"pnl_marks\": [31066.127, 31282.752, 30776.287, 34298.047], \"pnl_last\": 33949.375, \"series_first\": 1732752000, \"series_last\": 1790697600, \"rewards\": 21.821499999999997, \"rebates\": 61.6293, \"rewards_m\": [7.6721, 6.6662, 7.4832], \"rebates_m\": [36.535999999999994, 6.4367, 18.656599999999997], \"reward_status\": \"complete\",",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0xe9f78864f34e710ef313c4b677b5c945d89700f9\", \"d0_reward\": 0.1171, \"pnl_start\": -44779.65, \"pnl_start_missing\": false, \"pnl_end\": -32747.117, \"pnl_marks\": [-44779.65, -35684.074, -36160.684, -32747.117], \"pnl_last\": -33210.598, \"series_first\": 1741046400, \"series_last\": 1790697600, \"rewards\": 70.64010000000002, \"rebates\": 154.4726, \"rewards_m\": [14.1565, 2.3346, 54.14900000000001], \"rebates_m\": [133.8904, 3.2364, 17.3458], \"reward_status\": \"complete\", \"n_",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x293044715c40fb8ff50d0a7e7a62e87fda534cf8\", \"d0_reward\": 0.1091, \"pnl_start\": -5365.9067, \"pnl_start_missing\": false, \"pnl_end\": -2182.5935, \"pnl_marks\": [-5365.9067, -1251.1036, -1631.3345, -2182.5935], \"pnl_last\": -2239.1433, \"series_first\": 1764633600, \"series_last\": 1790697600, \"rewards\": 23.9746, \"rebates\": 152.0036, \"rewards_m\": [18.4446, 5.53, 0], \"rebates_m\": [152.0036, 0, 0], \"reward_status\": \"complete\", \"n_reward_days\": 5, \"vol\": 44485.5995080",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x72a0d79b4325638bc2bcfc9a2b8a380c2d81c059\", \"d0_reward\": 0.387, \"pnl_start\": 242447.73, \"pnl_start_missing\": false, \"pnl_end\": 283802.22, \"pnl_marks\": [242447.73, 259474.31, 283160.12, 283802.22], \"pnl_last\": 283802.22, \"series_first\": 1777075200, \"series_last\": 1790697600, \"rewards\": 884.9117, \"rebates\": 6919.848100000002, \"rewards_m\": [460.9936000000001, 423.9181, 0], \"rebates_m\": [2820.4346, 4010.3087000000005, 89.1048], \"reward_status\": \"complete\", ",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x45569584e0b5b54a49fdd1fe9911a14890243f06\", \"d0_reward\": 0.1732, \"pnl_start\": -63.43895, \"pnl_start_missing\": false, \"pnl_end\": -138.33647, \"pnl_marks\": [-63.43895, -117.05536, -123.94261, -138.33647], \"pnl_last\": -138.33647, \"series_first\": 1744156800, \"series_last\": 1790697600, \"rewards\": 5.6553, \"rebates\": 1.0374, \"rewards_m\": [5.6553, 0, 0], \"rebates_m\": [1.0374, 0, 0], \"reward_status\": \"complete\", \"n_reward_days\": 2, \"vol\": 2250.336074, \"n_trades\":",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x8d956cab3dd5fb43290b46d35f2c453481821e7b\", \"d0_reward\": 0.9605, \"pnl_start\": 2.770078, \"pnl_start_missing\": false, \"pnl_end\": 8.699012, \"pnl_marks\": [2.770078, -65.89472, -12.646462, 8.699012], \"pnl_last\": 8.699012, \"series_first\": 1782604800, \"series_last\": 1790697600, \"rewards\": 0.2753, \"rebates\": 0.0, \"rewards_m\": [0.2753, 0, 0], \"rebates_m\": [0, 0, 0], \"reward_status\": \"complete\", \"n_reward_days\": 1, \"vol\": 215.21719, \"n_trades\": 3, \"vol_status\": \"",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x6d38b748fa7e7b0ef783a177a13a6ca181de382c\", \"d0_reward\": 0.1739, \"pnl_start\": -4816.458, \"pnl_start_missing\": false, \"pnl_end\": -2104.1765, \"pnl_marks\": [-4816.458, -3562.1252, -2316.7534, -2104.1765], \"pnl_last\": -1944.4941, \"series_first\": 1776729600, \"series_last\": 1790697600, \"rewards\": 44.7058, \"rebates\": 19.3046, \"rewards_m\": [1.0903, 27.6527, 15.962799999999998], \"rebates_m\": [8.4202, 4.542, 6.3424], \"reward_status\": \"complete\", \"n_reward_days\": ",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x78048aa26ac1967566b8ed11910b529e5f2d7025\", \"d0_reward\": 0.1748, \"pnl_start\": -267197.66, \"pnl_start_missing\": false, \"pnl_end\": -410612.06, \"pnl_marks\": [-267197.66, -388056, -402291.47, -410612.06], \"pnl_last\": -410495.78, \"series_first\": 1732752000, \"series_last\": 1790697600, \"rewards\": 353.9495, \"rebates\": 1317.8663, \"rewards_m\": [255.44019999999998, 76.45599999999999, 22.0533], \"rebates_m\": [1170.1281, 55.872, 91.86619999999999], \"reward_status\": \"",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82\", \"d0_reward\": 0.4624, \"pnl_start\": 1887462.6, \"pnl_start_missing\": false, \"pnl_end\": 2187901, \"pnl_marks\": [1887462.6, 1944908.5, 2107073.2, 2187901], \"pnl_last\": 2193290, \"series_first\": 1732752000, \"series_last\": 1790697600, \"rewards\": 2013.6272000000001, \"rebates\": 10534.9857, \"rewards_m\": [9.789700000000002, 1113.1061000000002, 890.7313999999999], \"rebates_m\": [2843.1403, 4390.395, 3301.4503999999997], \"rew",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x1e3f34502860d729385fe7da49375c408343675c\", \"d0_reward\": 0.4567, \"pnl_start\": 3516.7983, \"pnl_start_missing\": false, \"pnl_end\": 3055.8677, \"pnl_marks\": [3516.7983, 6708.4165, 8764.91, 3055.8677], \"pnl_last\": 3162.9731, \"series_first\": 1777161600, \"series_last\": 1790697600, \"rewards\": 0.2414, \"rebates\": 93.70670000000001, \"rewards_m\": [0.2414, 0, 0], \"rebates_m\": [28.0385, 12.043500000000002, 53.6247], \"reward_status\": \"complete\", \"n_reward_days\": 1, \"vo",
+            "+{\"cohort\": \"B\", \"tier\": \"T1\", \"wallet\": \"0x7a5d94f83ff0195387eaf9f4463433d03eda54db\", \"d0_reward\": 0.188, \"pnl_start\": 101882.016, \"pnl_start_missing\": false, \"pnl_end\": 192522.08, \"pnl_marks\": [101882.016, 152047.89, 173686.61, 192522.08], \"pnl_last\": 192171.03, \"series_first\": 1775520000, \"series_last\": 1790697600, \"rewards\": 415.45759999999996, \"rebates\": 4142.352599999999, \"rewards_m\": [267.2958, 146.1758, 1.986], \"rebates_m\": [2236.2289, 893.8515000000001, 1012.2721999999998], \"reward_stat"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/pmapi.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import requests, time, json, os",
+            "+def get(url, params=None, tries=5):",
+            "+            if r.status_code==200: return r.json()",
+            "+            return {\"__error__\":r.status_code,\"text\":r.text[:300]}"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/rpc.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import requests, json, time",
+            "+def call(method, params, tries=4):",
+            "+            if \"result\" in j: return j[\"result\"]",
+            "+    raise RuntimeError(f\"{method} failed: {last}\")"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/sample_cohorts.py",
+          "patch_present": true,
+          "excerpt": [
+            "+PRE-DECLARED DESIGN (written before looking at any outcome):",
+            "+  Metrics: trading P&L ex-rewards = user-pnl(end) - user-pnl(start) (validated: excludes REWARD/MAKER_REBATE)",
+            "+           net = trading + rewards + rebates ; cash at D0 = USDC.e+pUSD balanceOf at D0 block (capital lower bound)",
+            "+import json, random, calendar, sys, threading, requests, time"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_small_player_rents_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Prior agents verified that the Polymarket reward and rebate pools exist. They did not measure net profit for small makers. That is the open question this mission answers.",
+            "+  - So: **net = Δuser-pnl + REWARD + MAKER_REBATE**.",
+            "+  - Σ `closed-positions.realizedPnl` overcounts: $23.2k against user-pnl's $5.9k.",
+            "+## 4. Pre-declared cohort design (fixed before any outcome was looked at)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 586,
+      "ordinal": 1303,
+      "sha": "cf9db0b8aeeef120155e2735b0e88b078447cea4",
+      "title": "\"research(agent6): checkpoint — cohort B sampling complete (160/160)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent6_data/results_B.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x33c48c0e771b6fb21b659303ed8624de78408ba3\", \"d0_reward\": 208.7571, \"pnl_start\": -8993.779, \"pnl_start_missing\": false, \"pnl_end\": -19179.012, \"pnl_marks\": [-8993.779, -12149.241, -16566.602, -19179.012], \"pnl_last\": -19207.084, \"series_first\": 1775001600, \"series_last\": 1790676000, \"rewards\": 24616.703999999998, \"rebates\": 466.2027999999999, \"rewards_m\": [8094.480099999999, 8757.2302, 7764.993699999999], \"rebates_m\": [160.6881, 179.0346, 126.48010000000",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x9efda3d6354152901fc4706c3b1a9ce50b45ad00\", \"d0_reward\": 679.3778, \"pnl_start\": -631535.56, \"pnl_start_missing\": false, \"pnl_end\": -718284.94, \"pnl_marks\": [-631535.56, -641396.25, -693139.06, -718284.94], \"pnl_last\": -718281, \"series_first\": 1732752000, \"series_last\": 1790697600, \"rewards\": 91587.41150000005, \"rebates\": 3688.5169, \"rewards_m\": [33919.8822, 36788.7692, 20878.7601], \"rebates_m\": [1543.9917, 2031.0790000000002, 113.4462], \"reward_status\":",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x5011224f4848cb2cf2d87cf2b823551dfd0e220e\", \"d0_reward\": 101.9994, \"pnl_start\": -43240.33, \"pnl_start_missing\": false, \"pnl_end\": -37728.836, \"pnl_marks\": [-43240.33, -42027.344, -28585.701, -37728.836], \"pnl_last\": -37721.785, \"series_first\": 1762732800, \"series_last\": 1790697600, \"rewards\": 4935.404399999999, \"rebates\": 174.91979999999998, \"rewards_m\": [3223.2371000000003, 1679.3365000000001, 32.830799999999996], \"rebates_m\": [98.41730000000003, 44.32",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0xcceb22d524e186153cffe79f13c0aeb75889f030\", \"d0_reward\": 130.9358, \"pnl_start\": -26913.541, \"pnl_start_missing\": false, \"pnl_end\": -38138.992, \"pnl_marks\": [-26913.541, -29941.443, -33426.67, -38138.992], \"pnl_last\": -38153.51, \"series_first\": 1732752000, \"series_last\": 1790697600, \"rewards\": 12850.590199999993, \"rebates\": 304.4013000000001, \"rewards_m\": [3879.6897, 5384.250700000001, 3586.6497999999997], \"rebates_m\": [94.20529999999998, 102.99840000000",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x7c63520c2ca9b336af0c205b9ccf68217bb393d4\", \"d0_reward\": 388.4411, \"pnl_start\": 14318.377, \"pnl_start_missing\": false, \"pnl_end\": 70685.984, \"pnl_marks\": [14318.377, 40033.92, 64855.83, 70685.984], \"pnl_last\": 70609.555, \"series_first\": 1773360000, \"series_last\": 1790697600, \"rewards\": 24444.904599999998, \"rebates\": 8041.832900000001, \"rewards_m\": [9660.143899999997, 10008.838500000002, 4775.9222], \"rebates_m\": [3854.2032, 2785.9632999999994, 1401.6664]",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0xa8214a76e24da3bd037763b5d76216c33ca00bc8\", \"d0_reward\": 133.4652, \"pnl_start\": -3489.2446, \"pnl_start_missing\": false, \"pnl_end\": -3723.0781, \"pnl_marks\": [-3489.2446, -4213.302, -4867.0874, -3723.0781], \"pnl_last\": -3765.21, \"series_first\": 1778544000, \"series_last\": 1790697600, \"rewards\": 2178.3768, \"rebates\": 230.14659999999998, \"rewards_m\": [1780.6272999999999, 379.59240000000005, 18.1571], \"rebates_m\": [203.41219999999998, 21.0284, 5.7059999999999",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x1f9e15f39bbd5d163b0eacf0fbef647ced9e4f1a\", \"d0_reward\": 114.70609999999999, \"pnl_start\": 158108.78, \"pnl_start_missing\": false, \"pnl_end\": 307405.72, \"pnl_marks\": [158108.78, 208991.5, 236952.52, 307405.72], \"pnl_last\": 308267.25, \"series_first\": 1771718400, \"series_last\": 1790697600, \"rewards\": 16559.109200000006, \"rebates\": 1476.7227000000003, \"rewards_m\": [4444.5319, 8069.2442, 4045.3331000000003], \"rebates_m\": [440.6312, 730.7193000000001, 305.3722",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0xb0fcea24160139269e0af107811e33d99d6ece0b\", \"d0_reward\": 140.2452, \"pnl_start\": 13130.713, \"pnl_start_missing\": false, \"pnl_end\": 33790.188, \"pnl_marks\": [13130.713, 24963.875, 32043.137, 33790.188], \"pnl_last\": 34788.723, \"series_first\": 1749254400, \"series_last\": 1790697600, \"rewards\": 14283.282900000004, \"rebates\": 1383.9234999999996, \"rewards_m\": [6345.101599999999, 2857.4078999999992, 5080.773400000001], \"rebates_m\": [582.0868, 421.3636, 380.473099",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x03805a13a0b3e058f55f6c6af95389d4f431073d\", \"d0_reward\": 122.2529, \"pnl_start\": 613017.2, \"pnl_start_missing\": false, \"pnl_end\": 1794034.8, \"pnl_marks\": [613017.2, 1100491.8, 1300821.5, 1794034.8], \"pnl_last\": 1804640.1, \"series_first\": 1780012800, \"series_last\": 1790697600, \"rewards\": 22845.843600000007, \"rebates\": 5066.547899999998, \"rewards_m\": [5628.365700000001, 7121.681700000001, 10095.796200000006], \"rebates_m\": [1363.5131000000001, 1545.99600000",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0x6d57da09ef86a327524853b36fbd2e39cf0cbfc5\", \"d0_reward\": 1007.653, \"pnl_start\": 41373.766, \"pnl_start_missing\": false, \"pnl_end\": 137220.77, \"pnl_marks\": [41373.766, 72817.93, 109550.11, 137220.77], \"pnl_last\": 138046.83, \"series_first\": 1732752000, \"series_last\": 1790697600, \"rewards\": 111762.63650000001, \"rebates\": 2316.882, \"rewards_m\": [49577.2856, 46037.9702, 16147.3807], \"rebates_m\": [796.3365000000001, 919.4069999999998, 601.1385], \"reward_status",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0xadfb6cba33cebca02eab6111ace1e3924b9cc2ef\", \"d0_reward\": 123.5112, \"pnl_start\": 55945.36, \"pnl_start_missing\": false, \"pnl_end\": 99877.77, \"pnl_marks\": [55945.36, 39813.09, 94671.97, 99877.77], \"pnl_last\": 99563.29, \"series_first\": 1764374400, \"series_last\": 1790697600, \"rewards\": 1315.9423999999995, \"rebates\": 37407.38650000001, \"rewards_m\": [893.6704999999998, 72.09479999999999, 350.1771], \"rebates_m\": [14048.051899999999, 12138.530200000001, 11220.80",
+            "+{\"cohort\": \"B\", \"tier\": \"T4\", \"wallet\": \"0xc8ab97a9089a9ff7e6ef0688e6e591a066946418\", \"d0_reward\": 2943.9411, \"pnl_start\": -53206.457, \"pnl_start_missing\": false, \"pnl_end\": 514884.28, \"pnl_marks\": [-53206.457, -133001.56, -54398.51, 514884.28], \"pnl_last\": 512198.44, \"series_first\": 1737849600, \"series_last\": 1790697600, \"rewards\": 228782.6844, \"rebates\": 22755.40000000001, \"rewards_m\": [106760.24069999995, 67969.0402, 54053.4035], \"rebates_m\": [10297.6275, 6597.0749000000005, 5860.69759999999"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_small_player_rents_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-**STATUS: IN_PROGRESS.** The measurement is running. Cohort A is complete; cohort B is partly done. No outcome has been analysed yet, and no terminal status has been chosen.",
+            "+**STATUS: IN_PROGRESS.** Sampling is complete for both cohorts. Outcomes have not been analysed yet, and no terminal status has been chosen.",
+            "-1. When cohort B finishes (`results_B.jsonl`, 160 rows), copy it to `agent6_data/`. If the container is lost, re-run `sample_cohorts.py B`; the draw is deterministic.",
+            "+1. (Done) Cohort B is complete and committed."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 587,
+      "ordinal": 1304,
+      "sha": "d0cddae77ff8ec4e657a49d37474ba22bd87d1fd",
+      "title": "\"research(recus/agent5): wording fix in account-level findings\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_fragmentation.md",
+          "patch_present": true,
+          "excerpt": [
+            "-   turnover. Their actual economic result is **~0.2–0.5% of turnover**, and **5 to 30 times smaller**",
+            "+   dollars of turnover. Their actual economic result is **~0.2–0.5% of turnover**, and **5 to 30 times smaller**"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 588,
+      "ordinal": 1305,
+      "sha": "e1cf4ca0851eace2912ce8a9bcd4a8400ebf4250",
+      "title": "\"research(weather_forward): Astra experiment feasibility review of frozen spec 726070a\"",
+      "files": [
+        {
+          "path": "research/weather_forward/ASTRA_WEATHER_EXPERIMENT_FEASIBILITY_REVIEW_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+AUDITED_BRANCH           = claude/intelligent-gates-msidml",
+            "+                           WEATHER_FORWARD_FREEZE_MANIFEST_2026-09-29.md",
+            "+EXPERIMENT_FEASIBILITY   = BLOCKED_POWER_BELOW_DECLARED_MEUE",
+            "+SECONDARY_BLOCKERS       = STATE_MACHINE_GAPS; E6_BOOK_TIMESTAMP_COMPLETENESS; E8_BURN_IN_BOOTSTRAP; E4_EXCLUDES_ALL_US_STATIONS"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 589,
+      "ordinal": 1306,
+      "sha": "85483fb9f85c6beea36e0af969e3f0a3e939e07f",
+      "title": "\"research(recus/agent5): #8 full in-window cash reconstruction (+17,353 $ vs 468,392 $ attributed)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-  +15,223 $. The fetch hit its cap, and the account is still active. Polymarket MTM is +10.8 k$ at",
+            "-  2025-04-01, against 468,392 $ attributed by Saguillo.",
+            "+  532,608 actions) net cash is +17,353 $ (Polymarket MTM +10.8 k$ at 2025-04-01), against",
+            "+  468,392 $ attributed by Saguillo. A first fetch hit a 400k cap; it was re-fetched uncapped."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent5_structural_fragmentation.md",
+          "patch_present": true,
+          "excerpt": [
+            "-   | **#8 marksman**: inception → 2024-12-27 (the first 400,662 actions; **the account is still active**, see note) | 400,662 | 231,342 NO buys, **0 YES buys**, 32,788 conversions over 414 long-dated events, 134,257 sales of the returned YES | **+15,223 $** on this sub-period | n/a for this sub-period | **468,392 $** | ≥ 30× on the sub-period |",
+            "+   | **#8 marksman**: **its whole in-window life**, inception 2024-10-20 → 2025-04-01 (the account is still active afterwards, see note) | 532,608 | buys 10.55 M$ (first 400k actions: 231,342 NO buys, **0 YES buys**), conversions 10.23 M$ of collateral, sales of the returned YES 0.34 M$ | **+17,353 $** in-window | not reconstructed at 2025-04-01 | **468,392 $** | **≈27×** |",
+            "-   dollars of turnover. Their actual economic result is **~0.2–0.5% of turnover**, and **5 to 30 times smaller**",
+            "+   dollars of turnover. Their actual economic result is **~0.2–0.5% of turnover**, and **5 to 27 times smaller**"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 590,
+      "ordinal": 1307,
+      "sha": "83cf539e99737cd225830de665179453405a943b",
+      "title": "\"handoff: checkpoint Quant economic reorientation and strategy evidence\"",
+      "files": [
+        {
+          "path": "handoff/QUANT_ECONOMIC_REORIENTATION_CHECKPOINT_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# QUANT — ECONOMIC REORIENTATION / STRATEGY DISCOVERY CHECKPOINT — 2026-09-29",
+            "+TERMINAL_OBJECTIVE                   = NET ECONOMIC GAIN / LONG-RUN REAL WEALTH GROWTH AFTER REAL FRICTIONS",
+            "+The architecture already defines Quant as a persistent system, not a single strategy:",
+            "+The important project change is therefore not:",
+            "+> “we stopped treating infrastructure progress as evidence of economic progress.”",
+            "+It did **not** prove that Quant already possessed a real market edge worth sending through that machinery.",
+            "+## 2. What the robot already proved",
+            "+The important line in that handoff is:",
+            "+That is the point at which more generic execution engineering became lower economic priority than answering:",
+            "+> what real, current, accessible economic object should Quant actually trade?",
+            "+1. the Control Plane does not yet automatically invoke the economic-admission bridge before a Desk session;",
+            "+2. the legacy inline Desk entry path is not fully spliced through the newer economic-size / durable-Learning path."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 591,
+      "ordinal": 1308,
+      "sha": "0f8f2d1a99aa25a871a524c616b8e6beb06eaafd",
+      "title": "\"handoff: update checkpoint with Agent 5 final cash reconstruction\"",
+      "files": [
+        {
+          "path": "handoff/QUANT_ECONOMIC_REORIENTATION_CHECKPOINT_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "-For another NegRisk converter (#8), the partial independently reconstructed cash economics were orders of magnitude below the paper-attributed number.",
+            "+Together with account #5 (+$122k complete-lifetime cash vs ~$750k attributed), this materially strengthens the conclusion that the large $39.59M estimate should not be treated as directly cashable realized profit."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 592,
+      "ordinal": 1309,
+      "sha": "fff0cca0773f542e9039be726d9b49519fe2b56e",
+      "title": "\"research(agent6): small-player rents — cohort analysis, decay series, Numerai census, final deliverable\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent6_data/analysis_summary.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+######## Cohort A: usable 159, unusable 1 [('T2', '0xd059c842433967cc27a3cffe2c2fc0e544be42c6', 'no pnl series')]"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/decay_series.json",
+          "patch_present": true,
+          "excerpt": [
+            "+  \"blocks\": [",
+            "+  \"blocks\": [",
+            "+  \"blocks\": [",
+            "+  \"blocks\": ["
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/decay_series.log",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-04-01 REWARD n=3298 $30002 med=1.5 top10=21.8% | REBATE n=5203 $915293 med=3.25 top10=87.1%",
+            "+2026-04-15 REWARD n=4180 $128087 med=3.28 top10=27.0% | REBATE n=7125 $1035744 med=3.73 top10=82.5%",
+            "+2026-05-01 UNKNOWN window +223324s..+252820s does not cover payout hour",
+            "+2026-05-15 UNKNOWN window +285107s..+310916s does not cover payout hour"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/decay_series_attempt1_INVALID.log",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-03-01 REWARD n=1 $0 med=0.14 top10=100.0% | REBATE n=0 $0 med=None top10=None%"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/decay_series_run2.log",
+          "patch_present": true,
+          "excerpt": [
+            "+2026-05-01 REWARD n=3077 $114879 med=5.04 top10=28.3% | REBATE n=7470 $1686916 med=3.94 top10=89.4%",
+            "+2026-05-15 REWARD n=2896 $69959 med=4.05 top10=24.1% | REBATE n=7642 $841924 med=3.93 top10=80.5%",
+            "+2026-06-01 REWARD n=3182 $77495 med=3.16 top10=30.7% | REBATE n=6708 $854223 med=3.83 top10=80.5%",
+            "+2026-06-15 REWARD n=3995 $138931 med=4.8 top10=24.2% | REBATE n=7794 $1678066 med=4.38 top10=81.1%"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/numerai/analysis_output.txt",
+          "patch_present": true,
+          "excerpt": [
+            "+platform window return (sum totalPayout/mean totalAtStake) 10.21%",
+            "+platform window return (sum totalPayout/mean totalAtStake) 38.46%",
+            "+pf range (0.2811623222718441, 0.6324408416072894) stakes/round (245, 491) mean totalAtStake 94170 sum totalPayout 36216.3 missing_settled 0 [{'displayName': 'alpha', 'multiplier': 0.3}, {'displayName': 'mpc', 'multiplier': 0.8}]"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/numerai/census_meta.json",
+          "patch_present": true,
+          "excerpt": [
+            "+    \"displayName\": \"alpha\","
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_data/numerai/per_model_results.csv.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/analyze_cohorts.py",
+          "patch_present": true,
+          "excerpt": [
+            "+  trading = user-pnl(D0+90d) - user-pnl(D0)   (validated to exclude REWARD / MAKER_REBATE)",
+            "+  month k = [D0+30k, D0+30(k+1)) for user-pnl marks; subsidy months aligned with +6h offset.",
+            "+No wallet is excluded on P&L. Only rows without any user-pnl series are unusable (reported).",
+            "+  F_START  user-pnl series has no point <= D0 (start P&L taken as 0)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/decay_series.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Block numbers are interpolated piecewise between VERIFIED anchors (blocks whose timestamps were read",
+            "+on-chain during this mission); each window [D-3h, D+4h] is then checked against real block timestamps",
+            "+import json, calendar, time, statistics, sys",
+            "+import rpc"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/numerai/analyze.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, glob, statistics as st, datetime as dt, csv, random, sys",
+            "+def price(d): return px[d]",
+            "+def mean_price(a,b): return st.mean(v for k,v in px.items() if a<=k<=b)",
+            "+def f(x): return float(x) if x not in (None,'') else 0.0"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/numerai/fetch_census.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json, time, os, datetime as dt",
+            "+from q import q",
+            "+def window(t):",
+            "+    return sorted(r['number'] for r in res if dt.datetime.fromisoformat(r['openTime'].replace('Z','+00:00'))>=start)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_scripts/numerai/q.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import requests,json,sys,time",
+            "+def q(query, variables=None):",
+            "+    try: return r.json()",
+            "+    except Exception: return {'status':r.status_code,'text':r.text[:500]}"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_small_player_rents.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Polymarket liquidity rewards and maker rebates | Frame: on-chain reward transfers. Outcome per wallet: net = Δ`user-pnl` + REWARD + MAKER_REBATE over 90 days | 320 wallets: 2 cohorts × 4 pre-declared tiers × 40. Seed 20260929 | **VERIFIED** (on-chain + public API) |",
+            "+**Answer: no for the small reward tiers. Yes for the largest recipients, where the reward itself is the profit.**",
+            "+   - **T4:** median trading is about 0 (−$32 and −$133), and **the reward is the profit**. Rewards cover the loss for 55–81% of T4 losers.",
+            "+3. **Is there profitability in the small tiers?** **No.** T1 median net is +$1 and +$6 over 90 days. T2 median is −$106 and −$3, with only 36–42% positive. T3 median is +$62 and +$172, with 52–55% positive and top-5 concentration of 79–97%. None of these is a rent."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent6_small_player_rents_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-   - sanity flags (missing start P&L, capped volume, user-pnl vs leaderboard divergence)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 593,
+      "ordinal": 1310,
+      "sha": "5760ffa5b5da2a988cfe6d1503c86c561acf9b1f",
+      "title": "\"research: Weather V2 scientific design challenge memo (advisory, read-only)\"",
+      "files": [
+        {
+          "path": "research/weather_forward/FABLE_WEATHER_V2_SCIENTIFIC_DESIGN_CHALLENGE_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+CHALLENGED_SPEC          = branch claude/intelligent-gates-msidml @ 726070a199957a6fc05515ebb3027e945028fddc",
+            "+                           WEATHER_FORWARD_FALSIFICATION_SPEC / FREEZE_MANIFEST / ARCHITECT_STATE (2026-09-29) — read, not modified",
+            "+INPUT_VERDICT            = EXPERIMENT_FEASIBILITY = BLOCKED_POWER_BELOW_DECLARED_MEUE (Astra)",
+            "+FEASIBILITY_PASS         = NOT_DECLARED"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 594,
+      "ordinal": 1311,
+      "sha": "d427638c434d2fd00a9afd14a7aa77ac5fba74ce",
+      "title": "\"merge: bring Fable Weather V2 design challenge (5760ffa) unchanged into the V2 architect branch\"",
+      "files": [
+        {
+          "path": "research/weather_forward/FABLE_WEATHER_V2_SCIENTIFIC_DESIGN_CHALLENGE_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+CHALLENGED_SPEC          = branch claude/intelligent-gates-msidml @ 726070a199957a6fc05515ebb3027e945028fddc",
+            "+                           WEATHER_FORWARD_FALSIFICATION_SPEC / FREEZE_MANIFEST / ARCHITECT_STATE (2026-09-29) — read, not modified",
+            "+INPUT_VERDICT            = EXPERIMENT_FEASIBILITY = BLOCKED_POWER_BELOW_DECLARED_MEUE (Astra)",
+            "+FEASIBILITY_PASS         = NOT_DECLARED"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 595,
+      "ordinal": 1312,
+      "sha": "5e7bc7118183f92a08b8a0ffd6911942b618b8d0",
+      "title": "\"research(agent7): checkpoint 1 — source map, validation-latency model, measurements M1-M8\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| A4 `claude/magical-ramanujan-wsktyr@501093d` | Box office, tweet counts, music, mentions, post-determination; receipt semantics (`user-pnl` vs `closed-positions`) |",
+            "+| M1 | HLP vault period returns 2023-05-10 → 2026-09-29, quarterly medians, log-linear half-life, return-vs-AV elasticity | `POST api.hyperliquid.xyz/info {vaultDetails, 0xdfc2…f303}` | §4.1 |",
+            "+| M7 | Monthly `user-pnl` deltas and weather-only realized P&L for already-public wallets (b00k13, gopfan2, aenews2, BeefSlayer, russell110320, HighTempTation, Bilberry) | `user-pnl-api`, `data-api /closed-positions` | §4.7 |",
+            "+### 2.3 External archaeology (WS-A informational, WS-B structural, WS-C subsidies/tournaments)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# AGENT 7 — EDGE ARCHAEOLOGY / DECAY — state file",
+            "+",
+            "+Date: 2026-09-29 (UTC). External research + public-API measurement only.",
+            "+REAL_CAPITAL_AUTHORIZED = FALSE. LIVE_TRADING_AUTHORIZED = FALSE."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 596,
+      "ordinal": 1313,
+      "sha": "94b59348d5b79cd3c53dcba0b791ce1daeb75d60",
+      "title": "\"research(weather_forward): Weather Forward V2 pre-registration (spec, manifest, state, delta, power table, synthetic sim)\"",
+      "files": [
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_V2_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+ROLE                          = Weather Forward V2 Architect / convergence authority",
+            "+STATUS                        = DONE (V2 spec, manifest, delta, power table, synthetic sim, this state: committed and pushed)",
+            "+WEATHER_FORWARD_SPEC_V2       = READY_FOR_INDEPENDENT_REAUDIT",
+            "+EXPERIMENT_FEASIBILITY        = BLOCKED_POWER_BELOW_DECLARED_MEUE   (Astra's; unchanged until Astra re-audits)"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+AUTHOR_ROLE              = Weather Forward V2 Architect / convergence authority (sole V2 freeze authority)",
+            "+V1 (HISTORICAL, FROZEN)  = claude/intelligent-gates-msidml @ 726070a199957a6fc05515ebb3027e945028fddc",
+            "+ASTRA (DEFECT AUTHORITY) = claude/dreamy-franklin-1vki4t @ e1cf4ca0851eace2912ce8a9bcd4a8400ebf4250",
+            "+COMPANION_FILES          = WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_V2_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# WEATHER FORWARD FREEZE MANIFEST — V2 — 2026-09-29",
+            "+SUPERSEDES               = WEATHER_FORWARD_FREEZE_MANIFEST_2026-09-29.md @ 726070a (kept immutable as V1)",
+            "+WEATHER_FORWARD_SPEC_V2  = READY_FOR_INDEPENDENT_REAUDIT",
+            "+FREEZE_RULE              = every row has CAN_CHANGE_AFTER_t0 = NO; after t0 a change creates a new experiment (spec §22);"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V1_TO_V2_DELTA_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+V1     = claude/intelligent-gates-msidml @ 726070a199957a6fc05515ebb3027e945028fddc  (immutable; unchanged in this branch)",
+            "+V2     = WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md (+ manifest, state, power table, synthetic sim)",
+            "+SUMMARY: OUTCOME_INFORMATION_USED = FALSE for every item · TRADING_RULE_CHANGED = FALSE for every item ·",
+            "+Each block: OLD / NEW / WHY / ASTRA_FINDING / FABLE_RECOMMENDATION / ARCHITECT_DECISION / OUTCOME_INFORMATION_USED / TRADING_RULE_CHANGED / EXECUTION_MODEL_CHANGED / BUILDER_IMPACT."
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# WEATHER FORWARD V2 — POWER, FEASIBILITY AND SIMULATION TABLE — 2026-09-29",
+            "+ROLE    = Builder-readable power / feasibility evidence for WEATHER_FORWARD_FALSIFICATION_SPEC_V2_2026-09-29.md",
+            "+| Dates | Scenario | m | RAW trades | CORE | TAIL | Λ_tail (fair-null wins) | Date blocks | Station clusters (traded / Kish, ASSUMED) | DEFF | n_eff | SE κ_core | MDE80 κ_core | SE θ σ=1.0 | MDE80 / MDE90 θ σ=1.0 | SE θ σ=2.0 | MDE80 / MDE90 θ σ=2.0 | SE θ σ=2.9 | MDE80 / MDE90 θ σ=2.9 |",
+            "+120 counted dates is the only analysed horizon (spec §11.3); 60 and 90 are shown to make the information growth visible, not as analysis options. Station-cluster counts are projections (48 NOAA stations, gamma-distributed activity); the observation phase measures them."
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_V2_SYNTHETIC_SIM_2026-09-29.py",
+          "patch_present": true,
+          "excerpt": [
+            "+Purpose: independent check by the V2 Architect of engine size/power, PINM vs two-way cluster-robust (CR)",
+            "+inference, date-only vs two-way dependence, the cost of a Fable-style gate, tail detection, structured",
+            "+WEATHER_FORWARD_V2_POWER_TABLE_2026-09-29.md section 4.",
+            "+  python3 WEATHER_FORWARD_V2_SYNTHETIC_SIM_2026-09-29.py fable 200   # run A: Fable-style (engine conjunction + gate)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 597,
+      "ordinal": 1314,
+      "sha": "fb2821911245c16ed8953f09ddfd4926e3fd5385",
+      "title": "\"research(agent7): checkpoint 2 — weather/settlement measurements, 11 case cards + controls\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent7_edge_archaeology_decay.md",
+          "patch_present": true,
+          "excerpt": [
+            "+### 5.A WEATHER — Polymarket daily city temperature markets (Type I, informational)",
+            "+| 2025Q1 | Launch-quarter mispricing: favourites overpriced (favourite return −30% to −35%, CI excludes 0), ECE 0.038 | M4 | MEASURED |",
+            "+| 2025Q3–Q4 | Market calibrated: ECE 0.011–0.026, favourite return ≈ 0 | M4 | MEASURED |",
+            "+**Decay vs variance.** The launch-quarter favourite bias has a CI excluding zero (−54% to −15%) and disappears in every later quarter; the NYC year-over-year Brier improvement uses the same months, so seasonality is controlled; the first-cohort P&L decline is accompanied by a collapse of weather *position counts* (activity exit), which variance cannot produce. Residual confounds: weather-regime differences between 2025 and 2026, ladder changes (which bias the Brier comparison *against* finding "
+          ]
+        }
+      ]
+    }
+  ]
+}
