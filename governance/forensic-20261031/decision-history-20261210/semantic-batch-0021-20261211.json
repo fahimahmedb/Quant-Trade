@@ -1,0 +1,1933 @@
+{
+  "schema_version": 2,
+  "scope": "Mixed evidence continuation: 57 exact individual commit metadata/diff reads (second index lines 2–58, including empty tree verification), plus 40 grouped net-diff members and one archive-only dispatch; individual exact-diff prefix and grouped semantic coverage explicitly separate. Per-SHA archive paths and historical run conclusions retained, no runtime or financial inference.",
+  "source_head": "227477f5704a0371d7d10c6ac6aa0d9a9dcc5cd5",
+  "source_index": "02-20260921-20261010.csv",
+  "source_index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "previous_receipt_blob": "2ca10f220f950f8c394c61395ea398a5a8cd78e4",
+  "commit_review": {
+    "count": 98,
+    "cumulative_count": 816,
+    "rows": [
+      {
+        "ordinal": 719,
+        "index_line": 2,
+        "sha": "a4a3700b135ebce779de8e216fa9fa6fc5fcde47",
+        "utc": "2026-09-21T00:04:30Z",
+        "parents": "e5c4c720e758cd8ab3f0e04faf541b26e204be16",
+        "title": "builder: add historical known-bad replay",
+        "refs": "project",
+        "paths": [
+          "tools/p0_qualification/discrimination/__init__.py",
+          "tools/p0_qualification/discrimination/known_bad_replay.py",
+          "tools/p0_qualification/evidence/discrimination/known_bad_replay.json"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546505914:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Known-bad replay artifact contrasts frozen v3 RED with v4 GREEN; repository only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 720,
+        "index_line": 3,
+        "sha": "565e4eb4c1240bbd23c00f2dc2c4e1d7aca7840b",
+        "utc": "2026-09-21T00:07:07Z",
+        "parents": "a4a3700b135ebce779de8e216fa9fa6fc5fcde47",
+        "title": "handoff: checkpoint historical known-bad replay",
+        "refs": "project",
+        "paths": [
+          "handoff/BUILDER_CODEX_P0_HYBRID_KNOWN_BAD_REPLAY_CHECKPOINT_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546637049:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Checkpoint records scope and no historical branch mutation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 721,
+        "index_line": 4,
+        "sha": "78c5dcc4264f22208224e1f778650df13baf71a2",
+        "utc": "2026-09-21T00:07:31Z",
+        "parents": "fc90b579a5e261ad4ece6012760ceaeeb989a180",
+        "title": "handoff: receive final independent Gate A v4 audit",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_GATE_A_V4_FINAL_INDEPENDENT_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546657723:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Blue receives v4 repository PASS, not host proof.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 722,
+        "index_line": 5,
+        "sha": "8ddedf45f4657ccc731d701377198421d4b63fc5",
+        "utc": "2026-09-21T00:07:46Z",
+        "parents": "78c5dcc4264f22208224e1f778650df13baf71a2",
+        "title": "governance: close Astra v4 promotion blocker",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546671942:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Closes independent review item in promotion checklist.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 723,
+        "index_line": 6,
+        "sha": "6163edada69fcc4cfe8dc3e670429b072ad3cf5b",
+        "utc": "2026-09-21T00:07:55Z",
+        "parents": "8ddedf45f4657ccc731d701377198421d4b63fc5",
+        "title": "governance: record final independent Gate A v4 PASS",
+        "refs": "code project",
+        "paths": [
+          "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546679487:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Current governance records exact v4 disposition.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 724,
+        "index_line": 7,
+        "sha": "4073fa4317e60b72882742a3e7febf93a8b93cd7",
+        "utc": "2026-09-21T00:08:07Z",
+        "parents": "6163edada69fcc4cfe8dc3e670429b072ad3cf5b",
+        "title": "handoff: close Gate A v4 independent review",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546689906:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Master checkpoint mirrors v4 closure.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 725,
+        "index_line": 8,
+        "sha": "aca33c8700d31e1ca4154fe8603ddcf4b33163b3",
+        "utc": "2026-09-21T00:09:04Z",
+        "parents": "4073fa4317e60b72882742a3e7febf93a8b93cd7",
+        "title": "handoff: receive Codex Gate A fault matrix for independent review",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_CODEX_P0_HYBRID_FAULT_MATRIX_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546745352:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Fault matrix accepted for independent review only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 726,
+        "index_line": 9,
+        "sha": "2f6c134f1202c6e22943638379be4e3435ecded0",
+        "utc": "2026-09-21T00:10:30Z",
+        "parents": "e5c4c720e758cd8ab3f0e04faf541b26e204be16",
+        "title": "astra: dispatch independent P0 hybrid fault-matrix review",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_MISSION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546829606:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Independent matrix mission dispatch.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 727,
+        "index_line": 10,
+        "sha": "5f9c06490b55df4ac9e6989f0a9920dccb8f44bb",
+        "utc": "2026-09-21T00:12:46Z",
+        "parents": "aca33c8700d31e1ca4154fe8603ddcf4b33163b3",
+        "title": "governance: bind hybrid P0 pre-promotion evidence",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_P0_PRE_PROMOTION_EVIDENCE_BINDER_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546960485:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind evidence, candidate only, P14D remains frozen.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 728,
+        "index_line": 11,
+        "sha": "be213ebdf3288aed141c21d4115d0c4466fb1023",
+        "utc": "2026-09-21T00:12:48Z",
+        "parents": "5f9c06490b55df4ac9e6989f0a9920dccb8f44bb",
+        "title": "governance: prepare atomic hybrid P0 promotion transaction",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_P0_ATOMIC_PROMOTION_TRANSACTION_PLAN_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35546962122:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Atomic promotion plan prepared not executed.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 729,
+        "index_line": 12,
+        "sha": "028b3090769b08aaa3f80db1a4ece2ca93e8471e",
+        "utc": "2026-09-21T00:13:55Z",
+        "parents": "be213ebdf3288aed141c21d4115d0c4466fb1023",
+        "title": "governance: bind exact V4 verification tree digest",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_P0_PRE_PROMOTION_EVIDENCE_BINDER_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547027527:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind exact input-tree digest from historical CI artifact, bytes not independently recovered here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 730,
+        "index_line": 13,
+        "sha": "6d3b2799e6e208a7d6559c9caa545f77aff78797",
+        "utc": "2026-09-21T00:13:57Z",
+        "parents": "028b3090769b08aaa3f80db1a4ece2ca93e8471e",
+        "title": "governance: close exact V4 repository lineage binding",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547029273:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Checklist records repository lineage closure.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 731,
+        "index_line": 14,
+        "sha": "920178eb7065e2d39fecf5ae85a8380b7b84b470",
+        "utc": "2026-09-21T00:16:22Z",
+        "parents": "6d3b2799e6e208a7d6559c9caa545f77aff78797",
+        "title": "governance: prepare V4 Gate B entrance contract candidate",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547176628:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Prepare target entrance contract candidate.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 732,
+        "index_line": 15,
+        "sha": "e454630b7910971e93bf9216d3d9bf56886a2179",
+        "utc": "2026-09-21T00:16:24Z",
+        "parents": "920178eb7065e2d39fecf5ae85a8380b7b84b470",
+        "title": "governance: prepare Gate B to Gate C runbook candidate",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547177754:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Prepare runbook candidate, not executable qualifying authority.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 733,
+        "index_line": 16,
+        "sha": "d1de7a8b045aeef90c19a6cad55cbea9fe49637b",
+        "utc": "2026-09-21T00:16:27Z",
+        "parents": "e454630b7910971e93bf9216d3d9bf56886a2179",
+        "title": "governance: prepare t0 precommit template candidate",
+        "refs": "code project",
+        "paths": [
+          "governance/P0_T0_PRECOMMIT_TEMPLATE_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547180482:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Prospective t0 template candidate.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 734,
+        "index_line": 17,
+        "sha": "c1ebe251b89e6895f0b42eb62d734603c9db1819",
+        "utc": "2026-09-21T00:16:37Z",
+        "parents": "d1de7a8b045aeef90c19a6cad55cbea9fe49637b",
+        "title": "handoff: record prepared Gate B and t0 operator pack",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547191077:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Record B/t0 pack, not activation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 735,
+        "index_line": 18,
+        "sha": "d299fdc6224e5f0105fda906f9f7cf6bef3c467d",
+        "utc": "2026-09-21T00:17:58Z",
+        "parents": "2f6c134f1202c6e22943638379be4e3435ecded0",
+        "title": "astra: add independent hybrid fault-matrix probe",
+        "refs": "project",
+        "paths": [
+          "audit/astra_p0_hybrid_fault_matrix_independent_probe.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547263892:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Independent probe code added, no new execution here.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 736,
+        "index_line": 19,
+        "sha": "e774374861a9e2a20cdf6342a2fe1765770fe608",
+        "utc": "2026-09-21T00:18:08Z",
+        "parents": "d299fdc6224e5f0105fda906f9f7cf6bef3c467d",
+        "title": "astra: add hybrid fault-matrix independent CI",
+        "refs": "project",
+        "paths": [
+          ".github/workflows/astra-p0-hybrid-fault-matrix-independent-review.yml"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547273657:success:1|35547273728:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Independent CI workflow added.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 737,
+        "index_line": 20,
+        "sha": "240385c799a7120ceaaeecd4ee781f14974b16a4",
+        "utc": "2026-09-21T00:18:17Z",
+        "parents": "c1ebe251b89e6895f0b42eb62d734603c9db1819",
+        "title": "governance: red-team Gate B and t0 operator pack",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_GATE_B_T0_OPERATOR_PACK_ADVERSARIAL_REVIEW_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547281833:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Adversarial review identifies host time/evidence/network and resource risks.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 738,
+        "index_line": 21,
+        "sha": "13543f2450b98a1d8439c73599550b6b569562fc",
+        "utc": "2026-09-21T00:18:52Z",
+        "parents": "240385c799a7120ceaaeecd4ee781f14974b16a4",
+        "title": "governance: harden Gate B contract with time, evidence, network, resource and rerun controls",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547311736:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind run identity, evidence retention, NTP, network and rerun controls.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 739,
+        "index_line": 22,
+        "sha": "0a6d0347d81577e609b9bafcef85a22a66ada5ca",
+        "utc": "2026-09-21T00:18:55Z",
+        "parents": "13543f2450b98a1d8439c73599550b6b569562fc",
+        "title": "governance: harden Gate B runbook execution semantics",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547313521:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Explicit activation gate, terminal failure and phase sequencing.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 740,
+        "index_line": 23,
+        "sha": "89865d65fba7490624ddd576459957b52cd421fb",
+        "utc": "2026-09-21T00:18:57Z",
+        "parents": "0a6d0347d81577e609b9bafcef85a22a66ada5ca",
+        "title": "governance: harden t0 precommit anti-replay and time binding",
+        "refs": "code project",
+        "paths": [
+          "governance/P0_T0_PRECOMMIT_TEMPLATE_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547316071:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind t0 to activation and final Gate B evidence.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 741,
+        "index_line": 24,
+        "sha": "7de0df2eea1d72f78a91f9d042ed924c30a81967",
+        "utc": "2026-09-21T00:19:24Z",
+        "parents": "89865d65fba7490624ddd576459957b52cd421fb",
+        "title": "governance: refresh current frontier after V4 PASS and operator-pack hardening",
+        "refs": "code project",
+        "paths": [
+          "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547339021:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Refresh current frontier, V4 PASS separate from B.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 742,
+        "index_line": 25,
+        "sha": "b0ef6ca3c7259e931a1d32e66aa862b3f0c0ca59",
+        "utc": "2026-09-21T00:19:54Z",
+        "parents": "7de0df2eea1d72f78a91f9d042ed924c30a81967",
+        "title": "governance: add explicit Blue Gate B activation boundary",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_GATE_B_ACTIVATION_TEMPLATE_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547362453:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Activation artifact required before mutation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 743,
+        "index_line": 26,
+        "sha": "e1262346546b900ab48fdc5d9b1bbd8146dea82d",
+        "utc": "2026-09-21T00:19:56Z",
+        "parents": "b0ef6ca3c7259e931a1d32e66aa862b3f0c0ca59",
+        "title": "governance: add machine-checkable Gate B evidence schema candidate",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_CANDIDATE_2026-09-21.json"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547364362:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Machine-readable evidence schema candidate.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 744,
+        "index_line": 27,
+        "sha": "f60477b1af57720f6ea321ce3f4562c6a4e9af34",
+        "utc": "2026-09-21T00:19:56Z",
+        "parents": "e774374861a9e2a20cdf6342a2fe1765770fe608",
+        "title": "astra: checkpoint independent hybrid fault-matrix review",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_CHECKPOINT_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547363867:success:1|35547363902:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Independent audit checkpoint, not final decision.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 745,
+        "index_line": 28,
+        "sha": "f84bc6abae8e369bcf1adf884ac93506aea02e3d",
+        "utc": "2026-09-21T00:20:13Z",
+        "parents": "e1262346546b900ab48fdc5d9b1bbd8146dea82d",
+        "title": "governance: bind Gate B activation template and evidence schema",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547381243:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind contract to activation and schema.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 746,
+        "index_line": 29,
+        "sha": "6cd75deded97d130a033f66b62f255bb435dc214",
+        "utc": "2026-09-21T00:20:17Z",
+        "parents": "f84bc6abae8e369bcf1adf884ac93506aea02e3d",
+        "title": "governance: require activation artifact and schema validation in runbook",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547385676:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Runbook mandates references and machine validation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 747,
+        "index_line": 30,
+        "sha": "0ea978ef9d4f1b7a4e8438d9b5f7e176208d84de",
+        "utc": "2026-09-21T00:20:23Z",
+        "parents": "6cd75deded97d130a033f66b62f255bb435dc214",
+        "title": "handoff: record adversarial Gate B operator-pack hardening",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547392121:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Record operator pack hardening.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 748,
+        "index_line": 31,
+        "sha": "398b76d2f739df7d7dd47ccda909a0b8ea2a7e85",
+        "utc": "2026-09-21T00:20:24Z",
+        "parents": "f60477b1af57720f6ea321ce3f4562c6a4e9af34",
+        "title": "astra: hash repeated fault-matrix generations",
+        "refs": "project",
+        "paths": [
+          "audit/astra_p0_hybrid_fault_matrix_independent_probe.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547393152:success:1|35547393153:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Hash repeated generations; not cross-interpreter reproducibility.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 749,
+        "index_line": 32,
+        "sha": "9d7caeeac321b4afd443b62ed80b92dc39fa1e1d",
+        "utc": "2026-09-21T00:21:09Z",
+        "parents": "0ea978ef9d4f1b7a4e8438d9b5f7e176208d84de",
+        "title": "governance: harden Gate B evidence schema pass semantics",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_CANDIDATE_2026-09-21.json"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547429445:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Strengthen PASS schema semantics; subsequent counterexample still possible.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 750,
+        "index_line": 33,
+        "sha": "3e19e58d421ec8afb1d6d8cea25998df4768d128",
+        "utc": "2026-09-21T00:21:23Z",
+        "parents": "398b76d2f739df7d7dd47ccda909a0b8ea2a7e85",
+        "title": "astra: add independent fault-matrix falsifiers",
+        "refs": "project",
+        "paths": [
+          "tests/test_astra_fault_matrix_independent.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547441979:failure:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Add audit-only tests; archived failure, not production defect by itself.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 751,
+        "index_line": 34,
+        "sha": "441d4ecc3996bc3c948d556a0cdb9404a575dbe5",
+        "utc": "2026-09-21T00:22:00Z",
+        "parents": "3e19e58d421ec8afb1d6d8cea25998df4768d128",
+        "title": "astra: finalize independent hybrid fault-matrix review",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547471502:success:1|35547471524:failure:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Provisional independent PASS subsequently superseded.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 752,
+        "index_line": 35,
+        "sha": "e9781c20a015bc51e734b352df6661017d6cd75f",
+        "utc": "2026-09-21T00:22:02Z",
+        "parents": "9d7caeeac321b4afd443b62ed80b92dc39fa1e1d",
+        "title": "governance: prepare immutable V4 release materialization candidate",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_V4_RELEASE_MATERIALIZATION_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547473213:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Immutable release materialization candidate, exact candidate.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 753,
+        "index_line": 36,
+        "sha": "8684ef5a58c06cf042a07d93c82d6f43175c02f5",
+        "utc": "2026-09-21T00:22:05Z",
+        "parents": "e9781c20a015bc51e734b352df6661017d6cd75f",
+        "title": "governance: bind Gate B contract to V4 release materialization candidate",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547475892:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind entrance B1 to exact release.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 754,
+        "index_line": 37,
+        "sha": "2022fbe9605b40383cd13a26fa67cd3b9d415965",
+        "utc": "2026-09-21T00:22:08Z",
+        "parents": "8684ef5a58c06cf042a07d93c82d6f43175c02f5",
+        "title": "governance: add release materialization phase to Gate B runbook",
+        "refs": "code project",
+        "paths": [
+          "governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_CANDIDATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547478627:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Add materialization phase, no deployment.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 755,
+        "index_line": 38,
+        "sha": "164d45b166dac7ce1b9b458aa0a96875fb8b36dd",
+        "utc": "2026-09-21T00:22:42Z",
+        "parents": "2022fbe9605b40383cd13a26fa67cd3b9d415965",
+        "title": "handoff: prepare Blue reception of final Astra fault-matrix audit",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_ASTRA_HYBRID_FAULT_MATRIX_FINAL_RECEPTION_PREPARED_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547510156:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Stage reception pending exact-head CI.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 756,
+        "index_line": 39,
+        "sha": "bf09f4f1a6aa8317096f2712e3da163ef56d7843",
+        "utc": "2026-09-21T00:22:45Z",
+        "parents": "164d45b166dac7ce1b9b458aa0a96875fb8b36dd",
+        "title": "governance: stage final Astra fault-matrix reception pending exact-head CI",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547512359:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Keep checklist open pending CI.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 757,
+        "index_line": 40,
+        "sha": "4e31708a57f8bfc9c6752dbc2dd4af0415371620",
+        "utc": "2026-09-21T00:23:01Z",
+        "parents": "441d4ecc3996bc3c948d556a0cdb9404a575dbe5",
+        "title": "astra: remove concurrent audit test from production test discovery",
+        "refs": "project",
+        "paths": [
+          "tests/test_astra_fault_matrix_independent.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547525436:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Remove temporary concurrent test from ordinary discovery.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 758,
+        "index_line": 41,
+        "sha": "442d7b59151ee0815bafe603e058f34e9a318e71",
+        "utc": "2026-09-21T00:23:04Z",
+        "parents": "bf09f4f1a6aa8317096f2712e3da163ef56d7843",
+        "title": "handoff: persist latest Gate B hardening and Astra matrix handoff state",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547527982:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Master mirrors provisional PASS, later superseded.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 759,
+        "index_line": 42,
+        "sha": "f3dbe5062100fbbc86c7a98097152a5d5820d1ec",
+        "utc": "2026-09-21T00:23:24Z",
+        "parents": "4e31708a57f8bfc9c6752dbc2dd4af0415371620",
+        "title": "astra: reconcile final handoff parent lineage",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547545371:success:1|35547545377:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Reconcile final audit lineage.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 760,
+        "index_line": 43,
+        "sha": "0ce04f79e260c907f5be569e0fcb9c1f0390a41d",
+        "utc": "2026-09-21T00:23:29Z",
+        "parents": "f3dbe5062100fbbc86c7a98097152a5d5820d1ec",
+        "title": "astra: record concurrent audit-test cleanup in final handoff",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547550862:success:1|35547550875:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Record concurrent audit-test cleanup; test oracle issue, not production defect.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 761,
+        "index_line": 44,
+        "sha": "b9c8afefe296b6c6c7c8d8a9c6b929e4902ccf62",
+        "utc": "2026-09-21T00:25:05Z",
+        "parents": "0ce04f79e260c907f5be569e0fcb9c1f0390a41d",
+        "title": "astra: add independent hybrid fault-matrix falsifiers",
+        "refs": "project",
+        "paths": [
+          "tests/test_astra_p0_hybrid_fault_matrix_independent_review.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547635947:failure:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Add independent falsifiers including restart-burst mutation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 762,
+        "index_line": 45,
+        "sha": "44a5ad6ae4cddd36ddfdac00cb356a0e208c350c",
+        "utc": "2026-09-21T00:26:04Z",
+        "parents": "b9c8afefe296b6c6c7c8d8a9c6b929e4902ccf62",
+        "title": "astra: checkpoint hybrid fault-matrix independent review",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_CHECKPOINT_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547689612:failure:1|35547689641:success:1|35547729076:failure:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Checkpoint independent review, archive mixed outcomes.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 763,
+        "index_line": 46,
+        "sha": "31b31c468406d46ef2256d459e6b9fc4c4cf7a93",
+        "utc": "2026-09-21T00:27:09Z",
+        "parents": "44a5ad6ae4cddd36ddfdac00cb356a0e208c350c",
+        "title": "astra: keep missing-proof falsifier out of production test discovery",
+        "refs": "project",
+        "paths": [
+          "tests/test_astra_p0_hybrid_fault_matrix_independent_review.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547745785:success:1|35547747598:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Remove temporary audit-only test from ordinary discovery; historical evidence preserved.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 764,
+        "index_line": 47,
+        "sha": "aaa3571ab0ff0f98b45edf56689933294c5688e5",
+        "utc": "2026-09-21T00:27:42Z",
+        "parents": "31b31c468406d46ef2256d459e6b9fc4c4cf7a93",
+        "title": "astra: block fault matrix on restart-burst missing proof",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547771750:success:1|35547771823:success:1|35547774002:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Final audit BLOCKED_MISSING_PROOF: circular oracle accepts 5→4; no production defect reproduced.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 765,
+        "index_line": 48,
+        "sha": "1ec9c6cf233a639f7fa18a7d0123de1dbf61b69b",
+        "utc": "2026-09-21T00:30:14Z",
+        "parents": "aaa3571ab0ff0f98b45edf56689933294c5688e5",
+        "title": "astra: refresh proof inventory for audit-only tests",
+        "refs": "project",
+        "paths": [
+          "STATE.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547903415:failure:1|35547906622:failure:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Inventory changes 423→428; not pass count.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 766,
+        "index_line": 49,
+        "sha": "228e050212f274ce667bcdc4ddeb6c06def24e14",
+        "utc": "2026-09-21T00:31:19Z",
+        "parents": "1ec9c6cf233a639f7fa18a7d0123de1dbf61b69b",
+        "title": "astra: restore canonical proof inventory after audit-test cleanup",
+        "refs": "project",
+        "paths": [
+          "STATE.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547964144:success:1|35547967270:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Restore 423 inventory.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 767,
+        "index_line": 50,
+        "sha": "5c97b181ccafbb3b6a8139748e3fb31c0a8578c9",
+        "utc": "2026-09-21T00:31:31Z",
+        "parents": "228e050212f274ce667bcdc4ddeb6c06def24e14",
+        "title": "astra: revert stale audit proof inventory",
+        "refs": "project",
+        "paths": [],
+        "raw_index_present": true,
+        "archive_runs": "35547974907:success:1|35547977217:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Empty commit: parent tree identical; no new file change.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 768,
+        "index_line": 51,
+        "sha": "d0a6c2b613e4ad56b36ec3c10fbdcec12ac58fb3",
+        "utc": "2026-09-21T00:31:54Z",
+        "parents": "5c97b181ccafbb3b6a8139748e3fb31c0a8578c9",
+        "title": "astra: finalize missing-proof handoff after audit cleanup",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35547994136:success:1|35547994148:success:1|35547997254:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Finalize proof-inventory cleanup.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 769,
+        "index_line": 52,
+        "sha": "c6be804e99e409ab36a455f09ea2fccbe3d88252",
+        "utc": "2026-09-21T00:32:21Z",
+        "parents": "d0a6c2b613e4ad56b36ec3c10fbdcec12ac58fb3",
+        "title": "astra: make independent review CI verify exact PR head",
+        "refs": "project",
+        "paths": [
+          ".github/workflows/astra-p0-hybrid-fault-matrix-independent-review.yml"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548017120:success:1|35548017212:success:1|35548019780:success:1|35548019803:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Bind independent PR CI to exact HEAD.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 770,
+        "index_line": 53,
+        "sha": "7d7bf6a27e4560951ec0fad58b69a99edf091a4b",
+        "utc": "2026-09-21T00:36:10Z",
+        "parents": "442d7b59151ee0815bafe603e058f34e9a318e71",
+        "title": "governance: specify restart-burst proof-only repair",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_RESTART_BURST_PROOF_REPAIR_SPEC_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548222792:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Blue authorizes proof-only repair, no production mutation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 771,
+        "index_line": 54,
+        "sha": "6f0ca1d858d6937dc8199cc1690dce049ddb79a6",
+        "utc": "2026-09-21T00:36:14Z",
+        "parents": "e5c4c720e758cd8ab3f0e04faf541b26e204be16",
+        "title": "builder: dispatch restart-burst proof-only repair",
+        "refs": "project",
+        "paths": [
+          "handoff/BUILDER_CODEX_P0_RESTART_BURST_PROOF_REPAIR_MISSION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548226273:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Dispatch bounded Builder repair.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 772,
+        "index_line": 55,
+        "sha": "7e4a706a65002e7a1d3fff1266c012e269d53a8f",
+        "utc": "2026-09-21T00:36:30Z",
+        "parents": "7d7bf6a27e4560951ec0fad58b69a99edf091a4b",
+        "title": "handoff: route restart-burst proof-only repair",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548238921:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Master records proof blocker.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 773,
+        "index_line": 56,
+        "sha": "4272b8bbae80f50e68af75c6985e11e8b223e9a1",
+        "utc": "2026-09-21T00:43:26Z",
+        "parents": "7e4a706a65002e7a1d3fff1266c012e269d53a8f",
+        "title": "governance: reflect final Astra fault-matrix block",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548594380:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Checklist reopens required evidence.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 774,
+        "index_line": 57,
+        "sha": "b8bc501c6db032a28edf5bc41ff882356763f448",
+        "utc": "2026-09-21T00:43:48Z",
+        "parents": "4272b8bbae80f50e68af75c6985e11e8b223e9a1",
+        "title": "governance: prepare targeted Astra restart-burst recheck",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_ASTRA_RESTART_BURST_TARGETED_RECHECK_SPEC_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548614690:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Targeted independent recheck spec.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 775,
+        "index_line": 58,
+        "sha": "119c6c833d6a6fa3475443b775a0397ddc78d119",
+        "utc": "2026-09-21T00:44:07Z",
+        "parents": "b8bc501c6db032a28edf5bc41ff882356763f448",
+        "title": "governance: prepare hybrid promotion final consistency precheck",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_PROMOTION_FINAL_CONSISTENCY_PRECHECK_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548629580:success:1",
+        "evidence_tier": "INDIVIDUAL_DIFF_EXCERPT",
+        "observed": "Final consistency precheck remains false.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 776,
+        "index_line": 59,
+        "sha": "c6e8d2b7b2000f190d34c4bd85cd4ef042fcd538",
+        "utc": "2026-09-21T00:48:02Z",
+        "parents": "119c6c833d6a6fa3475443b775a0397ddc78d119",
+        "title": "governance: refresh branch authority registry for hybrid frontier",
+        "refs": "code project",
+        "paths": [
+          "governance/BRANCH_AUTHORITY_REGISTRY_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548834174:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Registry records parallel authority; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 777,
+        "index_line": 60,
+        "sha": "8bf0d432a169f072097baa524845407eca92d1fe",
+        "utc": "2026-09-21T00:48:04Z",
+        "parents": "c6e8d2b7b2000f190d34c4bd85cd4ef042fcd538",
+        "title": "governance: audit context and repository hygiene on current frontier",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_REPOSITORY_HYGIENE_AUDIT_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548835719:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Context/hygiene audit records routing; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 778,
+        "index_line": 61,
+        "sha": "4881b8f30715bd6d9a06b72a66496a48c5ee40d3",
+        "utc": "2026-09-21T00:48:16Z",
+        "parents": "8bf0d432a169f072097baa524845407eca92d1fe",
+        "title": "handoff: establish current context reacquisition checkpoint",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_CONTEXT_REACQUISITION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548847294:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Context reacquisition handoff; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 779,
+        "index_line": 62,
+        "sha": "42bf27d8ec6ba7544d7ea201069070574d3613af",
+        "utc": "2026-09-21T00:48:34Z",
+        "parents": "4881b8f30715bd6d9a06b72a66496a48c5ee40d3",
+        "title": "docs: refresh current restart surface",
+        "refs": "code project",
+        "paths": [
+          "README.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548862755:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Refresh README routing; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 780,
+        "index_line": 63,
+        "sha": "35ba34162a22a08713c8484f88cf630035a47902",
+        "utc": "2026-09-21T00:48:37Z",
+        "parents": "42bf27d8ec6ba7544d7ea201069070574d3613af",
+        "title": "docs: route agents through 2026-09-21 context authority",
+        "refs": "code project",
+        "paths": [
+          "AGENTS.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548864694:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Route agents through current governance; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 781,
+        "index_line": 64,
+        "sha": "a3c3ba3b3077a1d8135597814fe8c3e3c27d56da",
+        "utc": "2026-09-21T00:48:39Z",
+        "parents": "35ba34162a22a08713c8484f88cf630035a47902",
+        "title": "docs: refresh current mission router",
+        "refs": "code project",
+        "paths": [
+          "NEXT_BUILD_MISSION.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548866355:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Refresh mission router; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 782,
+        "index_line": 65,
+        "sha": "cecc3fc077ebff5f21e00134e9d8cabf8d167e98",
+        "utc": "2026-09-21T00:48:59Z",
+        "parents": "a3c3ba3b3077a1d8135597814fe8c3e3c27d56da",
+        "title": "governance: refresh current routing after context hygiene audit",
+        "refs": "code project",
+        "paths": [
+          "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548881071:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Update active routing; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 783,
+        "index_line": 66,
+        "sha": "7aad4d12a60a155636e714ae92a228e7173f32f3",
+        "utc": "2026-09-21T00:49:02Z",
+        "parents": "cecc3fc077ebff5f21e00134e9d8cabf8d167e98",
+        "title": "handoff: record current context and hygiene reacquisition",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548883437:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Record context reacquisition; grouped evidence only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 784,
+        "index_line": 67,
+        "sha": "d14000d21a7b9b843fc473c6c758e57133604e06",
+        "utc": "2026-09-21T00:49:30Z",
+        "parents": "7aad4d12a60a155636e714ae92a228e7173f32f3",
+        "title": "handoff: mark provisional Astra PASS as superseded",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35548909106:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Provisional PASS superseded by final BLOCK.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 785,
+        "index_line": 68,
+        "sha": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+        "utc": "2026-09-21T00:51:29Z",
+        "parents": "6f0ca1d858d6937dc8199cc1690dce049ddb79a6",
+        "title": "Repair restart burst proof oracle",
+        "refs": "project",
+        "paths": [
+          "handoff/BUILDER_CODEX_P0_RESTART_BURST_PROOF_REPAIR_2026-09-21.md",
+          "tools/p0_qualification/evidence/gate_a/fault_matrix.json",
+          "tools/p0_qualification/gate_a/fault_matrix.py"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549017908:success:1|35549509130:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Proof-only repair fixes independently fixed value 5; 3 mutation controls; no production changes.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 786,
+        "index_line": 69,
+        "sha": "33c1e1bc560ea5bb94ac79cc88ceb2e56ec2ab63",
+        "utc": "2026-09-21T00:57:38Z",
+        "parents": "d14000d21a7b9b843fc473c6c758e57133604e06",
+        "title": "handoff: receive restart-burst proof repair pending CI",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_RESTART_BURST_PROOF_REPAIR_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549329539:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Receive Builder proof repair pending CI.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 787,
+        "index_line": 70,
+        "sha": "6a2e7e39daad86450c62ffa1b93c77fae1f0289e",
+        "utc": "2026-09-21T00:58:03Z",
+        "parents": "33c1e1bc560ea5bb94ac79cc88ceb2e56ec2ab63",
+        "title": "governance: record restart-burst Builder delivery pending CI",
+        "refs": "code project",
+        "paths": [
+          "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549351797:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Governance reflects pending delivery.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 788,
+        "index_line": 71,
+        "sha": "7799b3364c4b6c1775db9b6fdbd24a459881b70f",
+        "utc": "2026-09-21T00:58:07Z",
+        "parents": "6a2e7e39daad86450c62ffa1b93c77fae1f0289e",
+        "title": "handoff: record restart-burst Builder delivery pending CI",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549355634:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Master mirrors pending delivery.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 789,
+        "index_line": 72,
+        "sha": "f8dc533c653174b2b95b8bf3b564d1573c01cf0d",
+        "utc": "2026-09-21T00:58:33Z",
+        "parents": "7799b3364c4b6c1775db9b6fdbd24a459881b70f",
+        "title": "governance: bind targeted Astra recheck to Builder delivery",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_ASTRA_RESTART_BURST_TARGETED_RECHECK_SPEC_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549378005:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Bind targeted recheck to exact Builder.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 790,
+        "index_line": 73,
+        "sha": "0d5299c59d0add44f65377cde1b5322e9e30edfc",
+        "utc": "2026-09-21T00:59:15Z",
+        "parents": "f8dc533c653174b2b95b8bf3b564d1573c01cf0d",
+        "title": "handoff: add independent restart-burst artifact recount",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_RESTART_BURST_PROOF_REPAIR_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549412382:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Recount historical artifact rows; not independent rerun.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 791,
+        "index_line": 74,
+        "sha": "c8934149ecfabde198c332f1674213aa33b6abb0",
+        "utc": "2026-09-21T01:00:55Z",
+        "parents": "0d5299c59d0add44f65377cde1b5322e9e30edfc",
+        "title": "governance: allow reversible Astra prestaging before Builder CI",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_ASTRA_RESTART_BURST_TARGETED_RECHECK_SPEC_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549506882:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Allow reversible prestaging before CI, not promotion.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 792,
+        "index_line": 75,
+        "sha": "b922a108ddf906ff9a2a0c6f3c9800b76b754631",
+        "utc": "2026-09-21T01:00:59Z",
+        "parents": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+        "title": "astra: prestage targeted restart-burst proof recheck",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_RESTART_BURST_PROOF_RECHECK_MISSION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549511035:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Dispatch conditional Astra prestage.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 793,
+        "index_line": 76,
+        "sha": "643f24218284c5335b0eb7e8b143bb64f142d3a6",
+        "utc": "2026-09-21T01:01:16Z",
+        "parents": "c8934149ecfabde198c332f1674213aa33b6abb0",
+        "title": "governance: record conditional Astra prestage",
+        "refs": "code project",
+        "paths": [
+          "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549527784:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Governance records conditional prestage.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 794,
+        "index_line": 77,
+        "sha": "ccb8708686fc5ee273b60cf6737a1d607b66d6ff",
+        "utc": "2026-09-21T01:01:19Z",
+        "parents": "643f24218284c5335b0eb7e8b143bb64f142d3a6",
+        "title": "handoff: record conditional Astra prestage",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549530578:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Master mirrors prestage.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 795,
+        "index_line": 78,
+        "sha": "7d42b11fb391a6a88257a2109d38d240119085ba",
+        "utc": "2026-09-21T01:03:44Z",
+        "parents": "ccb8708686fc5ee273b60cf6737a1d607b66d6ff",
+        "title": "governance: harden Astra recheck provenance and CI semantics",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_ASTRA_RESTART_BURST_TARGETED_RECHECK_SPEC_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549656541:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Harden recheck exact provenance and CI scope.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 796,
+        "index_line": 79,
+        "sha": "232c7b871fa25f8746bddcf4fc1566072147c00d",
+        "utc": "2026-09-21T01:03:47Z",
+        "parents": "7d42b11fb391a6a88257a2109d38d240119085ba",
+        "title": "handoff: harden restart-burst reception provenance and CI roles",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_RESTART_BURST_PROOF_REPAIR_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549659138:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Reception binds CI role.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 797,
+        "index_line": 80,
+        "sha": "5f9b65d61d69ca32ddfab117502f264e2a72b2d8",
+        "utc": "2026-09-21T01:03:50Z",
+        "parents": "b922a108ddf906ff9a2a0c6f3c9800b76b754631",
+        "title": "astra: harden contract provenance and CI interpretation",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_RESTART_BURST_PROOF_RECHECK_MISSION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549662429:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Astra mission hardens provenance and CI interpretation.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 798,
+        "index_line": 81,
+        "sha": "9b06f83bd54f972855b97744c4ecbd18d93381f1",
+        "utc": "2026-09-21T01:05:40Z",
+        "parents": "232c7b871fa25f8746bddcf4fc1566072147c00d",
+        "title": "governance: bind V4 fingerprint and 2026 EDGAR calendar authority",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P0_FINGERPRINT_AND_SOURCE_CALENDAR_BINDING_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549762810:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Bind acquisition fingerprint and 2026 EDGAR calendar.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 799,
+        "index_line": 82,
+        "sha": "d88096d6d8ecda21cac4ba63064d46d1038238d0",
+        "utc": "2026-09-21T01:05:53Z",
+        "parents": "9b06f83bd54f972855b97744c4ecbd18d93381f1",
+        "title": "governance: close fingerprint and calendar binding checklist items",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549773325:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Close corresponding checklist items.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 800,
+        "index_line": 83,
+        "sha": "7fdf4f8633403b0fc01f688c0e48577909a46a68",
+        "utc": "2026-09-21T01:06:11Z",
+        "parents": "d88096d6d8ecda21cac4ba63064d46d1038238d0",
+        "title": "governance: close prepared surveillance and reopen semantics",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549789866:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Close prepared surveillance/reopen semantics, no service active.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 801,
+        "index_line": 84,
+        "sha": "3c2ab3e0c9c30aa6c3dcbc269ea22e0aee5396d9",
+        "utc": "2026-09-21T01:07:03Z",
+        "parents": "7fdf4f8633403b0fc01f688c0e48577909a46a68",
+        "title": "governance: make hybrid promotion cover complete Gate B authority pack",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_P0_ATOMIC_PROMOTION_TRANSACTION_PLAN_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549836507:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Atomic plan covers full B authority pack.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 802,
+        "index_line": 85,
+        "sha": "a7e6fccc95c18478e1000f409d4f9808222e5653",
+        "utc": "2026-09-21T01:07:54Z",
+        "parents": "3c2ab3e0c9c30aa6c3dcbc269ea22e0aee5396d9",
+        "title": "governance: prepare atomic hybrid promotion dry run",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_PROMOTION_ATOMIC_DRY_RUN_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35549879434:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Prepare dry run, not promotion.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 803,
+        "index_line": 86,
+        "sha": "d1f2cedc5ce0d5d6e1f840649042d75539d97835",
+        "utc": "2026-09-21T01:15:30Z",
+        "parents": "a7e6fccc95c18478e1000f409d4f9808222e5653",
+        "title": "governance: reconcile hybrid method against 19-row fault matrix",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_PROPERTY_COVERAGE_RECONCILIATION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35550316422:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Reconcile hybrid method against 19-row matrix.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 804,
+        "index_line": 87,
+        "sha": "721b40a97a1e617b9383c66ae3d2238b35c109d8",
+        "utc": "2026-09-21T01:15:43Z",
+        "parents": "d1f2cedc5ce0d5d6e1f840649042d75539d97835",
+        "title": "governance: close independent hybrid promotion prep items",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35550328240:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Close independent preparation items, not final gate.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 805,
+        "index_line": 88,
+        "sha": "eadff1c1fe896ead82029483b0bee50d0201b0aa",
+        "utc": "2026-09-21T01:16:12Z",
+        "parents": "721b40a97a1e617b9383c66ae3d2238b35c109d8",
+        "title": "handoff: prepare final Astra restart-burst reception template",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_ASTRA_RESTART_BURST_FINAL_RECEPTION_TEMPLATE_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35550356842:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Prepare final Astra reception template.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 806,
+        "index_line": 89,
+        "sha": "2ef82cbdb5df77dcf4188608c1448e9c1c22c59b",
+        "utc": "2026-09-21T01:16:16Z",
+        "parents": "eadff1c1fe896ead82029483b0bee50d0201b0aa",
+        "title": "governance: prepare non-authorizing Gate B activation presealing",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_GATE_B_ACTIVATION_PRESEAL_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35550360311:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Preseal B activation non-authorizing.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 807,
+        "index_line": 90,
+        "sha": "61facacdcdc499bd3e6680644c75c97fcff22656",
+        "utc": "2026-09-21T01:29:43Z",
+        "parents": "5f9b65d61d69ca32ddfab117502f264e2a72b2d8",
+        "title": "astra: pass targeted restart-burst proof recheck",
+        "refs": "project",
+        "paths": [
+          "handoff/ASTRA_P0_RESTART_BURST_PROOF_RECHECK_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35551073229:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Targeted Astra PASS with limitations; original production unchanged.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 808,
+        "index_line": 91,
+        "sha": "9bbb374c9d027cbf6d114f50e3a64f2699de9d93",
+        "utc": "2026-09-21T01:33:00Z",
+        "parents": "2ef82cbdb5df77dcf4188608c1448e9c1c22c59b",
+        "title": "handoff: receive Astra restart-burst PASS pending exact-head CI",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_ASTRA_RESTART_BURST_FINAL_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35551252644:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Receive targeted PASS pending exact-head CI.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 809,
+        "index_line": 92,
+        "sha": "72f0a65efd621b78c43d2095d2c5c90f500dda2b",
+        "utc": "2026-09-21T01:37:27Z",
+        "parents": "9bbb374c9d027cbf6d114f50e3a64f2699de9d93",
+        "title": "governance: organize post-Astra-green P0 closure phase",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_P0_POST_ASTRA_GREEN_EXECUTION_CONTROL_PLAN_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35551499822:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Post-green execution control plan.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 810,
+        "index_line": 93,
+        "sha": "6e7f8b3628120c4d44578bf96fefc3aabc8dfbb7",
+        "utc": "2026-09-21T01:37:58Z",
+        "parents": "72f0a65efd621b78c43d2095d2c5c90f500dda2b",
+        "title": "governance: prestage post-P0 vertical economic shadow loop",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_POST_P0_VERTICAL_SHADOW_LOOP_PRESTAGE_PLAN_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35551528010:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Prestage economic shadow loop, no integration.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 811,
+        "index_line": 94,
+        "sha": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+        "utc": "2026-09-21T01:41:35Z",
+        "parents": "6e7f8b3628120c4d44578bf96fefc3aabc8dfbb7",
+        "title": "governance: allocate work from pre-green through economic loop",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_WORK_ALLOCATION_PRE_GREEN_TO_ECONOMIC_LOOP_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35551720970:success:1|35551795440:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Allocate work to economic loop.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 812,
+        "index_line": 95,
+        "sha": "c4ad15e505a3c3554571bf0d8bed345a455baaac",
+        "utc": "2026-09-21T01:43:24Z",
+        "parents": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+        "title": "handoff: dispatch post-P0 vertical interface map mission",
+        "refs": "project",
+        "paths": [
+          "handoff/BUILDER_POST_P0_VERTICAL_INTERFACE_MAP_MISSION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35551820996:success:1",
+        "evidence_tier": "ARCHIVE_PATH_AND_TITLE_ONLY",
+        "observed": "Dispatch vertical interface map (archive path/title only; separate mission branch).",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 813,
+        "index_line": 96,
+        "sha": "8d40af1f2333474d8f26509b61cb257d96f8772d",
+        "utc": "2026-09-21T01:52:37Z",
+        "parents": "c4ad15e505a3c3554571bf0d8bed345a455baaac",
+        "title": "handoff: map post-P0 vertical interfaces",
+        "refs": "project",
+        "paths": [
+          "handoff/BUILDER_POST_P0_VERTICAL_INTERFACE_MAP_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35552306813:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Map existing economic vs Desk sizing and fill overlap; prefer existing fill engine, authority unresolved.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 814,
+        "index_line": 97,
+        "sha": "0f4d6227c129a53793fb186db6a618d2a453e3ee",
+        "utc": "2026-09-21T01:58:57Z",
+        "parents": "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+        "title": "handoff: finalize Astra restart-burst reception",
+        "refs": "code project",
+        "paths": [
+          "handoff/BLUE_ASTRA_RESTART_BURST_FINAL_RECEPTION_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35552635627:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Finalize independent restart-burst reception.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 815,
+        "index_line": 98,
+        "sha": "e89d5dc53d2ea77e91c99b08ab8a8aeb090e2878",
+        "utc": "2026-09-21T01:59:32Z",
+        "parents": "0f4d6227c129a53793fb186db6a618d2a453e3ee",
+        "title": "governance: finalize hybrid promotion consistency check",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_HYBRID_PROMOTION_FINAL_CONSISTENCY_PRECHECK_2026-09-21.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35552663082:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Consistency precheck PASS for atomic transaction only.",
+        "financial_impact": "UNKNOWN"
+      },
+      {
+        "ordinal": 816,
+        "index_line": 99,
+        "sha": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+        "utc": "2026-09-21T02:02:45Z",
+        "parents": "e89d5dc53d2ea77e91c99b08ab8a8aeb090e2878",
+        "title": "governance: atomically promote hybrid P0 qualification and Gate B authority pack",
+        "refs": "code project",
+        "paths": [
+          "governance/BLUE_GATE_B_ACTIVATION_TEMPLATE_2026-09-21.md",
+          "governance/BLUE_P14D_HYBRID_PROMOTION_CHECKLIST_2026-09-21.md",
+          "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "governance/P0_HYBRID_EVENT_BASED_QUALIFICATION_AMENDMENT_2026-09-21.md",
+          "governance/P0_T0_PRECOMMIT_TEMPLATE_2026-09-21.md",
+          "governance/TARGET_HOST_GATE_B_ENTRANCE_CONTRACT_2026-09-21.md",
+          "governance/TARGET_HOST_GATE_B_EVIDENCE_SCHEMA_2026-09-21.json",
+          "governance/TARGET_HOST_GATE_B_TO_GATE_C_RUNBOOK_2026-09-21.md",
+          "governance/TARGET_HOST_V4_RELEASE_MATERIALIZATION_2026-09-21.md",
+          "handoff/BLUE_MASTER_V2_STATE_2026-09-20.md"
+        ],
+        "raw_index_present": true,
+        "archive_runs": "35552847998:success:1",
+        "evidence_tier": "GROUP_NET_DIFF_PLUS_ARCHIVE_PATHS",
+        "observed": "Authoritative hybrid method promoted; fixed P14D superseded prospectively; Gate B not started, t0 absent.",
+        "financial_impact": "UNKNOWN"
+      }
+    ],
+    "next_sha": "25b3d08f19e716332cae7445ef57329c577f9e91",
+    "next_index": "02-20260921-20261010.csv",
+    "next_index_line": 100
+  },
+  "groups": [
+    {
+      "base": "fc90b579",
+      "head": "a7e6fccc",
+      "verified_compare_ahead": 59,
+      "behind": 0,
+      "net_files": 27,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "78c5dcc4264f22208224e1f778650df13baf71a2",
+        "8ddedf45f4657ccc731d701377198421d4b63fc5",
+        "6163edada69fcc4cfe8dc3e670429b072ad3cf5b",
+        "4073fa4317e60b72882742a3e7febf93a8b93cd7",
+        "aca33c8700d31e1ca4154fe8603ddcf4b33163b3",
+        "5f9c06490b55df4ac9e6989f0a9920dccb8f44bb",
+        "be213ebdf3288aed141c21d4115d0c4466fb1023",
+        "028b3090769b08aaa3f80db1a4ece2ca93e8471e",
+        "6d3b2799e6e208a7d6559c9caa545f77aff78797",
+        "920178eb7065e2d39fecf5ae85a8380b7b84b470",
+        "e454630b7910971e93bf9216d3d9bf56886a2179",
+        "d1de7a8b045aeef90c19a6cad55cbea9fe49637b",
+        "c1ebe251b89e6895f0b42eb62d734603c9db1819",
+        "240385c799a7120ceaaeecd4ee781f14974b16a4",
+        "13543f2450b98a1d8439c73599550b6b569562fc",
+        "0a6d0347d81577e609b9bafcef85a22a66ada5ca",
+        "89865d65fba7490624ddd576459957b52cd421fb",
+        "7de0df2eea1d72f78a91f9d042ed924c30a81967",
+        "b0ef6ca3c7259e931a1d32e66aa862b3f0c0ca59",
+        "e1262346546b900ab48fdc5d9b1bbd8146dea82d",
+        "f84bc6abae8e369bcf1adf884ac93506aea02e3d",
+        "6cd75deded97d130a033f66b62f255bb435dc214",
+        "0ea978ef9d4f1b7a4e8438d9b5f7e176208d84de",
+        "9d7caeeac321b4afd443b62ed80b92dc39fa1e1d",
+        "e9781c20a015bc51e734b352df6661017d6cd75f",
+        "8684ef5a58c06cf042a07d93c82d6f43175c02f5",
+        "2022fbe9605b40383cd13a26fa67cd3b9d415965",
+        "164d45b166dac7ce1b9b458aa0a96875fb8b36dd",
+        "bf09f4f1a6aa8317096f2712e3da163ef56d7843",
+        "442d7b59151ee0815bafe603e058f34e9a318e71",
+        "7d7bf6a27e4560951ec0fad58b69a99edf091a4b",
+        "7e4a706a65002e7a1d3fff1266c012e269d53a8f",
+        "4272b8bbae80f50e68af75c6985e11e8b223e9a1",
+        "b8bc501c6db032a28edf5bc41ff882356763f448",
+        "119c6c833d6a6fa3475443b775a0397ddc78d119",
+        "c6e8d2b7b2000f190d34c4bd85cd4ef042fcd538",
+        "8bf0d432a169f072097baa524845407eca92d1fe",
+        "4881b8f30715bd6d9a06b72a66496a48c5ee40d3",
+        "42bf27d8ec6ba7544d7ea201069070574d3613af",
+        "35ba34162a22a08713c8484f88cf630035a47902",
+        "a3c3ba3b3077a1d8135597814fe8c3e3c27d56da",
+        "cecc3fc077ebff5f21e00134e9d8cabf8d167e98",
+        "7aad4d12a60a155636e714ae92a228e7173f32f3",
+        "d14000d21a7b9b843fc473c6c758e57133604e06",
+        "33c1e1bc560ea5bb94ac79cc88ceb2e56ec2ab63",
+        "6a2e7e39daad86450c62ffa1b93c77fae1f0289e",
+        "7799b3364c4b6c1775db9b6fdbd24a459881b70f",
+        "f8dc533c653174b2b95b8bf3b564d1573c01cf0d",
+        "0d5299c59d0add44f65377cde1b5322e9e30edfc",
+        "c8934149ecfabde198c332f1674213aa33b6abb0",
+        "643f24218284c5335b0eb7e8b143bb64f142d3a6",
+        "ccb8708686fc5ee273b60cf6737a1d607b66d6ff",
+        "7d42b11fb391a6a88257a2109d38d240119085ba",
+        "232c7b871fa25f8746bddcf4fc1566072147c00d",
+        "9b06f83bd54f972855b97744c4ecbd18d93381f1",
+        "d88096d6d8ecda21cac4ba63064d46d1038238d0",
+        "7fdf4f8633403b0fc01f688c0e48577909a46a68",
+        "3c2ab3e0c9c30aa6c3dcbc269ea22e0aee5396d9",
+        "a7e6fccc95c18478e1000f409d4f9808222e5653"
+      ]
+    },
+    {
+      "base": "e5c4c720",
+      "head": "c6be804e",
+      "verified_compare_ahead": 19,
+      "behind": 0,
+      "net_files": 6,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "2f6c134f1202c6e22943638379be4e3435ecded0",
+        "d299fdc6224e5f0105fda906f9f7cf6bef3c467d",
+        "e774374861a9e2a20cdf6342a2fe1765770fe608",
+        "f60477b1af57720f6ea321ce3f4562c6a4e9af34",
+        "398b76d2f739df7d7dd47ccda909a0b8ea2a7e85",
+        "3e19e58d421ec8afb1d6d8cea25998df4768d128",
+        "441d4ecc3996bc3c948d556a0cdb9404a575dbe5",
+        "4e31708a57f8bfc9c6752dbc2dd4af0415371620",
+        "f3dbe5062100fbbc86c7a98097152a5d5820d1ec",
+        "0ce04f79e260c907f5be569e0fcb9c1f0390a41d",
+        "b9c8afefe296b6c6c7c8d8a9c6b929e4902ccf62",
+        "44a5ad6ae4cddd36ddfdac00cb356a0e208c350c",
+        "31b31c468406d46ef2256d459e6b9fc4c4cf7a93",
+        "aaa3571ab0ff0f98b45edf56689933294c5688e5",
+        "1ec9c6cf233a639f7fa18a7d0123de1dbf61b69b",
+        "228e050212f274ce667bcdc4ddeb6c06def24e14",
+        "5c97b181ccafbb3b6a8139748e3fb31c0a8578c9",
+        "d0a6c2b613e4ad56b36ec3c10fbdcec12ac58fb3",
+        "c6be804e99e409ab36a455f09ea2fccbe3d88252"
+      ]
+    },
+    {
+      "base": "e5c4c720",
+      "head": "565e4eb4",
+      "verified_compare_ahead": 2,
+      "behind": 0,
+      "net_files": 4,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "a4a3700b135ebce779de8e216fa9fa6fc5fcde47",
+        "565e4eb4c1240bbd23c00f2dc2c4e1d7aca7840b"
+      ]
+    },
+    {
+      "base": "e5c4c720",
+      "head": "1fa82a75",
+      "verified_compare_ahead": 2,
+      "behind": 0,
+      "net_files": 4,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "6f0ca1d858d6937dc8199cc1690dce049ddb79a6",
+        "1fa82a75485661bf9bbb3de10b925126397dfec5"
+      ]
+    },
+    {
+      "base": "1fa82a75",
+      "head": "5f9b65d6",
+      "verified_compare_ahead": 2,
+      "behind": 0,
+      "net_files": 1,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "b922a108ddf906ff9a2a0c6f3c9800b76b754631",
+        "5f9b65d61d69ca32ddfab117502f264e2a72b2d8"
+      ]
+    },
+    {
+      "base": "a7e6fccc",
+      "head": "4c855dca",
+      "verified_compare_ahead": 11,
+      "behind": 0,
+      "net_files": 18,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "d1f2cedc5ce0d5d6e1f840649042d75539d97835",
+        "721b40a97a1e617b9383c66ae3d2238b35c109d8",
+        "eadff1c1fe896ead82029483b0bee50d0201b0aa",
+        "2ef82cbdb5df77dcf4188608c1448e9c1c22c59b",
+        "9bbb374c9d027cbf6d114f50e3a64f2699de9d93",
+        "72f0a65efd621b78c43d2095d2c5c90f500dda2b",
+        "6e7f8b3628120c4d44578bf96fefc3aabc8dfbb7",
+        "cbf30c1bb38dd69c11fb64c523c3aec694116b9c",
+        "0f4d6227c129a53793fb186db6a618d2a453e3ee",
+        "e89d5dc53d2ea77e91c99b08ab8a8aeb090e2878",
+        "4c855dca152d237d2b8d86419ebc5e3a59acde42"
+      ]
+    },
+    {
+      "base": "5f9b65d6",
+      "head": "61facacd",
+      "verified_compare_ahead": 1,
+      "behind": 0,
+      "net_files": 1,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "61facacdcdc499bd3e6680644c75c97fcff22656"
+      ]
+    },
+    {
+      "base": "c4ad15e5",
+      "head": "8d40af1f",
+      "verified_compare_ahead": 1,
+      "behind": 0,
+      "net_files": 1,
+      "all_net_patches_returned": true,
+      "sha_members": [
+        "8d40af1f2333474d8f26509b61cb257d96f8772d"
+      ]
+    }
+  ],
+  "empty_commit": {
+    "sha": "5c97b181ccafbb3b6a8139748e3fb31c0a8578c9",
+    "tree": "389a969928689b056145567bc039f30b860d99cb",
+    "parent_tree": "389a969928689b056145567bc039f30b860d99cb",
+    "files": 0
+  },
+  "primary_evidence": [
+    {
+      "sha": "a4a3700b135ebce779de8e216fa9fa6fc5fcde47",
+      "path": "tools/p0_qualification/evidence/discrimination/known_bad_replay.json",
+      "blob": "b43bbd927837f65c15935414dcf9ea6b37445594",
+      "reported": "Known-bad v3 RED, frozen v4 GREEN, semantic drift detected both; not rerun here"
+    },
+    {
+      "sha": "aaa3571ab0ff0f98b45edf56689933294c5688e5",
+      "path": "handoff/ASTRA_P0_HYBRID_FAULT_MATRIX_INDEPENDENT_REVIEW_2026-09-21.md",
+      "blob": "dc7df4b98e5befed673221134d64e203609f5cb0",
+      "finding": "One missing proof: circular oracle stayed green on 5→4 mutation; 18 existing unique cited methods reported PASS; not production defect"
+    },
+    {
+      "sha": "1fa82a75485661bf9bbb3de10b925126397dfec5",
+      "path": "tools/p0_qualification/evidence/gate_a/fault_matrix.json",
+      "blob": "d5571c564801e71058af7258d9cd7b9b003ef669",
+      "finding": "19 rows, 15 existing, 4 new, zero missing claimed; fixed independent expected value 5, M1/M2/M3 red, production unchanged"
+    },
+    {
+      "sha": "61facacdcdc499bd3e6680644c75c97fcff22656",
+      "path": "handoff/ASTRA_P0_RESTART_BURST_PROOF_RECHECK_2026-09-21.md",
+      "blob": "85d989fa3b8d5c7c6bbf4ef0b70361fe608e2124",
+      "finding": "Targeted independent PASS reported; 18 unchanged rows; cross-interpreter and digest coverage limitations; no target host proof"
+    },
+    {
+      "sha": "4c855dca152d237d2b8d86419ebc5e3a59acde42",
+      "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+      "blob": "b763dc2bbea14fd56cbe8923f3f9faca24ad23b5",
+      "finding": "Hybrid promoted, fixed P14D superseded for future, Gate B not started, no t0. Earlier retained sections contain superseded status; read current authority."
+    }
+  ],
+  "method_challenge": "Net compare conceals add/remove audit test files and restored STATE.md; exact individual reads and archive path mapping retained for lines 33,40,44,46,48,49,50. No assertion that 97 net compare members individually reread. 8 compare requests cover 97 distinct SHA; previous 57 individual reads overlap, so 97/8 is request-level ratio only, not realized speedup. Additional evidence reads and archive reads not included.",
+  "decision_edges": [
+    [
+      "known-bad replay",
+      "proof sensitivity demonstrated in historical artifact"
+    ],
+    [
+      "provisional matrix PASS",
+      "5→4 mutation survives",
+      "BLOCKED_MISSING_PROOF",
+      "proof-only repair",
+      "targeted independent PASS",
+      "atomic hybrid promotion"
+    ],
+    [
+      "shadow loop preparation",
+      "existing Desk/Book fill reuse",
+      "sizing authority conflict",
+      "integration decision required"
+    ]
+  ],
+  "limits": "No new tests run, no host evidence, no realized gains. Archived CI status is historical, not job-level fresh verification. Group-only rows require individual followup when net comparison cannot resolve material intermediate changes. One mission dispatch remains archive-only."
+}
