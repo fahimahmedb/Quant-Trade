@@ -1,0 +1,321 @@
+{
+  "scope": "Exact first-parent tree changes, root comparison established governance only; recursive subtree responses nontruncated. Archive parents do not integrate their trees.",
+  "records": [
+    {
+      "id": 0,
+      "sha": "e71e65bfae16579bf93127479922e4e580944ed5",
+      "root_new": "3e9733b088936e241efe0237de5ca4cb2ffbc8b9",
+      "root_old": "beb4e6f639acd6b146b59211c1825e3ac6efcc21",
+      "changed_root": "governance",
+      "new_subtree": "c48032241af6941f80f7956b24046f8c57dd871a",
+      "old_subtree": "641ea42021418855e1d88e85a909257e57d363e9",
+      "files": [
+        {
+          "path": "governance/forensic-20261031/PROGRESS.md",
+          "new_blob": "da65f7954c4ffca8001aec42be05970b51650c18",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/README.md",
+          "new_blob": "329d147c2fba25342fc8a700a2233d5c5f9405be",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/RECONSTRUCTION.md",
+          "new_blob": "cd4dc77ae35ec574685bc13334cc622514f4a634",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-000",
+          "new_blob": "ac03d217fb1a7edca99ba0ddba4aeaaebb906729",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-001",
+          "new_blob": "dd6abb1430cd5774920bc5f7b25ea4b6669c3357",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-002",
+          "new_blob": "07e80ff9152243489f73be46e07ed60402cd79e1",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-003",
+          "new_blob": "2c4bf9908de56e3ad40f4a102232867dd3665f27",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-004",
+          "new_blob": "e13fe12059a528d122cee16f55e8a98dd53e2dac",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-005",
+          "new_blob": "9ba116548f09011346774514f27cc5149da06b40",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-006",
+          "new_blob": "0bee96dd68949c8547652f13af010a88e1ccbdb0",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-007",
+          "new_blob": "5f9021d9a4d45bdebff5296eb924544a34e2155a",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-008",
+          "new_blob": "bde2a53a66e3a2ec49db22dffa377567eab769ff",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-009",
+          "new_blob": "3d9bd4a7a9a2117a9478b43df4e6b2006ca5323f",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-010",
+          "new_blob": "33544cf08645eeb221ca20193ee41c1cf8dbbab0",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-011",
+          "new_blob": "b3d9ec08da8eaefd8e9e067aaada89200552e443",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/analysis-export.tar.gz.part-012",
+          "new_blob": "c9bd92fa5f7ef8c613655cc54456999be1258df0",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/build_ledgers.py",
+          "new_blob": "91924c1fdb36c773a3f0e8f8d8e152f1a53e59fb",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/coverage-summary.json",
+          "new_blob": "3ccce9b615bd79bbd8c4518c4120442c90f82b76",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/index_git.py",
+          "new_blob": "d859348aa51367e5609896996585b5805b18a80f",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-000",
+          "new_blob": "f0c185d8995fb2d9bd6db274fce88c34f9d1ede1",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-001",
+          "new_blob": "e40b3d084223460ddcdc31db8cddf6bf050e815a",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-002",
+          "new_blob": "b1b47bd192ab8b3c5e7282f31169c35942cb378c",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-003",
+          "new_blob": "c572c36904061ed7855c42b96364db464cd7ff8a",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-004",
+          "new_blob": "5b4e18db535ae3f5fe287a7f10851c52e52bf461",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-005",
+          "new_blob": "0bbdf6b0f66afff6e34493f7cccc5ad818dfa241",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-006",
+          "new_blob": "869fe70879f5309e4b131c33dc3834a9165f7224",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-007",
+          "new_blob": "41d845150258545e474f31e378700dbdd718a5ae",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-008",
+          "new_blob": "fe73f70c72cb49b8a29c12a435d7b08392059527",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-009",
+          "new_blob": "82588f4ca97d0305e7c6ca15421681336635d6b0",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-010",
+          "new_blob": "1a40ff27cbcaec1c9ef445645d22322dbd794efe",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-011",
+          "new_blob": "172377ed2e230885026c032dd8cf5c7f6460213a",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-012",
+          "new_blob": "977800dd3e7ad91ea30b8252541ea9c58b9bb4b6",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-013",
+          "new_blob": "bc5c19c5c97b040cc4640f58e23bf38c46813180",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-014",
+          "new_blob": "58feb2b6dc048ac0487f2aa88dcfca9c71145f22",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-015",
+          "new_blob": "96b8da53c17186275aa59dec34be723aa5fe2b53",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-016",
+          "new_blob": "85cb4a6221e36c8ffa50369e34fe8c9582b003c0",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-017",
+          "new_blob": "b36c073dd69a6e4cb0dd0121193778a9a36e6967",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-018",
+          "new_blob": "bb4271675e490dc0774109770f9d1838f97ed5c5",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/raw-export.tar.gz.part-019",
+          "new_blob": "a3c8dbdb2de42c1686eb08a98237db1293c75f7e",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/resume.json",
+          "new_blob": "63cc0c31477b4d3464bbe43c4fbef2fae8fe661b",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        },
+        {
+          "path": "governance/forensic-20261031/snapshot-refs.txt",
+          "new_blob": "1df5d5349d98762d539bc360822fc1478793db6d",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sha": "6051d18c1166761dfc42d2f80ee139d9be7e4339",
+      "root_new": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "root_old": "643b4c74b988b4677261fb58580384e5f43a529f",
+      "changed_root": "governance",
+      "new_subtree": "1fde89bdd20ffb0b482c0455060b5e229be2d3f9",
+      "old_subtree": "b4376d06c5a2904dd5241d514f6cd9a0d8aaf368",
+      "files": [
+        {
+          "path": "governance/BRANCH_RETIREMENT_RECEIPT.json",
+          "new_blob": "d2e6336615af9a5983ee32b7b6c6b6924abf43d4",
+          "old_blob": null,
+          "new_mode": "100644",
+          "old_mode": null
+        }
+      ]
+    }
+  ]
+}
