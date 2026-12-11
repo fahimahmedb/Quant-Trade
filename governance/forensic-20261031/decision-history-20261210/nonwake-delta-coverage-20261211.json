@@ -1,0 +1,44 @@
+{
+  "scope": "All 756 missing non-wake SHA accounted for in 91 groups; 43 linear interval net endpoint comparisons, 23 singleton single-parent direct commit API and 25 merge/root first-parent or root comparisons. Not exhaustive intermediate or all-parent diff coverage.",
+  "plan_blob": "735c93423e0a4f5f771efc7ab8813d3d5b4047ee",
+  "batch_blobs": [
+    "183f3f4c347d5bba9a59f21d6dbc265256f5f4a3",
+    "abbca3d111921452b327c17ec10de8f26302a42b",
+    "42e2f4e3b2c5eb7d08b95700ff5e39fb8c7b77f9",
+    "97f8be48de4d7cc884d64103b4a7a98ba1a99bb0",
+    "e06e901d9adcb2178993608752eb0ff117e9a351",
+    "075dab290d46e35f30e651065bd0ed145fd7b009",
+    "1f43f4f9bb4ff89e14cba0ef27049e62b302262a"
+  ],
+  "tree_diff_blob": "a89e8a2a951836bbfe3228b1b81cc85cb9926a13",
+  "paged_diff_blob": "b36c8426ea6beb2e2c63e1c657cec9d197deb5c0",
+  "group_count": 91,
+  "sha_count": 756,
+  "unique_sha": 756,
+  "complete_group_checks": true,
+  "status_sha_counts": {
+    "FIRST_PARENT_EXACT_TREE_DELTA": 2,
+    "FIRST_PARENT_TREE_IDENTICAL": 13,
+    "INTERVAL_NET_PATHS": 708,
+    "DIRECT_COMMIT_FILES_API": 32,
+    "DIRECT_COMMIT_FILES_API_COMPLETE_PAGED": 1
+  },
+  "net_file_occurrences": 1194,
+  "path_group_occurrences": {
+    "FORENSIC_ARCHIVE": 249,
+    "DATA_FEED": 153,
+    "OTHER": 37,
+    "GOVERNANCE": 186,
+    "CI": 93,
+    "OPS_CODE": 39,
+    "RESEARCH": 344,
+    "CODE": 11,
+    "TEST": 47,
+    "RESEARCH_ARTIFACT": 35
+  },
+  "remaining_unmatched_group_count": 0,
+  "per_commit_exact_single_parent_new": 23,
+  "first_parent_or_root_merge_new": 25,
+  "interval_only_sha": 708,
+  "limits": "Net interval comparisons cannot detect canceled intermediate edits. Direct merge file lists only first-parent; archived full raw log included repeated parent comparisons. Path family labels are non-semantic. No new economic tests."
+}
