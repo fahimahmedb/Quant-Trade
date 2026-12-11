@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned patch scanned programmatically, excerpts retained; not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "4c47e5a891ce0831a7a836df20dd0828e7ce2885",
+  "commit_review": {
+    "count": 13,
+    "cumulative_count": 294,
+    "rows": [
+      {
+        "sha": "5e810c61e80873e79034b96bd0f4da142a1bdb75",
+        "utc": "2026-09-17T13:48:12Z",
+        "parents": "06b2e00a9e21f322ca4f54d4b7d96650a6d7e9de",
+        "title": "governance: freeze liquidity eligibility role and finite named cost scenarios",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md",
+              "patch_chars": 9326,
+              "added_lines": 128,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D09 ROUTE-B LIQUIDITY-ELIGIBILITY / FINITE-COST-SCENARIO AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL LIQUIDITY GATE AND SOURCE VALUES STILL OPEN  ",
+                "+**Parents:** `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md`",
+                "+This amendment supersedes any current-lineage reading of the parent cost/scenario contract that would allow an open-ended scenario set, Cartesian endpoint expansion, population-derived liquidity calibration before D05 visibility, or an un-fingerprinted liquidity eligibility rule.",
+                "+For Route B, the joint cost uncertainty set is not an arbitrary product of marginal parameter bounds and is not an open continuous uncertainty region consumed directly by the `M_economic` functional.",
+                "+Before any numerical source values relevant to scenario construction are inspected, freeze/hash a **finite named scenario registry**:",
+                "+`S_cost = {s_0, s_1, ..., s_m}`",
+                "+Each scenario must have:",
+                "+- economic interpretation;",
+                "+- full vector of active cost-model dimensions or deterministic construction rule for that full vector;",
+                "+- failure state when a required dimension cannot be instantiated;",
+                "+`s_0` is the central expected-cost scenario used by `K_forward`.",
+                "+Every adverse scenario must represent a separately defensible coherent economic/model state. It is not created merely by combining every adverse marginal endpoint.",
+                "+- `S_COST_IS_FINITE_NAMED_AND_PREDECLARED`",
+                "+The candidate margin functional:",
+                "+`M_economic(theta) = max_{s in S_cost_adverse} [BEEE_s(theta) - BEEE_0(theta)]_+`",
+                "+- `S_cost_adverse` is the finite frozen registry defined above;",
+                "+- no unresolved required scenario is silently dropped;",
+                "+If scenario authority is open-ended, continuously parameterized, or missing required members under the frozen registry:",
+                "+`M_ECONOMIC_SCENARIO_SET_UNRESOLVED`."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "c45be53d4e9072b4c9b5031bcc1d27d570ce186d",
+        "utc": "2026-09-17T13:48:57Z",
+        "parents": "5e810c61e80873e79034b96bd0f4da142a1bdb75",
+        "title": "governance: checkpoint finite cost scenarios and liquidity claim eligibility",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md",
+              "patch_chars": 11370,
+              "added_lines": 38,
+              "removed_lines": 15,
+              "added_excerpt": [
+                "+8. `governance/D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`",
+                "+Where earlier Route-B cost/margin artifacts used generic `combine_k(...)`, open-ended scenario-set language, or generic evidence classes, the newer cost-parameter contract plus the liquidity/finite-scenario amendment control: source authority is parameter-specific, uncertainty is represented by a finite named coherent scenario registry, and liquidity-sensitive source applicability resolves to a pre-frozen deployment-liquidity class rather than a D05-discovered population distribution.",
+                "+### Cost-source / finite joint-scenario / liquidity structure",
+                "+- uncertainty across spread/impact/liquidity/participation is represented through a **finite named coherent** cost-scenario registry `S_cost`, not by summing marginal envelopes or by a Cartesian product of marginal endpoints;",
+                "+- liquidity-sensitive parameter calibration must resolve to a pre-frozen deployment-liquidity class `L_deploy(theta)` rather than use the realized D05 Form-4 population distribution to choose a source class;",
+                "+- liquidity eligibility is consumed by `A_CONSTRUCTOR` and therefore belongs in the Scientific Claim Fingerprint;",
+                "+- changing the liquidity gate so that the support of non-zero scientific weights changes is `NEW_POLICY_VERSION`;",
+                "+- liquidity eligibility remains distinct from the `C_claim(G)` scaling-homogeneity proof;",
+                "+  `theta incl. L_deploy -> A_claim^{G*} -> participation/liquidity -> K_forward -> BEEE_s -> M_economic -> MEUE`;",
+                "+- `MEUE` may not feed back into the same evaluation to tune liquidity class, capital size, allocation support, participation or scenario membership.",
+                "+The exact numerical liquidity gate, parameter-source rules, theta-selection rule, numerical scenario construction and final M_economic functional are still open.",
+                "+- frozen uncertainty-envelope and finite joint-scenario structures;",
+                "+- exact `L_deploy` / liquidity-eligibility rule and `LIQUIDITY_ELIGIBILITY_RULE_HASH`;",
+                "+- `D09_ROUTE_B_COST_PARAMETER_SOURCE_AND_JOINT_SCENARIO_CONTRACT_2026-09-17.md`;",
+                "+- `D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`.",
+                "+5. exact numerical liquidity-eligibility rule / source semantics consumed by `A_CONSTRUCTOR`;",
+                "+8. numerical/functional `M_economic` calibration rule.",
+                "+`PARAMETER_SOURCE_STRUCTURE = CLOSED`",
+                "+`FINITE_JOINT_COST_SCENARIO_STRUCTURE = CLOSED`",
+                "+`LIQUIDITY_AS_THETA_AND_FINGERPRINT_ROLE = CLOSED`"
+              ],
+              "removed_excerpt": [
+                "-Where the earlier M_economic envelope artifact used generic `combine_k(...)` language or generic evidence classes, the newer cost-parameter/joint-scenario contract controls: source authority and multi-source rules are parameter-specific, and uncertainty is composed through coherent joint cost scenarios rather than independent marginal-envelope summation by default.",
+                "-### Cost-source / joint-scenario structure",
+                "-  `theta -> participation/liquidity -> K_forward(theta) -> M_economic(theta) -> MEUE(theta)`;",
+                "-The exact numerical parameter-source rules, theta-selection rule, scenario construction and final M_economic functional are still open.",
+                "-7. numerical/functional `M_economic` calibration rule.",
+                "-`PARAMETER_SOURCE_AND_JOINT_SCENARIO_STRUCTURE = CLOSED`",
+                "-2. for each parameter, freeze exact admissible source classes, priority/applicability rule and deterministic multiple-source rule;",
+                "-3. freeze the `theta` selection rule so capital/participation cannot be optimized against the MEUE result;",
+                "-4. freeze the joint scenario/dependence construction using those parameter records;",
+                "-5. freeze the final `M_economic` functional around the consumable Phi/BEEE recipe;",
+                "-This checkpoint retires an unidentifiable pre-D07 power-kill route, removes its phantom dependencies, and closes the structural role split among expected friction, model-risk margin, parameter-specific source governance and joint uncertainty scenarios. It does not establish Form 4 profitability, power sufficiency, edge existence, capturability or capital authority."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "381a6dc7883e60445449a3514ae7163181621ac8",
+        "utc": "2026-09-17T13:51:51Z",
+        "parents": "c45be53d4e9072b4c9b5031bcc1d27d570ce186d",
+        "title": "governance: separate Form4 qualification from liquidity deployment eligibility",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_LIQUIDITY_GATE_RESOLUTION_AND_D19_ROUTING_AMENDMENT_2026-09-17.md",
+              "patch_chars": 11781,
+              "added_lines": 170,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A LIQUIDITY-GATE RESOLUTION / D19 ROUTING AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL LIQUIDITY RULE STILL OPEN  ",
+                "+**Parents:** `D05A_MINIMAL_METRIC_AND_STRATUM_SURFACE.md`, `D05_REPRESENTATIVENESS_FAILURE_MODE_REGISTER.md`, `D19_ADVERSE_TREATMENT_SPEC_DEPENDENCY.md`, `D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`",
+                "+This amendment governs the interaction between frozen Form-4 scientific qualification and the later claim-defining liquidity/deployment eligibility rule.",
+                "+It does **not** change the Form-4 signal definition, inspect D05 values, choose a numerical ADV threshold, authorize outcome access, or authorize D05 ceiling visibility.",
+                "+A filing/crossing that satisfies the frozen Form-4 scientific rule does not become `NON_QUALIFYING` merely because its security is not deployable under the frozen liquidity gate.",
+                "+For scientifically qualifying objects, define a separate deployment-support state:",
+                "+- `FORM4_QUALIFICATION_IS_NOT_LIQUIDITY_ELIGIBILITY`",
+                "+- `LIQUIDITY_INELIGIBLE_CAN_REMAIN_SCIENTIFICALLY_QUALIFYING`",
+                "+For the scientifically qualifying population over any authority-covered evaluation scope where the liquidity gate is evaluable:",
+                "+must reconcile to:",
+                "+This identity does not imply that all three counts are publishable in D05-A before final geometry. Visibility depends on §5.",
+                "+- `QUALIFYING_POPULATION_RECONCILES_TO_DEPLOYMENT_SUPPORT_STATES`",
+                "+Examples may include, if frozen before D05 ceiling visibility:",
+                "+- liquidity metric below the claim-defining deployment threshold;",
+                "+- explicitly ineligible security/listing class;",
+                "+- insufficient lookback history **when the frozen policy itself defines insufficient history as ineligible**.",
+                "+By contrast, when the frozen policy requires a liquidity measurement and that measurement cannot be resolved under its authorized source/PIT rule, use:",
+                "+- required source data missing unexpectedly;",
+                "+- unresolved listing/security identity needed by the liquidity source;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "df8bc4e82c122bf45b848d42654f2d8c4064633d",
+        "utc": "2026-09-17T13:52:24Z",
+        "parents": "381a6dc7883e60445449a3514ae7163181621ac8",
+        "title": "governance: checkpoint liquidity support and FM-08 routing",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 4530,
+              "added_lines": 73,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT AMENDMENT — LIQUIDITY SUPPORT / FM-08 — 2026-09-17",
+                "+**Parent checkpoint:** `BLUE_D05_D09_ROUTE_B_CHECKPOINT_2026-09-17.md`",
+                "+`governance/D05A_LIQUIDITY_GATE_RESOLUTION_AND_D19_ROUTING_AMENDMENT_2026-09-17.md`.",
+                "+Liquidity does not create a new Form-4 qualification state.",
+                "+## 3. D05 representativeness register extension",
+                "+`D05_REPRESENTATIVENESS_FAILURE_MODE_REGISTER.md` remains controlling for FM-01 through FM-07.",
+                "+`FM-08 = DEPLOYMENT_ELIGIBILITY_PIT_INPUT_FAILURE`.",
+                "+FM-08 covers unresolved claim-defining liquidity/deployment-gate inputs after scientific qualification.",
+                "+Absent separately frozen causal clearance it routes:",
+                "+`ROUTED_B_FOR_LACK_OF_CAUSAL_CLEARANCE`.",
+                "+The future consumable D19 specification must explicitly cover missingness in claim-defining deployment support as well as missing membership/outcomes.",
+                "+`D19_ADVERSE_TREATMENT_SPEC_PENDING`.",
+                "+## 5. D05-A visibility / geometry rule",
+                "+Final liquidity eligible/ineligible counts may be exposed in D05-A only if the frozen liquidity-gate reference semantics are mechanically D07-independent.",
+                "+Otherwise D05-A may record only D07-independent resolution/lineage states, and final deployment-support counts are instantiated after:",
+                "+This prevents the liquidity gate from becoming a backdoor pre-D07 geometry statistic.",
+                "+## 6. Liquidity metric contract blocker",
+                "+Before `LIQUIDITY_ELIGIBILITY_RULE_HASH` becomes consumable, freeze/hash at minimum:",
+                "+- PIT lookback window;",
+                "+- listing/security identity semantics;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "2647beb78e2458f046add0c505aee19eab77452d",
+        "utc": "2026-09-17T13:55:37Z",
+        "parents": "df8bc4e82c122bf45b848d42654f2d8c4064633d",
+        "title": "governance: freeze EDGAR-anchored liquidity cutoff and single-shot support semantics",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_EDGAR_CUTOFF_SINGLE_EVALUATION_AMENDMENT_2026-09-17.md",
+              "patch_chars": 9064,
+              "added_lines": 115,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY EDGAR-CUTOFF / SINGLE-EVALUATION AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN SEMANTICS — LOOKBACK LENGTH, SOURCE PROVIDER AND NUMERICAL THRESHOLD STILL OPEN  ",
+                "+**Parents:** `D07_OPEN_SPACE_BOUNDARY.md`, `D07_PUBLIC_OBSERVABILITY_ENTRY_DEPENDENCY.md`, `D05A_LIQUIDITY_GATE_RESOLUTION_AND_D19_ROUTING_AMENDMENT_2026-09-17.md`, `D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`",
+                "+This amendment closes the liquidity-gate reference-time semantics and scientific re-evaluation rule before D05-A execution. It consumes no D05 empirical values, no Form-4 outcomes and no numerical cost-source values.",
+                "+## 1. Liquidity measurement is source-date anchored, not entry/formation anchored",
+                "+For the current lineage, the liquidity metric is anchored to the frozen EDGAR source date rather than to:",
+                "+`LIQUIDITY_REFERENCE_DATE(f) = EDGAR_DATE(f)`.",
+                "+The EDGAR date is used here as immutable source metadata. This rule does **not** assert that EDGAR date is the final D07 public-knowledge timestamp/proxy for entry authority. `D07_PUBLIC_OBSERVABILITY_ENTRY_DEPENDENCY.md` remains open and controlling for final executable entry timing.",
+                "+- `LIQUIDITY_REFERENCE_USES_EDGAR_SOURCE_DATE_NOT_D07_GEOMETRY`",
+                "+- `LIQUIDITY_EDGAR_ANCHOR_DOES_NOT_RESOLVE_PUBLIC_KNOWLEDGE_TIME`",
+                "+- `FORMATION_OR_ENTRY_CONVENTION_DOES_NOT_MOVE_LIQUIDITY_REFERENCE_DATE`",
+                "+Because the liquidity metric is expected to use daily market data, the admissible lookback may consume only regular sessions whose market observations are fully completed before the EDGAR source date.",
+                "+`LIQUIDITY_CUTOFF_SESSION(f) = last completed regular session strictly before EDGAR_DATE(f)`.",
+                "+The eventual ADV/liquidity lookback ends on that session.",
+                "+Exact lookback length, minimum valid-session count, price/volume convention and provider remain separately open.",
+                "+- `LIQUIDITY_DAILY_LOOKBACK_USES_ONLY_PRE_EDGAR_COMPLETED_SESSIONS`",
+                "+- `LIQUIDITY_CUTOFF_IS_O1_INVARIANT`",
+                "+## 3. What becomes D07-independent in D05-A",
+                "+The EDGAR-anchored liquidity **measurement object** is D07-independent.",
+                "+D05-A may therefore compute and, subject to the Route-B visibility firewall, expose source-unit objects such as:"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "06bafc9f5dc0f87b7cba1eae19c167b96afcf4df",
+        "utc": "2026-09-17T13:56:06Z",
+        "parents": "2647beb78e2458f046add0c505aee19eab77452d",
+        "title": "governance: checkpoint EDGAR liquidity cutoff and single-shot support",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 9714,
+              "added_lines": 78,
+              "removed_lines": 24,
+              "added_excerpt": [
+                "+- `governance/D05A_LIQUIDITY_GATE_RESOLUTION_AND_D19_ROUTING_AMENDMENT_2026-09-17.md`;",
+                "+- `governance/D05A_D09_LIQUIDITY_EDGAR_CUTOFF_SINGLE_EVALUATION_AMENDMENT_2026-09-17.md`.",
+                "+## 4. Liquidity cutoff semantics are now closed",
+                "+The liquidity measurement is anchored to source metadata, not final D07 geometry:",
+                "+`LIQUIDITY_REFERENCE_DATE(f) = EDGAR_DATE(f)`.",
+                "+For daily market-data liquidity metrics:",
+                "+`LIQUIDITY_CUTOFF_SESSION(f) = last completed regular session strictly before EDGAR_DATE(f)`.",
+                "+- no same-EDGAR-date full-session volume/price may enter the lookback;",
+                "+- entry/session geometry does not move the liquidity reference date;",
+                "+Current state:",
+                "+`LIQUIDITY_REFERENCE_ANCHOR = CLOSED / EDGAR_SOURCE_DATE`",
+                "+`LIQUIDITY_DAILY_CUTOFF = CLOSED / PRE_EDGAR_COMPLETED_SESSION`.",
+                "+## 5. D05-A visibility: snapshot versus final crossing support",
+                "+EDGAR anchoring makes the **source-unit liquidity snapshot** D07-independent.",
+                "+D05-A may therefore compute/expose, subject to the Route-B firewall, source-unit liquidity input-resolution and frozen-gate state at a resolved `security/listing × EDGAR_DATE` unit.",
+                "+It does **not** follow that final deployable crossing/observation counts are D07-independent.",
+                "+`CROSSING_LIQUIDITY_REFERENCE_DATE(G*) = max EDGAR_DATE(f)`",
+                "+over the frozen source facts required to establish that crossing under final geometry.",
+                "+- pre-D07 liquidity measurement/snapshot: **D05-A eligible**;",
+                "+- final `Q(theta)` consumes crossing-level support, not source-unit liquidity counts."
+              ],
+              "removed_excerpt": [
+                "-`governance/D05A_LIQUIDITY_GATE_RESOLUTION_AND_D19_ROUTING_AMENDMENT_2026-09-17.md`.",
+                "-Absent separately frozen causal clearance it routes:",
+                "-`ROUTED_B_FOR_LACK_OF_CAUSAL_CLEARANCE`.",
+                "-The future consumable D19 specification must explicitly cover missingness in claim-defining deployment support as well as missing membership/outcomes.",
+                "-`D19_ADVERSE_TREATMENT_SPEC_PENDING`.",
+                "-## 5. D05-A visibility / geometry rule",
+                "-Final liquidity eligible/ineligible counts may be exposed in D05-A only if the frozen liquidity-gate reference semantics are mechanically D07-independent.",
+                "-Otherwise D05-A may record only D07-independent resolution/lineage states, and final deployment-support counts are instantiated after:",
+                "-This prevents the liquidity gate from becoming a backdoor pre-D07 geometry statistic.",
+                "-## 6. Liquidity metric contract blocker",
+                "-Before `LIQUIDITY_ELIGIBILITY_RULE_HASH` becomes consumable, freeze/hash at minimum:",
+                "-Add the following blockers before ceiling release to protocol-mutating actors:",
+                "-## 8. Current state additions",
+                "-Before instantiating the F1–F7 numerical source registry, close the non-numerical liquidity-gate measurement contract:",
+                "-`metric + PIT window + source class + minimum-history rule + missing-data semantics + D07-independence status`.",
+                "-Only then bind liquidity-sensitive F2/F3/F4 parameter source contracts to that deployment class."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "8462a701a3d0ae85e153cba685cebce6a9514a27",
+        "utc": "2026-09-17T14:00:05Z",
+        "parents": "06bafc9f5dc0f87b7cba1eae19c167b96afcf4df",
+        "title": "governance: freeze liquidity identity time and lookback anti-selection rule",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_IDENTITY_AND_LOOKBACK_SELECTION_AMENDMENT_2026-09-17.md",
+              "patch_chars": 8373,
+              "added_lines": 97,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY IDENTITY AND LOOKBACK-SELECTION AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — EXACT LOOKBACK LENGTH / PROVIDER / THRESHOLD STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_EDGAR_CUTOFF_SINGLE_EVALUATION_AMENDMENT_2026-09-17.md`, `D05A_LIQUIDITY_GATE_RESOLUTION_AND_D19_ROUTING_AMENDMENT_2026-09-17.md`, `D05A_UNIT_AND_CEILING_CONVERSION_CONTRACT.md`, `D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`",
+                "+This amendment closes two remaining structural ambiguities before the liquidity parameter/source registry is instantiated: which PIT security/listing identity a final crossing uses for liquidity evaluation, and what may justify the ADV/liquidity lookback length.",
+                "+It does not select a numerical lookback, provider, ADV threshold, cost coefficient, or inspect D05/Form-4 values.",
+                "+## 1. Crossing liquidity reference fact",
+                "+For a final crossing under frozen `G*`, let `F_crossing(G*)` be the frozen set of source facts required to establish that crossing.",
+                "+The liquidity reference date is:",
+                "+`CROSSING_LIQUIDITY_REFERENCE_DATE(G*) = max_{f in F_crossing(G*)} EDGAR_DATE(f)`.",
+                "+**Invariant:** `CROSSING_LIQUIDITY_REFERENCE_USES_LATEST_REQUIRED_EDGAR_DATE`.",
+                "+## 2. Deployment security/listing identity is resolved at the crossing reference date",
+                "+The security/listing identity used to evaluate the claim-defining liquidity gate must be the PIT identity valid for the frozen issuer/security mapping rule at:",
+                "+`CROSSING_LIQUIDITY_REFERENCE_DATE(G*)`.",
+                "+`DEPLOYMENT_SECURITY_ID(crossing) = PIT_RESOLVE_SECURITY(ISSUER_CIK, CROSSING_LIQUIDITY_REFERENCE_DATE, frozen resolver contract)`.",
+                "+This rule fixes **when** the downstream identity is resolved. It does not invent or replace the separately governed security resolver.",
+                "+- splits, ticker changes, relistings, share-class/listing transitions or other identity changes must be handled by the PIT resolver/reference lineage at the crossing reference date;",
+                "+- if the resolver cannot produce the unique required deployment identity under the frozen rule, use `DEPLOYMENT_ELIGIBILITY_UNRESOLVED` / FM-08 rather than fall back to a stale earlier identity.",
+                "+- `DEPLOYMENT_SECURITY_IDENTITY_IS_PIT_AT_CROSSING_REFERENCE_DATE`",
+                "+- `EARLIER_FILING_SECURITY_ID_DOES_NOT_OVERRIDE_FINAL_PIT_IDENTITY`",
+                "+- `UNRESOLVED_FINAL_SECURITY_IDENTITY_ROUTES_FM08_NO_STALE_FALLBACK`"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "39398b634c6e1393f3c3d801ee689ec336a6e2fd",
+        "utc": "2026-09-17T14:00:39Z",
+        "parents": "8462a701a3d0ae85e153cba685cebce6a9514a27",
+        "title": "governance: checkpoint liquidity identity and lookback anti-selection",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 6336,
+              "added_lines": 33,
+              "removed_lines": 7,
+              "added_excerpt": [
+                "+- `governance/D05A_D09_LIQUIDITY_EDGAR_CUTOFF_SINGLE_EVALUATION_AMENDMENT_2026-09-17.md`;",
+                "+- `governance/D05A_D09_LIQUIDITY_IDENTITY_AND_LOOKBACK_SELECTION_AMENDMENT_2026-09-17.md`.",
+                "+## 4. Liquidity cutoff semantics are closed",
+                "+The deployment security/listing identity for that crossing is resolved PIT at that latest required EDGAR date under the frozen downstream resolver contract. Earlier filing identities do not override the final PIT identity. If the required identity is unresolved/ambiguous, the crossing enters FM-08 rather than using a stale fallback.",
+                "+- `DEPLOYMENT_SECURITY_IDENTITY_IS_PIT_AT_CROSSING_REFERENCE_DATE`",
+                "+## 9. Lookback selection rule is closed; exact length remains open",
+                "+The liquidity lookback length is claim-defining because it affects both measurement stability and which securities possess sufficient history to satisfy the gate. It belongs in `LIQUIDITY_ELIGIBILITY_RULE_HASH`.",
+                "+The exact length must be chosen before D05 ceiling visibility using a predeclared measurement objective, such as independently justified stability/smoothing of the liquidity estimator under the intended execution regime.",
+                "+- D05 ceilings;",
+                "+- outcomes.",
+                "+Current state:",
+                "+`LOOKBACK_SELECTION_CRITERION = CLOSED / MEASUREMENT_PROPERTY_NOT_TARGET_RETENTION`.",
+                "+The exact numerical lookback remains `OPEN / NOT YET CONSUMABLE`.",
+                "+- `LIQUIDITY_LOOKBACK_LENGTH_IS_CLAIM_FINGERPRINTED`",
+                "+- `LOOKBACK_SELECTED_FOR_MEASUREMENT_PROPERTY_NOT_TARGET_INCLUSION`",
+                "+- `TARGET_RETENTION_CANNOT_SELECT_LIQUIDITY_LOOKBACK`",
+                "+## 10. Remaining liquidity metric contract blockers",
+                "+- exact PIT lookback length under the closed selection criterion;",
+                "+- coherent security/listing lineage semantics for the lookback;",
+                "+The cutoff/reference anchor, final identity-resolution time, lookback selection criterion and single-shot evaluation semantics are no longer open."
+              ],
+              "removed_excerpt": [
+                "-## 4. Liquidity cutoff semantics are now closed",
+                "-## 9. Remaining liquidity metric contract blockers",
+                "-## 11. Current state additions",
+                "-The cutoff/reference-time question and the 20-session re-evaluation question are now closed."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "2c89aa5582d9eba71f44e6b35f60277f5fa4d09a",
+        "utc": "2026-09-17T14:02:55Z",
+        "parents": "39398b634c6e1393f3c3d801ee689ec336a6e2fd",
+        "title": "governance: freeze notional ADV capacity gate and lookback stability criterion",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_METRIC_AND_LOOKBACK_STABILITY_CONTRACT_2026-09-17.md",
+              "patch_chars": 9678,
+              "added_lines": 132,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY METRIC AND LOOKBACK-STABILITY CONTRACT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN SEMANTICS — NUMERICAL WINDOW / PRECISION THRESHOLD / ADV THRESHOLD / PROVIDER STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_IDENTITY_AND_LOOKBACK_SELECTION_AMENDMENT_2026-09-17.md`, `D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`, `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`",
+                "+This contract closes the economic purpose and metric family of the claim-defining liquidity gate, and the admissible form of the lookback-selection criterion. It does not select numerical values or authorize numerical source inspection.",
+                "+## 1. The liquidity gate has one purpose: capacity eligibility",
+                "+The claim-defining liquidity gate answers only:",
+                "+> Is the security sufficiently liquid, under a frozen ex-ante rule, for the intended policy to admit non-zero deployment support without relying on an economically implausible participation regime?",
+                "+The gate does **not** attempt to classify expected opening execution quality.",
+                "+Accordingly, opening spread, opening depth, opening-auction quality, opening slippage and other execution-quality terms remain economic-cost objects governed through:",
+                "+`K_forward -> BEEE -> M_economic -> MEUE`.",
+                "+A security may be capacity-eligible yet expensive to execute at the open. In that case it remains in scientific deployment support and carries the higher expected/adverse execution cost under the frozen economic recipe.",
+                "+- `LIQUIDITY_GATE_PURPOSE_IS_CAPACITY_ELIGIBILITY`",
+                "+- `OPEN_EXECUTION_QUALITY_IS_NOT_A_SUPPORT_GATE`",
+                "+- `CAPACITY_ELIGIBLE_BUT_EXPENSIVE_REMAINS_IN_SUPPORT_WITH_COST`",
+                "+- `EXECUTION_COST_IS_NOT_HIDDEN_BY_SUPPORT_FILTER`",
+                "+## 2. Claim-defining liquidity metric family = notional ADV",
+                "+The gate metric is average daily **notional traded value**, not raw share volume.",
+                "+`ADV_NOTIONAL(W) = mean_{d in W} DAILY_TRADED_NOTIONAL_d`.",
+                "+`PARTICIPATION(theta) = INTENDED_ORDER_NOTIONAL(theta) / ADV_NOTIONAL(theta)`.",
+                "+This aligns the capacity denominator with the capital/notional scale on which `C`, deployment size and market impact are economically expressed."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "5b6ace62cbbe45d29517a2b0dce090d8d0a0c7f2",
+        "utc": "2026-09-17T14:03:51Z",
+        "parents": "2c89aa5582d9eba71f44e6b35f60277f5fa4d09a",
+        "title": "governance: checkpoint notional ADV capacity gate",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_LIQUIDITY_METRIC_CHECKPOINT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 3553,
+              "added_lines": 49,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT AMENDMENT — NOTIONAL ADV CAPACITY GATE — 2026-09-17",
+                "+**Parent:** `BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md`",
+                "+`governance/D05A_D09_LIQUIDITY_METRIC_AND_LOOKBACK_STABILITY_CONTRACT_2026-09-17.md`.",
+                "+## 2. Gate purpose",
+                "+The claim-defining liquidity gate is now frozen as a **capacity eligibility** gate only.",
+                "+Opening spread/depth/auction/slippage/impact quality is not a second support dimension. Those effects remain in the separately governed `K_forward` / `M_economic` economic-cost path.",
+                "+Therefore a capacity-eligible but expensive-to-execute event remains in scientific support and carries its governed cost rather than being retroactively excluded.",
+                "+Current state:",
+                "+`LIQUIDITY_GATE_PURPOSE = CLOSED / CAPACITY_ELIGIBILITY_ONLY`.",
+                "+The claim-defining liquidity metric family is:",
+                "+`ADV_NOTIONAL = average daily notional traded value`.",
+                "+`PARTICIPATION(theta) = INTENDED_ORDER_NOTIONAL(theta) / ADV_NOTIONAL(theta)`.",
+                "+Raw share-volume ADV is not the current-lineage claim-defining capacity coordinate.",
+                "+The exact daily traded-notional construction remains open and must bind a PIT source-provided field or a frozen PIT price × share-volume construction with adjustment/corporate-action semantics.",
+                "+Current state:",
+                "+`LIQUIDITY_METRIC_FAMILY = CLOSED / NOTIONAL_ADV`",
+                "+`DAILY_TRADED_NOTIONAL_CONVENTION = OPEN / NOT_YET_CONSUMABLE`.",
+                "+## 4. Lookback-selection form",
+                "+`W* = shortest predeclared candidate window W such that RELATIVE_ADV_ERROR(W) <= epsilon_ADV`.",
+                "+The candidate-window set, exact external stability functional and numerical `epsilon_ADV` must be frozen before inspecting their numerical calibration results."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "8af5e9e5704c2b4b29a374e5395632dc6ad267a1",
+        "utc": "2026-09-17T14:06:07Z",
+        "parents": "5b6ace62cbbe45d29517a2b0dce090d8d0a0c7f2",
+        "title": "governance: freeze predictive ADV lookback target and source-convention rule",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_PREDICTIVE_LOOKBACK_AND_NOTIONAL_SOURCE_CONTRACT_2026-09-17.md",
+              "patch_chars": 9701,
+              "added_lines": 119,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY PREDICTIVE-LOOKBACK / NOTIONAL-SOURCE CONTRACT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN SEMANTICS — NUMERICAL FORECAST-ERROR FUNCTIONAL / THRESHOLD / WINDOW / PROVIDER STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_METRIC_AND_LOOKBACK_STABILITY_CONTRACT_2026-09-17.md`, `D05A_D09_LIQUIDITY_IDENTITY_AND_LOOKBACK_SELECTION_AMENDMENT_2026-09-17.md`, `D09_ROUTE_B_LIQUIDITY_ELIGIBILITY_AND_FINITE_COST_SCENARIO_AMENDMENT_2026-09-17.md`",
+                "+This contract corrects the interpretation of the previously named `RELATIVE_ADV_ERROR(W)`. `ADV_NOTIONAL(W)` is not an estimate of a fixed latent constant whose sampling error is intrinsically defined. The economically relevant property is predictive adequacy for the liquidity available at the next deployment opportunity.",
+                "+No Form-4 target counts, D05 ceilings, outcomes, numerical provider values or candidate-window results are consumed by this artifact.",
+                "+## 1. Lookback target is predictive, not estimation-of-a-constant",
+                "+The claim-defining capacity gate uses `ADV_NOTIONAL(W)` as a predictor of near-term deployable liquidity.",
+                "+Therefore the lookback-selection object is renamed conceptually from a generic estimator error to:",
+                "+`ADV_PREDICTION_ERROR(W)`.",
+                "+The target is future traded notional under the authorized short-horizon deployment regime, not an unobservable fixed “true ADV”.",
+                "+Those quantities may be diagnostics but do not define the authority-bearing lookback criterion.",
+                "+- `ADV_LOOKBACK_TARGET_IS_PREDICTIVE_LIQUIDITY`",
+                "+- `ADV_IS_NOT_TREATED_AS_FIXED_LATENT_CONSTANT`",
+                "+- `INTERNAL_SMOOTHNESS_ALONE_DOES_NOT_SELECT_LOOKBACK`",
+                "+- `STATIONARY_STANDARD_ERROR_ALONE_DOES_NOT_SELECT_LOOKBACK`",
+                "+For a daily liquidity snapshot with cutoff session `t`, the primary calibration target is:",
+                "+`NEXT_SESSION_TRADED_NOTIONAL(t)`",
+                "+for the immediately following regular trading session of the same PIT-resolved security/listing lineage.",
+                "+This horizon is chosen because the capacity gate governs the decision to admit non-zero deployment support for the next authorized entry opportunity. The 20-session holding horizon does not turn the support gate into a 20-session liquidity forecast.",
+                "+Exit execution and post-entry liquidity deterioration remain economic-cost/risk/terminal-treatment objects and do not continuously redefine scientific support."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "08445df139e8f6c81c4b49a52a87d3de193fee58",
+        "utc": "2026-09-17T14:06:54Z",
+        "parents": "8af5e9e5704c2b4b29a374e5395632dc6ad267a1",
+        "title": "governance: checkpoint predictive ADV lookback target",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 11921,
+              "added_lines": 93,
+              "removed_lines": 25,
+              "added_excerpt": [
+                "+- `governance/D05A_D09_LIQUIDITY_IDENTITY_AND_LOOKBACK_SELECTION_AMENDMENT_2026-09-17.md`;",
+                "+- `governance/D05A_D09_LIQUIDITY_METRIC_AND_LOOKBACK_STABILITY_CONTRACT_2026-09-17.md`;",
+                "+- `governance/D05A_D09_LIQUIDITY_PREDICTIVE_LOOKBACK_AND_NOTIONAL_SOURCE_CONTRACT_2026-09-17.md`.",
+                "+## 8. Liquidity gate purpose / metric family are closed",
+                "+The claim-defining liquidity gate is a **capacity-eligibility gate only**.",
+                "+It does not gate on opening spread, opening depth, auction quality or opening slippage. Those remain economic-cost/model-risk objects in `K_forward` / `M_economic`.",
+                "+`ADV_NOTIONAL(W) = mean DAILY_TRADED_NOTIONAL over the frozen lookback`.",
+                "+`INTENDED_ORDER_NOTIONAL / ADV_NOTIONAL`.",
+                "+Raw share-volume ADV is not the claim-support coordinate in this lineage.",
+                "+Current state:",
+                "+`LIQUIDITY_GATE_PURPOSE = CLOSED / CAPACITY_ONLY`",
+                "+`LIQUIDITY_METRIC_FAMILY = CLOSED / NOTIONAL_ADV`.",
+                "+- `OPEN_EXECUTION_QUALITY_IS_NOT_A_SUPPORT_GATE`",
+                "+- `CLAIM_LIQUIDITY_METRIC_IS_NOTIONAL_ADV`",
+                "+- `PARTICIPATION_USES_NOTIONAL_OVER_NOTIONAL_ADV`",
+                "+## 9. Lookback criterion is predictive, not fixed-parameter estimation",
+                "+The authority-bearing lookback objective is no longer interpreted as estimating a fixed latent ADV.",
+                "+`NEXT_SESSION_TRADED_NOTIONAL(t)`",
+                "+for the immediately following regular session of the same PIT-resolved security/listing lineage.",
+                "+The lookback-selection form is:"
+              ],
+              "removed_excerpt": [
+                "-An unresolved source-unit liquidity snapshot is recorded under FM-08.",
+                "-D19 claim-support adverse treatment becomes relevant when that unresolved state propagates through final `G*` and unit conversion into:",
+                "-The future consumable D19 specification must explicitly cover unresolved claim-defining deployment support.",
+                "-`D19_ADVERSE_TREATMENT_SPEC_PENDING`.",
+                "-## 9. Lookback selection rule is closed; exact length remains open",
+                "-The liquidity lookback length is claim-defining because it affects both measurement stability and which securities possess sufficient history to satisfy the gate. It belongs in `LIQUIDITY_ELIGIBILITY_RULE_HASH`.",
+                "-The exact length must be chosen before D05 ceiling visibility using a predeclared measurement objective, such as independently justified stability/smoothing of the liquidity estimator under the intended execution regime.",
+                "-`LOOKBACK_SELECTION_CRITERION = CLOSED / MEASUREMENT_PROPERTY_NOT_TARGET_RETENTION`.",
+                "-The exact numerical lookback remains `OPEN / NOT YET CONSUMABLE`.",
+                "-## 10. Remaining liquidity metric contract blockers",
+                "-A generic `ADV` label is not sufficient.",
+                "-The cutoff/reference anchor, final identity-resolution time, lookback selection criterion and single-shot evaluation semantics are no longer open.",
+                "-Current liquidity-side blockers before ceiling release to protocol-mutating actors are:",
+                "-## 12. Current state additions",
+                "-Before instantiating the F1–F7 numerical source registry, close the remaining non-numerical liquidity-gate measurement contract:",
+                "-`exact metric + lookback length + source class + minimum-history rule + missing-session/adjustment semantics`.",
+                "-The cutoff/reference-time question, final security-identity resolution time, lookback selection criterion and 20-session re-evaluation question are now closed.",
+                "-Only after the full liquidity rule is hash-addressable should liquidity-sensitive F2/F3/F4 parameter source contracts be bound to that deployment class."
+              ]
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "b7681087831e080afeb91438b52e55b2e09f9b9e",
+        "utc": "2026-09-17T14:22:59Z",
+        "parents": "08445df139e8f6c81c4b49a52a87d3de193fee58",
+        "title": "governance: freeze asymmetric scale-free ADV prediction loss structure",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_PREDICTION_LOSS_AND_AGGREGATION_CONTRACT_2026-09-17.md",
+              "patch_chars": 9971,
+              "added_lines": 142,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY PREDICTION-LOSS / AGGREGATION CONTRACT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN FUNCTIONAL FORM — NUMERICAL ASYMMETRY / QUANTILE / EPSILON STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_PREDICTIVE_LOOKBACK_AND_NOTIONAL_SOURCE_CONTRACT_2026-09-17.md`, `D05A_D09_LIQUIDITY_METRIC_AND_LOOKBACK_STABILITY_CONTRACT_2026-09-17.md`",
+                "+This contract closes the functional form used to compare candidate notional-ADV lookbacks before any candidate-window results are inspected. It does not select numerical loss weights, quantile level, error threshold, lookback, provider, Form-4 support value or outcome.",
+                "+## 1. Economic asymmetry of prediction error",
+                "+The capacity use of `ADV_NOTIONAL(W,t)` is asymmetric.",
+                "+For a fixed intended order notional, overpredicting near-term traded notional causes the realized participation rate to be higher than modeled and can therefore produce underestimated impact / execution loss.",
+                "+Underpredicting near-term traded notional can reduce deployable size and create opportunity cost, but it does not create the same execution-capacity failure mechanism.",
+                "+Therefore a symmetric squared-error objective is not the authority-bearing lookback criterion in this lineage.",
+                "+- `ADV_OVERPREDICTION_IS_MORE_ADVERSE_THAN_UNDERPREDICTION`",
+                "+- `SYMMETRIC_SQUARED_ERROR_DOES_NOT_SELECT_LOOKBACK`",
+                "+- `UNDERPREDICTION_REMAINS_COSTLY_NOT_ZERO_COST`",
+                "+For security/listing `i` and eligible calibration cutoff `t`, define:",
+                "+`A_i,t(W) = ADV_NOTIONAL_i(W,t)`",
+                "+`Y_i,t = NEXT_SESSION_TRADED_NOTIONAL_i(t)`.",
+                "+- `E > 0`: ADV overprediction / capacity optimism;",
+                "+- `E < 0`: ADV underprediction / capacity conservatism;",
+                "+This coordinate is invariant to the dollar liquidity scale of the security. A two-fold error has the same base magnitude whether the security trades millions or hundreds of millions of dollars per day.",
+                "+- `ADV_PREDICTION_ERROR_IS_SCALE_FREE`",
+                "+- `NO_ABSOLUTE_DOLLAR_ERROR_WEIGHTING_ACROSS_SECURITIES`"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "0ba2726da5625a8907ea59eadaa0a91b65f69294",
+    "next_index_line": 296
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep triage separate from manually adjudicated 219-prefix. Missing patch flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
