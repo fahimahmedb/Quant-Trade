@@ -1,0 +1,308 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 550,
+      "ordinal": 1267,
+      "sha": "8856a096ae8495d644597f79125ed68c3c327206",
+      "title": "\"governance: anytime-valid grouped test is the only forward decision rule; plug-in t-SPRT demoted to indicator\"",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": []
+        }
+      ]
+    },
+    {
+      "line": 551,
+      "ordinal": 1268,
+      "sha": "cb3d0f49ecaa560af0abf856148c17fc0c3fa121",
+      "title": "\"prompts: order 13 — external receipt hunt (3 research agents + red team)\"",
+      "files": [
+        {
+          "path": "prompts/13_CHASSE_AUX_RECUS.md",
+          "patch_present": true,
+          "excerpt": [
+            "+aucune stratégie et tu ne passes aucun ordre.",
+            "+après tous les frais, sur le capital réellement immobilisé. Nos propres tests (14 hypothèses,",
+            "+un test forward) montrent que les edges publiés sur données gratuites sont fermés, et que",
+            "+3. Compris : on sait d'où vient l'argent (arbitrage, tenue de marché, information, autre)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 552,
+      "ordinal": 1269,
+      "sha": "84690075fbecd25fad26eaf11f34d878c6292a44",
+      "title": "\"agent2: init state file (Ordre 13)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent2_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# AGENT 2 — PROFITS MESURÉS — état"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 553,
+      "ordinal": 1270,
+      "sha": "c4b1a225b485b14e2f268bda4505c60148dfad2f",
+      "title": "\"agent2: état après phases 1-2 (sources vérifiées, plan des fiches)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent2_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+Phase 3 : écrire research/recus_2026-09/agent2_profits_mesures.md (fiches R1→R7 + Négatifs utiles), commit, push, statut DONE, delete_trigger, rapport final."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 554,
+      "ordinal": 1271,
+      "sha": "80a1e30acc7c3df44091e0a9f00273f521307422",
+      "title": "\"research(ordre13/agent3): init state file\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# Ordre 13 — AGENT 3 « RECETTE ET REÇU » — état",
+            "+",
+            "+",
+            "+## Sources consultées"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 555,
+      "ordinal": 1272,
+      "sha": "8b490954c6bba1c951008cca60230a672df3e207",
+      "title": "\"agent2: fiches R1-R4 (Polymarket arb, Kalshi makers, Betfair makers, Metaculus)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent2_profits_mesures.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# AGENT 2 — PROFITS MESURÉS (reçus 2024-2026)",
+            "+Mission : recenser les études 2024-2026 ayant MESURÉ des profits réellement encaissés (registres on-chain, historiques de plateforme, versements publiés), pas des backtests. Recherche externe seulement. REAL_CAPITAL_AUTHORIZED = FALSE.",
+            "+Convention : « mesuré » = profit reconstruit à partir de transactions exécutées ou de versements publiés par la plateforme ; « simulé » = opportunité calculée sans preuve d'exécution. Chaque chiffre est cité avec sa source ; une source non ouverte est marquée « non consulté ».",
+            "+| Rang | ID | Titre | Verdict |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 556,
+      "ordinal": 1273,
+      "sha": "76a6e3c508601e4dd0aee3ed9459e9420500f084",
+      "title": "\"research(recus): agent 1 state file\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent1_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# Ordre 13 — AGENT 1 « REGISTRES PUBLICS » — fichier d'état",
+            "+",
+            "+",
+            "+## Décisions"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 557,
+      "ordinal": 1274,
+      "sha": "5daa65785843af3672b3996d6ab66c8141795b65",
+      "title": "\"agent2: fiches R5-R7, Négatifs utiles, rapport final\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent2_profits_mesures.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  - Juillet 2026 : **345 335 $** — https://blog.numer.ai/numerai-monthly-nmr-buyback-quantum-dataset-atomic-blockchain-staking/",
+            "+  - Règles Signals : https://docs.numer.ai/numerai-signals/staking — payout = stake × clip(payout_factor × (0,3·Alpha + 0,8·MPC), ±3,5 %) par round ; payout_factor = min(1 ; 36 000 NMR / total en jeu) ; clip relevé de 1,7 % à 3,5 % au 1er janvier 2026 (vote communautaire, billet de déc. 2025) ; nouvelle formule 0,5·NCORR + 2·NMMC à partir du round 1363 (25 sept. 2026).",
+            "+## R6 | Arbitrage Polymarket ↔ Kalshi — écarts persistants, aucun profit réalisé mesuré",
+            "+1. **Carry / funding crypto (rejet confirmé)** : Binance, août 2020 → mai 2025, Sharpe 6,45 sur l'échantillon complet, 4,06 en 2024, **négatif en 2025** (Fig. 2, https://arxiv.org/html/2510.14435v2). L'étude ScienceDirect sur l'arbitrage de funding CEX/DEX (S2096720925000818) : non consultée (403)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 558,
+      "ordinal": 1275,
+      "sha": "94381734a22df464331c7654d70371faa48748c3",
+      "title": "\"agent2: statut DONE\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent2_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Phase 3 : écrire research/recus_2026-09/agent2_profits_mesures.md (fiches R1→R7 + Négatifs utiles), commit, push, statut DONE, delete_trigger, rapport final."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 559,
+      "ordinal": 1276,
+      "sha": "c0372cd42a0fd75d7800268c5f18b05d5bbadc93",
+      "title": "\"research(ordre13/agent3): fiche F1 polymm/@b00k13\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-(aucune)",
+            "-(aucune)",
+            "-Repérage rapide (≤20 candidats) : bots OSS avec P&L relié à une adresse, vaults Hyperliquid documentés, bilans de market makers petite taille, dashboards building in public.",
+            "+F2 candidats: vaults Hyperliquid documentés; arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent3_recette_recu.md",
+          "patch_present": true,
+          "excerpt": [
+            "+(`lb-api.polymarket.com/profit`, `data-api.polymarket.com`, `api.hyperliquid.xyz/info`).",
+            "+| RECETTE | Code MIT : https://github.com/kachence/polymm (init 2026-07-19 ; `src/bots/spread_bot.py`, `src/monitoring/hedge_seeker.py`, `src/core/config.py` : `min_profit` 0,10 $ après frais). Méthode : cotes bookmakers → dévig → proba juste ; ordre limite 1 ¢ au-dessus du meilleur bid si edge ≥ 5–7 % ; quand une jambe est remplie, poster l'autre issue ; si somme < 1 $ → gain verrouillé. Blog : https://kacho.io/polymarket-arbitrage-real-numbers , https://kacho.io/why-my-polymarket-arbitrage-bo",
+            "+| Période / dernière date gagnante | 2026-01-06 → 2026-04-28 (phase 1), redémarré mi-juin 2026 avec ~300 $. Dernier mois gagnant significatif : février 2026. API 2026-09-29 : profit cumulé +5 668,83 $ ; 30 j +130,05 $ ; 7 j +9,91 $ ; valeur des positions 430 $. |",
+            "+| Vérif 1 jour données publiques | Oui : `data-api.polymarket.com/activity?user=<adresse>` + `lb-api…/profit?window=30d` ; rejouer les fills vs cotes historiques des bookmakers (si archivées) ; mesurer le taux de remplissage des deux jambes. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 560,
+      "ordinal": 1277,
+      "sha": "00395fd36f1bf4743a2b0f09ddcccae71014130e",
+      "title": "\"research(ordre13/agent3): fiche F2 vaults Hyperliquid L/S emission\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-F2 candidats: vaults Hyperliquid documentés; arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket.",
+            "+F3 candidats: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent3_recette_recu.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Plafond petite taille | Inconnu. Sans preuve d'alpha, l'espérance de la jambe short au-delà du bêta est **~0 €/mois démontré**. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 561,
+      "ordinal": 1278,
+      "sha": "ed7e09dd84ae28d01dbb5c84fb090b94378d008d",
+      "title": "\"research(ordre13/agent3): fiche F3 Polymarket weather\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-F3 candidats: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket.",
+            "+F4: rewards+rebates Polymarket (mesurer REWARD/MAKER_REBATE vs P&L sur MMs); F5: arb académique 2024-25 + géopolitique sans frais; puis négatifs, classement, DONE. Autres idées: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent3_recette_recu.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Type | information |",
+            "+| Confiance | **probable** que ces marchés paient des spécialistes après frais ; lien recette ↔ reçu **non vérifié** (aucun gagnant ne publie sa méthode). Sous-type « favoris ≥ 0,90 $ » (HighTempTation) : reçu récent, mais c'est une information d'observation, pas un biais des favoris ; le rejet « favoris > 90 ¢ » tient en général. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 562,
+      "ordinal": 1279,
+      "sha": "aafab6891e9897c978d97b43c01a4124877d5089",
+      "title": "\"research(ordre13/agent3): fiche F4 Polymarket maker subsidies\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-F4: rewards+rebates Polymarket (mesurer REWARD/MAKER_REBATE vs P&L sur MMs); F5: arb académique 2024-25 + géopolitique sans frais; puis négatifs, classement, DONE. Autres idées: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket.",
+            "+F5: arb académique 2024-25 + géopolitique sans frais; puis négatifs, classement, DONE. Autres idées: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent3_recette_recu.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Pourquoi pas encore fermé | Il est fermé en grande partie pour le trading lui-même : l'auteur de poly-maker écrivait en janvier 2026 « In today's market, this bot is not profitable and will lose money… increased competition » (historique git du README). Les récompenses restent parce que Polymarket achète de la liquidité ; la subvention est partagée au prorata, donc diluée par chaque nouveau bot. |",
+            "+| Vérif 1 jour données publiques | Oui : pour 200 portefeuilles, sommer REWARD + MAKER_REBATE par jour, recalculer le P&L de trading à partir des TRADE/REDEEM/MERGE (sans passer par `lb-api`), en déduire la distribution de « subvention − sélection adverse » par taille de portefeuille. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 563,
+      "ordinal": 1280,
+      "sha": "0f9cb618997173155860afe6941e02cf20833481",
+      "title": "\"prompts: order 13 agents self-wake hourly, checkpoint per fiche, resume after token cutoff; red team waits for all 3 DONE\"",
+      "files": [
+        {
+          "path": "prompts/13_CHASSE_AUX_RECUS.md",
+          "patch_present": true,
+          "excerpt": [
+            "+   DONE, fiches déjà jugées (ID et verdict), prochaine étape précise."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 564,
+      "ordinal": 1281,
+      "sha": "2a96771e8f8bf4b1a5ed9178faac0209e1cfad00",
+      "title": "\"research(ordre13/agent3): fiche F5 Polymarket rebalancing arb; F3 manipulation risk\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-F5: arb académique 2024-25 + géopolitique sans frais; puis négatifs, classement, DONE. Autres idées: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket.",
+            "+Prochaine: négatifs utiles + classement + statut DONE + delete_trigger. (ancien: négatifs, classement, DONE. Autres idées: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent3_recette_recu.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Ampleur | 2024-25 : ~40 M$/an pour l'ensemble des arbitragistes ; ~1 % des opportunités single-condition détectées ont été exploitées ; fenêtre médiane ≈ 950 blocs (~1 h) selon le papier. 2026 : inconnu. Une source secondaire non vérifiée parle d'une durée moyenne de 2,7 s et de 73 % du profit capté par des bots < 100 ms. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 565,
+      "ordinal": 1282,
+      "sha": "110e95255b934efc3c4079f2f1c19763a9f8860e",
+      "title": "\"research(recus): agent 1 state checkpoint (scouting notes)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent1_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+R1 PM-METEO (information) · R2 PM-MAKER-RECOMPENSES (maker) · R3 PM-MENTIONS/ECO (information) · R4 PM-SPORTS-MM (maker, hors de portée) · R5 HL-MM (maker, hors de portée) · R6 PM-ARB (arbitrage, non récent) · R7 HL-VAULTS (délégation, négatif) · R8 DEX-LP (maker passif, négatif)",
+            "+Attendre la sortie de cat_pnl.py (météo) et maker.py, puis rédiger R1, R2 et les suivantes."
+          ]
+        }
+      ]
+    }
+  ]
+}
