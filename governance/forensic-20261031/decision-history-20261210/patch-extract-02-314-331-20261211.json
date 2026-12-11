@@ -1,0 +1,843 @@
+{
+  "schema": "quant.history.patch-extract/v1",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "source_ref": "aec526510cd6d2908f54f9aac00d49150e488916",
+  "start": 314,
+  "end": 331,
+  "metrics": {
+    "rows": 18,
+    "patch": 18,
+    "metadata": 0,
+    "failed": 0,
+    "paths": 31
+  },
+  "records": [
+    {
+      "line": 314,
+      "ordinal": 1031,
+      "sha": "55d2af00dddf080fe4d791bca3e07eced0819ba3",
+      "index_record": "\"55d2af00dddf080fe4d791bca3e07eced0819ba3\",\"2026-09-21T17:15:44Z\",\"6b382c12dc906431dada2fac25f2a896649c9e08\",\"governance: record parallel acceleration route in BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1444,
+          "visible_additions": 56,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+ONE BIG BUILD dispatch authority:",
+            "+`builder/post-p0-first-vertical-shadow-loop-2026-09-21`",
+            "+No extra Product Builder and no extra S11/cohort/economic-question agent is authorized."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## ACCELERATION OVERRIDE — PARALLEL WORK WITHOUT DUPLICATION — 2026-09-21",
+            "+### Rail A"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 315,
+      "ordinal": 1032,
+      "sha": "bb161c91886b6e3b9f0b3cedf50f3c67419c1080",
+      "index_record": "\"bb161c91886b6e3b9f0b3cedf50f3c67419c1080\",\"2026-09-21T17:16:28Z\",\"55d2af00dddf080fe4d791bca3e07eced0819ba3\",\"governance: prestage one-big-build reception\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "governance/BLUE_ONE_BIG_BUILD_RECEPTION_PRESTAGE_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3656,
+          "visible_additions": 126,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`BUILDER_VERTICAL_SHADOW_LOOP = READY_FOR_INDEPENDENT_REVIEW`",
+            "+BLUE_ONE_BIG_BUILD_RECEPTION = PASS_TO_INDEPENDENT_REVIEW",
+            "+`BLUE_ONE_BIG_BUILD_RECEPTION = BLOCKED_<EXACT_REASON>`",
+            "+EXIT_CONDITION = PASS_TO_INDEPENDENT_REVIEW or one exact reception blocker",
+            "+If an obvious spec violation is present, return to Builder directly.",
+            "+Any BLOCKED milestone prevents review dispatch until Blue classifies the exact blocker."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — ONE BIG BUILD RECEPTION PRESTAGE — 2026-09-21",
+            "+## 0. Purpose"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 316,
+      "ordinal": 1033,
+      "sha": "c0f314dc16b3de0af55416766c69d10210b3ad2c",
+      "index_record": "\"c0f314dc16b3de0af55416766c69d10210b3ad2c\",\"2026-09-21T17:18:44Z\",\"2bc80e461d1862595cd111b379fdf46574dbe6d4\",\"builder: checkpoint - vendored imports verified, API digest recorded\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4652,
+          "visible_additions": 66,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+(forward_adapter.py, econ_bridge.py), removal of the auto VALIDATED->SHADOW",
+            "+  NO_TRADE/KILL; never raises). No single \"run everything\" function exists;",
+            "+  RESEARCH->VALIDATED->SHADOW unconditionally on `verdict[\"passed\"]`, no economic",
+            "+Branch: `builder/post-p0-first-vertical-shadow-loop-2026-09-21`, HEAD `2bc80e4`",
+            "+manifest §3), cohort protocol state, method qualification, `src/quant/integration/`",
+            "+wiring, Learning idempotence, tests, final handoff."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## Builder checkpoint — first vertical shadow loop (in progress, 2026-09-21)",
+            "+Mission: `governance/BLUE_FIRST_VERTICAL_ONE_BIG_BUILD_FROZEN_SPEC_2026-09-21.md`."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 317,
+      "ordinal": 1034,
+      "sha": "be5177fc8711c6aedb8e75cf61a9eb3243492362",
+      "index_record": "\"be5177fc8711c6aedb8e75cf61a9eb3243492362\",\"2026-09-21T17:22:27Z\",\"c0f314dc16b3de0af55416766c69d10210b3ad2c\",\"builder: checkpoint - durable paths for M1 + effect.py design plan\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 5261,
+          "visible_additions": 71,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+K_MAX exhausted below guard, refuse `INSUFFICIENT_CLUSTER_INFORMATION` -> if",
+            "+structurally, K_MAX exhausted+G<10 -> INSUFFICIENT_CLUSTER_INFORMATION,",
+            "+ReturnConvention, evaluate_delta_coordinate, ALLOCATION_WEIGHTED_RATIO}` (already",
+            "+`security`/`benchmark` are `ReturnConvention(return_definition=\"SIMPLE_SINGLE_PERIOD\",",
+            "+interval_spec=\"PUBLIC_KNOWLEDGE_NEXT_OPEN_TO_20TH_CLOSE_V1\",",
+            "+Point/interval math: `quant.science.inference.ratio_estimate(weights, outcomes,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+### M1 design plan (not yet written) — `src/quant/science/effect.py`",
+            "+Reuse confirmed (do not reinvent): `quant.economics.coordinate.{DeltaCoordinateBinding,"
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 826,
+          "visible_additions": 14,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    def science_cohort_protocol(self) -> Path:",
+            "+        return self.var / \"science\" / \"cohort_protocol.json\"",
+            "+    def science_method_qualification(self) -> Path:",
+            "+        return self.var / \"science\" / \"method_qualification.json\"",
+            "+        \"\"\"Durable FORM4_FIRST_VERTICAL_MULTI_COHORT_V1 protocol state.",
+            "+        the first cohort activates; see ``quant.science.effect.CohortProtocolStore``."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    @property",
+            "+    def science_cohort_protocol(self) -> Path:"
+          ]
+        }
+      ],
+      "file_count": 2,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 318,
+      "ordinal": 1035,
+      "sha": "468cd565516ea51318ae7de4d65906874176a5fa",
+      "index_record": "\"468cd565516ea51318ae7de4d65906874176a5fa\",\"2026-09-21T17:32:03Z\",\"be5177fc8711c6aedb8e75cf61a9eb3243492362\",\"builder: publish Claude resume freeze checkpoint\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1511,
+          "visible_additions": 25,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+- stay on `builder/post-p0-first-vertical-shadow-loop-2026-09-21`; do not create another branch;",
+            "+- the durable M1 paths `QuantPaths.science_cohort_protocol` and",
+            "+  `QuantPaths.science_method_qualification` are already committed;"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## Claude resume freeze checkpoint — 2026-09-21",
+            "+User-requested stop point. No further Product/science implementation was performed after"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 319,
+      "ordinal": 1036,
+      "sha": "9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e",
+      "index_record": "\"9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e\",\"2026-09-21T17:32:48Z\",\"b5301bb53dc9e77b534050679eb7a3a8dd12bfdc\",\"Gate-B target-host read-only rebind: BLOCKED_NO_TARGET_HOST_ACCESS\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4402,
+          "visible_additions": 110,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+Disposition inherited from Blue: `POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+`TARGET_HOST_READ_ONLY_REBIND = BLOCKED_NO_TARGET_HOST_ACCESS_FROM_THIS_SESSION`",
+            "+GATE_B = NOT_STARTED",
+            "+R1–R9 are therefore all `UNKNOWN_MANDATORY_BINDING`: this session cannot re-observe any of",
+            "+explicit rule (\"Mandatory unknown activation-critical identity => BLOCKER\") and the governing",
+            "+| R1 host/time | UNKNOWN_MANDATORY_BINDING |"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21 (RESULT)",
+            "+ROLE:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 320,
+      "ordinal": 1037,
+      "sha": "c1e96bd490561977739168b0a0d6ebd785fa146a",
+      "index_record": "\"c1e96bd490561977739168b0a0d6ebd785fa146a\",\"2026-09-21T17:38:20Z\",\"bb161c91886b6e3b9f0b3cedf50f3c67419c1080\",\"governance: classify target-host rebind as session-access blocker\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_ACCESS_BLOCKER_RECEPTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 2658,
+          "visible_additions": 93,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`TARGET_HOST_READ_ONLY_REBIND = BLOCKED_NO_TARGET_HOST_ACCESS_FROM_THIS_SESSION`",
+            "+OPERATOR_SESSION_ACCESS = INSUFFICIENT",
+            "+`TARGET_HOST_READ_ONLY_REBIND = READY_FOR_BLUE_RUN_RESERVATION`",
+            "+`TARGET_HOST_READ_ONLY_REBIND = BLOCKED_<EXACT_HOST_REASON>`",
+            "+GATE_B = NOT_STARTED",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = REMAINS_READY_FOR_TARGET_HOST_READ_ONLY_REBIND"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — TARGET-HOST READ-ONLY REBIND ACCESS-BLOCKER RECEPTION — 2026-09-21",
+            "+## 0. Received delivery"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 321,
+      "ordinal": 1038,
+      "sha": "5587c5703bf3568fa570998fd6aa0ab4dad65e70",
+      "index_record": "\"5587c5703bf3568fa570998fd6aa0ab4dad65e70\",\"2026-09-21T17:38:34Z\",\"c1e96bd490561977739168b0a0d6ebd785fa146a\",\"governance: route target-host access blocker in NEXT_BUILD_MISSION.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "NEXT_BUILD_MISSION.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 996,
+          "visible_additions": 26,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+OPERATOR_SESSION_ACCESS = INSUFFICIENT",
+            "+`handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_ACCESS_BLOCKER_RECEPTION_2026-09-21.md`",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = REMAINS_READY_FOR_TARGET_HOST_READ_ONLY_REBIND",
+            "+## TARGET-HOST REBIND ACCESS BLOCKER — 2026-09-21",
+            "+replace the blocked conclusion only with fresh R1-R9 evidence."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## TARGET-HOST REBIND ACCESS BLOCKER — 2026-09-21",
+            "+Operator delivery:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 322,
+      "ordinal": 1039,
+      "sha": "285d299be13a8bf8427af8a580c414d6e44a900d",
+      "index_record": "\"285d299be13a8bf8427af8a580c414d6e44a900d\",\"2026-09-21T17:38:38Z\",\"5587c5703bf3568fa570998fd6aa0ab4dad65e70\",\"governance: route target-host access blocker in BLUE_PROJECT_REACQUISITION_2026-09-21.md\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_PROJECT_REACQUISITION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 998,
+          "visible_additions": 26,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+OPERATOR_SESSION_ACCESS = INSUFFICIENT",
+            "+`handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_ACCESS_BLOCKER_RECEPTION_2026-09-21.md`",
+            "+POST_ASTRA_GATE_B_CONVERGENCE = REMAINS_READY_FOR_TARGET_HOST_READ_ONLY_REBIND",
+            "+## TARGET-HOST REBIND ACCESS BLOCKER — 2026-09-21",
+            "+replace the blocked conclusion only with fresh R1-R9 evidence."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+## TARGET-HOST REBIND ACCESS BLOCKER — 2026-09-21",
+            "+Operator delivery:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 323,
+      "ordinal": 1040,
+      "sha": "7033819759e8cc5d0597d3c15d6a577dd6f3edc1",
+      "index_record": "\"7033819759e8cc5d0597d3c15d6a577dd6f3edc1\",\"2026-09-21T17:39:48Z\",\"468cd565516ea51318ae7de4d65906874176a5fa\",\"builder: implement M1 scientific effect core\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "src/quant/science/effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 56388,
+          "visible_additions": 1436,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    return \"sha256:\" + hashlib.sha256(",
+            "+    return math.isfinite(float(value)) and float(value) >= 0.0",
+            "+            issuer == candidate.issuer_cik for issuer, _exit in active.values()",
+            "+            event_id=candidate.event_id,",
+            "+            issuer_cik=candidate.issuer_cik,",
+            "+            security_id=candidate.security_id,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"First-vertical Form-4 scientific effect authority.",
+            "+This module implements the frozen FORM4_FIRST_VERTICAL_MULTI_COHORT_V1"
+          ]
+        },
+        {
+          "path": "tests/test_first_vertical_science_effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 16105,
+          "visible_additions": 350,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+        return (self._cohort(1), self._cohort(2), self._cohort(3))",
+            "+    def test_inter_cohort_gap_inside_80_fails_closed(self):",
+            "+    def test_valid_80_session_boundary_is_accepted(self):",
+            "+    def test_d19_refusal_happens_before_any_outcome_read(self):",
+            "+        self.assertEqual(events[1].allocation_reason, \"ISSUER_ALREADY_HAS_ACTIVE_SLOT\")",
+            "+        self.assertIn(INSUFFICIENT_G, one.reasons)"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+from __future__ import annotations",
+            "+import inspect"
+          ]
+        }
+      ],
+      "file_count": 2,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 324,
+      "ordinal": 1041,
+      "sha": "228d69fd9dd85b319cb4c825797726bc0b5813bb",
+      "index_record": "\"228d69fd9dd85b319cb4c825797726bc0b5813bb\",\"2026-09-21T17:44:10Z\",\"7033819759e8cc5d0597d3c15d6a577dd6f3edc1\",\"builder: harden M1 structural stop and refresh status proof\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 685,
+          "visible_additions": 1,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+- Proof inventory: **396 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "removed_excerpt": [
+            "-- Proof inventory: **371 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "fallback": [
+            "+- Proof inventory: **396 unit tests discovered**; **35 end-to-end demo assertions**."
+          ]
+        },
+        {
+          "path": "src/quant/science/effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 588,
+          "visible_additions": 7,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+                problems.append(\"PRIOR_COHORT_NOT_FULLY_MATURED\")",
+            "+                problems.append(COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP)"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+        if current:",
+            "+            if any(not item.matured for item in current):"
+          ]
+        },
+        {
+          "path": "tests/test_first_vertical_science_effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 4244,
+          "visible_additions": 46,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    def test_invalid_251_session_geometry_fails_closed(self):",
+            "+        self.assertEqual(decision.state, STRUCTURAL_INSUFFICIENT)",
+            "+        self.assertEqual(decision.state, STRUCTURAL_INSUFFICIENT)",
+            "+        self.assertIn(INSUFFICIENT_G, artifact.reason_codes)",
+            "+        self.assertIn(\"COHORT_ENTRY_SESSION_GEOMETRY_NOT_252\", decision.reasons)",
+            "+    def test_protocol_hash_mismatch_fails_closed(self):"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP,",
+            "+    def test_invalid_251_session_geometry_fails_closed(self):"
+          ]
+        }
+      ],
+      "file_count": 3,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 325,
+      "ordinal": 1042,
+      "sha": "02553e13d23f84abe54f5aebceea63e314af6986",
+      "index_record": "\"02553e13d23f84abe54f5aebceea63e314af6986\",\"2026-09-21T17:49:03Z\",\"228d69fd9dd85b319cb4c825797726bc0b5813bb\",\"builder: fix D19 reason-code literal and proof-inventory count\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "src/quant/science/effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 883,
+          "visible_additions": 2,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+D19_INSUFFICIENT = \"D19_TERMINAL_TREATMENT_UNRESOLVED_ESTIMATE_REFUSED\"",
+            "+COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP = \"COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP\""
+          ],
+          "removed_excerpt": [
+            "-D19_INSUFFICIENT = \"D19_INSUFFICIENT_UNRESOLVED_COMPLETIONS\""
+          ],
+          "fallback": [
+            "+D19_INSUFFICIENT = \"D19_TERMINAL_TREATMENT_UNRESOLVED_ESTIMATE_REFUSED\"",
+            "+COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP = \"COHORT_ACCRUAL_AFTER_STRUCTURAL_STOP\""
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 326,
+      "ordinal": 1043,
+      "sha": "e470e3d2e9c85492f56b4413e00a495b88ad2518",
+      "index_record": "\"e470e3d2e9c85492f56b4413e00a495b88ad2518\",\"2026-09-21T17:58:52Z\",\"02553e13d23f84abe54f5aebceea63e314af6986\",\"builder: harden M1 one-look and cohort maturation authority\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 685,
+          "visible_additions": 1,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+- Proof inventory: **401 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "removed_excerpt": [
+            "-- Proof inventory: **396 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "fallback": [
+            "+- Proof inventory: **401 unit tests discovered**; **35 end-to-end demo assertions**."
+          ]
+        },
+        {
+          "path": "src/quant/science/effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 12469,
+          "visible_additions": 162,
+          "visible_deletions": 26,
+          "added_excerpt": [
+            "+            raise ProtocolConflict(CONFIRMATORY_LOOK_ALREADY_CONSUMED)",
+            "+            if existing.get(\"cohort_id\") != cohort.cohort_id:",
+            "+                return cohort",
+            "+            raise ProtocolConflict(\"COHORT_ID_REUSED_WITH_DIFFERENT_PAYLOAD\")",
+            "+    def claim_confirmatory_look(",
+            "+        if tuple(cohort_ids) != stored_ids:"
+          ],
+          "removed_excerpt": [
+            "-D19_INSUFFICIENT = \"D19_TERMINAL_TREATMENT_UNRESOLVED_ESTIMATE_REFUSED\"",
+            "-        for existing in payload.get(\"cohorts\", []):"
+          ],
+          "fallback": [
+            "+D19_INSUFFICIENT = \"D19_INSUFFICIENT_UNRESOLVED_COMPLETIONS\"",
+            "+CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"\\nCONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\"\\n"
+          ]
+        },
+        {
+          "path": "tests/test_first_vertical_science_effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6264,
+          "visible_additions": 110,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    def test_zero_allocation_unresolved_d19_still_blocks_before_outcomes(self):",
+            "+        self.assertIn(D19_INSUFFICIENT, artifact.reason_codes)",
+            "+            self.assertIn(CONFIRMATORY_LOOK_ALREADY_CONSUMED, refused.reason_codes)",
+            "+    def test_activated_cohort_can_mature_without_rewriting_frozen_identity(self):",
+            "+            self.assertFalse(store.cohorts()[0].matured)",
+            "+            self.assertTrue(store.cohorts()[0].matured)"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    CONFIRMATORY_LOOK_ALREADY_CONSUMED,",
+            "+    ForwardConfirmationReceipt,"
+          ]
+        }
+      ],
+      "file_count": 3,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 327,
+      "ordinal": 1044,
+      "sha": "4a503eed81df6656d6aec856f8440b66c5c39943",
+      "index_record": "\"4a503eed81df6656d6aec856f8440b66c5c39943\",\"2026-09-21T18:00:12Z\",\"9a53ed9ee8d2f0582753721bf6cf7b5d6d9e113e\",\"operator: complete live target-host read-only Gate-B rebind\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/OPERATOR_GATE_B_TARGET_HOST_READ_ONLY_REBIND_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 14355,
+          "visible_additions": 402,
+          "visible_deletions": 57,
+          "added_excerpt": [
+            "+`POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`",
+            "+`R1_HOST_TIME = PASS_FOR_RUN_RESERVATION_BINDING`",
+            "+`R2_RUNTIME = PASS_FOR_RUN_RESERVATION_BINDING`",
+            "+`R3_LOADED_SYSTEMD = PASS_FOR_RUN_RESERVATION_BINDING`",
+            "+`R6_CURRENT_SERVICE_STATE = PASS_FOR_RUN_RESERVATION_BINDING`",
+            "+`R7_DURABLE_STATE_IDENTITY = PASS_FOR_RUN_RESERVATION_BINDING`"
+          ],
+          "removed_excerpt": [
+            "-## Repository convergence authority (as supplied by Blue, not independently re-derived)",
+            "-Disposition inherited from Blue: `POST_ASTRA_GATE_B_CONVERGENCE = READY_FOR_TARGET_HOST_READ_ONLY_REBIND`"
+          ],
+          "fallback": [
+            "+# OPERATOR — GATE-B TARGET-HOST READ-ONLY REBIND — 2026-09-21 (FINAL)",
+            "+MISSION START HEAD:"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 328,
+      "ordinal": 1045,
+      "sha": "68e72392d8ee3db5cd099da43ef6c60a3ad8bd68",
+      "index_record": "\"68e72392d8ee3db5cd099da43ef6c60a3ad8bd68\",\"2026-09-21T18:00:57Z\",\"285d299be13a8bf8427af8a580c414d6e44a900d\",\"governance: accept live target-host rebind for run reservation\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_TARGET_HOST_READ_ONLY_REBIND_RECEPTION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 3650,
+          "visible_additions": 108,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+`TARGET_HOST_READ_ONLY_REBIND = READY_FOR_BLUE_RUN_RESERVATION`",
+            "+TARGET_HOST_READ_ONLY_REBIND = PASS_FOR_RUN_RESERVATION",
+            "+`BLUE_TARGET_HOST_READ_ONLY_REBIND_RECEPTION = PASS_TO_RUN_RESERVATION`",
+            "+GATE_B = NOT_STARTED",
+            "+TARGET_HOST_READY_FOR_RUN_RESERVATION = TRUE",
+            "+GATE_B_PASS_DECLARED = FALSE"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — TARGET-HOST READ-ONLY REBIND RECEPTION — 2026-09-21",
+            "+## 0. Received object"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 329,
+      "ordinal": 1046,
+      "sha": "590011ffb6aa79e01635a3137ce61d54705bc918",
+      "index_record": "\"590011ffb6aa79e01635a3137ce61d54705bc918\",\"2026-09-21T18:04:58Z\",\"e470e3d2e9c85492f56b4413e00a495b88ad2518\",\"builder: complete M2 research economic admission\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 8648,
+          "visible_additions": 120,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+- Proof inventory: **416 unit tests discovered**; **35 end-to-end demo assertions**.",
+            "+already done and green (396 tests) at the start of this checkpoint; M1's status",
+            "+  accepts_a_boolean_confirmation_flag` asserts the `TypeError`).",
+            "+`src/quant/science/effect.py` (`CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"...\"\\n",
+            "+  `VALIDATED -> SHADOW` transition. Nothing else in the tree performs that",
+            "+- Removed the automatic `VALIDATED -> SHADOW` transition from"
+          ],
+          "removed_excerpt": [
+            "-- Proof inventory: **401 unit tests discovered**; **35 end-to-end demo assertions**."
+          ],
+          "fallback": [
+            "+- Proof inventory: **416 unit tests discovered**; **35 end-to-end demo assertions**.",
+            "+## M2 — Research -> Economic admission boundary (2026-09-21)"
+          ]
+        },
+        {
+          "path": "src/quant/factory/workers.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 950,
+          "visible_additions": 4,
+          "visible_deletions": 2,
+          "added_excerpt": [
+            "+                # VALIDATED never auto-promotes to SHADOW here. The Research -> Economic",
+            "+                # is the only path that may transition VALIDATED -> SHADOW, and only",
+            "+                # after a durable CONTINUE + capital-order-eligible economic verdict."
+          ],
+          "removed_excerpt": [
+            "-                definition.transition(\"SHADOW\", \"evidence accepted; shadow track record required \""
+          ],
+          "fallback": [
+            "+                # VALIDATED never auto-promotes to SHADOW here. The Research -> Economic",
+            "+                # admission boundary (`quant.integration.econ_bridge.assess_and_admit`)"
+          ]
+        },
+        {
+          "path": "src/quant/integration/__init__.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 1262,
+          "visible_additions": 30,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    AssessmentRecord -> VALIDATED -> SHADOW admission -> OpportunityTicket -> ...",
+            "+allowed to transition a strategy ``VALIDATED -> SHADOW``.",
+            "+This package does not create a second scheduler, sizing authority, execution",
+            "+authority or ticket family; it only sits between ``quant.factory.workers`` and"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The Research -> Economic admission boundary.",
+            "+Frozen topology (``governance/BLUE_FIRST_VERTICAL_ONE_BIG_BUILD_FROZEN_SPEC_2026-09-21.md``"
+          ]
+        },
+        {
+          "path": "src/quant/integration/econ_bridge.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6832,
+          "visible_additions": 137,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+class AdmissionOutcome:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+        if self.verdict is not None:",
+            "+        return document",
+            "+def assess_and_admit(",
+            "+    Fails closed: if the same assessment identity is presented with different"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"The Research -> Economic admission boundary, executable.",
+            "+The chain, in order, with nothing skipped and nothing collapsed:"
+          ]
+        },
+        {
+          "path": "src/quant/integration/forward_adapter.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 6283,
+          "visible_additions": 139,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    return f\"ADM-{digest[:40]}\"",
+            "+    return f\"ADM-REFUSED-{digest[:40]}\"",
+            "+dataset fingerprint, a growing ledger digest, or a caller-asserted boolean.",
+            "+class ForwardEvidenceIdentity:",
+            "+    def to_dict(self) -> dict[str, Any]:",
+            "+        return document"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"Forward evidence identity, scoped to exactly the evidence consumed.",
+            "+The Economic admission boundary must not key its durable assessment identity"
+          ]
+        },
+        {
+          "path": "src/quant/paths.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 727,
+          "visible_additions": 10,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    def economic_assessments(self) -> Path:",
+            "+        return self.var / \"economic_assessments.jsonl\""
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+    @property",
+            "+    def economic_assessments(self) -> Path:"
+          ]
+        },
+        {
+          "path": "src/quant/science/effect.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 705,
+          "visible_additions": 2,
+          "visible_deletions": 1,
+          "added_excerpt": [
+            "+CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"",
+            "+CONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\""
+          ],
+          "removed_excerpt": [
+            "-CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"\\nCONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\"\\n"
+          ],
+          "fallback": [
+            "+CONFIRMATORY_LOOK_ALREADY_CONSUMED = \"CONFIRMATORY_LOOK_ALREADY_CONSUMED\"",
+            "+CONFIRMATORY_LOOK_AUTHORITY_MISSING = \"CONFIRMATORY_LOOK_AUTHORITY_MISSING\""
+          ]
+        },
+        {
+          "path": "tests/test_m2_research_economic_boundary.py",
+          "blob": null,
+          "status": null,
+          "patch_chars": 17240,
+          "visible_additions": 311,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+    return MEUEResult(recipe_state=recipe_state, theta_id=\"THETA-1\", beee=None, margin=None,",
+            "+    return ThetaState(theta_id=\"THETA-1\", capital=capital, geometry_id=\"G1\",",
+            "+    return PortfolioInteraction(overlap_fraction=overlap, residual_beta=0.0)",
+            "+    return ResearchExecutionConsistency(research_one_way_cost_bps=10.0, model=model,",
+            "+    def _admit(self, strategy_id=\"STR-TEST\", ticket_id=\"TCK-1\", artifact=None,",
+            "+    model = ExecutionCostModel(commission_bps=1.0, half_spread_bps=1.0,"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+\"\"\"M2: the Research -> Economic admission boundary.",
+            "+Covers the frozen topology's explicit pre-Desk gate"
+          ]
+        }
+      ],
+      "file_count": 8,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 330,
+      "ordinal": 1047,
+      "sha": "5041df45da2d586c22deef4d8e5fab2487509ac9",
+      "index_record": "\"5041df45da2d586c22deef4d8e5fab2487509ac9\",\"2026-09-21T18:13:23Z\",\"68e72392d8ee3db5cd099da43ef6c60a3ad8bd68\",\"governance: supersede wrong-base Gate-B reservation branch\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/SUPERSEDED_GATE_B_RUN_RESERVATION_BRANCH_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 828,
+          "visible_additions": 22,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+That tree contains the latest Blue target-host reception authority but does NOT contain",
+            "+the accepted final F11/run-authority implementation bytes",
+            "+Therefore this branch MUST NOT be used for Gate-B run reservation or activation",
+            "+authority execution.",
+            "+`blue/gate-b-run-reservation-host-relay-preseal-2026-09-21`",
+            "+No authority registry was modified."
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# SUPERSEDED — DO NOT USE",
+            "+This branch was created from `blue/master-v2-2026-09-20@68e72392d8ee3db5cd099da43ef6c60a3ad8bd68`."
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    },
+    {
+      "line": 331,
+      "ordinal": 1048,
+      "sha": "5f4efaf842410b16094f7aa65bfb11a61b681cc4",
+      "index_record": "\"5f4efaf842410b16094f7aa65bfb11a61b681cc4\",\"2026-09-21T18:14:48Z\",\"4f26c1f015efb8c3530aeba8b3f87a81b0361a3f\",\"mission: prepare Gate-B run reservation via target-host relay\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "files": [
+        {
+          "path": "handoff/BLUE_GATE_B_RUN_RESERVATION_HOST_RELAY_PRESEAL_MISSION_2026-09-21.md",
+          "blob": null,
+          "status": null,
+          "patch_chars": 11913,
+          "visible_additions": 416,
+          "visible_deletions": 0,
+          "added_excerpt": [
+            "+F11_REPOSITORY_DEFECT = CLOSED",
+            "+F1_SCHEMA = CLOSED_REPOSITORY_EVIDENCE",
+            "+F5_ROUTE1_FEASIBILITY = CLOSED",
+            "+V4_ACTIVATION_PRESTAGE = READY",
+            "+TARGET_HOST_READ_ONLY_REBIND = READY_FOR_BLUE_RUN_RESERVATION",
+            "+`GATE_B_RUN_RESERVATION = BLOCKED_BLUE_RECEPTION_EXACT_HEAD_CI_FAILURE`"
+          ],
+          "removed_excerpt": [],
+          "fallback": [
+            "+# BLUE — GATE-B RUN RESERVATION / HOST-RELAY PRESEAL MISSION — 2026-09-21",
+            "+## 0. Mission identity"
+          ]
+        }
+      ],
+      "file_count": 1,
+      "coverage": "INDIVIDUAL_PATCH_EXTRACT_AUTOMATED",
+      "pnl": "UNKNOWN"
+    }
+  ],
+  "limits": "Automated extraction of each individual commit response, not exhaustive diff or human semantic certification. Historical claims in excerpts not fresh execution. No current authority or code change."
+}
