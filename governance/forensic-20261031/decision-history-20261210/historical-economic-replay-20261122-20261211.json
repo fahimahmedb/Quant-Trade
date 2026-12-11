@@ -1,0 +1,165 @@
+{
+  "scope": "Independent connected-tool arithmetic replay of frozen historical input and pinned market data, no new strategy, data search, or real order. Source signals reused, price-derived flags/causal dates verified; macro vintages not independently certified.",
+  "source_ref": "57500a5b5dd2fd3e567da55a79425063c2faa9b5",
+  "blobs": {
+    "data/datasets/us_sector_etf_daily.csv": "9fe148438ea0ef657cbe14fe352bd51491a8bd50",
+    "research/edge_lab/discovery/experiments/qt-open-macro-crossasset-20261122-inputs.json": "4a3a3fac10d9e37bc206781febc389f0b59bae60",
+    "research/edge_lab/discovery/experiments/qt-open-cpi-energy-industry-20261122-inputs.json": "cecb92fad81896038166888386b9e4be61ca009a",
+    "research/edge_lab/discovery/experiments/qt-open-macro-crossasset-20261122-result.json": "d57b7e5ec571a6c206fecd5a371e2c2eb7c74cea",
+    "research/edge_lab/discovery/experiments/qt-open-cpi-energy-industry-20261122-result.json": "3f3d8aee8f6a4dc8f03287e9775a4e21656ea69b"
+  },
+  "market_rows": 30168,
+  "macro": {
+    "observations": 44,
+    "first_entry": "2023-01-03",
+    "last_exit": "2026-09-01",
+    "out": {
+      "combined": {
+        "nominal_wealth": 1.5411651421217876,
+        "real_wealth": 1.3684049847705086,
+        "real_cagr": 0.08930488022287886,
+        "annualized_vol": 0.11319224161710266,
+        "max_drawdown": -0.09257092670597722,
+        "turnover_fraction_sum": 3.283432182905226,
+        "traded_notional_initial": 3.6064030190175473,
+        "fees_initial": 0.003606403019017546,
+        "active_months": 2
+      },
+      "macro_only": {
+        "nominal_wealth": 1.7420591954001643,
+        "real_wealth": 1.546779395405316,
+        "real_cagr": 0.12632126831175428,
+        "annualized_vol": 0.1038925038420998,
+        "max_drawdown": -0.060313544477678005,
+        "turnover_fraction_sum": 2.530301063768453,
+        "traded_notional_initial": 3.22352083214851,
+        "fees_initial": 0.003223520832148511,
+        "active_months": 21
+      },
+      "trend_only": {
+        "nominal_wealth": 1.5760822607510416,
+        "real_wealth": 1.3994079953371197,
+        "real_cagr": 0.09598094833451998,
+        "annualized_vol": 0.11240239690531689,
+        "max_drawdown": -0.09257092670597722,
+        "turnover_fraction_sum": 6.401313038985252,
+        "traded_notional_initial": 8.067577417013842,
+        "fees_initial": 0.008067577417013841,
+        "active_months": 6
+      },
+      "static_tlt": {
+        "nominal_wealth": 1.5279929022646916,
+        "real_wealth": 1.3567093149241045,
+        "real_cagr": 0.08675779887284296,
+        "annualized_vol": 0.11291157824684889,
+        "max_drawdown": -0.09257092670597677,
+        "turnover_fraction_sum": 1.685649388394209,
+        "traded_notional_initial": 1.8759880853905146,
+        "fees_initial": 0.0018759880853905144,
+        "active_months": 0
+      },
+      "static_gold": {
+        "nominal_wealth": 2.213049873124447,
+        "real_wealth": 1.964973379660001,
+        "real_cagr": 0.20228205470926452,
+        "annualized_vol": 0.10769903442691371,
+        "max_drawdown": -0.0683208709658808,
+        "turnover_fraction_sum": 1.9332383589594953,
+        "traded_notional_initial": 2.547492939248322,
+        "fees_initial": 0.002547492939248323,
+        "active_months": 44
+      },
+      "static_mixed": {
+        "nominal_wealth": 1.8439762736992749,
+        "real_wealth": 1.6372718638410757,
+        "real_cagr": 0.14392244510269991,
+        "annualized_vol": 0.10396559249934086,
+        "max_drawdown": -0.07020280183692584,
+        "turnover_fraction_sum": 1.8414513906225463,
+        "traded_notional_initial": 2.2182548523335033,
+        "fees_initial": 0.0022182548523335035,
+        "active_months": 0
+      }
+    }
+  },
+  "cpi": {
+    "observations": 104,
+    "first_entry": "2018-01-02",
+    "last_exit": "2026-09-01",
+    "out": {
+      "combined": {
+        "nominal_wealth": 3.1687876100168655,
+        "real_wealth": 2.3310912285037406,
+        "real_cagr": 0.10258145877303693,
+        "annualized_vol": 0.17640365790360493,
+        "max_drawdown": -0.26965796971413314,
+        "turnover_fraction_sum": 15.255489669783225,
+        "traded_notional_initial": 26.09565346792282,
+        "fees_initial": 0.026095653467922815,
+        "active_months": 31
+      },
+      "macro_only": {
+        "nominal_wealth": 3.4465793193218843,
+        "real_wealth": 2.5354462994668414,
+        "real_cagr": 0.11332423629635802,
+        "annualized_vol": 0.20111437878687544,
+        "max_drawdown": -0.3665745545051716,
+        "turnover_fraction_sum": 22.175924673887398,
+        "traded_notional_initial": 37.25789939699657,
+        "fees_initial": 0.03725789939699658,
+        "active_months": 56
+      },
+      "price_only": {
+        "nominal_wealth": 3.2433842849324823,
+        "real_wealth": 2.38596762792592,
+        "real_cagr": 0.10554564593300464,
+        "annualized_vol": 0.17702974408946984,
+        "max_drawdown": -0.2696579697141329,
+        "turnover_fraction_sum": 15.37516905684801,
+        "traded_notional_initial": 26.197977540892374,
+        "fees_initial": 0.02619797754089237,
+        "active_months": 43
+      },
+      "static_energy": {
+        "nominal_wealth": 3.1355574981807495,
+        "real_wealth": 2.306645783823731,
+        "real_cagr": 0.10124110227564209,
+        "annualized_vol": 0.20459296350509537,
+        "max_drawdown": -0.3660738082636643,
+        "turnover_fraction_sum": 3.721750166373648,
+        "traded_notional_initial": 5.2659660795533245,
+        "fees_initial": 0.005265966079553328,
+        "active_months": 104
+      },
+      "static_industry": {
+        "nominal_wealth": 2.9896335175285174,
+        "real_wealth": 2.199298068170122,
+        "real_cagr": 0.09520222741997464,
+        "annualized_vol": 0.1756897919970273,
+        "max_drawdown": -0.26965796971413303,
+        "turnover_fraction_sum": 2.0806704407663386,
+        "traded_notional_initial": 2.916387944383156,
+        "fees_initial": 0.0029163879443831558,
+        "active_months": 0
+      },
+      "static_mixed": {
+        "nominal_wealth": 3.0945148594340774,
+        "real_wealth": 2.2764531212184558,
+        "real_cagr": 0.09956816870147622,
+        "annualized_vol": 0.18398395767630302,
+        "max_drawdown": -0.3188323515892495,
+        "turnover_fraction_sum": 3.0490239785563547,
+        "traded_notional_initial": 4.37990207035715,
+        "fees_initial": 0.004379902070357149,
+        "active_months": 0
+      }
+    }
+  },
+  "metrics_compared": 84,
+  "tolerance_macro": 1e-10,
+  "tolerance_cpi": 0.000006,
+  "comparison_errors": [],
+  "status": "PASS_REPRODUCED_PUBLISHED_METRICS",
+  "accounting_correction": "Published total_traded_notional_per_1_initial / turnover_notional sums traded fractions relative to each period's current wealth. Not actual cumulative traded notional per initial wealth. Corrected modeled trade notional and cumulative fees under identical 10bp assumptions separately computed as sum pretrade wealth*trade fraction and 0.001*that sum. No economic decision changed by relabeling.",
+  "financial_boundary": "All wealth and fees are historical simulated units per initial unit, CPI-adjusted terminal wealth uses U.S. CPI; no realized P&L or fees, no PIT/OOS, no tax/FX/bid-ask or risk-matched proof."
+}
