@@ -249,3 +249,170 @@ Les 117 entrées originales et leurs 13 rubriques restent la référence de dép
 | Market Structure Targets Model | Objectifs conditionnés aux ruptures de structure | [TradingView](https://www.tradingview.com/script/VXkA7ioE-Market-Structure-Targets-Model-LuxAlgo/) |
 
 [Catalogue open-source LuxAlgo](https://www.luxalgo.com/oss/). Statut des sept pages : publication open-source indiquée par TradingView ; code exact, licence applicable et exécution non vérifiés. Avant réutilisation, contrôler la disponibilité du signal à la clôture, la confirmation des pivots, le repainting, la distinction entre volume estimé et transactions COMEX, et les conditions de republication. Tester l'incrément net face à un modèle simple, aux délais et à l'abstention. Aucun signal qualifié ni code tiers importé. Voir journal OR canonique pour les résultats d'expérience et la décision.
+
+## Mandat Owner — couverture exhaustive, interactions et attribution (11 décembre 2026)
+
+Objectif : exploiter toutes les ressources Astra au moins une fois de manière ordonnée, sans présumer que leur effet isolé vaut leur effet conjoint. Une ressource négative seule peut être utile comme filtre, interaction, variable de risque ou condition de régime; une ressource positive seule peut devenir redondante, instable ou nuisible en combinaison. Distinguer ressources, variables mesurées, algorithmes et outils. Ne pas imposer un backtest directionnel à un calendrier, un manuel, une spécification contractuelle ou un outil de simulation.
+
+### Compteur initial réconcilié
+
+Base : inventaire historique 117 entrées / 13 rubriques, blob 2da486debd91606d06035ca2e647a17216df009d; journal relu au HEAD a8d2e46137578a2691e4df598ecaf14717692ab9, blob a479f14285b3f1111efa180107e131ca01180dc6. IDs stables A001–A117 dans l'ordre des fiches originales; LuxAlgo L01–L07 en supplément, non fusionné avec le dénominateur historique.
+
+Statuts exclusifs de triage documentaire, non qualification :
+- E = au moins une composante a un calcul, replay, contrôle exécuté ou réutilisation expérimentale attesté dans le journal; couverture souvent partielle, pas nécessairement de la source nominale exacte.
+- C = rôle ou documentation examinés dans les traces existantes; aucun test propre attesté; ne signifie pas que chaque lien a été ouvert.
+- B = dépendance de données, droits ou contrat non résolue; motif explicite, l'échec d'une acquisition individuelle n'est pas forcément prouvé.
+- P = inventorié, pas de traitement spécifique attesté; à parcourir.
+- Les statuts ne mesurent ni qualification, ni rentabilité, ni achèvement du passage intégral. Pour chaque future clôture de première passe, ajouter dans ce tableau ou le journal une trace spécifique à l'ID : source/version, test réellement exécuté ou justification d'usage documentaire, dépendance ou prochaine action, résultats et limite. Une composante restante dans E/C doit être indiquée; ne pas confondre triage avec exploitation complète.
+
+Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale au moins partielle 44/117 (37,61%); trace expérimentale ou documentaire 71/117 (60,68%); triage avec disposition E/C/B 97/117 (82,91%); première passe complète non démontrée. LuxAlgo L01–L07 = sept candidats, 0/7 exécutés. Ensemble élargi 124 fiches, 44/124 avec trace expérimentale au moins partielle. Aucun avantage économique robuste nouvellement qualifié.
+
+| Rubrique | E | C | B | P | Total |
+|---|---:|---:|---:|---:|---:|
+| Prix de l’or, places et séances | 1 | 4 | 0 | 4 | 9 |
+| Annonces, consensus et surprises | 3 | 6 | 1 | 3 | 13 |
+| Taux, devises et marchés liés | 9 | 0 | 0 | 3 | 12 |
+| Analyse technique des prix | 9 | 0 | 1 | 0 | 10 |
+| Volumes, carnet d’ordres et microstructure | 0 | 0 | 8 | 1 | 9 |
+| Options or et volatilité implicite | 2 | 0 | 6 | 0 | 8 |
+| Courbe des futures, portage et positionnement | 2 | 1 | 1 | 4 | 8 |
+| ETF, banques centrales et marché physique | 1 | 7 | 0 | 1 | 9 |
+| Actualités, régimes et familles de stratégies | 5 | 2 | 1 | 1 | 9 |
+| Méthodes quantitatives et mesure du risque | 9 | 0 | 1 | 0 | 10 |
+| Outils de données, de graphiques et de simulation | 1 | 0 | 3 | 3 | 7 |
+| Cours de master et de doctorat, articles et réplications | 0 | 7 | 0 | 0 | 7 |
+| Produit à barrière, exécution et ressources internes Quant-Trade | 2 | 0 | 4 | 0 | 6 |
+
+### Registre ligne par ligne (état initial de triage)
+
+| ID Astra | Ressource | Statut | Trace / limite |
+|---|---|---|---|
+| A001 | COMEX Gold Futures (GC) | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A002 | LBMA Gold Price AM et PM | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A003 | Dukascopy XAU/USD | E | Prix spot et contrôles de source; replays minute et journaliers |
+| A004 | Shanghai Gold Exchange (SGE) | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A005 | Shanghai Futures Exchange, future or AU et horaires officiels | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A006 | MCX Gold, Inde | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A007 | JPX / Osaka Exchange Gold Standard Futures | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A008 | World Gold Council, volumes mondiaux de négoce | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A009 | Règlement quotidien du contrat GC | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A010 | Federal Reserve, calendrier FOMC, communiqués, projections et conférences | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A011 | CME FedWatch, futures Fed Funds | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A012 | Atlanta Fed Market Probability Tracker | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A013 | BLS, Consumer Price Index | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A014 | BLS, Employment Situation | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A015 | BEA, Personal Income and Outlays et PIB | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A016 | Cleveland Fed Inflation Nowcasting | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A017 | Reuters Polls, consensus macro | B | Consensus historique certifié, actualités horodatées ou droits d'accès non établis |
+| A018 | San Francisco Fed, U.S. Monetary Policy Event-Study Database | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A019 | TreasuryDirect, adjudications des Treasuries | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A020 | ALFRED, versions historiques des séries | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A021 | National Bureau of Statistics of China | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A022 | Décisions de la BCE et cours de l’euro | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A023 | Taux réel américain à 10 ans, FRED DFII10 | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A024 | Taux américain à 2 ans et futures sur Treasuries | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A025 | Inflation anticipée, point mort à 10 ans et taux à terme 5 ans dans 5 ans | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A026 | ICE U.S. Dollar Index (DXY) | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A027 | Indice large du dollar de la Fed, DTWEXBGS | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A028 | EUR/USD, USD/CNH et autres paires de comparaison | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A029 | SOFR et marchés du financement en dollars | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A030 | VIX actions et MOVE obligataire | E | Volatilité et métaux liés; composantes seulement (MOVE/GDX non testés) |
+| A031 | Spread de crédit haut rendement et indice de stress OFR | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A032 | Ratio or/argent et actions minières aurifères GDX | E | Volatilité et métaux liés; composantes seulement (MOVE/GDX non testés) |
+| A033 | Pétrole WTI et Brent, séries EIA | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A034 | Courbe des futures SOFR et swaps de taux au jour le jour (OIS) | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
+| A035 | Structure des prix et analyse multi-unités de temps | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A036 | Moyennes mobiles SMA/EMA et MACD | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A037 | Momentum, ROC, RSI et oscillateur stochastique | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A038 | ADX et indicateurs directionnels +DI/−DI | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A039 | True Range, ATR et ATR normalisé | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A040 | Bandes de Bollinger et canaux de volatilité | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A041 | Cassures de range et canaux de Donchian | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A042 | Range d’ouverture et niveaux de séance | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A043 | Bougies OHLC, amplitude du corps et mèches | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
+| A044 | VWAP de séance et VWAP ancré | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A045 | Carnet COMEX et meilleures limites acheteur/vendeur | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A046 | Transactions horodatées et sens d’agression disponible | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A047 | Footprint et Numbers Bars | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A048 | Delta de volume cumulé (CVD) | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A049 | Volume Profile, point de contrôle et zones de valeur | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A050 | Market Profile / Time Price Opportunity (TPO) | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A051 | Bookmap, carte de liquidité | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A052 | Volume relatif par heure et par séance | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A053 | Mesures de découverte des prix et d’avance entre places | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A054 | Cboe Gold ETF Volatility Index (GVZ) | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
+| A055 | CME Gold CVOL (GCVL), UpVar, DownVar et skew | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A056 | Options hebdomadaires or et calendrier d’expiration CME | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A057 | Chaîne d’options, volatilités par strike et par échéance | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A058 | Straddle à la monnaie et amplitude implicite | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A059 | Grecs des options et positions ouvertes par strike | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A060 | Écart entre volatilité implicite et réalisée | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
+| A061 | Risk reversal à 25 delta | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A062 | Courbe GC, écarts entre échéances et roulement | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A063 | Base Londres–COMEX et exchange for physical (EFP) | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A064 | Forwards, swaps et prêts d’or de gré à gré | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A065 | Volumes et intérêt ouvert GC par échéance | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A066 | CFTC Commitments of Traders désagrégé | E | COT et marges; replays et études appariées, pas causalité |
+| A067 | CFTC Bank Participation Report | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A068 | Marges initiales et de maintenance du future or | E | COT et marges; replays et études appariées, pas causalité |
+| A069 | Règles de roulement et de pondération BCOM et S&P GSCI | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A070 | Flux des ETF adossés à l’or par région | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A071 | SPDR Gold Shares (GLD) et iShares Gold Trust (IAU) | E | GLD tonnage physique; IAU exclu, PIT non certifié |
+| A072 | Réserves d’or des banques centrales | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A073 | Primes et décotes du physique en Chine et en Inde | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A074 | COMEX, stocks d’or et avis de livraison | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A075 | Stocks en coffres et compensation à Londres | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A076 | Flux transfrontaliers suisses et retraits de Shanghai | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A077 | Bijouterie, lingots, pièces et demande technologique | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
+| A078 | Production minière, recyclage et couvertures des producteurs | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A079 | Dépêches financières horodatées et annonces officielles | B | Consensus historique certifié, actualités horodatées ou droits d'accès non établis |
+| A080 | Indice de risque géopolitique et stress financier | E | GPR officiel; OFR non testé |
+| A081 | Attribution des variations de l’or avec GRAM et la Fed de Chicago | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
+| A082 | Qaurum et travaux de la BCE sur le rôle de l’or dans les réserves | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
+| A083 | Prévisions des analystes de l’or, enquête annuelle LBMA | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A084 | Suivi de tendance et momentum temporel | E | Momentum, annonces, séances, or/argent; tests historiques |
+| A085 | Poursuite ou retour du prix après une surprise macroéconomique | E | Momentum, annonces, séances, or/argent; tests historiques |
+| A086 | Profils horaires et chevauchement des séances | E | Momentum, annonces, séances, or/argent; tests historiques |
+| A087 | Valeur relative or/argent et retour vers une relation estimée | E | Momentum, annonces, séances, or/argent; tests historiques |
+| A088 | Volatilité réalisée, variation bipuissance, sauts et pré-moyennage | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A089 | EWMA, GARCH et HAR-RV | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A090 | Régression quantile et excursions favorables ou défavorables | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A091 | Valeurs extrêmes, dépassements de seuil et loi de Pareto généralisée | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A092 | Premier passage, simulation de trajectoires et options à barrière | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A093 | Cointégration, VECM et découverte des prix | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A094 | Modèles de régime et corrélations conditionnelles | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A095 | Études d’événements à horodatage précis | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A096 | Validation chronologique, bootstrap par blocs et correction pour essais multiples | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A097 | Calibration des probabilités, diagramme de fiabilité et score de Brier | E | Volatilité réalisée/HAR/EWMA/GARCH, quantiles empiriques (pas régression quantile complète), POT, premier passage, régimes partiels, études événements, bootstrap et Brier |
+| A098 | CME DataMine, Databento GLBX.MDP3 et LSEG Tick History | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A099 | Bloomberg Terminal et CME QuikStrike | B | Historique options détaillé et CVOL asymétrique non acquis |
+| A100 | Pine Script et TA-Lib | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A101 | Sierra Chart et Bookmap | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
+| A102 | Calendriers de marché, fuseaux et séances partielles | E | Contrôles horaires/DST et réutilisation des journaux internes |
+| A103 | DuckDB et fichiers Parquet horodatés | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A104 | Simulation événementielle avec NautilusTrader | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A105 | MIT Sloan 15.401, supports sur les forwards et futures | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A106 | Dauphine-PSL, master 203 Financial Markets | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A107 | Duke ECON 883, économétrie des données à haute fréquence | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A108 | Oxford Mathematical and Computational Finance et Princeton ORFE | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A109 | Mini-cours doctoral de microstructure de Kyle et manuel de praticien de Larry Harris | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A110 | NYU Stern, page de réplication de Joel Hasbrouck | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A111 | Articles empiriques sur l’or à Londres, New York et Shanghai | C | Ressources de formation, articles et méthodes repérés ou utilisés comme inspiration; pas de cursus/réplication intégral |
+| A112 | Conditions définitives et document d’informations clés du turbo | B | Termes exacts et cotations du turbo non acquis; simulations synthétiques ne suffisent pas |
+| A113 | Niveau de financement, barrière en vigueur et valeur résiduelle | B | Termes exacts et cotations du turbo non acquis; simulations synthétiques ne suffisent pas |
+| A114 | Cotation acheteur/vendeur, horaires et exécutions du produit | B | Termes exacts et cotations du turbo non acquis; simulations synthétiques ne suffisent pas |
+| A115 | Journal OR Quant-Trade, fenêtres CPI/FOMC et variables de taux | E | Contrôles horaires/DST et réutilisation des journaux internes |
+| A116 | Journal OR Quant-Trade, GVZ, EWMA, excursions et barrières synthétiques | E | Contrôles horaires/DST et réutilisation des journaux internes |
+| A117 | Rejeu conjoint du sous-jacent et du produit | B | Termes exacts et cotations du turbo non acquis; simulations synthétiques ne suffisent pas |
+
+### Séquence de recherche obligatoire
+
+1. **Passe 1 — couverture** : suivre les ID et les dépendances, prioriser P puis B actionnables, combler les composantes non étudiées dans E/C. Pour chaque ressource, décider : donnée mesurable, méthode, contexte, outil ou condition contractuelle; inspecter la source et le droit d'accès, horodatage réel de disponibilité, fréquence, qualité et couverture. Réutiliser les expériences déjà attestées, sans les répéter. Pour une ressource de données accessible, construire un indicateur simple et comparer à une référence sur un horizon approprié; pour une méthode ou un outil, contrôler une application utile; pour un document, vérifier sa contribution à la décision; sinon BLOCK/UNKNOWN/PARK explicite. P→E/C/B seulement sur trace spécifique. Les cas E restent éligibles aux interactions, même si leurs règles isolées sont PARK.
+2. **Passe 2 — base commune par horizon** : groupe de variables disponible réellement à l'instant t, version et horloge; horizons minute/5–15 min, 1–6h, séance/nuit, 1/5 jours, semaines/mois à traiter séparément. Pas de forward fill d'une information future, de jointure sur date de rapport au lieu de date de publication, d'utilisation des pivots LuxAlgo avant confirmation, ni de prix absolu GetData en quarantaine. Modèles simples prix/abstention et EWMA/GVZ selon cible. Séparer cible direction/rendement futur, excursions/barrière, exécution et payoff net. Comparer les modèles sur mêmes origines et mêmes observations; publier exclusions et disponibilité, tester dégradation en cas de donnée manquante. Les ressources lentes sont contexte/régime et non signal minute instantané.
+3. **Passe 3 — interactions hiérarchiques** : familles initiales proposées (à ajuster seulement pour disponibilité et sens économique, avant lecture des résultats): prix/structure LuxAlgo; taux/dollar et surprises; volatilité/risque; flux/positionnement/marges; microstructure/liquidité; physique/places/portage; stress/géopolitique. Outils et contrats encadrent les tests plutôt que compter comme variables. Comparer baseline, baseline+une famille (add-one), toutes les familles admissibles, puis modèle complet moins chaque famille (leave-one-out); comparer sur échantillons identiques. Tester ensuite interactions à deux familles préjustifiées (p.ex. surprise macro × liquidité; structure LuxAlgo × volatilité; marge × positionnement/OI; taux réels × dollar; GPR × stress de financement); retenir effets principaux lors du test d'interaction, même si effet isolé nul. Tester non-linéarités/régimes par interaction explicite, puis modèle régularisé si taille d'échantillon suffisante. Ne pas éliminer une variable uniquement pour perte directionnelle isolée; distinguer effet marginal, conditionnel, redondance et complémentarité. Pas de recherche exhaustive des 6 786 paires ni 260 130 triples bruts de 117 entrées (la plupart ne sont pas des variables indépendantes); 7 familles donnent 21 paires au maximum avant restrictions d'horizon et accès, sans prétendre que chacune est justifiée.
+4. **Passe 4 — attribution économétrique** (idée Owner à conserver) : deux études séparées. A) expliquer ex post un rendement positif ou négatif avec facteurs contemporains observés et résidu explicite; modèle de rendements/log-différences, coefficients standardisés, erreurs robustes à autocorrélation/hétéroscédasticité, R² incrémental/partiel, contributions signées par observation (beta×variation du facteur), stabilité par régime/horizon et colinéarité (VIF/corrélations); ne pas interpréter association comme causalité. Variables corrélées : attribution groupée, décomposition de contribution ou Shapley conditionnel/groupé comme description du modèle, avec incertitude et ordre de référence; pas de double comptage. B) anticiper ex ante la hausse et le rendement futur sur variables réellement connues avant l'entrée; régression de rendement/régression logistique pour probabilité de hausse, modèles régularisés et non-linéaires uniquement si justifiés; ablation et permutation par blocs sur échantillon ultérieur, comparer stabilité, Brier/logloss direction, MAE/RMSE et calibration des excursions, et surtout gain net vs baseline/no-trade. Importance de prédiction hors échantillon distincte de contribution explicative ex post. Ne pas sélectionner exclusivement les hausses réalisées pour calibrer un modèle de probabilité de hausse; inclure baisses et abstentions. Une variable dominante pour expliquer hier n'est pas nécessairement un bon prédicteur demain. Pour causalité : design événementiel/identification séparé, hypothèses explicites, sinon UNKNOWN.
+5. **Passe 5 — validation et décision** : protocole de test fixé avant nouvelles observations sous gouvernance existante; walk-forward, splits chronologiques, purge des labels chevauchants et embargo approprié, réglages/standardisation uniquement calibration, évaluation finale non réutilisée pour sélection. Registre du nombre d'essais et familles de tests, correction multiple ou contrôle FDR approprié, bootstrap par blocs/épisodes, stress spreads/délai/financement/FX, analyse de stabilité, comparaison prix/abstention. Résultat positif sur période exposée = découverte, non validation. Ne pas promouvoir sans données produit/horaires/cotations et admission distincte. Tous les résultats négatifs conservés; pas de retuning infini. La première passe ne doit pas être bloquée globalement par COMEX/options; combinaisons faisables en parallèle logique mais sans substituer un proxy non identifié.
+
+### Prochaine action
+
+Traiter les 20 P et les composantes encore ouvertes, puis débloquer au cas par cas les 26 B; démarrer les tests combinés sur jeux compatibles déjà accessibles après définition de la matrice et des cibles. LuxAlgo : inspecter les sept codes/licences et causalité des signaux; aucune importation sans droit. Maintenir les compteurs E/C/B/P et la couverture des sous-composantes à chaque checkpoint; préciser ce qui a réellement été exécuté. Priorité scientifique : qualité temporelle, familles complémentaires et attribution ex ante/ex post, plutôt qu'ajout aléatoire d'indicateurs. Mandat documentaire de recherche, pas d'admission, de promotion, de trading ou de capital. Mémoire sur les deux fichiers OR existants uniquement.
