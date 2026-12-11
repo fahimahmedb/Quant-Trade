@@ -1,0 +1,42 @@
+{
+  "scope": "Exhaustive reconciliation of frozen observed 6804 SHA to structural evidence class, NOT complete per-commit semantic history. Every SHA has exact archive, direct/singleton or first-parent/root, or verified interval net path evidence.",
+  "source_blobs": {
+    "archive-coverage-overlay-20261211.csv": "8c3d677b32801509158ffd912d5d11a7a0b372c6",
+    "wake-family-adjudication-20261211.json": "231ab25bfcf9222a7257e31b4e78a2b46abbeaa5",
+    "nonwake-delta-coverage-20261211.json": "35c672fe0b181d4b01fd60362d1a18fcb93ff907",
+    "nonwake-delta-plan-20261211.json": "735c93423e0a4f5f771efc7ab8813d3d5b4047ee",
+    "wake-interval-batch-0001-20261211.json": "47ec35df0abda93b91498794963b086d9bf14d61",
+    "wake-interval-batch-0002-20261211.json": "530da4e06ba07b3dc075b6d953affe9ce5c31b95",
+    "wake-interval-batch-0003-20261211.json": "d69c2f892b75bf49fac8fcc40d05d39b451e236a",
+    "wake-interval-batch-0004-20261211.json": "97d6fe17ae6971579e185930eb11ae656aeadbdc",
+    "historical-economic-replay-20261122-20261211.json": "db1b09967c322090f4cc0ca006948516820b6a25"
+  },
+  "denominator": 6804,
+  "counts": {
+    "A_ARCHIVE_RAW": 5627,
+    "W_INTERVAL": 400,
+    "N_FIRST_PARENT_OR_ROOT": 25,
+    "N_INTERVAL": 708,
+    "N_EXACT_SINGLE": 23,
+    "W_EXACT_SINGLE": 21
+  },
+  "unmatched": 0,
+  "unique_sha": 6804,
+  "exact_archive_plus_single_parent_plus_merge_root": 5696,
+  "interval_only": 1108,
+  "wake_payloads": 1961,
+  "individual_diff_chronological_prefix": 320,
+  "next_individual_sha": "de6bfa82b60fbb681a0e472be194ca623b7b0850",
+  "document_cursor": "GENERATE_DOC_BUNDLE_0007",
+  "financial_replay_status": "PASS_REPRODUCED_PUBLISHED_METRICS",
+  "metrics_reproduced": 84,
+  "evidence_legend": {
+    "A_ARCHIVE_RAW": "Original verified October raw git log; may contain multiple parent comparisons.",
+    "W_EXACT_SINGLE": "One-commit wake interval and full payload.",
+    "W_INTERVAL": "Multi-commit interval endpoint + full payload binding inferred from declared input_head; exact intermediate diff not directly verified.",
+    "N_EXACT_SINGLE": "Direct commit file list, single parent.",
+    "N_FIRST_PARENT_OR_ROOT": "Merge relative to first parent or root; not all parents.",
+    "N_INTERVAL": "Linear interval endpoint net changes; intermediate edits may cancel."
+  },
+  "limitations": "No new runtime/economic authorization. This overlay only maps structural proof; no complete semantic claim. Historical audit remains incomplete. Source 320-prefix unchanged."
+}
