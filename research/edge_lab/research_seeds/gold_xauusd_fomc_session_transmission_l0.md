@@ -210,3 +210,80 @@ Les douze questions de consultation ont été choisies avant la rédaction des f
 Cinq vérifications supplémentaires portent sur le contenu des fiches. GVZ et Gold CVOL visent chacun 30 jours et sont rattachés respectivement aux options sur GLD et aux options sur futures or. La fiche COT donne le mardi comme date habituelle de position et le vendredi comme date habituelle de diffusion. Les fiches de carnet séparent transactions exécutées et liquidité affichée. La fiche de rejeu distingue la référence de désactivation et le prix observable du turbo. Ces contrôles évaluent le répertoire. La valeur prédictive d’une source se mesure dans une étude distincte.
 
 Pour la rédaction, le [guide officiel de GPT‑6.2](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra) recommande de spécifier le livrable et d’en vérifier l’achèvement. OpenAI publie une progression de 6,2 points de GPT‑6.2 Astra face à GPT‑6 Astra sur [GDPval v2](https://openai.com/index/introducing-gpt-6-2-astra-sol/), un benchmark interne de travaux professionnels. [FinSearchComp, ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4d42358702dff82e1436550a05ade260-Abstract-Conference.html) évalue la recherche financière sur 635 questions élaborées avec 70 experts. Le choix de vérifier les fiches sur des usages concrets de l’or est propre à ce projet.
+
+## 2026-12-11 — Exploitation expérimentale de l'inventaire Astra
+
+Statut : EXPLORATORY_NON_AUTHORITATIVE. Aucun changement de code, d'autorité, d'admission ou de production. Inventaire de référence : commit `2edb293249bf1870a1f930727ef90fc81ef3a637`, blob `2da486debd91606d06035ca2e647a17216df009d`. Code canonique inspecté : `d2b23c5f6c31077c90a26090fd344dc78f90f162`. Les recommandations [OpenAI GPT-6.2](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra), [Anthropic, effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) et [METR, time horizons](https://metr.org/time-horizons/) motivent une progression par résultats vérifiés et checkpoints, non une garantie de durée ou d'autonomie.
+
+### A. Chocs, spread et persistance
+
+Archive publique tierce [Dukascopy minute bid/ask](https://github.com/3650326613-png/dukascopy_xauusd_1m_data), pas flux COMEX, ni carnet, ni prix de turbo. 12 mois distincts, 509395 minutes appariées, 345 chocs. Variation absolue >=0,25% en cinq minutes ; espacement minimal de deux heures ; entrée au premier open après cinq minutes supplémentaires ; horizon 60 minutes depuis le choc. Spread anormal : maximum sur la fenêtre du choc >=2 fois médiane sur les 60 minutes antérieures. Récupération >=25% du déplacement initial. Règles fixées dans le calcul avant sortie des résultats, pas pré-enregistrement formel. Prix acheteur/vendeur historiques selon sens, objectif 1% du sous-jacent, barrière relative synthétique 4,0625%, capital notionnel de simulation 200 EUR, levier approximatif 24,61, frais 1 EUR par ordre (2 aller-retour), stress additionnel 5 bp par sens ; pas d'équivalence contractuelle avec un turbo. En cas de conflit intrabar objectif/barrière, priorité barrière. Fenêtres inactives exclues ; août 2026 partiel.
+
+| Règle | 2020/24 + 2025/26, n | Net EUR | Stress EUR |
+| --- | ---: | ---: | ---: |
+| Retournement systématique | 311 | -1214,64 | -2716,28 |
+| Continuation systématique | 311 | -1069,34 | -2551,45 |
+| Retournement après récupération | 103 | -313,79 | -808,61 |
+| Retournement, spread doublé | 15 | +72,79 | +1,36 |
+| Spread doublé et récupération | 3 | +22,98 | +10,63 |
+
+Contradiction : spread doublé, échantillon initial 2017–19, 4 opérations -46,64 EUR ; 2020/24, 7 opérations +82,19 EUR ; 2025/26, 8 opérations -9,39 EUR, stress -48,78 EUR. Dix gains sur quinze : intervalle binomial descriptif à 95% [0,384;0,882], p unilatérale sous hypothèse iid et p0=0,5 de 0,151 ; ni indépendance ni seuil économique de 50% établis. Le calcul auxiliaire d'entrée immédiate combiné avec la récupération observée cinq minutes plus tard contient un lookahead : EXCLU, ne pas réutiliser. Le proxy mid utilise des extrema agrégés, non des extrema mid observés. Décision : PARK pour les règles mécaniques, spread candidat de contexte, pas signal qualifié.
+
+### B. Recherche externe et contre-exemples
+
+[GC-MBO-ML, rapport étape 20](https://github.com/Vrushabh43/GC-MBO-ML/blob/main/reports/step20_completion_report.md), blob `e95d8b119c706272111be3ed0577f0f683051b6c` ; rapport itération 2 blob `26c2699ae57098d687aba9d1e5d1abb798afc756`. Résultats rapportés : 85,4 M observations, 2146 séances, AUC timing 0,880, direction 0,556 puis 0,559, NO-GO économique ; observations fortement dépendantes. [goldmicrostructure](https://github.com/GhostFinancialLLC/goldmicrostructure), README blob `b71c87cb5ec92a9f0fcda6a5407f30849c80912e`, rapporte absence d'edge robuste. [gold-futures-orb-backtest](https://github.com/cfultz7/gold-futures-orb-backtest), README blob `45c3923f464fe2a1ff298a14654e220542eff4c1` : logique de roulement utile, données fournisseurs absentes. Aucun résultat externe reproduit ici. Le carnet reste une hypothèse informative, non une garantie de rendement.
+
+### C. Positionnement CFTC
+
+Cache public `dhruvsingh14/cftc-api-demo/data/cftc_gold_cache.csv`, blob `2cb10fb827261188ded178b06927249b54bd5db7`, 1000 lignes 2006-10-31 à 2025-12-23, code 088691 FutOnly ; prix journaliers `FeziweMelvin/XAUUSD-Gold-Price/XAU_1d_data.csv`, blob `31236e0f8587e164be3598d2027b2e51c35ef4dc`, 5391 lignes. Point CFTC du 11 juin 2024 : OI 436857, managed money long 168424, short 15459, rapproché de la publication officielle. Signal : variation du net/OI, rang contre 52 rapports précédents ; délais conservateurs 14 et 21 jours calendaires, premier open quotidien ultérieur, cinq séances non chevauchantes. Exclusions des perturbations de publication : dates de rapport 2013-09-17..2013-12-31, 2018-12-04..2019-03-31, 2023-01-17..2023-04-30 ; pas de test 2025. Disponibilité effective de chaque millésime non certifiée. Même capital, objectif, barrière synthétique, frais et stress que A.
+
+À 14 jours, 229 observations 2010–14, 284 en 2015–20 et 186 en 2021–24 ; à 21 jours, 227/285/185. Sur les deux périodes d'évaluation, hausse du net/OI : 14j, 229 opérations +1534,85 EUR, stress +510,78, x10 +336,88, 5 KO proxy ; 21j, 228 opérations +784,66 EUR, stress -412,04, x10 -126,63, 6 KO proxy. Achat systématique 14j : 470 opérations +1273,47, stress -907,56. En calibration 2010–14, hausse net/OI 14j +67,58, stress -479,78. Pas de robustesse au délai.
+
+Ridge lambda=1 (SSE non normalisée), intercept non pénalisé, standardisation sur calibration 2010–14, prix seul = rendements passés 5/20/60 et volatilité 20, COT = rang et variation du net/OI, cible rendement log cinq séances non plafonné ; simulation long si prévision positive. Stress 14j : prix seul +302,85/+192,72 ; COT seul -478,80/-64,52 ; prix+COT -315,41/+93,83 (2015–20/2021–24). MSE prix/combinaison : 0,000382445/0,000380558 puis 0,000339346/0,000343388. À 21j, stress prix seul +265,56/+212,63, combinaison +475,83/-111,32. Décision : COT contexte candidat, avantage incrémental non robuste, PARK entrée mécanique.
+
+### D. Cassures de séance et sauts
+
+Huit autres mois, 340319 minutes appariées, 516 fenêtres, 502 cassures (250 anciennes, 252 récentes). Débuts de fenêtres : Tokyo 09:00, Londres 08:00, New York 08:20, conversion IANA ; fenêtres de référence, non assertions horaires des bourses. Fourchette mid des 30 premières clôtures minute, première clôture hors fourchette minutes 30–119, entrée open suivant, sortie minute 149 ou objectif ; mêmes frais, barrière synthétique et stress. RSI 14 rendements simples >=70/<=30 et z-score 20 clôtures précédentes >=2/<=-2 dans le sens de cassure. RV somme des carrés de 30 rendements log ; BV = pi/2 * 30/29 * somme des produits absolus adjacents ; part de saut max(0,1-BV/RV)>=0,3, seuil heuristique, pas test de significativité. Spread >=2x médiane d'ouverture : aucun déclenchement dans ces fenêtres. 14 fenêtres sans cassure.
+
+| Règle | n récent | Net EUR | Stress EUR |
+| --- | ---: | ---: | ---: |
+| Continuation | 252 | -924,83 | -2147,88 |
+| Retournement | 252 | -510,14 | -1746,86 |
+| Retournement RSI/Bollinger | 87 | -267,40 | -709,40 |
+| Continuation part de saut haute | 29 | -132,38 | -272,65 |
+| Retournement part de saut haute | 29 | -78,23 | -218,50 |
+
+Continuation part de saut haute ancienne : n=25, +48,88 EUR, stress -69,32. Aucun filtre récent positif ; aucun KO proxy sur ces fenêtres courtes ne constitue une preuve de sécurité. Décision PARK pour ces règles, volatilité bipuissance reste mesure candidate.
+
+### E. Manifestes et preuve d'exécution
+
+Chemins source : `3650326613-png/dukascopy_xauusd_1m_data/xauusd/{bid,ask}/m1/xauusd_{bid,ask}_m1_YYYY_MM.csv`. Les 40 blobs effectivement lus (ordre bid, ask) :
+
+| Mois | Bid | Ask |
+| --- | --- | --- |
+| 2017_03 | 0799c72534c2d43258d27eaeec132443e5f261a8 | de62f5305822bbbcdfba7c519ffcdaa6b88a982b |
+| 2018_03 | 95ed6d055936d742e5936db95b7f92bf3b47c34f | 64ba5c37e132e1a4d8eded8eb68945ec7f00534a |
+| 2019_03 | 62072846bbb665dbe8578a5a5a65a9b16c141dea | 82bf81848c45cb8a643410a11e441d83f6c14fc0 |
+| 2019_09 | ebb2ea6aef8bbb802f6075317e823e4ccfe0ee9b | 3b7e02e7338931b80c8fc80d0a33bc50bc1363bc |
+| 2020_03 | 6d4ddae9f038bdb0a821797d594a2239fc31fcfc | 0ae9755456cbb2a8ce0d14776b86f1467f0637e8 |
+| 2020_09 | 8ff0755ce89874f1dbfc205c8d201932474abbdd | e68fa0ca0db1f48caeefb0c64f43e5c518a8c857 |
+| 2024_03 | cdd53e37cc41773cc0d5c9210daefbf5ef6c3535 | 97dde0f6ea8708ba5424bf7e1d871c703d48e41e |
+| 2024_09 | 075fc0b3c4f01bfebdbdb21af82c66595c2fd6cc | 3406b542d7e7c7b5aca828bfcbfacd6140afd80e |
+| 2025_03 | fefe437f1f5b7565ca3cf10c10c60a63edf527ef | 722fb80a08dbd2dd752fd4db98143d3584dbec52 |
+| 2025_09 | d9d02b8459d59e624fb10eaf5ee8eed3c8e71a32 | c349a56f02eb55270fb871376fa1d7b03f2b6331 |
+| 2026_03 | 68e025d16d184b12a78505a30efc05564f6b5d2b | 57d768e40ffb53d7f14d45f6ecb87010191a9ba9 |
+| 2026_08 | eac2cab31176755f93109dff6127c5aa92090319 | 0d2a7493bf3a5f44e69bd1443fbf71319b01091a |
+| 2016_06 | 53de17021055056fd39ee92d457407ea54448348 | 635292295163b4f16a9604ddf4599ddc70397aa1 |
+| 2019_06 | 44e2d764624e35e144f392c96a671e707282362d | 3ef6423830833404c9d40584bd5d9df36a7d485e |
+| 2021_06 | cd2a381a799b105ea9852dff0b2db4cffffa4182 | b29cd674fbada50b4ad553f12d7837e316a43622 |
+| 2022_09 | f5b4cf81c343f71216e8a022fdc269124f72bf4c | a71bf67c3b56c927a97f230b0719c4d02404154f |
+| 2023_03 | 5f2d85e197a9bf19b9aca7db49ec7dfdb6b466c7 | 0b0db0a00b7235251325bd1ae9e5fd19e21643da |
+| 2024_06 | 6c4dc31818a7e04d90f165df0930489cdf5e7121 | 0bead4eb14c4e71b5a7f1aa8a0de7788250dbc22 |
+| 2025_06 | b21e4764f19340da04b524f228264ff907d818f0 | 06a264ccf5b942c88c3a371956fd2ff0c31b219c |
+| 2026_06 | 3ffcf63c7fe50aa0eb20830f70316231d71b8c8a | c75fbc087c1fcccd9e5e59db7d98ff41b7e8ea49 |
+
+849714 minutes appariées sur 20 mois non continus ; 847 épisodes de types différents, non indépendance non exclue. Calculs bruts exécutés en JavaScript dans le connecteur, contrôle arithmétique agrégé exécuté en Python local (AGGREGATE_ARITHMETIC_PASS). Reçus transcrits localement SHA256 `9a0ac5a8e1ca937c36a90b6894ba114be08794a5c9e046398cba611537e40bc5`, résultat contrôle `1b39daddda60ec660ec72032bc600cba721a71d17eb6c51a4f584e2e19e884c9`. Pas de reproduction locale intégrale des données brutes.
+
+### F. Blocages et décision
+
+Historique [marges CME GC](https://www.cmegroup.com/clearing/risk-management/files/GC-2020-to-present.pdf) trouvé, mais extraction texte et rendu PDF renvoient des dates et montants différents (GC-01 30 juin 2026 20115 vs 31 mars 2026 32534). BLOCK : obtenir une version stable, distinguer annonce et date d'effet avant étude événementielle ; endogénéité de la marge à la volatilité. BLOCK pour transactions/carnet COMEX authentiques et options courtes historiques : droits et accès non établis. UNKNOWN pour référence de KO du produit réel, prix exécutables et rentabilité. Aucun achat de données ni ordre passé. Prochaine action utile : acquisition d'une série stable d'annonces de marges, ou d'un flux COMEX horodaté autorisé ; protocole fixé avant résultats pour tester l'incrément par rapport au prix et à l'abstention. Pas de retuning sur les mêmes échantillons, pas de promotion.
