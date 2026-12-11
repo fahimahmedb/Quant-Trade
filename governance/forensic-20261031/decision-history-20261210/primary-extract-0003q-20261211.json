@@ -1,0 +1,729 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 534,
+      "ordinal": 1251,
+      "sha": "c7d54fe5fcb82dad97e4453f7db0834ace9b2fad",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-**Étape 1 FAITE** : `event_sequential_test` (H1 par observation, sans borne ; alpha ; horizon → INCONCLUSIVE), `shadow_direct_alpha(k)`, `binary_payoff_sigma`. Constat HIGH RT-2026-09-29-01 corrigé : un plancher de σ déclaré est obligatoire (8 tests).",
+            "-**Portée (propriétaire, 2026-09-27)** : phase de test. On teste TOUT en papier/shadow, sur toutes les venues, sans se limiter à ce qui est déployable. Restent en vigueur : invariants du §3, économie des essais, aucun capital et aucun ordre réels. Les σ sont des hypothèses, à calibrer après 2 semaines de forward.",
+            "+Portée : phase de test, TOUT en papier/shadow, toutes venues. Aucun capital ni ordre réel. Les σ déclarés ne peuvent qu'être relevés.",
+            "-1. Calcul de puissance AVANT toute déclaration : `expected_t` contre `required_t`. Si c'est insuffisant : UNDERPOWERED, sans consommer d'essai. Grille : 1 expression par défaut, 3 au plus."
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/clv.py",
+          "patch_present": true,
+          "excerpt": [
+            "-POLYMARKET_FEE_RATE = 0.03",
+            "+POLYMARKET_FEE_RATE = 0.05   # S17 sports rate (diagnostic module; forward.py is authoritative)"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+* Statistic (per match, primary; amended 2026-09-29 after the economic red team):",
+            "+import os",
+            "-        return value if value in (0.0, 1.0) else None",
+            "+        return value if value in (0.0, 0.5, 1.0) else None"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T11:15:00Z\", \"event\": \"shadow_direct_amended\", \"k\": 1, \"alpha\": 0.025, \"reason\": \"amended BEFORE any forward decision (0 forward matches, no bet yet) after the independent red teams: the Pinnacle-close CLV was >= the 2-point entry gap by construction (econ HIGH)\", \"statistic\": \"NET VENUE CLV per match = venue mid at its last quote strictly after entry and before kickoff - ask - fee (H0 mean = -fee < 0); Pinnacle only selects; Pinnacle CLV kept as diagnostic\", \"h",
+            "+{\"id\": \"RT-2026-09-29-02\", \"at\": \"2026-09-29T11:15:00Z\", \"event\": \"red_team\", \"scope\": \"H-001 SHADOW_DIRECT (economic + runtime, independent agents)\", \"high\": [\"econ: statistic positive by construction -> FIXED (venue CLV)\", \"econ: proxy P&L gate optional-stopping and sign-only on few bets -> FIXED (frozen at stop, >=30 settled, sticky)\", \"runtime: Odds API requests failing with timeout/bad JSON were charged but not counted -> FIXED (ledger row, charged)\"], \"med_fixed\": [\"odds lane stamped at i"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/agent-a0bb689f20f30d293.patch",
+          "patch_present": true,
+          "excerpt": [
+            "- {\"id\": \"H-006\", \"at\": \"2026-09-27T22:15:00Z\", \"event\": \"verdict\", \"level\": \"REJECT\", \"cause\": \"POWER+CONCENTRATION\", \"net\": {\"clv_mean\": 0.0215, \"clv_t_clustered\": 2.51, \"required_t\": 1.96, \"n_bets\": 3, \"n_matches\": 378, \"pnl_mean_match\": -0.055, \"clv_t_at_2x_costs\": 0.75}, \"reason\": \"validation: only 3 bets triggered in 378 matches (power assumed ~227): the 2-point edge vs Pinnacle pre-match almost never appears once Polymarket soccer is liquid (validation 2025-10..2025-12). CLV t 2.51 on 3 b",
+            "- {\"id\": \"RT-2026-09-29-01\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"red_team\", \"severity\": \"HIGH\", \"scope\": \"learning/sequential.event_sequential_test (SHADOW_DIRECT prerequisite)\", \"finding\": \"plug-in sigma collapses on rare-loss statistics before the first loss: false acceptance 11.7% (favourite p=0.9) and 12% (NO at 97c) at alpha 2.5%, 400 events, 3000 seeded sims\", \"fix\": \"sigma_floor = declared sigma of the statistic (raise-only at calibration; binary_payoff_sigma(p) for binary P&L): false",
+            "- {\"id\": \"H-001\", \"at\": \"2026-09-29T10:00:00Z\", \"event\": \"shadow_direct\", \"k\": 1, \"alpha\": 0.025, \"expression\": \"power devig of the same-run Pinnacle snapshot; buy an outcome where fee_per_contract < fair - ask and fair - ask - fee >= 0.02; Kalshi priority when both venues qualify in one run; one bet per (match, outcome)\", \"statistic\": \"NET CLV per match in probability points = p_close(power devig, last pre-kickoff Pinnacle snapshot) - ask - fee, 2026 venue fees with per-order rounding on a decl"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/events_index.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/index_checkpoint.json",
+          "patch_present": true,
+          "excerpt": [
+            "-{\"cursor\": \"CgYIoIuf1QYSFUtYR09MRDE1TS0yNlNFUDE0MDAxNQ\", \"pages\": 337, \"events_scanned\": 67400, \"kept\": {\"Sports\": 36517, \"Entertainment\": 702, \"World\": 1}}",
+            "+{\"cursor\": \"CgYIwPTM1AYSGUtYRVBMMUhCVFRTLTI2QVVHMjlCT1VFVkU\", \"pages\": 712, \"events_scanned\": 142400, \"kept\": {\"Sports\": 81217, \"Entertainment\": 970, \"World\": 2}}"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        yield from h001_relay.collect(out, now, sports=h001_relay.ALL_SPORTS,",
+            "+        # Stamp at the lane's own start (it runs after slower lanes in a full run): a",
+            "+        # run-start stamp could label an in-play snapshot \"pre-kickoff\" (runtime red team).",
+            "+        lane_now = datetime.now(timezone.utc).replace(microsecond=0)"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+        return [], meta",
+            "+        return [], meta"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+import json",
+            "+        self.assertEqual(f._settlement(pm, lambda url: rows), 0.5)      # void settles at 0.5",
+            "-    def test_proxy_rule_requires_positive_pnl(self):",
+            "+    def _book(self, venue_close_mid, pnl_value, n=500):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 535,
+      "ordinal": 1252,
+      "sha": "4efefc790dcdcd42fd363b10c4b9138b0dd1e4c8",
+      "title": "\"data: feeds 2026-09-29T10:20Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_last_probe.json",
+          "patch_present": true,
+          "excerpt": [
+            "-    \"seconds\": 0.73,",
+            "+    \"seconds\": 0.53,",
+            "-    \"seconds\": 0.05,",
+            "+    \"seconds\": 0.21,"
+          ]
+        },
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"crypto_funding\": {\"duplicate\": 9867, \"observation\": 576, \"restatement\": 0, \"status\": \"OK\"}, \"fomc_calendar\": {\"duplicate\": 56, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"fred\": {\"duplicate\": 90, \"observation\": 0, \"restatement\": 0, \"status\": \"OK\"}, \"h001_forward_eval\": {\"matches\": 0, \"status\": \"OK\", \"verdict\": \"SHADOW_DIRECT\"}, \"kalshi\": {\"duplicate\": 0, \"observation\": 400, \"restatement\": 0, \"status\": \"OK\"}, \"odds_api\": {\"duplicate\": 0, \"observation\": 1, \"restatement\": 0,"
+          ]
+        },
+        {
+          "path": "data/feeds/eval/h001_shadow_direct.json",
+          "patch_present": true,
+          "excerpt": [
+            "+ \"alpha\": 0.025,",
+            "+ \"mean_net_pnl\": null,",
+            "+  \"alpha\": 0.025,"
+          ]
+        },
+        {
+          "path": "data/feeds/funding/rates/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"HL|BTC|1790661600024\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"BTC\", \"interval_hours\": 1, \"rate\": 8.1096e-06, \"time_ms\": 1790661600024, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"HL|BTC|1790665200045\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"BTC\", \"interval_hours\": 1, \"rate\": 1.07711e-05, \"time_ms\": 1790665200045, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"HL|BTC|1790668800049\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"BTC\", \"interval_hours\": 1, \"rate\": 9.8115e-06, \"time_ms\": 1790668800049, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"HL|BTC|1790672400050\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"BTC\", \"interval_hours\": 1, \"rate\": 3.8459e-06, \"time_ms\": 1790672400050, \"venue\": \"HYPERLIQUID\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/hyperliquid/universe/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T09|BTC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"BTC\", \"day_notional_volume\": 2270987002.3241606, \"funding_now\": 2.117e-06, \"mark\": 84171.0, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-29T09|ETH\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"ETH\", \"day_notional_volume\": 1288772043.1534793, \"funding_now\": 1.25e-05, \"mark\": 2719.5, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-29T09|ZEC\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"ZEC\", \"day_notional_volume\": 735704683.9549979, \"funding_now\": 1.25e-05, \"mark\": 1421.7, \"venue\": \"HYPERLIQUID\"}}",
+            "+{\"key\": \"2026-09-29T09|HYPE\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"coin\": \"HYPE\", \"day_notional_volume\": 561904127.5597893, \"funding_now\": 1.25e-05, \"mark\": 88.454, \"venue\": \"HYPERLIQUID\"}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T09|KXMVECROSSCATEGORY-S20263085CF88465-04F6BBA7EC0\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S20263085CF88465-04F6BBA7EC0\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-29T09|KXMVECROSSCATEGORY-S2026234FDF35761-9F115E78BD2\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S2026234FDF35761-9F115E78BD2\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-29T09|KXMVECROSSCATEGORY0-S202616B4A9AC136-FAF5CBA26AE\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY0-S202616B4A9AC136-FAF5CBA26AE\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}",
+            "+{\"key\": \"2026-09-29T09|KXMVECROSSCATEGORY-S20264D039D070AE-90EA9F124BB\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"market_id\": \"KXMVECROSSCATEGORY-S20264D039D070AE-90EA9F124BB\", \"open_interest\": null, \"venue\": \"KALSHI\", \"volume_24h\": null, \"yes_ask\": 0.0, \"yes_bid\": 0.0}}"
+          ]
+        },
+        {
+          "path": "data/feeds/kalshi/rules/2026-09.jsonl",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T09:52:40+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"last_remaining\": 494, \"plan\": [], \"used_month\": 6, \"used_today\": 2}}"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/books/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T09:52:40+00:00|350977769852917329387037893294763093471844346281449484439085576212613048126\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"ask_depth\": 1211583.45, \"asks\": [[0.029, 4820.38], [0.03, 3731.74], [0.031, 5133.74], [0.032, 3283.39], [0.033, 2065.21], [0.034, 5.01], [0.035, 4232.13], [0.036, 3050.0], [0.037, 14333.28], [0.038, 5420.8]], \"best_ask\": 0.029, \"best_bid\": 0.028, \"bid_depth\": 14509695.280000001, \"bids\": [[0.028, 15430.29],",
+            "+{\"key\": \"2026-09-29T09:52:40+00:00|26641906520532802078452346454133721131611596169940893262820937050881742190686\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"ask_depth\": 5830533.76, \"asks\": [[0.002, 859154.19], [0.003, 23.1], [0.004, 5.0], [0.006, 5555.0], [0.007, 143903.21], [0.008, 127530.34], [0.009, 62198.34], [0.01, 37673.37], [0.011, 215.0], [0.015, 550.0]], \"best_ask\": 0.002, \"best_bid\": 0.001, \"bid_depth\": 525077.54, \"bids\": [[0.001, 525077.54]], \"mar",
+            "+{\"key\": \"2026-09-29T09:52:40+00:00|32338220190071351435772801779725302244575775216413325951443816017994629993401\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"ask_depth\": 4239647.16, \"asks\": [[0.035, 8379.71], [0.036, 1559.77], [0.037, 20611.36], [0.038, 11987.24], [0.039, 13975.55], [0.04, 22497.6], [0.041, 89611.36], [0.042, 13717.89], [0.043, 6300.63], [0.044, 13315.07]], \"best_ask\": 0.035, \"best_bid\": 0.034, \"bid_depth\": 16478455.139999999, \"bids\": [[0.034",
+            "+{\"key\": \"2026-09-29T09:52:40+00:00|70948731404464821824516595498024506131170394300814446118501620719416471444076\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"ask_depth\": 5677799.99, \"asks\": [[0.006, 86038.47], [0.007, 9598.0], [0.008, 37805.62], [0.009, 19032.57], [0.01, 23721.73], [0.011, 4657.13], [0.012, 28431.99], [0.013, 9722.96], [0.014, 10412.18], [0.015, 42505.72]], \"best_ask\": 0.006, \"best_bid\": 0.005, \"bid_depth\": 1700101.98, \"bids\": [[0.005, 9331.8"
+          ]
+        },
+        {
+          "path": "data/feeds/polymarket/markets/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T09|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"liquidity\": 892655.85323, \"market_id\": \"0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0285, \"token_id\": \"350977769852917329387037893294763093471844346281449484439085576212613048126\"}, {\"outcome\": \"No\", \"price\": 0.9715, \"token_id\": \"87073899845581463485186346288398",
+            "+{\"key\": \"2026-09-29T09|0x68e3c4e0dd8f82d010060032006fd157401b0bd8e04bd2953ae293e31eb99bf6\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"liquidity\": 1564295.66485, \"market_id\": \"0x68e3c4e0dd8f82d010060032006fd157401b0bd8e04bd2953ae293e31eb99bf6\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0015, \"token_id\": \"26641906520532802078452346454133721131611596169940893262820937050881742190686\"}, {\"outcome\": \"No\", \"price\": 0.9985, \"token_id\": \"59064132013843281708610372809",
+            "+{\"key\": \"2026-09-29T09|0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"liquidity\": 580238.49169, \"market_id\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0345, \"token_id\": \"32338220190071351435772801779725302244575775216413325951443816017994629993401\"}, {\"outcome\": \"No\", \"price\": 0.9655, \"token_id\": \"256593106749936755623457596651",
+            "+{\"key\": \"2026-09-29T09|0xefe6300fd8a053cca53df8f1bd536c5f571a136392c0516e7b16e39f1addecb0\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T09:52:40+00:00\", \"record\": {\"liquidity\": 440643.75936, \"market_id\": \"0xefe6300fd8a053cca53df8f1bd536c5f571a136392c0516e7b16e39f1addecb0\", \"tokens\": [{\"outcome\": \"Yes\", \"price\": 0.0055, \"token_id\": \"70948731404464821824516595498024506131170394300814446118501620719416471444076\"}, {\"outcome\": \"No\", \"price\": 0.9945, \"token_id\": \"111825297267676135304812085666"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 536,
+      "ordinal": 1253,
+      "sha": "c482defa30ed6aab97517a103cd3b31ca72ccb8f",
+      "title": "\"fast-rail: H-010 index snapshot (248k events)\"",
+      "files": [
+        {
+          "path": "research/fast_rail/wip/h010_index/events_index.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/index_checkpoint.json",
+          "patch_present": true,
+          "excerpt": [
+            "-{\"cursor\": \"CgYIwPTM1AYSGUtYRVBMMUhCVFRTLTI2QVVHMjlCT1VFVkU\", \"pages\": 712, \"events_scanned\": 142400, \"kept\": {\"Sports\": 81217, \"Entertainment\": 970, \"World\": 2}}",
+            "+{\"cursor\": \"CgYIiNmv0wYSF0tYVUVMR0FNRS0yNkpVTDMwUlNDSElG\", \"pages\": 1252, \"events_scanned\": 250400, \"kept\": {\"Sports\": 137160, \"Entertainment\": 1322, \"World\": 2}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 537,
+      "ordinal": 1254,
+      "sha": "f1b5e26781d1860b64f096ac7ab81bbebbd4a8fe",
+      "title": "\"fast-rail: registry corrections — B6/H-014 historical look charged (1 trial, e28523b t=1.47); 'at' timestamp correction note (real UTC from now on)\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-## Budget : itérations 2/10 ; essais consommés 31/200, 34 engagés avec H-010 (3) ; SHADOW_DIRECT ouvertes 1/5 (k utilisé : 1)",
+            "+## Budget : itérations 2/10 ; essais consommés 32/200 (dont B6 : 1, session recherche), 34 engagés avec H-010 (3) ; SHADOW_DIRECT ouvertes 1/5 (k utilisé : 1)"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T12:27:06Z\", \"event\": \"trials_charged\", \"dataset_key\": \"polymarket_crypto_above_k_vs_dvol\", \"trials\": 1, \"source_branch\": \"claude/prompt-recherche-praticiens-dfy1l0\", \"source_commit\": \"e28523b\", \"source_result\": {\"t\": 1.47}, \"reason\": \"owner correction: B6 was already tested on history by the research session (t = 1.47); that look is charged to this dataset (trial-economy rule 3). B6 stays NOT_ENTERED; its forward protocol (5c7afeb) and relay patch are ignored.\""
+          ]
+        }
+      ]
+    },
+    {
+      "line": 538,
+      "ordinal": 1255,
+      "sha": "34e4cb85730f6b216c3918d9c7e314f0586ac13f",
+      "title": "\"governance+prompts: proxy FORWARD_PASS proves price edge only; orders 12 (H-001 full economic accounting) and 12b (anytime-valid sequential test)\"",
+      "files": [
+        {
+          "path": "governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "prompts/12_ORDRE_B_H001_ECONOMIE.md",
+          "patch_present": true,
+          "excerpt": [
+            "+> Une tâche parallèle, le test séquentiel à garantie, est confiée à un autre builder (ordre 12b). Tu ne la codes pas ; tu la branches.",
+            "+1. FORWARD_PASS possible avec 30 paris réglés et une moyenne positive. Les paris non réglés",
+            "+   sont ignorés, et le verdict devient ensuite définitif (sticky).",
+            "+Aucun faux passage n'a eu lieu : 0 match forward. C'est le moment de corriger la règle,"
+          ]
+        },
+        {
+          "path": "prompts/12b_BUILDER_TEST_SEQUENTIEL_GARANTI.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# Ordre 12b — 🟦 B2 (nouvelle session) : test séquentiel à garantie d'α pour les pistes forward",
+            "+Le rail rapide teste des stratégies sur des données forward jamais vues. Les stratégies",
+            "+entrées en SHADOW_DIRECT sont jugées par un test séquentiel : on regarde les données à chaque",
+            "+nouvel événement, et on s'arrête dès que la preuve est décisive. Le taux de faux passages de"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 539,
+      "ordinal": 1256,
+      "sha": "d1f989da7dc8b237477d60fca50570dd44af80ec",
+      "title": "\"fast-rail: H-001 order-12 amended declaration (engagements kept until settlement, INCONCLUSIVE(data) >10% missing closes, 12b e-process as decision test, FORWARD_PASS(PRICE), Kalshi book required); PRISTINE_AFTER 14:00Z\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+venue settles; >10% missing closes -> INCONCLUSIVE(data); the decision test is the",
+            "+terminal FORWARD_PASS(PRICE) needs every engagement of the prefix settled and"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T13:09:37Z\", \"event\": \"declared\", \"amendment\": \"order 12 (Astra audit 2026-09-29, verified by Blue); 0 forward matches so far\", \"pristine_after\": \"2026-09-29T14:00:00+00:00\", \"k\": 1, \"alpha\": 0.025, \"rules\": [\"every entered bet is an ENGAGEMENT kept in P&L until the venue settles it, including without a venue close quote or when the match is rescheduled; only its CLV may be missing\", \"more than 10% of engagements without a usable close -> INCONCLUSIVE(data)\", \"d"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 540,
+      "ordinal": 1257,
+      "sha": "0a0350490a2542fd96461ee0e8cbbf4b759a7d65",
+      "title": "\"fast-rail: H-001 order 12 — engagements kept until settlement, INCONCLUSIVE(DATA), FORWARD_PASS(PRICE) gated on settlement and P&L vs CLV, 12b e-process hook (no decision until delivered), Kalshi live order book required, economics report\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+def _clv_indicator(series: list[float]) -> dict[str, Any]:",
+            "+    \"\"\"Plug-in t-SPRT: INDICATOR ONLY since order 12 (alpha not guaranteed).\"\"\"",
+            "+    return event_sequential_test(series, H1_OVER_SIGMA, ALPHA, max_observations=MAX_MATCHES,",
+            "+             decision_test: Callable[[list[float]], dict[str, Any]] | None = None"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "-                                           \"matches\": status[\"matches\"]}",
+            "+                                           \"engagements\": status.get(\"engagements\")}"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "-        return [(p / 100, s) for p, s in levels if p is not None and s is not None and s > 0]",
+            "+        return [(p / scale, s) for p, s in levels if p is not None and s is not None and s > 0]"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-001 forward evaluation, order 12 (engagements, FORWARD_PASS(PRICE)). Numbers INVENTED.\"\"\"",
+            "-def pin(stamp, home=2.0, away=2.0, event=\"E1\"):",
+            "-    return {\"event_id\": event, \"observed_at\": stamp, \"commence_time\": KICK,",
+            "-def quote(stamp, venue, ask, outcome=\"Home\", event=\"E1\", market=\"M\"):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 541,
+      "ordinal": 1258,
+      "sha": "257995e473d1ea4ff6f390962ba8bec1c99df711",
+      "title": "\"fast-rail: automatic checkpoint of agent worktrees\"",
+      "files": [
+        {
+          "path": "research/fast_rail/wip/agent-ac9a307db8faaf614.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+diff --git a/research/fast_rail/h010/detail_sampled.py b/research/fast_rail/h010/detail_sampled.py",
+            "+new file mode 100644",
+            "+index 0000000..e25d8a2",
+            "+@@ -0,0 +1,53 @@"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 542,
+      "ordinal": 1259,
+      "sha": "7f52e3cec406d251e7238b073b78cd0e90e117bc",
+      "title": "\"fast-rail: H-001 venue prices written every run from the latest Pinnacle snapshot (Blue prerequisite); capacity measurement script; order-12 red-team fixes parked as a patch\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/capacity.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-001 capacity measurement (Blue prerequisite to order 12). NO verdict, no parameter change.",
+            "+>= 0.02 after the declared fees vs the latest Pinnacle snapshot at or before the quote),",
+            "+depth at the ask, and the monthly economic ceiling = sum(edge x depth) scaled to 30 days",
+            "+import json"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/order12_redteam_fixes.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+@@ -155,8 +155,10 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "+@@ -164,6 +166,9 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "+ def _clv_indicator(series: list[float]) -> dict[str, Any]:",
+            "+@@ -176,8 +181,8 @@ def evaluate(pinnacle: list[dict[str, Any]], quotes: Iterable[dict[str, Any]],"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    # Blue 2026-09-29: venue prices are written EVERY run (no Odds API cost) for matches",
+            "+    # known from the latest stored Pinnacle snapshot, not only in runs that poll Pinnacle.",
+            "+    latest: dict[str, dict[str, Any]] = {}",
+            "+        if row[\"event_id\"] not in latest or row[\"observed_at\"] > latest[row[\"event_id\"]][\"observed_at\"]:"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 543,
+      "ordinal": 1260,
+      "sha": "eabbb48e6f2059622d9e3be762499f09cc42812f",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "FAST_RAIL_STATE.md",
+          "patch_present": true,
+          "excerpt": [
+            "-## Budget : itérations 2/10 ; essais consommés 31/200, 34 engagés avec H-010 (3) ; SHADOW_DIRECT ouvertes 1/5 (k utilisé : 1)",
+            "+## Budget : itérations 2/10 ; essais consommés 32/200 (dont B6 : 1, session recherche), 34 engagés avec H-010 (3) ; SHADOW_DIRECT ouvertes 1/5 (k utilisé : 1)"
+          ]
+        },
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/h001/capacity.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-001 capacity measurement (Blue prerequisite to order 12). NO verdict, no parameter change.",
+            "+>= 0.02 after the declared fees vs the latest Pinnacle snapshot at or before the quote),",
+            "+depth at the ask, and the monthly economic ceiling = sum(edge x depth) scaled to 30 days",
+            "+import json"
+          ]
+        },
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+venue settles; >10% missing closes -> INCONCLUSIVE(data); the decision test is the",
+            "+terminal FORWARD_PASS(PRICE) needs every engagement of the prefix settled and",
+            "+def _clv_indicator(series: list[float]) -> dict[str, Any]:",
+            "+    \"\"\"Plug-in t-SPRT: INDICATOR ONLY since order 12 (alpha not guaranteed).\"\"\""
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-014\", \"at\": \"2026-09-29T12:27:06Z\", \"event\": \"trials_charged\", \"dataset_key\": \"polymarket_crypto_above_k_vs_dvol\", \"trials\": 1, \"source_branch\": \"claude/prompt-recherche-praticiens-dfy1l0\", \"source_commit\": \"e28523b\", \"source_result\": {\"t\": 1.47}, \"reason\": \"owner correction: B6 was already tested on history by the research session (t = 1.47); that look is charged to this dataset (trial-economy rule 3). B6 stays NOT_ENTERED; its forward protocol (5c7afeb) and relay patch are ignored.\"",
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T13:09:37Z\", \"event\": \"declared\", \"amendment\": \"order 12 (Astra audit 2026-09-29, verified by Blue); 0 forward matches so far\", \"pristine_after\": \"2026-09-29T14:00:00+00:00\", \"k\": 1, \"alpha\": 0.025, \"rules\": [\"every entered bet is an ENGAGEMENT kept in P&L until the venue settles it, including without a venue close quote or when the match is rescheduled; only its CLV may be missing\", \"more than 10% of engagements without a usable close -> INCONCLUSIVE(data)\", \"d"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/agent-ac9a307db8faaf614.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+diff --git a/research/fast_rail/h010/detail_sampled.py b/research/fast_rail/h010/detail_sampled.py",
+            "+new file mode 100644",
+            "+index 0000000..e25d8a2",
+            "+@@ -0,0 +1,53 @@"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/events_index.jsonl.gz",
+          "patch_present": false,
+          "excerpt": []
+        },
+        {
+          "path": "research/fast_rail/wip/h010_index/index_checkpoint.json",
+          "patch_present": true,
+          "excerpt": [
+            "-{\"cursor\": \"CgYIwPTM1AYSGUtYRVBMMUhCVFRTLTI2QVVHMjlCT1VFVkU\", \"pages\": 712, \"events_scanned\": 142400, \"kept\": {\"Sports\": 81217, \"Entertainment\": 970, \"World\": 2}}",
+            "+{\"cursor\": \"CgYIiNmv0wYSF0tYVUVMR0FNRS0yNkpVTDMwUlNDSElG\", \"pages\": 1252, \"events_scanned\": 250400, \"kept\": {\"Sports\": 137160, \"Entertainment\": 1322, \"World\": 2}}"
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/order12_redteam_fixes.patch",
+          "patch_present": true,
+          "excerpt": [
+            "+@@ -155,8 +155,10 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "+@@ -164,6 +166,9 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "+ def _clv_indicator(series: list[float]) -> dict[str, Any]:",
+            "+@@ -176,8 +181,8 @@ def evaluate(pinnacle: list[dict[str, Any]], quotes: Iterable[dict[str, Any]],"
+          ]
+        },
+        {
+          "path": "scripts/fetch_feeds.py",
+          "patch_present": true,
+          "excerpt": [
+            "-                                           \"matches\": status[\"matches\"]}",
+            "+                                           \"engagements\": status.get(\"engagements\")}"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    # Blue 2026-09-29: venue prices are written EVERY run (no Odds API cost) for matches",
+            "+    # known from the latest stored Pinnacle snapshot, not only in runs that poll Pinnacle.",
+            "+    latest: dict[str, dict[str, Any]] = {}",
+            "+        if row[\"event_id\"] not in latest or row[\"observed_at\"] > latest[row[\"event_id\"]][\"observed_at\"]:"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"H-001 forward evaluation, order 12 (engagements, FORWARD_PASS(PRICE)). Numbers INVENTED.\"\"\"",
+            "-def pin(stamp, home=2.0, away=2.0, event=\"E1\"):",
+            "-    return {\"event_id\": event, \"observed_at\": stamp, \"commence_time\": KICK,",
+            "-def quote(stamp, venue, ask, outcome=\"Home\", event=\"E1\", market=\"M\"):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 544,
+      "ordinal": 1261,
+      "sha": "49ca72df6ef973cf992e2eb00cef1fa4c0260c1d",
+      "title": "\"fast-rail: H-001 capacity prerequisite logged (chain fixed + proven on live APIs; measurement window 10-03..10-06)\"",
+      "files": [
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T13:26:32Z\", \"event\": \"capacity_prerequisite\", \"by\": \"Blue 2026-09-29\", \"fix\": \"venue prices now written every run from the latest stored Pinnacle snapshot (no Odds API cost); deployed eabbb48 on the data branch\", \"proof\": \"live Kalshi/Polymarket APIs, simulated now=2026-10-04: 6 EPL matches matched on both venues, 18+18 quotes, Kalshi books OK; the real workflow cannot show quotes before 2026-10-03 (next EPL 10/10, NBA 20/10; relay horizon 7 days); niche league"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 545,
+      "ordinal": 1262,
+      "sha": "e43f74efdc07044504d4d1d6ca3ef70ad5331be1",
+      "title": "\"learning: anytime-valid betting test for SHADOW_DIRECT (ORDRE 12b)\"",
+      "files": [
+        {
+          "path": "STATE.md",
+          "patch_present": true,
+          "excerpt": []
+        },
+        {
+          "path": "src/quant/learning/sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+#: Anytime-valid test by betting (ORDRE 12b). Fixed in code before any data.",
+            "+def anytime_valid_mean_test(values: list[float], lower: float, upper: float, alpha: float,",
+            "+    \"\"\"Sequential test of a bounded mean by betting (Waudby-Smith & Ramdas 2023).",
+            "+    ACCEPT_EDGE rejects H0: mean <= 0.   REJECT_EDGE rejects H0': mean >= ``h1_mean``."
+          ]
+        },
+        {
+          "path": "tests/test_anytime_valid_sequential.py",
+          "patch_present": true,
+          "excerpt": [
+            "+\"\"\"Anytime-valid betting test vs the plug-in t-SPRT (ORDRE 12b, adversarial).",
+            "+[-1, 1], H-001 parameters (alpha 0.025, beta 0.05, h1 0.00475, sigma 0.05),",
+            "+test per match, the new test per evening (``groups``), and the old t-SPRT per",
+            "+MEASURED (seeded; ``python3 tests/test_anytime_valid_sequential.py`` reprints it)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 546,
+      "ordinal": 1263,
+      "sha": "7802209cad983e0ce9e4b4500ce95a8927af4916",
+      "title": "\"fast-rail: H-001 order 12 red-team fixes (engagement ledger, full stopping prefix, INCONCLUSIVE(DATA), frozen stop, robust eval file, close-quote bounds)\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "-             decision_test: Callable[[list[float]], dict[str, Any]] | None = None",
+            "+             decision_test: Callable[[list[float]], dict[str, Any]] | None = None,",
+            "+    # code or filter change can never drop one; tests may pass none (derived here).",
+            "-            if any(e[\"pnl\"] is None for e in prefix):"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"RT-2026-09-29-03\", \"at\": \"2026-09-29T13:33:41Z\", \"event\": \"red_team\", \"scope\": \"H-001 order 12 (economic + runtime)\", \"high_fixed\": [\"engagements persisted append-only at entry and scored from that ledger\", \"INCONCLUSIVE(DATA) without the undeclared >=20 minimum\", \"stopping prefix = every engagement up to the stopping match kickoff, incl. matches without CLV\"], \"med_fixed\": [\"CLV and P&L over the same prefix, n>=2\", \"venue close: spread <= 0.10 and <= 6 h before kickoff\", \"first ACCEPT "
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/order12_redteam_fixes.patch",
+          "patch_present": true,
+          "excerpt": [
+            "-@@ -155,8 +155,10 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "-@@ -164,6 +166,9 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "- def _clv_indicator(series: list[float]) -> dict[str, Any]:",
+            "-@@ -176,8 +181,8 @@ def evaluate(pinnacle: list[dict[str, Any]], quotes: Iterable[dict[str, Any]],"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "-            except DataUnavailable as exc:",
+            "-                book, book_status = None, f\"UNAVAILABLE: {exc}\"[:120]",
+            "+            except Exception as exc:  # noqa: BLE001 - malformed book never kills the stream",
+            "+                book, book_status = None, f\"UNAVAILABLE: {type(exc).__name__}: {exc}\"[:120]"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def test_prefix_includes_engagements_without_clv_and_n_ge_2(self):",
+            "+        report = f.evaluate(pins, quotes, settled, LATE, settled_at=at, decision_test=ACCEPT)",
+            "+        self.assertEqual(report[\"status\"], \"ACCEPT_PENDING_SETTLEMENT\")",
+            "+    def test_ledger_engagements_cannot_be_dropped_later(self):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 547,
+      "ordinal": 1264,
+      "sha": "abcc8190dd55a0f3a9f5c4e9f0dfa2aef7b5de83",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "research/fast_rail/h001/forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "-             decision_test: Callable[[list[float]], dict[str, Any]] | None = None",
+            "+             decision_test: Callable[[list[float]], dict[str, Any]] | None = None,",
+            "+    # code or filter change can never drop one; tests may pass none (derived here).",
+            "-            if any(e[\"pnl\"] is None for e in prefix):"
+          ]
+        },
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T13:26:32Z\", \"event\": \"capacity_prerequisite\", \"by\": \"Blue 2026-09-29\", \"fix\": \"venue prices now written every run from the latest stored Pinnacle snapshot (no Odds API cost); deployed eabbb48 on the data branch\", \"proof\": \"live Kalshi/Polymarket APIs, simulated now=2026-10-04: 6 EPL matches matched on both venues, 18+18 quotes, Kalshi books OK; the real workflow cannot show quotes before 2026-10-03 (next EPL 10/10, NBA 20/10; relay horizon 7 days); niche league",
+            "+{\"id\": \"RT-2026-09-29-03\", \"at\": \"2026-09-29T13:33:41Z\", \"event\": \"red_team\", \"scope\": \"H-001 order 12 (economic + runtime)\", \"high_fixed\": [\"engagements persisted append-only at entry and scored from that ledger\", \"INCONCLUSIVE(DATA) without the undeclared >=20 minimum\", \"stopping prefix = every engagement up to the stopping match kickoff, incl. matches without CLV\"], \"med_fixed\": [\"CLV and P&L over the same prefix, n>=2\", \"venue close: spread <= 0.10 and <= 6 h before kickoff\", \"first ACCEPT "
+          ]
+        },
+        {
+          "path": "research/fast_rail/wip/order12_redteam_fixes.patch",
+          "patch_present": true,
+          "excerpt": [
+            "-@@ -155,8 +155,10 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "-@@ -164,6 +166,9 @@ def _venue_close(quotes: list[dict[str, Any]], bet: dict[str, Any]) -> float | N",
+            "- def _clv_indicator(series: list[float]) -> dict[str, Any]:",
+            "-@@ -176,8 +181,8 @@ def evaluate(pinnacle: list[dict[str, Any]], quotes: Iterable[dict[str, Any]],"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "-            except DataUnavailable as exc:",
+            "-                book, book_status = None, f\"UNAVAILABLE: {exc}\"[:120]",
+            "+            except Exception as exc:  # noqa: BLE001 - malformed book never kills the stream",
+            "+                book, book_status = None, f\"UNAVAILABLE: {type(exc).__name__}: {exc}\"[:120]"
+          ]
+        },
+        {
+          "path": "tests/test_fast_rail_h001_forward.py",
+          "patch_present": true,
+          "excerpt": [
+            "+    def test_prefix_includes_engagements_without_clv_and_n_ge_2(self):",
+            "+        report = f.evaluate(pins, quotes, settled, LATE, settled_at=at, decision_test=ACCEPT)",
+            "+        self.assertEqual(report[\"status\"], \"ACCEPT_PENDING_SETTLEMENT\")",
+            "+    def test_ledger_engagements_cannot_be_dropped_later(self):"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 548,
+      "ordinal": 1265,
+      "sha": "fa2aaef93243a0553c6428223d7a7aec72663ac6",
+      "title": "\"fast-rail: H-001 diagnostic — Kalshi mid minus Pinnacle fair journaled every run (no verdict); order 12 remainder paused per Blue\"",
+      "files": [
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T13:34:37Z\", \"event\": \"diagnostic\", \"by\": \"Blue 2026-09-29\", \"reason\": \"capacity measured by Blue: 0/60 qualified, best net -0.9c; rest of order 12 paused. Kalshi quotes now carry pinnacle_fair and mid_minus_fair every run (journal only, no verdict, no parameter change), for the 10-12/10 kickoffs. Live check (simulated 10-04): 18 Kalshi quotes, mid - fair from -1.2c to +0.8c.\"}"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            # Blue 2026-09-29 diagnostic (no verdict): Kalshi mid - Pinnacle no-vig fair.",
+            "+                from ..factory.sportsfair import devig_power",
+            "+                fair = devig_power(event[\"prices\"]).get(outcome)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 549,
+      "ordinal": 1266,
+      "sha": "3c6596c45d65c847aac87c8e99e28f7611e6fc2a",
+      "title": "\"Merge branch 'claude/new-session-0ydmkg' into claude/data-feeds-6vr22g\"",
+      "files": [
+        {
+          "path": "research/fast_rail/registry.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"id\": \"H-001\", \"at\": \"2026-09-29T13:34:37Z\", \"event\": \"diagnostic\", \"by\": \"Blue 2026-09-29\", \"reason\": \"capacity measured by Blue: 0/60 qualified, best net -0.9c; rest of order 12 paused. Kalshi quotes now carry pinnacle_fair and mid_minus_fair every run (journal only, no verdict, no parameter change), for the 10-12/10 kickoffs. Live check (simulated 10-04): 18 Kalshi quotes, mid - fair from -1.2c to +0.8c.\"}"
+          ]
+        },
+        {
+          "path": "src/quant/dataplane/h001_relay.py",
+          "patch_present": true,
+          "excerpt": [
+            "+            # Blue 2026-09-29 diagnostic (no verdict): Kalshi mid - Pinnacle no-vig fair.",
+            "+                from ..factory.sportsfair import devig_power",
+            "+                fair = devig_power(event[\"prices\"]).get(outcome)"
+          ]
+        }
+      ]
+    }
+  ]
+}
