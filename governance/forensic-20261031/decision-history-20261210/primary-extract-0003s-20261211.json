@@ -1,0 +1,369 @@
+{
+  "schema": "quant.history.primary-extract/v1",
+  "scope": "Individual primary patch excerpts; not full diff or reviewed certification",
+  "index_blob": "d7055642d4e720d21956899c9248186b5a692160",
+  "rows": [
+    {
+      "line": 566,
+      "ordinal": 1283,
+      "sha": "454d8522061c441659570dff4b3ec6b59cb526b5",
+      "title": "\"research(ordre13/agent3): ranking, useful negatives, state DONE\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent3_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-Prochaine: négatifs utiles + classement + statut DONE + delete_trigger. (ancien: négatifs, classement, DONE. Autres idées: arbitrage NegRisk Polymarket récent (géopolitique sans frais); liquidations; météo Polymarket avec wallet+méthode; rewards Polymarket.",
+            "-",
+            "-## (ancienne) Repérage rapide (≤20 candidats) : bots OSS avec P&L relié à une adresse, vaults Hyperliquid documentés, bilans de market makers petite taille, dashboards building in public.",
+            "+Aucune. Livrable complet : research/recus_2026-09/agent3_recette_recu.md (F1–F5, classement, négatifs). Routine à supprimer (delete_trigger) si encore présent."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent3_recette_recu.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| 1 | F3 | Seul flux où des reçus **récents, après frais 2026** montrent des gains de preneurs sans vitesse ; l'information (prévisions d'ensemble, METAR) est gratuite et à lire à grande échelle. Premier test à faire : la vérification d'un jour (règle d'ensemble rejouée + P&L de tous les portefeuilles, pas seulement du top). | probable |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 567,
+      "ordinal": 1284,
+      "sha": "c87535ea533feaf96439dc6b25d334c6d9c47b84",
+      "title": "\"research(recus): agent 1 public-registry receipts deliverable (6 fiches) and DONE state\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent1_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-R1 PM-METEO (information) · R2 PM-MAKER-RECOMPENSES (maker) · R3 PM-MENTIONS/ECO (information) · R4 PM-SPORTS-MM (maker, hors de portée) · R5 HL-MM (maker, hors de portée) · R6 PM-ARB (arbitrage, non récent) · R7 HL-VAULTS (délégation, négatif) · R8 DEX-LP (maker passif, négatif)",
+            "-Attendre la sortie de cat_pnl.py (météo) et maker.py, puis rédiger R1, R2 et les suivantes."
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent1_registres.md",
+          "patch_present": true,
+          "excerpt": [
+            "+   - `GET https://user-pnl-api.polymarket.com/user-pnl?user_address=<addr>&interval=all&fidelity=1d` (série valorisée au prix de marché) ;",
+            "+   - `GET https://data-api.polymarket.com/closed-positions?user=<addr>` (realizedPnl net de frais, champ `entryFeesUsdc`) ;",
+            "+## R1 — Météo Polymarket : trading informationnel sur prévisions publiques",
+            "+| Type | information |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 568,
+      "ordinal": 1285,
+      "sha": "4682fbbf335257f931209b433e0f10ea7b4f3b14",
+      "title": "\"research(recus): agent 1 — reflect owner-declared Polymarket access in deliverable\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent1_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent1_registres.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| Venues et accès | Polymarket international. **Accessible pour le propriétaire (déclaratif ; à confirmer par `/api/geoblock`).** Close-only notamment aux US, en France, en Allemagne, en Italie, en Belgique, en Pologne et au Royaume-Uni. |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 569,
+      "ordinal": 1286,
+      "sha": "0afab36b3b78ce9d00b93626d3a1600071bbcdcc",
+      "title": "\"data: feeds 2026-09-29T16:09Z\"",
+      "files": [
+        {
+          "path": "data/feeds/_runs.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"report\": {\"odds_api\": {\"duplicate\": 0, \"observation\": 35, \"restatement\": 0, \"status\": \"OK\"}}, \"run_at\": \"2026-09-29T16:09:09+00:00\"}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/pinnacle_h2h/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T16:09:09+00:00|b870dcfba5e5920d3f1551a3aa1ea435\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"away\": \"Leeds United\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T11:30:00Z\", \"event_id\": \"b870dcfba5e5920d3f1551a3aa1ea435\", \"home\": \"Arsenal\", \"prices\": {\"Arsenal\": 1.38, \"Draw\": 4.93, \"Leeds United\": 7.65}, \"quote_time\": \"2026-09-29T16:08:45Z\", \"snapshot_to_kickoff_min\": 15560.9, \"source_url\": \"https://api.the-odds-api.com/v4/sports/s",
+            "+{\"key\": \"2026-09-29T16:09:09+00:00|02e6c0ccb11bb7ce78989ce49d67110b\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"away\": \"Brentford\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"02e6c0ccb11bb7ce78989ce49d67110b\", \"home\": \"Aston Villa\", \"prices\": {\"Aston Villa\": 2.63, \"Brentford\": 2.58, \"Draw\": 3.54}, \"quote_time\": \"2026-09-29T16:08:45Z\", \"snapshot_to_kickoff_min\": 15710.9, \"source_url\": \"https://api.the-odds-api.com/v4/sports",
+            "+{\"key\": \"2026-09-29T16:09:09+00:00|45d4a466e32cd2b4ea535207923ceaf5\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"away\": \"Bournemouth\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"45d4a466e32cd2b4ea535207923ceaf5\", \"home\": \"Chelsea\", \"prices\": {\"Bournemouth\": 4.42, \"Chelsea\": 1.71, \"Draw\": 4.08}, \"quote_time\": \"2026-09-29T16:08:45Z\", \"snapshot_to_kickoff_min\": 15710.9, \"source_url\": \"https://api.the-odds-api.com/v4/sports/soc",
+            "+{\"key\": \"2026-09-29T16:09:09+00:00|380b8f24ec5430fb545a7490c1017285\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"away\": \"Brighton and Hove Albion\", \"bookmaker\": \"pinnacle\", \"commence_time\": \"2026-10-10T14:00:00Z\", \"event_id\": \"380b8f24ec5430fb545a7490c1017285\", \"home\": \"Sunderland\", \"prices\": {\"Brighton and Hove Albion\": 2.4, \"Draw\": 3.52, \"Sunderland\": 2.87}, \"quote_time\": \"2026-09-29T16:08:45Z\", \"snapshot_to_kickoff_min\": 15710.9, \"source_url\": \"https://api"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/plans/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T16:09:09+00:00\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"last_remaining\": 494, \"plan\": [[\"soccer_epl\", \"anchor\"], [\"basketball_nba\", \"anchor\"]], \"used_month\": 6, \"used_today\": 2}}"
+          ]
+        },
+        {
+          "path": "data/feeds/odds/requests/2026-09.jsonl",
+          "patch_present": true,
+          "excerpt": [
+            "+{\"key\": \"2026-09-29T16:09:09+00:00|soccer_epl\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"charged\": true, \"events\": 20, \"fetched_at\": \"2026-09-29T16:09:09+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 493, \"sport\": \"soccer_epl\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/soccer_epl/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 7}}",
+            "+{\"key\": \"2026-09-29T16:09:09+00:00|basketball_nba\", \"kind\": \"observation\", \"observed_at\": \"2026-09-29T16:09:09+00:00\", \"record\": {\"charged\": true, \"events\": 12, \"fetched_at\": \"2026-09-29T16:09:09+00:00\", \"last_cost\": 1, \"reason\": \"anchor\", \"remaining\": 492, \"sport\": \"basketball_nba\", \"status\": \"OK\", \"url\": \"https://api.the-odds-api.com/v4/sports/basketball_nba/odds?regions=eu&markets=h2h&bookmakers=pinnacle&oddsFormat=decimal&dateFormat=iso\", \"used\": 8}}"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 570,
+      "ordinal": 1287,
+      "sha": "722c4e137749a7a9dc4eb4c4b62c5194f89b2ed9",
+      "title": "\"research(agent4): initialise slow-public-info state file\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# AGENT 4 — SLOW PUBLIC INFORMATION — état",
+            "+PHASE: A (discovery) → B (receipt gate)",
+            "+SOURCES_CHECKED: QUANT_NORTH_STAR.md; agent1_registres.md; agent2_profits_mesures.md; agent3_recette_recu.md (sibling branches)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 571,
+      "ordinal": 1288,
+      "sha": "726070a199957a6fc05515ebb3027e945028fddc",
+      "title": "\"research(weather_forward): frozen forward falsification spec, freeze manifest and architect state\"",
+      "files": [
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_ARCHITECT_STATE_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+BRANCH         = claude/intelligent-gates-msidml",
+            "+## SOURCES_ALREADY_CHECKED (do not re-fetch)",
+            "+See WEATHER_FORWARD_FREEZE_MANIFEST_2026-09-29.md section A (T_entry = game_start − 6 h; ECMWF ENS 51 via Open-Meteo; dressed ensemble σ = 1.0 °C with 30-day point-in-time bias; single argmax leg; h = 0.10; taker fee 0.05·p(1−p); REALISTIC/CONSERVATIVE fills; S_ref 50 USD; tiers 100/500/1,000/5,000; θ = ΣN/ΣC; block bootstrap over dates; min 1,000 trades / 60 dates / 30 stations; gate §18).",
+            "+## BLOCKERS"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_FALSIFICATION_SPEC_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+MISSION_TYPE        = scientific design + adversarial falsification + forward-protocol freeze",
+            "+WEATHER_FORWARD_SPEC    = READY_FOR_BUILDER   (see section 27 for what this does and does not mean)",
+            "+BRANCH              = claude/intelligent-gates-msidml",
+            "+COMPANION_FILES     = WEATHER_FORWARD_FREEZE_MANIFEST_2026-09-29.md, WEATHER_FORWARD_ARCHITECT_STATE_2026-09-29.md"
+          ]
+        },
+        {
+          "path": "research/weather_forward/WEATHER_FORWARD_FREEZE_MANIFEST_2026-09-29.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# WEATHER FORWARD FREEZE MANIFEST — 2026-09-29",
+            "+WEATHER_FORWARD_SPEC     = READY_FOR_BUILDER",
+            "+t0                       = NOT_DECLARED (declared by Blue after burn-in; see BLOCKED-BY-PROCEDURE items)",
+            "+FREEZE_RULE              = every FROZEN row below has CAN_CHANGE_AFTER_t0 = NO; a change creates a new experiment, never an amendment"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 572,
+      "ordinal": 1289,
+      "sha": "bcc39c3934c39cfb51715c2905a57441c8d07eef",
+      "title": "\"research(agent4): checkpoint after discovery and first receipt gate\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-PHASE: A (discovery) → B (receipt gate)",
+            "+PHASE: B (receipt gate, Polymarket API extraction running) → C",
+            "-SOURCES_CHECKED: QUANT_NORTH_STAR.md; agent1_registres.md; agent2_profits_mesures.md; agent3_recette_recu.md (sibling branches)",
+            "+SOURCES_CHECKED: QUANT_NORTH_STAR.md; agent1/2/3 reports; data-api.polymarket.com leaderboard categories (WEATHER, POLITICS, SPORTS, CRYPTO, CULTURE, ECONOMICS, TECH, FINANCE, MENTIONS); closed-positions per wallet; news.polymarket.com/p/tweet-quant; polymarket.com/@sb911; arXiv 2503.14316; ferraijv TSA bot blog; arXiv 2603.03152 (search only)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 573,
+      "ordinal": 1290,
+      "sha": "66102da87464d4f06feba59a5232f55408ec4b78",
+      "title": "\"research(recus/agent5): state checkpoint — Part A sources read\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  950-block windows, basket = min leg quantity, missing low-probability NegRisk legs imputed,",
+            "+  inputs acquired ≤5 blocks before; complete baskets formed ≤10 min)."
+          ]
+        }
+      ]
+    },
+    {
+      "line": 574,
+      "ordinal": 1291,
+      "sha": "ffe9271339db388487d2f44c7ebe548fa91ab7ed",
+      "title": "\"research(agent4): deliverable skeleton with exclusion map; state checkpoint (phase C)\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info.md",
+          "patch_present": true,
+          "excerpt": [
+            "+# AGENT 4 — SLOW PUBLIC INFORMATION — deliverable",
+            "+Question answered: *outside weather*, where is there a **receipt** (third-party-verifiable realized P&L) that someone gets paid by trading **public information that arrives slowly before an objective resolution**, at a size and speed a small automated participant could plausibly match?",
+            "+Reading rule: figures marked **(V)** were computed by this agent on 2026-09-29 from public endpoints (`data-api.polymarket.com` leaderboard / closed-positions / trades / activity, `user-pnl-api.polymarket.com`, `gamma-api.polymarket.com`). Figures marked (S) come from a secondary source and were not re-derived. \"Unknown\" means unknown; nothing is invented.",
+            "+## 0. Exclusion map (what agents 1–3 already settled; not re-done here)"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-PHASE: B (receipt gate, Polymarket API extraction running) → C",
+            "-NEXT_ACTION: analyse pm_receipts JSON by mechanism class; user-pnl decay curves for top slow-info wallets; adversarial pass; write final report"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 575,
+      "ordinal": 1292,
+      "sha": "8b1677304aa63caf66c93630573aa32263723944",
+      "title": "\"research(agent4): method, funnel and dropped-mechanism negatives\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| # | Mechanism | Slow public information | Gate result |",
+            "+| P7 | Kalshi measurement series (TSA throughput, gas price, RT, Netflix, measles…) | daily official series | **DROPPED**: Kalshi exposes no per-account P&L; the only public \"TSA bot\" write-up (ferraijv blog) reports no P&L; the Bürgi–Deng–Whelan aggregate (takers −31 %, makers −10 %) is already carded by agent 2 |",
+            "+| P9 | LST discount / withdrawal-queue capture (stETH) | queue length and discount are on-chain | **DROPPED**: episodic (depeg stress only), ETH beta unless hedged (→ carry, rejected), no per-wallet realized-P&L study found in a bounded search |",
+            "+| P10 | Exchange listing-announcement effect (Coinbase/Binance/Upbit) | listing notices precede trading by hours | **DROPPED**: effect concentrated on Coinbase, negative after Binance/Gemini (S); seconds-scale competition and insider cases; fails speed + competition tests |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 576,
+      "ordinal": 1293,
+      "sha": "d37de8ec685d229062f53f0a16f30baff3b4573d",
+      "title": "\"research(agent4): checkpoint key findings after API-semantics correction\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "+KEY_FINDINGS: closed-positions realizedPnl excludes unredeemed losers and inflates split-heavy makers → use user-pnl 12m as conservative receipt; tweet-count big winners (Annica/noovd/0xecc/failstober) all stopped or collapsed Jan–Apr 2026; active Sep-2026 tweet wallets: dddtrips net negative, Mac-Gyver ≈ breakeven, EffyBig/0xf14e small positive; box office (The-Joker/fanat12/denzeldumfries) consistent small positives Jun–Sep 2026; music tiny positives; AI-leaderboard weak/lumpy; mentions decay",
+            "+NEXT_ACTION: survivorship sample (positions + user-pnl chain running) → write cards C1 C2 C3 C4 C6 → self-attack → commit+push"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 577,
+      "ordinal": 1294,
+      "sha": "df36be266e0c747ecb9562b1ccf7b200fc491ebb",
+      "title": "\"research(agent4): receipt semantics table and five candidate cards\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| wallet | family / name | family realized 12m (closed-pos) | other-family realized | unredeemed losers (n) | live open cashPnl (n) | **user-pnl 12m** | user-pnl since first point | first point | last family month |",
+            "+| ECONOMIC TYPE | information |",
+            "+| PUBLIC INFORMATION USED | Tracking (long lead), Thursday previews (Fri morning), Friday actuals (Sat morning), Saturday estimate + Sunday studio estimate (Sun ~11:00 ET), The Numbers finals (Mon/Tue). All free, all timestamped |",
+            "+| INFORMATION LATENCY | hours to days; the last-mile information (estimate → final) takes ~24 h |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 578,
+      "ordinal": 1295,
+      "sha": "5611afe6ead6b496a238ae77e3a65aff271eeebd",
+      "title": "\"research(agent4): self-attack, ranking, negatives, terminal status\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info.md",
+          "patch_present": true,
+          "excerpt": [
+            "+| 1. Winner selection only? | Yes by construction; §4 sample partially corrects it: see loser share there | Yes, and the artefact is severe: the \"hot\" wallets (dddtrips, sb911) are net losers | Yes; only two wallets, no loser sample | Yes; two wallets, lumpy | Yes; aggregates are from selected wallets |",
+            "+| 2. Needs information Quant lacks? | No: all inputs are public and timestamped | No: the counter is the resolution source | No | Partly: release timing is insider-adjacent for lab employees | No |",
+            "+| 3. Latency explains the profit? | No: winners' brackets traded 0.15–0.39 for two days after the public numbers (V) | Partly: the maker variant (Annica, 35 % two-sided, split-and-sell) is order-management in seconds; the late-NO variant is slow | No | For \"debut score\" siblings yes; for month-end rank no | Partly: bots sweep the larger markets first |",
+            "+| 6. Accounting semantics exaggerate? | Checked: unredeemed losers ≤ 1.9 k$; user-pnl ≈ closed + live | **Yes, badly**, corrected: dddtrips +217 k → −29 k; Mac-Gyver +172 k → ≈ +9 k on closed+dead; Annica ×4.6 split inflation | Checked: negligible | Checked: negligible for the two kept; thanksforplayin excluded (100 % \"win rate\") | Aggregates upper-biased; 0xf14e is user-pnl-verified |"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 579,
+      "ordinal": 1296,
+      "sha": "1020b4ac3645a795bae44adf240beb5ae8b0f641",
+      "title": "\"research(agent4): state → finalisation\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent4_slow_public_info_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-PHASE: C (adversarial validation; deep wallet pulls + survivorship sample running)",
+            "+PHASE: D/FINALISATION (cards, self-attack, ranking written; survivorship §4 pending)",
+            "-SURVIVORS (into Phase C, ≤6): C1 tweet-count buckets; C2 opening-weekend box office (+RT/total-gross siblings); C3 AI-model leaderboard (arena.ai) monthly; C4 music/Spotify chart markets; C5 mention markets (recency check); C6 post-determination ≥0.90 capture across C1–C4",
+            "+SURVIVORS (final cards, 5): SPI-1 box office (PROBABLE); SPI-5 post-determination (PROBABLE, small); SPI-2 tweet counts (receipts VERIFIED, edge mostly closed); SPI-3 music counts (PROBABLE, tiny); SPI-4 AI leaderboard (UNVERIFIED). C5 mentions dropped (decayed, speech-time)"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 580,
+      "ordinal": 1297,
+      "sha": "4eeb687816bc49ed2f0651fa40954a53b2ffba11",
+      "title": "\"research(recus/agent5): Part A reconciliation table, bridge and account-level receipts\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_etat.md",
+          "patch_present": true,
+          "excerpt": [
+            "-`IN_PROGRESS` — Part A (Polymarket reconciliation) reading done, account-level sample check running.",
+            "+`IN_PROGRESS` — Part A reconciliation written (RESOLVED); account #5 cash check running; Part B cards next.",
+            "+## Part A — account-level evidence (V)",
+            "+"
+          ]
+        },
+        {
+          "path": "research/recus_2026-09/agent5_structural_fragmentation.md",
+          "patch_present": true,
+          "excerpt": [
+            "+  `user-pnl-api`, Hyperliquid `info`). Scripts were temporary and are not committed.",
+            "+  (950 blocks), the favorable gap between $1 and the prices the address paid for complementary legs.",
+            "+  subtracted. The profit is the value \"locked in if held to resolution\". It is not cash the account",
+            "+  - a NegRisk Adapter conversion whose inputs were bought no more than 5 blocks earlier;"
+          ]
+        }
+      ]
+    },
+    {
+      "line": 581,
+      "ordinal": 1298,
+      "sha": "6c3c3c80ed17fed05b1da42788dc8ef79f02222d",
+      "title": "\"research(recus/agent5): Part B funnel, cards S1-S3, useful negatives, self-audit draft\"",
+      "files": [
+        {
+          "path": "research/recus_2026-09/agent5_structural_fragmentation.md",
+          "patch_present": true,
+          "excerpt": [
+            "-| WHAT THE NUMBER ACTUALLY MEANS | **Gross profit from favorable complementary baskets**, one-sided (no netting), locked in at resolution, partly counterfactual (imputed legs). It covers market making (both sides filled across the spread), directional round-trips within the hour, partial directional bets, and a real NegRisk arbitrage share that cannot be isolated. **It is neither net cash nor arbitrage alone.** | **Mechanism-linked profit**, a lower bound on NegRisk arbitrage. Partly mark-to-mo",
+            "+| WHAT THE NUMBER ACTUALLY MEANS | **Gross profit from favorable complementary baskets**, one-sided (no netting), locked in at resolution, partly counterfactual (imputed legs). It covers market making (both sides filled across the spread), directional round-trips within the hour, partial directional bets, and a real NegRisk arbitrage share that cannot be isolated. **It is neither net cash nor arbitrage alone.** | **Mechanism-linked profit**, a lower bound on NegRisk arbitrage. Partly mark-to-mo",
+            "+| # | Preliminary candidate | Receipt gate | Outcome |",
+            "+| P2 | NegRisk NO→collateral conversion (arbitrage via the Adapter) | Realized: Gebele through early 2026; conversions still active Sep 2026 (V) | Deep → **rejected for small player** (speed race / market-making tool) → negative N2 |"
+          ]
+        }
+      ]
+    }
+  ]
+}
