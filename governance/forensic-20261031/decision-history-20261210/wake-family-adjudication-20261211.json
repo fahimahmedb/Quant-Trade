@@ -1,0 +1,73 @@
+{
+  "scope": "Historical content read and reconciliation of bounded wake family; 1540 exact archived SHA/path bindings; 21 exact singleton parent comparisons; 400 remaining SHA bindings inferred by declared input_head plus verified linear interval and one-to-one mapping. Not live runtime verification.",
+  "source_blobs": {
+    "archived-wake-payload-batch-0001-20261211.json": "720756d8bb77d7c6d5bce008fdfeae7588351159",
+    "archived-wake-payload-batch-0002-20261211.json": "83a89c6ff20cc95e901403c20c8f66619e6294d0",
+    "wake-payload-batch-0001-20261211.json": "8bcb7e3876b4b5ffea9046e43a443dc63c38113e",
+    "wake-payload-batch-0002-20261211.json": "3defb17552f9dabffff034f288e2b3a2cb5dab7f",
+    "wake-payload-batch-0003-20261211.json": "a9a5b5db4cecc7cc5fb83b08b8d0ac2778d0ec43",
+    "archive-coverage-overlay-20261211.csv": "8c3d677b32801509158ffd912d5d11a7a0b372c6",
+    "archive-coverage-receipt-20261211.json": "edfa6d23dda3b8860ed646f9151032085a38a915",
+    "archived-wake-interval-plan-20261211.json": "6d4159a91352c63bc90defa9945adc3f538f360a"
+  },
+  "payloads": 1961,
+  "archive_exact": 1540,
+  "new_singleton_exact": 21,
+  "new_interval_bound": 400,
+  "unique_sha": 1961,
+  "unique_blob": 1961,
+  "unique_paths": 1961,
+  "statuses": {
+    "NOOP_FRONTIER_EXHAUSTED": 1911,
+    "NOOP_SEARCH_SPACE_INCOMPLETE": 46,
+    "NOOP_SOURCE_MISSING": 4
+  },
+  "reported_hosted_model_calls": 0,
+  "reported_business_writes": 0,
+  "nonzero_or_missing_model_call": 0,
+  "nonzero_or_missing_writes": 0,
+  "nonfalse_or_incomplete_authority_rows": 0,
+  "queue_states": {
+    "72:72:0:0:0": 1957,
+    "73:73:0:0:0": 2,
+    "75:75:0:0:0": 2
+  },
+  "release_shas": {
+    "a67ffec48fff895d5edc42171855e2213e49cf0d": 1911,
+    "f7949decd0e1b23c017c03bf57951f91a7303192": 42,
+    "d0414d7a2acca5b40321bab5cd525dfcf9a6a9c7": 3,
+    "d12fffdb7c2a382fd7714b7f3f5d813a4a0af8dd": 5
+  },
+  "preflight_hash_counts": {
+    "af586f7116b275fd1ae69d9e1061d232d50ba628102f6be87bd0aee71d544b83": 1911,
+    "d27512df028229a405e57172aff792a42372637a2e23c014ea8c2bd6071770c3": 48,
+    "aaf6d59fcb07cb60d7217733f36d24eff85fe7bdfe42f2a0db29f50bafab97c6": 2
+  },
+  "corpus_hash_counts": {
+    "6489306307d9fa7899dc57696c9e770e780193fa1ba066690b77cd34c2cdc7b0": 1959,
+    "6fb97681d2a471de54701139037d1e5c37900cac24fd1d6265eeaeeb331cc529": 2
+  },
+  "dates": {
+    "2026-10-20": 18,
+    "2026-10-21": 144,
+    "2026-10-22": 144,
+    "2026-10-23": 144,
+    "2026-10-24": 144,
+    "2026-10-25": 144,
+    "2026-10-26": 144,
+    "2026-10-27": 144,
+    "2026-10-28": 144,
+    "2026-10-29": 144,
+    "2026-10-30": 144,
+    "2026-10-31": 144,
+    "2026-11-01": 144,
+    "2026-11-02": 144,
+    "2026-11-03": 50,
+    "2026-11-04": 21
+  },
+  "remaining_nonwake_unmatched": 756,
+  "structural_exact_coverage": 5648,
+  "structural_plus_interval_coverage": 6048,
+  "financial_impact": "UNKNOWN; zero hosted calls and business writes are reported fields, not independent cloud invoices, CPU usage, infrastructure cost or actual economic P&L.",
+  "method": "47 net interval compare groups (13 archived, 34 recent); 1961 complete JSON additions parsed, line counts checked against GitHub additions; archived paths cross-checked from independently verified raw log. Do not equate reported writes=0 with zero Git writes."
+}
