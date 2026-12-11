@@ -1,0 +1,92 @@
+{
+  "scope": "Exact Git commit object comparison. Identical tree to first parent does not establish semantic integration of archived parents.",
+  "plan_blob": "735c93423e0a4f5f771efc7ab8813d3d5b4047ee",
+  "group_ids": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "records": [
+    {
+      "id": 14,
+      "sha": "6051d18c1166761dfc42d2f80ee139d9be7e4339",
+      "parent": "d84293ca4331b204c3b480fe78d50bd3e2b65937",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "643b4c74b988b4677261fb58580384e5f43a529f",
+      "parent_count": 41,
+      "parents_match": true,
+      "status": "CHANGED_TREE_REQUIRES_DIFF",
+      "files": null
+    },
+    {
+      "id": 15,
+      "sha": "a047dd039fdd4c6174cbb5b6b394137d0e4b4301",
+      "parent": "da188f8eeef21c27b5992e1daba538f7414ca858",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_count": 41,
+      "parents_match": true,
+      "status": "FIRST_PARENT_TREE_IDENTICAL",
+      "files": []
+    },
+    {
+      "id": 16,
+      "sha": "da188f8eeef21c27b5992e1daba538f7414ca858",
+      "parent": "fdfef6f139d93953e9bf57160ccbd4878e0e6e98",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_count": 41,
+      "parents_match": true,
+      "status": "FIRST_PARENT_TREE_IDENTICAL",
+      "files": []
+    },
+    {
+      "id": 17,
+      "sha": "fdfef6f139d93953e9bf57160ccbd4878e0e6e98",
+      "parent": "6051d18c1166761dfc42d2f80ee139d9be7e4339",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_count": 41,
+      "parents_match": true,
+      "status": "FIRST_PARENT_TREE_IDENTICAL",
+      "files": []
+    },
+    {
+      "id": 18,
+      "sha": "5849ef3612dd31bad6f9a3df22942851afcb0054",
+      "parent": "a047dd039fdd4c6174cbb5b6b394137d0e4b4301",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_count": 41,
+      "parents_match": true,
+      "status": "FIRST_PARENT_TREE_IDENTICAL",
+      "files": []
+    },
+    {
+      "id": 19,
+      "sha": "eb33b63fbe7a38ad107955d3561825fc12754a47",
+      "parent": "5849ef3612dd31bad6f9a3df22942851afcb0054",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_count": 41,
+      "parents_match": true,
+      "status": "FIRST_PARENT_TREE_IDENTICAL",
+      "files": []
+    },
+    {
+      "id": 20,
+      "sha": "7550ead00148f81a0346fdce0a621374a23a0b83",
+      "parent": "eb33b63fbe7a38ad107955d3561825fc12754a47",
+      "tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_tree": "d90c749bdcb0512dd5f5707b872731e2941e38ab",
+      "parent_count": 28,
+      "parents_match": true,
+      "status": "FIRST_PARENT_TREE_IDENTICAL",
+      "files": []
+    }
+  ]
+}
