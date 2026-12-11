@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "scope": "Accelerated exact-SHA diff triage; every returned patch scanned programmatically, excerpts retained; not exhaustive semantic certification or test execution.",
+  "source_head": "f492ea969fc40dbea8eb01d0214ac056089e4697",
+  "code_head": "d2b23c5f6c31077c90a26090fd344dc78f90f162",
+  "source_index_blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e",
+  "previous_receipt_blob": "26d9f16fc198757a3b215a2c7fb60849e591f008",
+  "commit_review": {
+    "count": 13,
+    "cumulative_count": 307,
+    "rows": [
+      {
+        "sha": "0ba2726da5625a8907ea59eadaa0a91b65f69294",
+        "utc": "2026-09-17T14:23:23Z",
+        "parents": "b7681087831e080afeb91438b52e55b2e09f9b9e",
+        "title": "governance: checkpoint asymmetric ADV loss and quantile aggregation",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_D05_D09_ROUTE_B_LIQUIDITY_LOSS_CHECKPOINT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 4623,
+              "added_lines": 85,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT AMENDMENT — LIQUIDITY PREDICTION LOSS — 2026-09-17",
+                "+**Parents:** `BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_PREDICTION_LOSS_AND_AGGREGATION_CONTRACT_2026-09-17.md`",
+                "+`governance/D05A_D09_LIQUIDITY_PREDICTION_LOSS_AND_AGGREGATION_CONTRACT_2026-09-17.md`.",
+                "+## 2. Prediction-error coordinate is closed",
+                "+For candidate lookback `W`:",
+                "+`R_i,t(W) = ADV_NOTIONAL_i(W,t) / NEXT_SESSION_TRADED_NOTIONAL_i(t)`",
+                "+The coordinate is multiplicative and scale-free across securities.",
+                "+Current state:",
+                "+`ADV_PREDICTION_ERROR_COORDINATE = CLOSED / LOG-RATIO`.",
+                "+## 3. Loss family is closed",
+                "+`L_i,t(W) = lambda_over * max(E_i,t(W),0) + lambda_under * max(-E_i,t(W),0)`",
+                "+`lambda_over > lambda_under > 0`.",
+                "+Overprediction is penalized more heavily because it creates optimistic participation/capacity estimates and can understate implementation loss. Underprediction retains non-zero penalty because underdeployment/opportunity cost is economically real.",
+                "+Current state:",
+                "+`ADV_PREDICTION_LOSS_FAMILY = CLOSED / ASYMMETRIC_ABSOLUTE_LOG`.",
+                "+The numerical asymmetry ratio remains open and must be frozen before candidate-window results.",
+                "+## 4. Aggregation is closed in form",
+                "+`ADV_PREDICTION_ERROR(W) = Q_q^weighted(L_i,t(W))`",
+                "+The arithmetic mean is not the selector, and median alone is insufficient because it can ignore an economically relevant overprediction tail.",
+                "+Each eligible calibration security receives equal total mass. Eligible dates within a security share that mass under the frozen sampling rule."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "afdc5b75f740d942923fc5c2590e049d5fe55094",
+        "utc": "2026-09-17T14:31:38Z",
+        "parents": "0ba2726da5625a8907ea59eadaa0a91b65f69294",
+        "title": "governance: freeze lambda endpoint discharge and reference participation",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md",
+              "patch_chars": 13594,
+              "added_lines": 175,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY LAMBDA-DISCHARGE / REFERENCE-PARTICIPATION AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN PROCEDURAL AMENDMENT — NUMERICAL CAPACITY GOVERNOR / q / WINDOW CALIBRATION STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_PREDICTION_LOSS_AND_AGGREGATION_CONTRACT_2026-09-17.md`, `D05A_D09_LIQUIDITY_PREDICTIVE_LOOKBACK_AND_NOTIONAL_SOURCE_CONTRACT_2026-09-17.md`, `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`, `D09_ROUTE_B_FRICTION_MARGIN_PARTITION_2026-09-17.md`",
+                "+This amendment replaces the current-lineage requirement that one numerical asymmetry ratio `lambda_over/lambda_under` must be resolved before any candidate-window prediction results are inspected. It authorizes a pre-frozen structural robustness discharge over the complete admissible asymmetry domain. If the selected lookback is invariant over that domain, numerical `lambda` may remain unresolved for lookback selection. If it is not invariant, `lambda` becomes a material scientific dependency and must be resolved before lookback authority.",
+                "+No Form-4 target values, D05 ceilings, return outcomes or candidate-window calibration results are consumed by this amendment.",
+                "+## 1. `lambda` remains economically derivation-blocked",
+                "+The loss-family asymmetry remains economically motivated, but a numerical ratio is not currently derivable with authority.",
+                "+For a multiplicative liquidity forecast error around `R = 1`, the desired economic recipe is conceptually:",
+                "+`lambda_over(theta) ∝ d[adverse execution loss] / d log(R) | R=1+`",
+                "+`lambda_under(theta) ∝ -d[missed economic value] / d log(R) | R=1-`",
+                "+`lambda(theta) = lambda_over(theta) / lambda_under(theta)`.",
+                "+The overprediction derivative depends on the frozen sizing/allocation/capacity mechanics. If sizing consumes predicted ADV, order notional and realized participation can move jointly; if order notional is fixed independently, the derivative is different.",
+                "+The underprediction derivative depends on marginal economic surplus, not gross `delta` alone. EC1 defines value through `Q * delta - K_forward`; idle/undeployed capital cannot be assigned zero opportunity value by shortcut.",
+                "+`LAMBDA_DERIVATION_STATE = DERIVATION_BLOCKED_PENDING_ALLOCATION_AND_MARGINAL_ECONOMICS`.",
+                "+The existence of a square-root impact form in V1 does not resolve this blocker because its coefficients are not calibrated Route-B authority and because the sizing dependence is itself claim-defining.",
+                "+- `LAMBDA_IS_NOT_DERIVED_FROM_GROSS_RETURN_SHORTCUT`",
+                "+- `LAMBDA_DERIVATION_BINDS_ALLOCATION_AND_MARGINAL_ECONOMICS`",
+                "+- `V1_IMPACT_FORM_DOES_NOT_BY_ITSELF_AUTHORIZE_LAMBDA`",
+                "+## 2. Normalize by the adverse-side weight",
+                "+Set the overprediction weight to the normalization unit. Let:"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "b583a9d1fb1b11bf73c988fc5c64d3466f457d88",
+        "utc": "2026-09-17T14:31:58Z",
+        "parents": "afdc5b75f740d942923fc5c2590e049d5fe55094",
+        "title": "governance: checkpoint lambda discharge sequencing",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_LIQUIDITY_LAMBDA_DISCHARGE_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 3786,
+              "added_lines": 62,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — LAMBDA DISCHARGE / REFERENCE PARTICIPATION — 2026-09-17",
+                "+**Parents:** `BLUE_D05_D09_ROUTE_B_LIQUIDITY_SUPPORT_CHECKPOINT_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`",
+                "+This addendum controls where more recent/specific than the parent liquidity checkpoint.",
+                "+`governance/D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`.",
+                "+## 2. Lambda state",
+                "+`LAMBDA_DERIVATION_STATE = DERIVATION_BLOCKED_PENDING_ALLOCATION_AND_MARGINAL_ECONOMICS`.",
+                "+A numerical lambda is no longer an unconditional prerequisite to inspect authorized external candidate-window prediction results.",
+                "+`x = 1/lambda in [0,1]`.",
+                "+If the same candidate is the shortest passing window at `x=0` and `x=1`:",
+                "+`LAMBDA_UNRESOLVED_BUT_NONMATERIAL_TO_LOOKBACK`.",
+                "+If endpoint selections/failure states differ:",
+                "+`LAMBDA_MATERIAL_TO_LOOKBACK`.",
+                "+In the latter state, lookback authority is blocked until the economic asymmetry dependency is resolved.",
+                "+## 3. Normalized epsilon / reference participation",
+                "+Lookback selection uses one pre-frozen measurement reference rather than `W*(theta)`.",
+                "+Required reference objects:",
+                "+`EPSILON_ADV_BAR = log(P_MAX_REF / P_TARGET_REF)`.",
+                "+If the reference capacity governor cannot be justified independently of candidate-window results:",
+                "+`EPSILON_ADV_DERIVATION_BLOCKED`.",
+                "+- freeze q candidate set;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "abf0f7e978ffe5e44e3bb8c4f1abea580e9db435",
+        "utc": "2026-09-17T14:34:12Z",
+        "parents": "b583a9d1fb1b11bf73c988fc5c64d3466f457d88",
+        "title": "governance: separate participation authority types and security-disjoint q splits",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_REFERENCE_PARTICIPATION_AUTHORITY_AND_SECURITY_DISJOINT_SPLIT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 10462,
+              "added_lines": 139,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 REFERENCE-PARTICIPATION AUTHORITY / SECURITY-DISJOINT SPLIT AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL REFERENCE VALUES / q RULE INPUTS STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_PREDICTION_LOSS_AND_AGGREGATION_CONTRACT_2026-09-17.md`, `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`",
+                "+This amendment separates the authority types of `P_MAX_REF` and `P_TARGET_REF`, and strengthens the q-selection/window-selection separation from observation-disjoint to security-lineage-disjoint. It does not select numerical participation values, q, windows, provider values, D05 counts or outcomes.",
+                "+The two reference-participation objects serve different roles and must not be justified by one symmetric rule.",
+                "+`P_MAX_REF` is a hard reference ceiling on participation justified as an execution-risk governance constraint, not as the optimizer of an expected-cost model.",
+                "+> Above what participation is the current lineage unwilling to authorize execution under the reference capacity convention, irrespective of whether an expected-cost model could make that participation appear attractive?",
+                "+It must satisfy:",
+                "+This artifact freezes the authority **type**, not the numerical ceiling.",
+                "+- `P_MAX_REF_IS_NOT_EXPECTED_COST_OPTIMUM`",
+                "+`P_TARGET_REF` is not asserted to be the economically optimal participation rate.",
+                "+It is a predeclared calibration reference used solely to convert the hard risk ceiling into an interpretable tolerance for ADV overprediction:",
+                "+`EPSILON_ADV_BAR = log(R_CAP_REF)`.",
+                "+> From what fixed conventional reference participation should lookback measurement error be assessed before that error would cause the hard participation ceiling to be breached?",
+                "+- it is independent of Form-4 support, D05 ceilings, outcomes and resulting `W*`;",
+                "+- its convention/status is stated explicitly rather than represented as a cost-optimal target.",
+                "+No expected-impact optimization is required merely to call this object a calibration reference.",
+                "+- `P_TARGET_REF_DOES_NOT_CLAIM_COST_OPTIMALITY`",
+                "+## 2. Reference participation is not actual deployment participation",
+                "+`P_TARGET_REF` exists only for lookback-selector calibration unless a separate future policy explicitly reuses the same numerical value for actual sizing."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "1a39705fefbdc89a10a4ae896734cad3d6013edc",
+        "utc": "2026-09-17T14:34:31Z",
+        "parents": "abf0f7e978ffe5e44e3bb8c4f1abea580e9db435",
+        "title": "governance: checkpoint participation authority types and security-disjoint splits",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_REFERENCE_PARTICIPATION_AND_SECURITY_SPLIT_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 3181,
+              "added_lines": 49,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — REFERENCE PARTICIPATION / SECURITY-DISJOINT SPLITS — 2026-09-17",
+                "+**Parents:** `BLUE_ROUTE_B_LIQUIDITY_LAMBDA_DISCHARGE_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_REFERENCE_PARTICIPATION_AUTHORITY_AND_SECURITY_DISJOINT_SPLIT_AMENDMENT_2026-09-17.md`",
+                "+`governance/D05A_D09_REFERENCE_PARTICIPATION_AUTHORITY_AND_SECURITY_DISJOINT_SPLIT_AMENDMENT_2026-09-17.md`.",
+                "+## 2. Reference-participation authority types",
+                "+- `P_MAX_REF`: **execution-risk governance constraint**, not an expected-cost optimum;",
+                "+- `P_TARGET_REF`: **measurement-calibration convention**, not an execution optimum and not actual SIZE participation by default.",
+                "+`EPSILON_ADV_BAR = log(P_MAX_REF / P_TARGET_REF)`.",
+                "+`EPSILON_ADV_BAR` is a deterministic consequence of governed reference objects, not independently estimated economic truth.",
+                "+Both reference objects must be bound into `LIQUIDITY_ELIGIBILITY_RULE_HASH` if they can change `W*` / support.",
+                "+Current states:",
+                "+- `P_MAX_REF_AUTHORITY_TYPE = CLOSED / EXECUTION_RISK_GOVERNANCE`",
+                "+- `P_TARGET_REF_AUTHORITY_TYPE = CLOSED / CALIBRATION_CONVENTION`",
+                "+- `EPSILON_ADV_DERIVATION = BLOCKED UNTIL BOTH NUMERIC REFERENCES AUTHORIZED`.",
+                "+q selection and W* selection must use disjoint sets of `CALIBRATION_SECURITY_LINEAGE_ID`.",
+                "+A ticker/listing rename that remains within one coherent security lineage stays on the same side of the split.",
+                "+If security-lineage identity cannot be resolved, split authority is unresolved; no random row fallback is authorized.",
+                "+Current state:",
+                "+`Q_WINDOW_SPLIT_DISJOINTNESS = CLOSED / SECURITY_LINEAGE_LEVEL`.",
+                "+`ROUTE_B_FINAL_PROTOCOL_FIREWALL_SATISFIED = FALSE` remains unchanged.",
+                "+Before numerical q/window calibration, still require hash-addressable:"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "6de700772b62c9392bf3e39fe4ea448bbeffcfb9",
+        "utc": "2026-09-17T14:38:01Z",
+        "parents": "1a39705fefbdc89a10a4ae896734cad3d6013edc",
+        "title": "governance: freeze P_MAX independence and corporate-group split design",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md",
+              "patch_chars": 15054,
+              "added_lines": 178,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 P_MAX INDEPENDENCE / CORPORATE-DEPENDENCE / SPLIT-CAPACITY AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL P_MAX / P_TARGET / q INPUTS STILL OPEN  ",
+                "+**Parents:** `D05A_D09_REFERENCE_PARTICIPATION_AUTHORITY_AND_SECURITY_DISJOINT_SPLIT_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`, `D09_ECONOMIC_CORE_EC1_ALLOCATION_WEIGHTED_EFFECT.md`",
+                "+This amendment closes three structural questions before any numerical lookback calibration: the independence of `P_MAX_REF` from economic-cost optimization, corporate-action dependence in calibration splitting, and the ex-ante allocation of calibration information between q-selection and window-selection. It does not select numerical participation values, q, windows, provider values, D05 counts or outcomes.",
+                "+`P_MAX_REF` is a hard participation ceiling under the reference measurement convention.",
+                "+Its authority is execution-risk governance. It is **not** justified by the point at which a calibrated expected-cost curve becomes unattractive or by the point at which marginal impact exceeds expected alpha.",
+                "+> above the governed participation ceiling, the lineage refuses to rely on execution quality / market-footprint / capacity behavior as sufficiently controlled for this reference regime.",
+                "+The numerical rule may later receive its own pre-frozen governance rationale and evidence class, but that rationale must not depend on:",
+                "+- Form-4 return outcomes;",
+                "+- `K_forward` or `M_economic` values;",
+                "+- the selected lookback `W*`;",
+                "+- D05 ceilings or target-population retention;",
+                "+- an optimization over a spread/impact cost curve.",
+                "+`P_MAX_REF` is a dimensionless risk boundary. A later actual sizing policy may operate below it for economic reasons, but economics does not redefine the reference hard ceiling in the same lineage.",
+                "+If the only proposed justification for a numerical `P_MAX_REF` is cost optimality or expected-alpha tradeoff:",
+                "+- `P_MAX_REF_IS_EXECUTION_RISK_BOUND_NOT_COST_OPTIMUM`",
+                "+- `COST_MODEL_CANNOT_RETROFIT_P_MAX_REF`",
+                "+## 2. `P_TARGET_REF` remains a convention and does not weaken the P_MAX independence",
+                "+`EPSILON_ADV_BAR = log(P_MAX_REF / P_TARGET_REF)`",
+                "+## 3. Ordinary identity continuity versus corporate reorganization dependence"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "6c802063a8c36c5e741429f8365776bdfa369412",
+        "utc": "2026-09-17T14:38:23Z",
+        "parents": "6de700772b62c9392bf3e39fe4ea448bbeffcfb9",
+        "title": "governance: checkpoint P_MAX independence and corporate split capacity",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_PMAX_CORPORATE_SPLIT_CAPACITY_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 4356,
+              "added_lines": 62,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — P_MAX / CORPORATE DEPENDENCE / SPLIT CAPACITY — 2026-09-17",
+                "+**Parents:** `BLUE_ROUTE_B_REFERENCE_PARTICIPATION_AND_SECURITY_SPLIT_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md`",
+                "+`governance/D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md`.",
+                "+## 2. P_MAX authority state",
+                "+Its numerical rationale may not be based on cost optimality, expected alpha, `delta`, BEEE/MEUE, `K_forward`, Form-4 capital size, D05 ceilings, target retention or resulting `W*`.",
+                "+If only a cost/alpha optimum can justify the proposed value:",
+                "+`P_TARGET_REF` remains an explicit calibration convention, not actual sizing policy and not claimed cost optimum.",
+                "+- `CALIBRATION_SECURITY_LINEAGE_ID` = coherent security/listing lineage through ordinary identity transitions;",
+                "+- `CALIBRATION_DEPENDENCE_GROUP_ID` = connected corporate-reorganization dependence component across mergers, successors, spin-offs/separations and other authorized material linkage.",
+                "+`CALIBRATION_DEPENDENCE_GROUP_UNRESOLVED`",
+                "+## 4. Split and resampling unit",
+                "+Q-selection and window-selection are disjoint by `CALIBRATION_DEPENDENCE_GROUP_ID`.",
+                "+The q stability/resampling procedure also uses the dependence group as the outer resampling cluster.",
+                "+The existing equal-total-mass-per-security loss weighting remains a separate downstream aggregation rule; it is not the split or bootstrap unit.",
+                "+## 5. Split-capacity design",
+                "+- q split = minimum ex-ante sufficient independent dependence groups required by the frozen q-estimability/stability protocol;",
+                "+- window split = all residual eligible dependence groups subject to its own frozen minimum coverage requirement.",
+                "+The q candidate set / estimator / clustered-resampling / stability threshold / minimum-group rule must be frozen **before** deriving the q split capacity.",
+                "+`N_Q_REQUIRED`",
+                "+or equivalent deterministic pre-result design requirement."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "f188a14f52a9b991c5f4b5ef191e3ad18246859f",
+        "utc": "2026-09-17T14:41:41Z",
+        "parents": "6c802063a8c36c5e741429f8365776bdfa369412",
+        "title": "governance: freeze q-domain value-stability and underpowered protocol",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_Q_DOMAIN_VALUE_STABILITY_AND_UNDERPOWERED_PROTOCOL_AMENDMENT_2026-09-17.md",
+              "patch_chars": 13416,
+              "added_lines": 177,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 q-DOMAIN / VALUE-STABILITY / UNDERPOWERED PROTOCOL AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL q BOUNDS / STABILITY THRESHOLD / N_Q_REQUIRED STILL OPEN  ",
+                "+**Parents:** `D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_PREDICTION_LOSS_AND_AGGREGATION_CONTRACT_2026-09-17.md`",
+                "+This amendment closes the internal ordering and structural form of q selection before any numerical q/window calibration. It prevents six-object parallel closure from using available corpus capacity or candidate-window behavior to relax q authority after the fact.",
+                "+No Form-4 target values, D05 ceilings, return outcomes, numerical q values, candidate-window calibration results or external market-data values are consumed by this amendment.",
+                "+## 1. Expanded-pass ordering is sequential, not simultaneous",
+                "+The current q/split block must respect the dependency chain:",
+                "+`-> N_Q_REQUIRED design functional`",
+                "+`-> compare required capacity with eligible external calibration capacity`",
+                "+`-> select/freeze q`",
+                "+`-> only then use WINDOW_SELECTION_SPLIT for lambda endpoint discharge and W*`.",
+                "+No downstream capacity observation may be used to revise an upstream q bound, stability threshold, resampling rule or design requirement.",
+                "+- `AVAILABLE_CORPUS_CAPACITY_CANNOT_RELAX_Q_AUTHORITY`",
+                "+- `N_Q_REQUIRED_PRECEDES_CAPACITY_COMPARISON`",
+                "+### 2.1 Lower bound — tail-protection requirement",
+                "+`Q_TAIL_MIN` is the lowest quantile level consistent with the predeclared requirement that the adverse prediction-loss tail materially enter the authority-bearing statistic.",
+                "+Its value/rule must be justified through a separately frozen tail-protection / maximum-unprotected-mass governance requirement, not by:",
+                "+- Form-4 support or outcomes.",
+                "+### 2.2 Upper bound — estimability design requirement",
+                "+It must be derived from the estimator / clustered-resampling / stability-design requirements, including the minimum independent corporate-dependence-group tail support required by that design."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "91e8ba9e0efa4901d44bc8f24279cddc37496dda",
+        "utc": "2026-09-17T14:41:58Z",
+        "parents": "f188a14f52a9b991c5f4b5ef191e3ad18246859f",
+        "title": "governance: checkpoint q-domain stability and underpowered sequencing",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_Q_DOMAIN_STABILITY_UNDERPOWERED_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 3489,
+              "added_lines": 57,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — q DOMAIN / VALUE STABILITY / UNDERPOWERED — 2026-09-17",
+                "+**Parents:** `BLUE_ROUTE_B_PMAX_CORPORATE_SPLIT_CAPACITY_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_Q_DOMAIN_VALUE_STABILITY_AND_UNDERPOWERED_PROTOCOL_AMENDMENT_2026-09-17.md`",
+                "+`governance/D05A_D09_Q_DOMAIN_VALUE_STABILITY_AND_UNDERPOWERED_PROTOCOL_AMENDMENT_2026-09-17.md`.",
+                "+- lower bound: tail-protection requirement;",
+                "+- upper bound: estimability-design requirement.",
+                "+Stability must cover every downstream quantile value consumed by the lambda endpoint procedure, uniformly over:",
+                "+- `x=0` and `x=1` normalized lambda endpoints.",
+                "+Corporate `CALIBRATION_DEPENDENCE_GROUP_ID` remains the outer resampling cluster.",
+                "+## 4. Design-before-capacity rule",
+                "+The q protocol must be frozen in this order:",
+                "+`-> derive N_Q_REQUIRED`",
+                "+`-> only then compare with eligible external dependence-group capacity`.",
+                "+## 5. Failure states",
+                "+If eligible external dependence-group capacity is below frozen `N_Q_REQUIRED`:",
+                "+`Q_SELECTION_UNDERPOWERED`.",
+                "+If capacity is adequate but no admissible q satisfies the frozen value-stability criterion:",
+                "+These states are distinct.",
+                "+Q split remains minimum ex-ante sufficient, where “sufficient” now means the frozen `N_Q_REQUIRED` or deterministic grouped/stratified equivalent.",
+                "+## 7. Current blockers",
+                "+- `N_Q_REQUIRED` derivation;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "ce61c31fcdca5a353e8177c8707add77f1f2f03b",
+        "utc": "2026-09-17T14:45:46Z",
+        "parents": "91e8ba9e0efa4901d44bc8f24279cddc37496dda",
+        "title": "governance: replace q selection with governed breach-frequency criterion",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_LIQUIDITY_BREACH_FREQUENCY_AND_Q_SELECTION_RETIREMENT_AMENDMENT_2026-09-17.md",
+              "patch_chars": 15321,
+              "added_lines": 185,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 LIQUIDITY BREACH-FREQUENCY / q-SELECTION RETIREMENT AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL BREACH BUDGET / PRECISION BUDGET STILL OPEN  ",
+                "+**Parents:** `D05A_D09_Q_DOMAIN_VALUE_STABILITY_AND_UNDERPOWERED_PROTOCOL_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`, `D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md`",
+                "+This amendment replaces current-lineage q-selection as a data-selected robustness object with an equivalent, more direct governance object: the maximum admissible frequency/mass of liquidity-forecast errors that would breach the frozen reference participation ceiling. It removes the circular rule “choose the highest q estimable by the available corpus” and preserves the same economic tail-protection meaning without requiring the calibration corpus to choose q.",
+                "+No Form-4 target values, D05 ceilings, return outcomes, candidate-window results, provider values or numerical breach tolerances are consumed by this amendment.",
+                "+## 1. Quantile-threshold criterion is equivalent to a breach-frequency criterion",
+                "+For any frozen candidate window `W`, normalized lambda endpoint `x`, weighted calibration distribution and threshold `EPSILON_ADV_BAR`, define:",
+                "+`Q_q(W,x) <= EPSILON_ADV_BAR`",
+                "+`F_{W,x}(EPSILON_ADV_BAR) >= q`,",
+                "+`P_weighted(L_bar_x(E(W)) > EPSILON_ADV_BAR) <= 1 - q`.",
+                "+Define the breach-frequency object:",
+                "+`B_W(x) = P_weighted(L_bar_x(E(W)) > EPSILON_ADV_BAR)`.",
+                "+`B_W(x) <= BETA_LIQ_MAX`.",
+                "+`Q_LIQ = 1 - BETA_LIQ_MAX`.",
+                "+- `QUANTILE_THRESHOLD_AND_BREACH_FREQUENCY_ARE_EQUIVALENT_UNDER_FROZEN_QUANTILE_CONVENTION`",
+                "+- `Q_LIQ_EQUALS_ONE_MINUS_BETA_LIQ_MAX`",
+                "+`EPSILON_ADV_BAR` and `BETA_LIQ_MAX` answer different questions.",
+                "+`EPSILON_ADV_BAR = log(P_MAX_REF / P_TARGET_REF)` determines the **magnitude** of forecast optimism that would push the fixed reference participation from `P_TARGET_REF` to the hard execution-risk ceiling `P_MAX_REF`.",
+                "+`BETA_LIQ_MAX` determines the maximum admissible **weighted frequency/mass** of calibration cases in which that magnitude boundary may be exceeded.",
+                "+The ratio `P_MAX_REF / P_TARGET_REF` does not mathematically determine `BETA_LIQ_MAX`."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "8f4f632a155ec79fe0f029733edccc0fed397df0",
+        "utc": "2026-09-17T14:46:07Z",
+        "parents": "ce61c31fcdca5a353e8177c8707add77f1f2f03b",
+        "title": "governance: checkpoint breach-frequency tail calibration",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_LIQUIDITY_BREACH_FREQUENCY_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 5057,
+              "added_lines": 82,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — LIQUIDITY BREACH-FREQUENCY TAIL CALIBRATION — 2026-09-17",
+                "+**Parents:** `BLUE_ROUTE_B_Q_DOMAIN_STABILITY_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_LIQUIDITY_BREACH_FREQUENCY_AND_Q_SELECTION_RETIREMENT_AMENDMENT_2026-09-17.md`",
+                "+Define the governed breach-frequency tolerance:",
+                "+`BETA_LIQ_MAX`.",
+                "+`Q_LIQ = 1 - BETA_LIQ_MAX`",
+                "+- `N_Q_REQUIRED` for a retired q selector.",
+                "+Magnitude boundary:",
+                "+`EPSILON_ADV_BAR = log(P_MAX_REF/P_TARGET_REF)`.",
+                "+Frequency boundary:",
+                "+`BETA_LIQ_MAX = maximum authorized weighted breach mass above EPSILON_ADV_BAR`.",
+                "+The participation ratio determines magnitude, not breach frequency. `BETA_LIQ_MAX` therefore requires its own pre-result governance rationale/value.",
+                "+Both objects can change W* and are claim-defining through `LIQUIDITY_ELIGIBILITY_RULE_HASH`.",
+                "+For candidate W and lambda endpoint x:",
+                "+`B_W(x) = P_weighted(L_bar_x(E(W)) > EPSILON_ADV_BAR)`.",
+                "+Pass condition:",
+                "+`B_W(x) <= BETA_LIQ_MAX`.",
+                "+The lambda endpoint theorem remains controlling with shortest-passing windows at x=0 and x=1.",
+                "+## 4. Precision and capacity",
+                "+Freeze before capacity inspection:",
+                "+- `BETA_LIQ_MAX`;"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "547a07f18a216684f3d622ce368e502f5dd2a7d0",
+        "utc": "2026-09-17T14:49:15Z",
+        "parents": "8f4f632a155ec79fe0f029733edccc0fed397df0",
+        "title": "governance: freeze beta authority window multiplicity and dependence-capacity boundary",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md",
+              "patch_chars": 14445,
+              "added_lines": 179,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# D05-A / D09 BETA AUTHORITY / WINDOW MULTIPLICITY / DEPENDENCE-CAPACITY AMENDMENT — 2026-09-17",
+                "+**Status:** CLOSED / FROZEN STRUCTURAL AMENDMENT — NUMERICAL BETA / PRECISION / JOINT DEPENDENCE RULE STILL OPEN  ",
+                "+**Parents:** `D05A_D09_LIQUIDITY_BREACH_FREQUENCY_Q_SELECTION_RETIREMENT_AMENDMENT_2026-09-17.md`, `D05A_D09_PMAX_CORPORATE_DEPENDENCE_AND_SPLIT_CAPACITY_AMENDMENT_2026-09-17.md`, `D05A_D09_LIQUIDITY_LAMBDA_DISCHARGE_AND_REFERENCE_PARTICIPATION_AMENDMENT_2026-09-17.md`",
+                "+This amendment closes three structural questions revealed by the breach-frequency reformulation: the authority type of `BETA_LIQ_MAX`, the multiplicity cost of the candidate-window family, and the limit of `N_GROUP_EFF` as a capacity object when common calendar/market shocks can induce dependence across otherwise distinct corporate-dependence groups.",
+                "+No Form-4 target values, D05 ceilings, outcomes, candidate-window breach results, external corpus counts or numerical governance tolerances are consumed by this amendment.",
+                "+## 1. `BETA_LIQ_MAX` is an explicit execution-risk tolerance",
+                "+`BETA_LIQ_MAX` is the maximum admissible weighted frequency/mass with which the frozen ADV forecast may be optimistic enough to breach the frozen reference participation ceiling.",
+                "+It is a governance decision about tolerated execution-risk frequency. It is not estimated from the calibration corpus and is not derived from available sample size.",
+                "+> What maximum ex-ante frequency of reference-capacity breaches is the lineage willing to tolerate under the frozen measurement convention?",
+                "+It must satisfy:",
+                "+`0 < BETA_LIQ_MAX < 1`.",
+                "+Its numerical value/rationale must be frozen before candidate-window breach results and before eligible calibration capacity is inspected for feasibility.",
+                "+- available calibration sample size or effective capacity;",
+                "+- which lookback window passes;",
+                "+- Form-4 support, D05 ceilings or outcomes;",
+                "+- a desire to avoid `LIQUIDITY_BREACH_CALIBRATION_UNDERPOWERED`;",
+                "+Because changing `BETA_LIQ_MAX` can change `W*` and therefore deployment support, the final `LIQUIDITY_ELIGIBILITY_RULE_HASH` must bind its numerical value, authority/rationale identifier, version and update rule.",
+                "+- `BETA_LIQ_MAX_IS_EXECUTION_RISK_FREQUENCY_TOLERANCE`",
+                "+- `BETA_LIQ_MAX_IS_DECLARED_NOT_CORPUS_SELECTED`",
+                "+- `BETA_LIQ_MAX_IS_CLAIM_DEFINING_THROUGH_W_STAR`"
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      },
+      {
+        "sha": "4aad7250a3a73a40152e67aa0da18c69bb459ca7",
+        "utc": "2026-09-17T14:49:34Z",
+        "parents": "547a07f18a216684f3d622ce368e502f5dd2a7d0",
+        "title": "governance: checkpoint beta multiplicity and joint dependence capacity",
+        "refs": "code project",
+        "status": "DIFF_TRIAGE_PRIMARY",
+        "observed": {
+          "files": [
+            {
+              "path": "governance/BLUE_ROUTE_B_BETA_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_CHECKPOINT_ADDENDUM_2026-09-17.md",
+              "patch_chars": 3832,
+              "added_lines": 48,
+              "removed_lines": 0,
+              "added_excerpt": [
+                "+# BLUE ROUTE-B CHECKPOINT ADDENDUM — BETA / MULTIPLICITY / JOINT DEPENDENCE CAPACITY — 2026-09-17",
+                "+**Parents:** `BLUE_ROUTE_B_BREACH_FREQUENCY_CHECKPOINT_ADDENDUM_2026-09-17.md`, `D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md`",
+                "+`governance/D05A_D09_BETA_AUTHORITY_WINDOW_MULTIPLICITY_AND_DEPENDENCE_CAPACITY_AMENDMENT_2026-09-17.md`.",
+                "+## 2. BETA authority",
+                "+`BETA_LIQ_MAX_AUTHORITY_TYPE = EXECUTION_RISK_BREACH_FREQUENCY_TOLERANCE`.",
+                "+It is declared/frozen before calibration capacity and candidate-window results. It is not selected by available sample size and is fingerprinted because it can change `W*` and deployment support.",
+                "+- breach magnitude: `EPSILON_ADV_BAR = log(P_MAX_REF/P_TARGET_REF)`;",
+                "+- breach frequency: `BETA_LIQ_MAX`.",
+                "+For `K = |W_SET|` candidate windows and lambda endpoint set `{0,1}`, the simultaneous authority family size is:",
+                "+Candidate windows must therefore represent distinct predeclared measurement scales; dense/fine-grid lookback sweeping is not authorized.",
+                "+## 4. One-sided breach authority",
+                "+The relevant calibration error is underestimating true breach frequency.",
+                "+The final authority rule must therefore use simultaneous one-sided upper protection over all `2K` breach statistics. A point estimate alone cannot certify pass status.",
+                "+Exact UCB/concentration mechanics remain open until the joint dependence contract is frozen.",
+                "+## 5. Effective capacity",
+                "+Required reported corporate concentration diagnostic:",
+                "+This object correctly discounts disproportionate mass carried by large corporate-reorganization dependence groups.",
+                "+It is **not yet the final effective sample size**, because distinct corporate groups can remain dependent through common calendar/session liquidity shocks and serial market regimes.",
+                "+Current state:",
+                "+`BREACH_JOINT_DEPENDENCE_CONTRACT = OPEN`."
+              ],
+              "removed_excerpt": []
+            }
+          ]
+        },
+        "financial_impact": "UNKNOWN",
+        "impact": "Requires semantic adjudication; no runtime or economic conclusion inferred from patch."
+      }
+    ],
+    "next_sha": "af1157224fbf8e8296307d71f20fed49dd30c2d3",
+    "next_index_line": 309
+  },
+  "process_correction": "Batch exact commit reads, extract path/hunk counts and selected changed lines without manual transcription. Keep triage separate from manually adjudicated 219-prefix. Missing patch flagged by patch_chars=0.",
+  "document_cursor_unchanged": "GENERATE_DOC_BUNDLE_0007"
+}
