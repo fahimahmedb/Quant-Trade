@@ -283,7 +283,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | Cours de master et de doctorat, articles et réplications | 0 | 7 | 0 | 0 | 7 |
 | Produit à barrière, exécution et ressources internes Quant-Trade | 2 | 0 | 4 | 0 | 6 |
 
-### Registre ligne par ligne (état initial de triage)
+### Registre ligne par ligne (état courant; voir dernier checkpoint)
 
 | ID Astra | Ressource | Statut | Trace / limite |
 |---|---|---|---|
@@ -293,12 +293,12 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A004 | Shanghai Gold Exchange (SGE) | C | Spécifications et références de place documentées; pas de série empirique propre |
 | A005 | Shanghai Futures Exchange, future or AU et horaires officiels | C | Spécifications et références de place documentées; pas de série empirique propre |
 | A006 | MCX Gold, Inde | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
-| A007 | JPX / Osaka Exchange Gold Standard Futures | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
-| A008 | World Gold Council, volumes mondiaux de négoce | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
-| A009 | Règlement quotidien du contrat GC | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A007 | JPX / Osaka Exchange Gold Standard Futures | C | JPX specs 1kg, JPY/gram, day/night sessions; synchronized series pending; journal OR 2026-12-11 financement/crédit/pétrole. |
+| A008 | World Gold Council, volumes mondiaux de négoce | C | WGC volume methodology: OTC estimates, revisions, counting differences and publication lag; no replay; journal OR 2026-12-11 financement/crédit/pétrole. |
+| A009 | Règlement quotidien du contrat GC | C | CME SER-9637 original PDF p2: settlement 13:29–13:30 ET; no GC intraday replay; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A010 | Federal Reserve, calendrier FOMC, communiqués, projections et conférences | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A011 | CME FedWatch, futures Fed Funds | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
-| A012 | Atlanta Fed Market Probability Tracker | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A012 | Atlanta Fed Market Probability Tracker | C | Atlanta Fed SOFR option-implied distribution; historical vintages not acquired; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A013 | BLS, Consumer Price Index | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A014 | BLS, Employment Situation | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
 | A015 | BEA, Personal Income and Outlays et PIB | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
@@ -307,19 +307,19 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A018 | San Francisco Fed, U.S. Monetary Policy Event-Study Database | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A019 | TreasuryDirect, adjudications des Treasuries | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
 | A020 | ALFRED, versions historiques des séries | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
-| A021 | National Bureau of Statistics of China | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
-| A022 | Décisions de la BCE et cours de l’euro | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A021 | National Bureau of Statistics of China | C | NBS 2026 release calendar verified; historical surprises/replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
+| A022 | Décisions de la BCE et cours de l’euro | C | ECB decisions and conference clocks verified; historical clock/surprise replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A023 | Taux réel américain à 10 ans, FRED DFII10 | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A024 | Taux américain à 2 ans et futures sur Treasuries | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A025 | Inflation anticipée, point mort à 10 ans et taux à terme 5 ans dans 5 ans | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A026 | ICE U.S. Dollar Index (DXY) | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A027 | Indice large du dollar de la Fed, DTWEXBGS | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A028 | EUR/USD, USD/CNH et autres paires de comparaison | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
-| A029 | SOFR et marchés du financement en dollars | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A029 | SOFR et marchés du financement en dollars | E | SOFR mirror 2156 rows, direction/interaction and corrected excursion risk tests executed; OFR repo and policy-rate-adjusted stress pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A030 | VIX actions et MOVE obligataire | E | Volatilité et métaux liés; composantes seulement (MOVE/GDX non testés) |
-| A031 | Spread de crédit haut rendement et indice de stress OFR | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A031 | Spread de crédit haut rendement et indice de stress OFR | E | HY OAS mirror 909 rows, direction and corrected risk tests executed; OFR FSI pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A032 | Ratio or/argent et actions minières aurifères GDX | E | Volatilité et métaux liés; composantes seulement (MOVE/GDX non testés) |
-| A033 | Pétrole WTI et Brent, séries EIA | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A033 | Pétrole WTI et Brent, séries EIA | E | WTI/Brent raw spot prices, lagged direction and interaction/ablation tests executed; PIT not certified; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A034 | Courbe des futures SOFR et swaps de taux au jour le jour (OIS) | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A035 | Structure des prix et analyse multi-unités de temps | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
 | A036 | Moyennes mobiles SMA/EMA et MACD | E | Règles techniques et excursions; tests 2023–26 et contre-épreuves 2006–25, variantes partielles |
@@ -348,12 +348,12 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A059 | Grecs des options et positions ouvertes par strike | B | Historique options détaillé et CVOL asymétrique non acquis |
 | A060 | Écart entre volatilité implicite et réalisée | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
 | A061 | Risk reversal à 25 delta | B | Historique options détaillé et CVOL asymétrique non acquis |
-| A062 | Courbe GC, écarts entre échéances et roulement | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A062 | Courbe GC, écarts entre échéances et roulement | C | CME SER-9637 active-month roll schedule incl October checked; actual curve history pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A063 | Base Londres–COMEX et exchange for physical (EFP) | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
 | A064 | Forwards, swaps et prêts d’or de gré à gré | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
 | A065 | Volumes et intérêt ouvert GC par échéance | B | GC transactions/BBO/depth manquants; proxies spot ne comptent pas comme GC |
 | A066 | CFTC Commitments of Traders désagrégé | E | COT et marges; replays et études appariées, pas causalité |
-| A067 | CFTC Bank Participation Report | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A067 | CFTC Bank Participation Report | C | CFTC BPR explanatory notes verified; monthly bank positions distinct from COT and signed flow; historical replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A068 | Marges initiales et de maintenance du future or | E | COT et marges; replays et études appariées, pas causalité |
 | A069 | Règles de roulement et de pondération BCOM et S&P GSCI | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
 | A070 | Flux des ETF adossés à l’or par région | C | Références physiques, flux et rééquilibrages documentaires; pas de test de la série spécifique |
@@ -369,7 +369,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A080 | Indice de risque géopolitique et stress financier | E | GPR officiel; OFR non testé |
 | A081 | Attribution des variations de l’or avec GRAM et la Fed de Chicago | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
 | A082 | Qaurum et travaux de la BCE sur le rôle de l’or dans les réserves | C | Modèles d'attribution/scénarios WGC documentés, pas de réplication |
-| A083 | Prévisions des analystes de l’or, enquête annuelle LBMA | P | Inventorié; traitement spécifique non attesté dans le journal courant. |
+| A083 | Prévisions des analystes de l’or, enquête annuelle LBMA | C | LBMA annual forecasts and archive verified; numerical dispersion/replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
 | A084 | Suivi de tendance et momentum temporel | E | Momentum, annonces, séances, or/argent; tests historiques |
 | A085 | Poursuite ou retour du prix après une surprise macroéconomique | E | Momentum, annonces, séances, or/argent; tests historiques |
 | A086 | Profils horaires et chevauchement des séances | E | Momentum, annonces, séances, or/argent; tests historiques |
@@ -416,3 +416,16 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 ### Prochaine action
 
 Traiter les 20 P et les composantes encore ouvertes, puis débloquer au cas par cas les 26 B; démarrer les tests combinés sur jeux compatibles déjà accessibles après définition de la matrice et des cibles. LuxAlgo : inspecter les sept codes/licences et causalité des signaux; aucune importation sans droit. Maintenir les compteurs E/C/B/P et la couverture des sous-composantes à chaque checkpoint; préciser ce qui a réellement été exécuté. Priorité scientifique : qualité temporelle, familles complémentaires et attribution ex ante/ex post, plutôt qu'ajout aléatoire d'indicateurs. Mandat documentaire de recherche, pas d'admission, de promotion, de trading ou de capital. Mémoire sur les deux fichiers OR existants uniquement.
+
+### Boucle d'autocorrection Owner — permanente, à chaque session
+
+Appliquer à la séquence des cinq passes ci-dessus, sans nouveau routeur ni nouveau registre. Objectif : davantage de ressources effectivement traitées et de décisions fiables par session, pas simplement plus d'appels ou de temps.
+1. **Reconcile** : lire HEAD et les deux blobs actuels; comparer uniquement si conflit ou changement matériel; repérer P/B et sous-composantes restantes. Réutiliser preuves et tests existants; ne pas relancer un test négatif sans nouvelle hypothèse, donnée ou contradiction.
+2. **Batch** : regrouper les ressources par dépendance de données, horizon et hypothèse; charger une fois un panel par lot quand le runtime le permet, vérifier schéma/chronologie/horloge/licence, puis exécuter baselines, add-one, ablations et interactions préspécifiées sur les mêmes origines. Ne pas traiter des outils/documentations comme variables. Appels indépendants regroupés seulement lorsque la fiabilité et les permissions le permettent; écritures sur même fichier séquentielles avec SHA courant. En cas d'échec, isoler la dépendance et réduire le lot; préférer source/métadonnées existantes avant de deviner des chemins.
+3. **Challenge** : avant fit vérifier taille, classes, variation, manque, colinéarité, chevauchement des cibles et disponibilité avant décision. Après fit contrôler référence nulle, coût, contre-exemple et robustesse au délai. Une comparaison de retards doit utiliser des origines communes pour attribuer un effet au retard. Les cas FAIL restent inscrits, ne pas maquiller une sortie dégénérée comme succès.
+4. **Correction minimale et vérification** : si défaut matériel, corriger la cause et réexécuter le test concerné; éviter la répétition du reste. Exemple exécuté aujourd'hui : classifieur de KO quotidien sans événement positif en calibration → rejet; distribution des excursions normalisées EWMA et seuils 1/2/4,0625% à 1/5 jours, origines communes aux deux délais, bootstrap apparié. Résultat adverse conservé. Si la correction ne change pas la décision, PARK/UNKNOWN plutôt que sur-audit. Toute modification guidée par les résultats est exploratoire, pas validation indépendante.
+5. **Checkpoint mesurable** : indiquer ce qui est nouveau (ID déplacés, données réellement lues avec SHA, expériences exécutées, corrections, verdict, inconnues); compter séparément inventorié, partiellement expérimenté E, documentaire C, bloqué B, non traité P, et LuxAlgo. Ne pas appeler E une couverture intégrale. Actualiser le tableau existant et le journal; relire les blobs après écriture; préserver les travaux concurrents. Prochaine action précise, poursuivre les lots réalisables sans demande de confirmation non bloquante. Limites de session : aucune garantie d'exécution continue; reprise depuis le dernier checkpoint, non depuis une reconstruction.
+
+### Checkpoint courant — financement/crédit/pétrole et documentation
+
+Journal OR commit f57ca615f8fbf291ec08e071d73a328d169b918b, blob aa3e504da1a1c14dc4886b424aa11e8dc5210435. Trois P→E (A029, A031, A033), neuf P→C (A007, A008, A009, A012, A021, A022, A062, A067, A083). A006 page ouverte mais spécification pertinente non confirmée, reste P. E=47, C=36, B=26, P=8, total 117. E=40,17%, E+C=83/117=70,94%, disposition E/C/B=109/117=93,16%. Dénominateur historique inchangé; L01–L07 0/7 exécutés; ensemble élargi 47/124=37,90%. Les tableaux et chiffres précédents sont le checkpoint initial, celui-ci est le courant; lignes individuelles mises à jour. Pas de nouvelle qualification ni code modifié. Restent P A006, A050, A063, A064, A078, A100, A103, A104. Priorité : ces huit entrées et dépendances B actionnables; traiter LuxAlgo via code/licence/confirmation des signaux; ne pas perdre l'attribution économétrique et les autres interactions prévues. 
