@@ -1,0 +1,1091 @@
+{
+  "schema": "quant.history.local-bulk-evidence/v1",
+  "date": "2026-12-11",
+  "source_project": "8323738b1c8a937cdef8272da407855d150b0136",
+  "source_code": "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415",
+  "predecessor_readme_blob": "1b060e0c518545673d4c50300fbf33ded54e6485",
+  "scope": "Historical evidence acquisition and targeted causal interpretation, no canonical code change or production test. Original worktree not modified. Separate bare audit repo; old object store referenced read-only.",
+  "benchmark": {
+    "sync_seconds": 68.73,
+    "pack_mib": 635.94,
+    "availability_check_seconds": 0.0753,
+    "frozen_rows": 6804,
+    "previous_acquired": 1506,
+    "remaining": 5298,
+    "local_commits": 5288,
+    "missing": [
+      "eb6a791dd5e5387b21ea343b25f1c31b73991754",
+      "9ceff5336ba35f61530ab01bbe8f6f8f3b5cb8b0",
+      "bde28f906f374761f99c1647659e29a499eca81e",
+      "b8fc15a5c4ca0fdb5e5f1087acdbfc045453e4d1",
+      "1d6ae80a6762a710c1f698b696fd524cdc0e552d",
+      "0f837ccf12cf83e10257291684bfe4918b1a1bb7",
+      "2b117f286c350d153cbb78cb4beee27c9d8001d0",
+      "4777ccbe0d1bfe8089529de73205d3a4b2ef592b",
+      "b99d1045138d207048525577ad7e8a58cd9565f3",
+      "5602bf692a935a6595b3df2216e482c8f8014480"
+    ],
+    "first_100_seconds": 0.08357100299326703,
+    "first_100_changes": 224,
+    "remaining_local_seconds": 0.9741003350354731,
+    "raw_changes": 36172,
+    "raw_bytes": 7696287,
+    "unique_changed_paths": 29900,
+    "unique_nonzero_object_ids": 11652,
+    "change_status": {
+      "A": 31412,
+      "M": 4707,
+      "D": 53
+    },
+    "by_index": {
+      "02-20260921-20261010.csv": {
+        "commits": 251,
+        "changes": 693,
+        "empty": 0,
+        "merges": 6
+      },
+      "03-20261011-20261015.csv": {
+        "commits": 814,
+        "changes": 1666,
+        "empty": 2,
+        "merges": 2
+      },
+      "04-20261016-20261019.csv": {
+        "commits": 230,
+        "changes": 706,
+        "empty": 0,
+        "merges": 1
+      },
+      "05-20261020-20261021.csv": {
+        "commits": 1280,
+        "changes": 3553,
+        "empty": 1,
+        "merges": 7
+      },
+      "06-20261022-20261026.csv": {
+        "commits": 814,
+        "changes": 25730,
+        "empty": 0,
+        "merges": 0
+      },
+      "07-20261027-20261031.csv": {
+        "commits": 923,
+        "changes": 1427,
+        "empty": 16,
+        "merges": 18
+      },
+      "08-20261101-20261210.csv": {
+        "commits": 976,
+        "changes": 2397,
+        "empty": 1,
+        "merges": 9
+      }
+    },
+    "parent_identity_verified": 5288,
+    "parent_mismatches": [],
+    "parent_verification_seconds": 0.9237950509996153,
+    "direct_diff_checks": 4,
+    "raw_file_sha256": "1cec2c14acaf9ead873ac726a6d99d3d0f6a570a51cca8a0b6981e8262155f89"
+  },
+  "text_extraction": {
+    "pair_states": {
+      "TEXT_DIFF": 8328,
+      "SIZE_LIMIT": 206,
+      "LINE_LIMIT": 11
+    },
+    "file_association_states": {
+      "TEXT_DIFF": 9682,
+      "EXCLUDED_PATH_OR_FEED_ARCHIVE": 26262,
+      "SIZE_LIMIT": 217,
+      "LINE_LIMIT": 11
+    },
+    "commit_states": {
+      "SELECTED_TEXT_DIFF": 4764,
+      "RAW_ONLY": 524
+    },
+    "unique_blob_sha1_verified": 8154,
+    "elapsed_diff_seconds": 10.324151884007733,
+    "text_cache_sha256": "e01492538916080e7161a3e1236af01118af31205b033c2fc78edb5253da5851"
+  },
+  "reconciliation": {
+    "archived_path_counts": {
+      "equal_path_set": 4110,
+      "mismatch": 11,
+      "mismatch_merge": 11,
+      "no_archive_row": 1167
+    },
+    "all_11_mismatches_resolved_as_other_parent_paths": true,
+    "merge_count": 43,
+    "additional_parent_diffs": 592,
+    "additional_change_associations": 559358,
+    "merge_rows": [
+      {
+        "ordinal": 1675,
+        "sha": "28f8773109755dcd035fce53cb14be1552b6d8d1",
+        "union_path_count": 3,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 1683,
+        "sha": "4c870d5af9b6dc633267f85e56d4b948024e17c7",
+        "union_path_count": 6
+      },
+      {
+        "ordinal": 1695,
+        "sha": "55c7ce3010626097871e4ef1cce0dac1efee5ac5",
+        "union_path_count": 10
+      },
+      {
+        "ordinal": 1696,
+        "sha": "e3760a3f3e4c793cb89ebf27147e5d3c314b0c65",
+        "union_path_count": 14,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 1706,
+        "sha": "9b9c4bdfdd3187e457cdbfcf0287a68d5b1a658a",
+        "union_path_count": 13
+      },
+      {
+        "ordinal": 1720,
+        "sha": "d4fa5afa493c878b84471e44705fbd4af3790e11",
+        "union_path_count": 23
+      },
+      {
+        "ordinal": 2005,
+        "sha": "2e063c7eb972c4410af9cd5eab2cd7530be01c5e",
+        "union_path_count": 4,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 2385,
+        "sha": "6622099f4bd5b632678ad50dccb68ef56fd770a4",
+        "union_path_count": 11
+      },
+      {
+        "ordinal": 2636,
+        "sha": "e980d201d3c84d16d7d91fde0d27a06c9a2c3121",
+        "union_path_count": 90,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 3085,
+        "sha": "d4afbdce65795a712dd9b7a15944aa34099088b3",
+        "union_path_count": 29,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 3151,
+        "sha": "c564699c8876bf1cf99ee5dd2387874b96a5baef",
+        "union_path_count": 26,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 3292,
+        "sha": "93a2a5afd1c06633e14470fc8abca5c55bdd1f3d",
+        "union_path_count": 383,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 3633,
+        "sha": "2bcf3bcd539b8d9937d50d12804e4c987363fbd5",
+        "union_path_count": 7,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 3993,
+        "sha": "0722dc4d3a69e70b67b15962b9bfe1858f963408",
+        "union_path_count": 208,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 4011,
+        "sha": "7f043122fa18437f6e7ffbed6e199099cea2811d",
+        "union_path_count": 39,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 4022,
+        "sha": "b8110b39d611c7813b937cacb5727247149a516e",
+        "union_path_count": 1
+      },
+      {
+        "ordinal": 5438,
+        "sha": "32d9a07cca8eb0f2190bfed77c9768f2190000a0",
+        "union_path_count": 1
+      },
+      {
+        "ordinal": 5453,
+        "sha": "390b3a5e3e5320bd2a48ab6a4549fae1661e68b2",
+        "union_path_count": 4
+      },
+      {
+        "ordinal": 5619,
+        "sha": "ded11224df03e1a8ea332a7da4078f691062c7ab",
+        "union_path_count": 10,
+        "archive_union_equal": true,
+        "local_union_only": 0,
+        "archive_only": 0
+      },
+      {
+        "ordinal": 5629,
+        "sha": "e71e65bfae16579bf93127479922e4e580944ed5",
+        "union_path_count": 28200
+      },
+      {
+        "ordinal": 5630,
+        "sha": "54236074f59e0a7cde500cc410a556a09ecb6cbb",
+        "union_path_count": 2520
+      },
+      {
+        "ordinal": 5631,
+        "sha": "daee745c6219fb24a4ffb871dccdda10f2fc0bf5",
+        "union_path_count": 2556
+      },
+      {
+        "ordinal": 5632,
+        "sha": "073dc5ea068969d39502165fc744e0dda8b88d20",
+        "union_path_count": 4310
+      },
+      {
+        "ordinal": 5633,
+        "sha": "0bffb801d1b81f3539f22f2ca8ce89b289a0cf1d",
+        "union_path_count": 3406
+      },
+      {
+        "ordinal": 5634,
+        "sha": "423204a63b03185bd600215ff02514170596cc68",
+        "union_path_count": 7327
+      },
+      {
+        "ordinal": 5635,
+        "sha": "5bf199983c7b55b9989dc703ec3fe3060f6f8fd2",
+        "union_path_count": 28050
+      },
+      {
+        "ordinal": 5636,
+        "sha": "ae26de2fa580516a54544bbbdacbab48763a1c5c",
+        "union_path_count": 2494
+      },
+      {
+        "ordinal": 5742,
+        "sha": "6051d18c1166761dfc42d2f80ee139d9be7e4339",
+        "union_path_count": 24882
+      },
+      {
+        "ordinal": 5743,
+        "sha": "a047dd039fdd4c6174cbb5b6b394137d0e4b4301",
+        "union_path_count": 4317
+      },
+      {
+        "ordinal": 5744,
+        "sha": "da188f8eeef21c27b5992e1daba538f7414ca858",
+        "union_path_count": 2634
+      },
+      {
+        "ordinal": 5745,
+        "sha": "fdfef6f139d93953e9bf57160ccbd4878e0e6e98",
+        "union_path_count": 2637
+      },
+      {
+        "ordinal": 5746,
+        "sha": "5849ef3612dd31bad6f9a3df22942851afcb0054",
+        "union_path_count": 7388
+      },
+      {
+        "ordinal": 5747,
+        "sha": "eb33b63fbe7a38ad107955d3561825fc12754a47",
+        "union_path_count": 3460
+      },
+      {
+        "ordinal": 5748,
+        "sha": "7550ead00148f81a0346fdce0a621374a23a0b83",
+        "union_path_count": 26921
+      },
+      {
+        "ordinal": 6133,
+        "sha": "fac556b52ff048255d987bed6a6755eab4766fd5",
+        "union_path_count": 4522
+      },
+      {
+        "ordinal": 6134,
+        "sha": "7ceb060732956d6354f2c1450b4b96d19f1f4c05",
+        "union_path_count": 296
+      },
+      {
+        "ordinal": 6162,
+        "sha": "dae081afa61084e26134803ecfe6f6e02def4945",
+        "union_path_count": 7
+      },
+      {
+        "ordinal": 6163,
+        "sha": "89dd5e7a1bd66adaba955db4656cfa393c9b62d7",
+        "union_path_count": 2
+      },
+      {
+        "ordinal": 6164,
+        "sha": "476ee9424a7cbfd22a2a75844e2b57a9ccc4ac44",
+        "union_path_count": 6
+      },
+      {
+        "ordinal": 6174,
+        "sha": "5314a1e19599c08df8759214aa83e6ef149ccd45",
+        "union_path_count": 4296
+      },
+      {
+        "ordinal": 6175,
+        "sha": "cc689d3fc3d7711cc9d332a6f532b47260fde28d",
+        "union_path_count": 4
+      },
+      {
+        "ordinal": 6176,
+        "sha": "4d0a1dc41824b358c452b394d1b531e35bbaa1e3",
+        "union_path_count": 2487
+      },
+      {
+        "ordinal": 6277,
+        "sha": "f48904e79f79707c21ac2f0913f28fe5a9653f32",
+        "union_path_count": 3646
+      }
+    ]
+  },
+  "coverage": {
+    "prior_acquired": 1506,
+    "prior_individually_interpreted": 1346,
+    "new_exact_local_raw_commits": 5288,
+    "combined_acquired_at_mixed_individual_tiers": 6794,
+    "new_selected_text_extractions": 4764,
+    "new_raw_only": 524,
+    "new_missing_local": 10,
+    "combined_selected_text_available": 6266,
+    "frozen_total": 6804,
+    "document_track_unchanged": 172,
+    "individual_semantic_prefix_unchanged": 1346,
+    "targeted_episodes_interpreted": 6,
+    "notes": "No full semantic claim. Automated candidate text diffs are bounded excerpts, not human/model per-row interpretation. Prior 160 acquired but not individually interpreted remain pending. Ten extra refs not present in the two canonical branches or old alternate store; previous archive/index tier retained."
+  },
+  "method": {
+    "raw": "git diff-tree --stdin --root --always -r --raw --no-renames --abbrev=40 -z; input SHA plus exact first parent; verify actual parents using git cat-file --batch; 4 direct diff checks; separate all other parents for merges",
+    "text": "Git cat-file batch, SHA1 recomputed over blob header and bytes, dedup old/new pairs; Python SequenceMatcher with autojunk, JSON normalization for one-line JSON when valid; cap 128KiB blob, 3000 lines, 6M line-product. Exclude feeds, forensic/archive paths, unsupported extensions and secret-like paths. Selected lines only, not Git patch equivalence. Raw data not published separately; exact local hashes and reproducible source identities retained.",
+    "local_cache_dir": "/Users/user/Quant-Trade-history.fRPYIi",
+    "row_index": "local-bulk-row-index-20261211.csv",
+    "cache": {
+      "frozen_index.json": {
+        "bytes": 2781814,
+        "sha256": "869f9b5ae16ad4ddb7b35c78b7abd933d33f1102c886dd102f86741313032ff6"
+      },
+      "remaining_raw_first_parent.jsonl.gz": {
+        "bytes": 1676438,
+        "sha256": "1cec2c14acaf9ead873ac726a6d99d3d0f6a570a51cca8a0b6981e8262155f89"
+      },
+      "blob_meta.json": {
+        "bytes": 703478,
+        "sha256": "4ce2c38a4aa8e9383f643c68a0e2b0ae70d4e92e2836addf0d49ddafab06d69c"
+      },
+      "archive_reconciliation.json": {
+        "bytes": 21424,
+        "sha256": "6a243772b1be9650ce2bd49463347a7a834947262a128c09cd73abd8f1849bb5"
+      },
+      "merge_additional_parents.jsonl.gz": {
+        "bytes": 21475635,
+        "sha256": "35f6be2d8ac74cb6f771c5c25afe2901541cdb0536d448205289a3e033b1f9cf"
+      },
+      "remaining_text_evidence.jsonl.gz": {
+        "bytes": 1716172,
+        "sha256": "e01492538916080e7161a3e1236af01118af31205b033c2fc78edb5253da5851"
+      },
+      "c0_synthetic_results.json": {
+        "bytes": 5983,
+        "sha256": "36fdf3fd1bbd467cb9f3a2a8a118e6836e889e360835a2dc2667b39636cce40c"
+      },
+      "causal_arithmetic.json": {
+        "bytes": 4778,
+        "sha256": "4020f60089c22c7ff3baf1b63ab434eca3c85018fc8d788f4f426f88571f99c6"
+      },
+      "local-bulk-row-index-20261211.csv": {
+        "bytes": 1326452,
+        "sha256": "aa33b2d28a783b298e6468a171958edaec61cad65476853909a9cf6252c4f813"
+      }
+    }
+  },
+  "economic_episodes": [
+    {
+      "topic": "Weather A2 qualification",
+      "observations": [
+        {
+          "ordinal": 1508,
+          "sha": "1910994f3141d20b10547a0f35e73d012b011a38",
+          "title": "test(weather_v4): complete A2 lot-2 synthetic tooling verification",
+          "files": [
+            {
+              "path": "research/weather_forward/v4/a2_operation/evidence/L2_B_SYNTHETIC_TEST_SUMMARY_2026-10-07.json",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "c7fd20e59d82f829376740ba6043f42e07d1939b"
+            }
+          ]
+        },
+        {
+          "ordinal": 1543,
+          "sha": "5358c7ac582b46804be0008cffc78a043751d910",
+          "title": "docs(weather_v4): L2-J evidence dossier (Q8), status LOT2_PREPARATION_COMPLETE_WITH_LOCAL_BLOCKERS",
+          "files": [
+            {
+              "path": "research/weather_forward/v4/a2_operation/evidence/L2_J_EVIDENCE_DOSSIER_2026-10-08.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "51c6bf2b3ae324892777439a862e3d0345bcaaf8"
+            }
+          ]
+        },
+        {
+          "ordinal": 1556,
+          "sha": "f236ab2b9840471bc790a631c6267010ed5ebf64",
+          "title": "audit(weather_v4): Astra A2 lot 3 independent review \u2014 BLOCKED_INCOMPLETE_EVIDENCE",
+          "files": [
+            {
+              "path": "research/weather_forward/v4/audit/ASTRA_V4_A2_LOT3_INDEPENDENT_REVIEW_2026-10-08.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "0e58db37d8bce2bc60ff1cee41b777adce780252"
+            }
+          ]
+        },
+        {
+          "ordinal": 1586,
+          "sha": "fc5040c805cf04a4dc71f0cc1a92767e86dee5c6",
+          "title": "docs(team): record B3 decision (reversible A2 freeze, edge track without t0) and close C3/C4/C5/B3 waits",
+          "files": [
+            {
+              "path": "research/weather_forward/v4/team/A2_WORK_QUEUE.md",
+              "before": "e389c1a11053f4d839cc2fc6dbdc2b58f118a2c7",
+              "after": "849a7e29a64073cc5714eea1ffda09b7a5a53232"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Synthetic verification reported 279 and 64 passes in distinct suites, but lot 3 independent review BLOCKED_INCOMPLETE_EVIDENCE for missing final context/pins and other required objects. B3 reversible freeze redirected effort to research without t0; no host or capital activation."
+    },
+    {
+      "topic": "B2/B4",
+      "observations": [
+        {
+          "ordinal": 1591,
+          "sha": "edabb859a16aa1aeb9f39c9a4c65d594d37735cf",
+          "title": "docs(research): B2 negative-replication result, published verbatim (NEGATIVE_REPLICATION_CONFIRMED)",
+          "files": [
+            {
+              "path": "research/sector_xrev_b2/results/b2_result_2026-10-08.json",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "25f472d4c6c75268a58026072b3a8508fd5d5dd6"
+            }
+          ]
+        },
+        {
+          "ordinal": 1602,
+          "sha": "4a2139a1a63992459c64d604ce98a478013fc1ec",
+          "title": "docs(research): B4 MACRO-TSMOM-001 result published verbatim (FAMILY_REJECTED); queue updated",
+          "files": [
+            {
+              "path": "research/time_series_macro_b4/results/b4_result_2026-10-08.json",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "31642be53db9baf4754461ec7fa79ad602060e4f"
+            }
+          ]
+        },
+        {
+          "ordinal": 1623,
+          "sha": "c4aa45988722ccf576ee83337c1aaec30ac73d6b",
+          "title": "docs(team): reclassify B2/B4 labels (INCONCLUSIVE_UNDERPOWERED) per Codex review; artifacts unchanged",
+          "files": [
+            {
+              "path": "research/weather_forward/v4/team/A2_WORK_QUEUE.md",
+              "before": "bbba08a11fd9d1830acb1b54bf4c279c3dfd528b",
+              "after": "12a025d09f415786827ff379b8e651a60fb0614f"
+            }
+          ]
+        }
+      ],
+      "interpretation": "B2 negative replication of same 36 expressions, net -6.0828%, gross -1.3662%, stress -10.5757%; no new discovery. B4 fixed tested expression +6.6884% net, Sharpe .2826, t .4882 vs 3.227, concentration .9292; later label INCONCLUSIVE_UNDERPOWERED for broad family. Preserve original artifacts; no family-wide rejection."
+    },
+    {
+      "topic": "Neg-risk measurement failure and repair",
+      "observations": [
+        {
+          "ordinal": 1664,
+          "sha": "ecf9db902a3f9695e71fb32a2e5172299869251a",
+          "title": "research: persist Polymarket neg-risk screen decision",
+          "files": [
+            {
+              "path": "research/edge_search/scouts/polymarket_neg_risk/results/READ_ONLY_SCREEN_2026-10-08.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "41921c1ba4ff81e64dd6299abd64f0164d043374"
+            }
+          ]
+        },
+        {
+          "ordinal": 1668,
+          "sha": "233f46d1faf1917b5bdf5d247b089423d87c9d74",
+          "title": "research: invalidate prior kill and diagnose neg-risk timestamp gate",
+          "files": [
+            {
+              "path": "research/edge_search/scouts/polymarket_neg_risk/ROOT_CAUSE_TIMESTAMP_MEASUREMENT_2026-10-08.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "e302e82cd9e0ba8cb71218e0eb438f17d5997b3a"
+            }
+          ]
+        },
+        {
+          "ordinal": 1672,
+          "sha": "c8bcf69231d04a45e4291ce3ea88408c157fb414",
+          "title": "research: persist scientifically valid neg-risk rerun verdict",
+          "files": [
+            {
+              "path": "research/edge_search/scouts/polymarket_neg_risk/results/READ_ONLY_SCREEN_RERUN_VALIDATED_2026-10-08.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "d880f9620f50159a7c3917975cf58ce5cdd3ec19"
+            }
+          ]
+        },
+        {
+          "ordinal": 1673,
+          "sha": "2b66b1937257651b3a941bba6d7a1e5e45c01137",
+          "title": "research: persist neg-risk rerun aggregate gates",
+          "files": [
+            {
+              "path": "research/edge_search/scouts/polymarket_neg_risk/results/summary_rerun_validated_2026-10-08.json",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "09664076ce702941fa14f294d3bc949c942bfd3f"
+            }
+          ]
+        }
+      ],
+      "interpretation": "First KILL invalid: 60/600 valid event snapshots and zero executable routes, wrong API book-state timestamp semantics. Measurement-only fix preserved 1000ms and frozen economic arithmetic. Rerun 600/600 valid, 1260 evaluated routes, zero exceedances, scoped KILL admissible per recorded result; no realized PNL.",
+      "hosted_runs": [
+        {
+          "id": 37815485577,
+          "head": "d4cd366f39d72473572f5387492e0c1d2a4cab5f",
+          "conclusion": "failure"
+        },
+        {
+          "id": 37815709390,
+          "head": "f744564c67202b948e841d5080b689e010f58802",
+          "conclusion": "success"
+        },
+        {
+          "id": 37818642950,
+          "head": "31d50dd1644d290fbcb81c816821b26f9663aaec",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "topic": "F1 crypto carry",
+      "observations": [
+        {
+          "ordinal": 1694,
+          "sha": "0b0f5b416f7c958b763216450d5889feea692cc3",
+          "title": "F1: freeze theta and publish the first documented discovery outcome",
+          "files": [
+            {
+              "path": "research/crypto_carry_f1/results/STAGE_A_REPORT_2026-10-09.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "c83a9cf0eca3edf44c81beec9c791fc99becd073"
+            }
+          ]
+        },
+        {
+          "ordinal": 1694,
+          "sha": "0b0f5b416f7c958b763216450d5889feea692cc3",
+          "title": "F1: freeze theta and publish the first documented discovery outcome",
+          "files": [
+            {
+              "path": "research/crypto_carry_f1/results/stage_a_result_2026-10-09.json",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "677d463fb7d2b3bec05dfbb09be9693cb3bd05e2"
+            }
+          ]
+        },
+        {
+          "ordinal": 1705,
+          "sha": "ea9d2d0e0e057199bb168249c963acbc88e89de5",
+          "title": "F1: preserve rejected B result and select next source qualification",
+          "files": [
+            {
+              "path": "research/crypto_carry_f1/results/STAGE_B_REPORT_2026-10-09.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "cceb75f9623a14e094fd6eaab19a587b480135c3"
+            }
+          ]
+        },
+        {
+          "ordinal": 1705,
+          "sha": "ea9d2d0e0e057199bb168249c963acbc88e89de5",
+          "title": "F1: preserve rejected B result and select next source qualification",
+          "files": [
+            {
+              "path": "research/crypto_carry_f1/results/stage_b_result_2026-10-09.json",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "623cfc0fa1db330a8f587fd5401639ee2956dc85"
+            }
+          ]
+        }
+      ],
+      "interpretation": "A selects frozen theta .20: mean/year +3.823%, Sharpe .4903, t .9574. B 1004 days mean/year -1.356922%, Sharpe -.44855, t -.84347, stress -2.957394%, final NAV .962152, upper Sharpe .426242; fixed expression rejected, no conclusion all smaller edges absent. Private predecessor history UNKNOWN. No new economic run."
+    },
+    {
+      "topic": "Source permission and timing",
+      "observations": [
+        {
+          "ordinal": 1698,
+          "sha": "e7344cfda865b987e57c0d0ad8eb37f4f164cf9e",
+          "title": "F2: resolve primary terms and record the blocked data-access route",
+          "files": [
+            {
+              "path": "research/kalshi_flb_f2/TERMS_DECISION_2026-10-09.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "d382c2264d5cffd61f87776f422b51648fa853a2"
+            }
+          ]
+        },
+        {
+          "ordinal": 1709,
+          "sha": "15821314ac46e67e3f1161358b07367131f9f7db",
+          "title": "research: gate COIN-M timing and qualify price-volume reserve",
+          "files": [
+            {
+              "path": "research/edge_search/scouts/binance_cm_liquidation_source_2026-10-09.json",
+              "before": "3d275365fed667f552decd7d546b76e773eec761",
+              "after": "7e7a8e58b21b9a92de2ab1c6afb4c0408e7877fd"
+            }
+          ]
+        },
+        {
+          "ordinal": 1717,
+          "sha": "df8ecb32c2a5a84b42f0609c223aefe2f1591c07",
+          "title": "Freeze exploratory intraday EURUSD range-grid protocol and HistData manifest",
+          "files": [
+            {
+              "path": "research/edge_search/eurusd_range_grid/PREREGISTRATION.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "34452aee073f5c40b7091840ac2d1c41d28e61c8"
+            }
+          ]
+        }
+      ],
+      "interpretation": "F2 BLOCKED_DATA_PERMISSION, not empirical rejection. COIN-M liquidation clock not identified, pilot not activated. EURUSD range-grid proxy frozen, not validated broker-capturable edge."
+    },
+    {
+      "topic": "Edge lab admission",
+      "observations": [
+        {
+          "ordinal": 1724,
+          "sha": "51200d5197c4db707e42b4154426cff0d8ed45b3",
+          "title": "Build isolated continuous edge research with persistent pause and single-use looks",
+          "files": [
+            {
+              "path": "research/edge_lab/CHECKPOINT.md",
+              "before": "0000000000000000000000000000000000000000",
+              "after": "820dd290e44a5d660203698fa6269f12954d5624"
+            }
+          ]
+        },
+        {
+          "ordinal": 1756,
+          "sha": "6ee7cdcd15a99093c51887270844eb06e42a0f79",
+          "title": "edge-lab: close admitted-input outcome decision loop and preserve partial receipts",
+          "files": [
+            {
+              "path": "research/edge_lab/CHECKPOINT.md",
+              "before": "d55092ba6158527ab38de7b53d8429d312009e2a",
+              "after": "30b568135c474611bfac5c72cb05351d557ed0d6"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Isolated construction and synthetic verification, 29 then 55 tests reported historically, seven admission gates and single-use look rules. Real source qualification remains separate from software readiness. No trade or capital action."
+    }
+  ],
+  "arithmetic_rechecks": {
+    "f1_arithmetic": [
+      {
+        "stage": "A",
+        "theta": "0.05",
+        "cost": "base",
+        "reported_sharpe": 0.03344454644746172,
+        "reported_t": 0.06923336504859741,
+        "se_sharpe": 0.48306978035786324,
+        "t_from_sharpe_over_se": 0.06923336504859741,
+        "n_days": 1461,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "A",
+        "theta": "0.05",
+        "cost": "stress",
+        "reported_sharpe": -0.8088488549604952,
+        "reported_t": -1.6863715376358193,
+        "se_sharpe": 0.479638583140728,
+        "t_from_sharpe_over_se": -1.6863715376358193,
+        "n_days": 1461,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "A",
+        "theta": "0.1",
+        "cost": "base",
+        "reported_sharpe": 0.2606758294858854,
+        "reported_t": 0.4977664442379766,
+        "se_sharpe": 0.5236910452751596,
+        "t_from_sharpe_over_se": 0.49776644423797656,
+        "n_days": 1461,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "A",
+        "theta": "0.1",
+        "cost": "stress",
+        "reported_sharpe": -0.45352370936747516,
+        "reported_t": -0.8907706032183098,
+        "se_sharpe": 0.5091363676898594,
+        "t_from_sharpe_over_se": -0.8907706032183097,
+        "n_days": 1461,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "A",
+        "theta": "0.2",
+        "cost": "base",
+        "reported_sharpe": 0.49026510160469594,
+        "reported_t": 0.9573870715992925,
+        "se_sharpe": 0.5120866117250985,
+        "t_from_sharpe_over_se": 0.9573870715992924,
+        "n_days": 1461,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "A",
+        "theta": "0.2",
+        "cost": "stress",
+        "reported_sharpe": 0.1421418533000566,
+        "reported_t": 0.292867765451627,
+        "se_sharpe": 0.4853448213423617,
+        "t_from_sharpe_over_se": 0.292867765451627,
+        "n_days": 1461,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "B",
+        "theta": "0.05",
+        "cost": "base",
+        "reported_sharpe": -2.22647327831899,
+        "reported_t": -3.567680037997076,
+        "se_sharpe": 0.624067532571937,
+        "t_from_sharpe_over_se": -3.5676800379970763,
+        "n_days": 1004,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "B",
+        "theta": "0.05",
+        "cost": "stress",
+        "reported_sharpe": -3.8193716744830812,
+        "reported_t": -5.846530091172544,
+        "se_sharpe": 0.6532715328447223,
+        "t_from_sharpe_over_se": -5.846530091172543,
+        "n_days": 1004,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "B",
+        "theta": "0.1",
+        "cost": "base",
+        "reported_sharpe": -1.4198904011277078,
+        "reported_t": -2.2577598174690676,
+        "se_sharpe": 0.6288934678266151,
+        "t_from_sharpe_over_se": -2.257759817469068,
+        "n_days": 1004,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "B",
+        "theta": "0.1",
+        "cost": "stress",
+        "reported_sharpe": -2.2503957709769753,
+        "reported_t": -3.5688178373309647,
+        "se_sharpe": 0.6305717673334635,
+        "t_from_sharpe_over_se": -3.5688178373309642,
+        "n_days": 1004,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "B",
+        "theta": "0.2",
+        "cost": "base",
+        "reported_sharpe": -0.448545618217956,
+        "reported_t": -0.8434703006461395,
+        "se_sharpe": 0.5317859062427546,
+        "t_from_sharpe_over_se": -0.8434703006461396,
+        "n_days": 1004,
+        "t_identity_ok": true
+      },
+      {
+        "stage": "B",
+        "theta": "0.2",
+        "cost": "stress",
+        "reported_sharpe": -0.971858232310716,
+        "reported_t": -1.8498863849244733,
+        "se_sharpe": 0.5253610385106947,
+        "t_from_sharpe_over_se": -1.8498863849244733,
+        "n_days": 1004,
+        "t_identity_ok": true
+      }
+    ],
+    "B2": {
+      "gross": -0.013661688308908904,
+      "net": -0.0608280218431273,
+      "stress_net": -0.10575695555187958,
+      "failed_criteria": [
+        "net_profitable_after_modeled_costs",
+        "profitable_in_both_subperiods",
+        "still_profitable_at_2x_costs",
+        "t_statistic_survives_multiple_testing"
+      ],
+      "t": -0.38915762179035845,
+      "required_t": 3.1969502291312533
+    },
+    "B4": {
+      "net": 0.06688389380716986,
+      "sharpe": 0.28261872867438825,
+      "t": 0.4882132797322369,
+      "required_t": 3.227,
+      "year_share_reported": 0.9291987994899211,
+      "year_share_recomputed": 0.9291987994899211,
+      "annual_sum_recomputed": 0.07727427457885126,
+      "annual_sum_reported": 0.07727427457885103,
+      "instrument_sum_recomputed": 0.07727427457885118,
+      "failed_criteria": [
+        "3_t_statistic_at_least_threshold",
+        "4_both_halves_positive",
+        "6_no_year_above_60pct"
+      ]
+    },
+    "neg_risk": {
+      "routes_reported": 1260,
+      "routes_recomputed": 1260,
+      "event_snapshots_recomputed": 600,
+      "best_net_gap": "-0.39608",
+      "threshold_exceedances": 0
+    }
+  },
+  "arithmetic_scope": "12 F1 t/SE identities and B4 concentration/annual/instrument sums and neg-risk count reaggregated from exact persisted JSON; no daily arrays independently reconstructed and no new market look.",
+  "C0_nonregression": {
+    "status": "REPRODUCED_NON_EQUIVALENCE",
+    "subject": "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415",
+    "historical_adapter_subject": "c028bc866d8dbca56028b4b859b00d34bfb7dbe1",
+    "current_adapter": "7ca2c4ae464421196844a4c43a78cb38f725deb0",
+    "historical_adapter": "7ead9784fecf56b66a5a0552815fc376b90c0939",
+    "common_exact_blobs": {
+      "kernel": "3f0e1b7bae53e9513f0061cabcfae2505a6795f3",
+      "fixture": "4dc43efa149de2b3fce6294c0010b885e7f0f457",
+      "scientific_store": "aa3671428f0c66a55f9c0b17ad99b20e8db2b601",
+      "historical_test": "c461564699d8421e2ed6823365a5ebd97dce2334"
+    },
+    "execution": {
+      "current": {
+        "adapter_blob": "7ca2c4ae464421196844a4c43a78cb38f725deb0",
+        "results": {
+          "baseline": {
+            "exit": 0,
+            "seconds": 0.3479929949971847,
+            "summary": [
+              "----------------------------------------------------------------------",
+              "Ran 23 tests in 0.127s",
+              "",
+              "OK"
+            ],
+            "sha256": "797c53125a289ece0a4b37d075cf011f84347ba9cd7d51bcbbab306e9254e0e4",
+            "failure_expected_rejection_not_raised": 0
+          },
+          "historical_membrane": {
+            "exit": 1,
+            "seconds": 0.6650616099941544,
+            "summary": [
+              "----------------------------------------------------------------------",
+              "Ran 4 tests in 0.424s",
+              "",
+              "FAILED (failures=294)"
+            ],
+            "sha256": "b3a9f247595363d3b70f91485be9e8a2ee255ce602b84e60af5d103fcc012a4b",
+            "failure_expected_rejection_not_raised": 293
+          },
+          "probe": {
+            "exit": 0,
+            "result": {
+              "cases": {
+                "factory": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "cross": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "validator": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "red_team": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "independence": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "qualified_negative": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "adjudication": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": null
+                },
+                "public_compose": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": 0
+                },
+                "inner_compose": {
+                  "result": "ACCEPTED",
+                  "reported_raw_outcomes": 0
+                }
+              },
+              "independence_semantic_review": "NOT_PROVEN_NO_SEMANTIC_PASS_GRANTED",
+              "ref_confirmation_count": 1,
+              "result_confirmation_count": 1,
+              "clean_authorities": {
+                "economic_experiment_authorized": false,
+                "prospective_observation_authorized": false,
+                "real_capital_authorized": false,
+                "live_trading_authorized": false,
+                "outcome_accessed": false
+              },
+              "clean_verdict": "PROMOTE",
+              "clean_raw_outcomes_consumed": 0
+            }
+          }
+        }
+      },
+      "historical": {
+        "adapter_blob": "7ead9784fecf56b66a5a0552815fc376b90c0939",
+        "results": {
+          "baseline": {
+            "exit": 0,
+            "seconds": 0.3095166789717041,
+            "summary": [
+              "----------------------------------------------------------------------",
+              "Ran 23 tests in 0.118s",
+              "",
+              "OK"
+            ],
+            "sha256": "d34d071681a4d2c58ce4ac07444506ad51e11503aaebbc9a399a357c5bc97531",
+            "failure_expected_rejection_not_raised": 0
+          },
+          "historical_membrane": {
+            "exit": 0,
+            "seconds": 0.2730372580117546,
+            "summary": [
+              "----------------------------------------------------------------------",
+              "Ran 4 tests in 0.101s",
+              "",
+              "OK"
+            ],
+            "sha256": "6d919eeda8f827e348779aab8d2ec31b531677fdaf8ac287c1f4ea197406f570",
+            "failure_expected_rejection_not_raised": 0
+          },
+          "probe": {
+            "exit": 0,
+            "result": {
+              "cases": {
+                "factory": {
+                  "result": "REJECTED",
+                  "reason": "factory_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "cross": {
+                  "result": "REJECTED",
+                  "reason": "cross_examination_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "validator": {
+                  "result": "REJECTED",
+                  "reason": "validator_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "red_team": {
+                  "result": "REJECTED",
+                  "reason": "red_team_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "independence": {
+                  "result": "REJECTED",
+                  "reason": "independence_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "qualified_negative": {
+                  "result": "REJECTED",
+                  "reason": "qualified_negative_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "adjudication": {
+                  "result": "REJECTED",
+                  "reason": "adjudication.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "public_compose": {
+                  "result": "REJECTED",
+                  "reason": "independence_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                },
+                "inner_compose": {
+                  "result": "REJECTED",
+                  "reason": "independence_ref.audit.nested[0].return_series is outcome-bearing and forbidden in C0"
+                }
+              },
+              "independence_semantic_review": "NOT_PROVEN_NO_SEMANTIC_PASS_GRANTED",
+              "ref_confirmation_count": 0,
+              "result_confirmation_count": 0,
+              "clean_authorities": {
+                "economic_experiment_authorized": false,
+                "prospective_observation_authorized": false,
+                "real_capital_authorized": false,
+                "live_trading_authorized": false,
+                "outcome_accessed": false
+              },
+              "clean_verdict": "PROMOTE",
+              "clean_raw_outcomes_consumed": 0
+            }
+          }
+        }
+      }
+    },
+    "probe_source": "import json\nfrom copy import deepcopy\nfrom research.research_os.expansion import scientific_adjudication as c0\nfrom research.research_os.scientific_store import sha256_json\nfrom tests import test_wave2_c2_scientific_adjudication as fixtures\nf=fixtures.Wave2C2ScientificAdjudicationTests()\nf.setUp()\ndef forged(value,hash_key='ref_hash'):\n r=deepcopy(value);r['audit']={'nested':[{'return_series':['SYNTHETIC_NO_REAL_OUTCOMES']}]}\n r[hash_key]=sha256_json({k:v for k,v in r.items() if k!=hash_key});return r\nind=c0.bind_independence_ref(f.factory,fixtures.independence_record())\nneg=c0.bind_qualified_negative_ref(f.factory,fixtures.negative_record(f.factory))\nresult=f.adjudicate()\nargs=dict(cross_examination_ref=f.cross,validator_ref=f.validator,red_team_ref=f.red_team,independence_ref=forged(ind))\ncases=[('factory',lambda:c0.validate_factory_ref(forged(f.factory))),('cross',lambda:c0.validate_cross_examination_ref(forged(f.cross),f.factory)),('validator',lambda:c0.validate_validator_ref(forged(f.validator),f.factory)),('red_team',lambda:c0.validate_red_team_ref(forged(f.red_team),f.factory,f.validator)),('independence',lambda:c0.validate_independence_ref(forged(ind),f.factory)),('qualified_negative',lambda:c0.validate_qualified_negative_ref(forged(neg),f.factory)),('adjudication',lambda:c0.validate_adjudication(forged(result,'adjudication_hash'))),('public_compose',lambda:c0.adjudicate_scientific_candidate(f.factory,**args)),('inner_compose',lambda:c0._impl.adjudicate_scientific_candidate(f.factory,**args))]\nout={}\nfor name,fn in cases:\n try:\n  x=fn();out[name]={'result':'ACCEPTED','reported_raw_outcomes':x.get('raw_outcomes_consumed') if isinstance(x,dict) else None}\n except c0.ScientificAdjudicationError as e:out[name]={'result':'REJECTED','reason':str(e)}\n except Exception as e:out[name]={'result':'OTHER_ERROR','reason':repr(e)}\nprint(json.dumps({'cases':out,'independence_semantic_review':ind.get('semantic_diverse_review'),'ref_confirmation_count':ind.get('independent_confirmation_count'),'result_confirmation_count':result.get('independent_confirmation_count'),'clean_authorities':c0.authority_state(),'clean_verdict':result.get('verdict'),'clean_raw_outcomes_consumed':result.get('raw_outcomes_consumed')}))\n",
+    "disposition": "BLOCK claim of equivalence; isolate minimal adapter repairs and qualification under implementation scope. No code mutation, no real outcome exposure. Runtime usage UNKNOWN. 294 subtest/assertion failures across four test methods, not 294 distinct independent tests."
+  },
+  "limits": {
+    "realized_pnl": "UNKNOWN",
+    "code_changed": false,
+    "target_host_or_trading_mutation": false,
+    "new_backtest": false,
+    "T2_diagnostic_scope": "Not executed; connector-only restriction on that separate mandate untouched."
+  }
+}
