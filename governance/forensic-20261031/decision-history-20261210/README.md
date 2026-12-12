@@ -207,3 +207,8 @@ Next chronological SHA: **9f7ae95149fd99ea0db033a783aef29f3bb5939a**, row 221, 2
 
 ### Coordination PRINCIPAL / ASSISTANT — mandat Owner 2026-12-12
 - [Mandat durable AGENTS.md](AGENTS.md), commit `e22185b0e01b30c2a7f44b6036782c9663a3f6d6`, blob `08f99b463e20a43766d2589545bd421663f3365d`. Principal: ordinals 2221–4500 plus explicit earlier gaps; assistant: 4501–6804; exclude all already dispositioned SHA. Principal sole consolidator of README/global counters; assistant publishes unique evidence receipts. Both reuse isolated read-only Mac archive. Activate via separate Owner prompts. No runtime, authority, document track or frozen coverage change from this mandate. DC terminal access verified; ordinal 2221 locally present. No automatic multi-agent runtime or distributed lock claimed.
+
+### Consolidation PRINCIPAL 0009 — 2026-12-12
+- [Reçu du lot](individual-depth-consolidation-009-20261212.json) couvre les ordinaux 2221–2332, dont **100 interprétations individuelles bornées** et 12 exclusions déterministes reliées à leurs SHA. **4 549 / 6 804 dispositions disjointes** (2 198 individuelles + 2 351 déterministes). Restent 2 255. Frontière continue 2332.
+- Ordinal 2221 débloqué par le diff local exact. Research OS passe d'une simulation de développement à une configuration autorisant les workers de recherche. Les flags d'expérimentation, de trading et de capital restent fermés. ADR, due-bill et Form 144 restent au stade documentaire EXPLORE. Santander est classé hors périmètre A–E puis doublon au checkpoint. Les liens documentaires, les parents Git et les limites sont dans le reçu.
+- **Reprise** ordinal 2333, SHA 27a23eae3ffed94e6a7c1f9bbb66ecb84ffc2ac7. Document track PARK. PNL réalisé UNKNOWN.
