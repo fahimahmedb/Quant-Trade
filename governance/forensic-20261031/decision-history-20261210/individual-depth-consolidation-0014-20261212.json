@@ -1,0 +1,1956 @@
+{
+  "schema": "quant-trade-history-bounded-interpretation-v1",
+  "role": "PRINCIPAL",
+  "source_project_head": "a1f56b1a446124e3f74e618cc0729dc87f126108",
+  "previous_receipt_blob": "44581322f9d5cdedc684e903766f5422a4e5a7fd",
+  "range": [
+    2776,
+    2878
+  ],
+  "excluded": [
+    {
+      "ordinal": 2782,
+      "sha": "013ba9d69021c6693597b7185cf5a9982aa11123",
+      "parents": [
+        "fc243f9a786e13220fe283c5bd0a6d74f7def5b5"
+      ],
+      "line": 212,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2783,
+      "sha": "d54fe97a2f02477bfa239ceee006959569dffccb",
+      "parents": [
+        "013ba9d69021c6693597b7185cf5a9982aa11123"
+      ],
+      "line": 213,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2818,
+      "sha": "8979c97dc67389ab01fd880645173c1b7aaa7ac2",
+      "parents": [
+        "d54fe97a2f02477bfa239ceee006959569dffccb"
+      ],
+      "line": 18,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    }
+  ],
+  "rows": [
+    {
+      "ordinal": 2776,
+      "sha": "c23531e838a0a9e974de0d304c0becc5bd4fe692",
+      "parents": [
+        "8ce219fa5415fd3cc53ab7ba89cf46bd4f3094c4"
+      ],
+      "line": 206,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Tests backend local avec plafonds de tentatives et budget, sans qualification hôte",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tests/test_model_backend.py",
+        "blob": "0f009ebe78474556a7ba543b61c2af7eaaf8fb3b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2777,
+      "sha": "3171c729b0bf1bdc0c8996272799b1bd1b76e1a2",
+      "parents": [
+        "c23531e838a0a9e974de0d304c0becc5bd4fe692"
+      ],
+      "line": 207,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Rejette horloge sans zone et lease hors 30–3300 secondes",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/oracle_worker.py",
+        "blob": "ba41406fe698baad816eb03e962f5edf7039d847"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2778,
+      "sha": "04a14e47dbdcb74fd7e24bbb82c210da3a12b6b1",
+      "parents": [
+        "3171c729b0bf1bdc0c8996272799b1bd1b76e1a2"
+      ],
+      "line": 208,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Bloque intégration sans red team et si hypothèse modifiée pendant challenge",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/worker_stages.py",
+        "blob": "330cf6107f9f62a30f74abb17f2d7cf7c53fbf52"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2779,
+      "sha": "a63d7320b4b95424084b93f463d4674b7a818aae",
+      "parents": [
+        "04a14e47dbdcb74fd7e24bbb82c210da3a12b6b1"
+      ],
+      "line": 209,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Sépare écritures DATA de réveil et CI de publication exécutable",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/github_state.py",
+        "blob": "576f000c87600eeec1d9866f515b57e08507a00b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2780,
+      "sha": "5e6c740329939b24ac2b20cfc830bcde5dcc5719",
+      "parents": [
+        "a63d7320b4b95424084b93f463d4674b7a818aae"
+      ],
+      "line": 210,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Verrouille génération au handoff et immutabilité pendant intégration",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/worker_stages.py",
+        "blob": "8f455a55dff819531dd8a5572f6cb72ef676ec74"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2781,
+      "sha": "0599240dd951ff7b128a8cf43537c6073a6c5c7a",
+      "parents": [
+        "5e6c740329939b24ac2b20cfc830bcde5dcc5719"
+      ],
+      "line": 211,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Inventaire régénéré mais dépendance externe encore bloquante",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_H24_FINAL_RECEIPT_20261019.json",
+        "blob": "fffc090b9d4e3d9a138c6d99492d6ef0ea092f87"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2784,
+      "sha": "b54dc2fa4c9ae294927c63f9056a5c4dc7746973",
+      "parents": [
+        "0599240dd951ff7b128a8cf43537c6073a6c5c7a"
+      ],
+      "line": 214,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Rend explicite le PermissionError de sonde au lieu de conclure modèle absent",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP2B_0_LIVE_ACCESS_RESUMED_20261019.md",
+        "blob": "b6285e0733110f40b0a0e2f6121d4feee52bfe57"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2785,
+      "sha": "0b8596b14224b82da03bed2dbf3a3fd0de53566e",
+      "parents": [
+        "b54dc2fa4c9ae294927c63f9056a5c4dc7746973"
+      ],
+      "line": 215,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Inventaire réseau capturé, écoute seule insuffisante pour qualifier un worker",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP2B_0_LIVE_INVENTORY_20261019.json",
+        "blob": "b8e14f24ed4a8793b5dc8a5d101a14656e3436ac"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2786,
+      "sha": "f1aca383602653709e391c908f21d47a71768562",
+      "parents": [
+        "0b8596b14224b82da03bed2dbf3a3fd0de53566e"
+      ],
+      "line": 216,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Contrôle taille et emplacement absolu des assets locaux",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "deploy/oracle_local_backend_install.py",
+        "blob": "84f8ee1467b7c3ff275c8361a772571e8b8f0c89"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2787,
+      "sha": "a5e8adfeda10304bdc00232ed4a9ae00166a0c15",
+      "parents": [
+        "f1aca383602653709e391c908f21d47a71768562"
+      ],
+      "line": 217,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Teste le blocage des réponses plausibles erronées",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "tests/test_oracle_local_backend_qualify.py",
+        "blob": "54c96bfa85c61228a139836f67e3eab6c212cab3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2788,
+      "sha": "a4f2a822134370fdae5dc4723620dde32a4a07a5",
+      "parents": [
+        "a5e8adfeda10304bdc00232ed4a9ae00166a0c15"
+      ],
+      "line": 218,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Prépare écriture atomique et environnement isolé, installation non établie",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "deploy/oracle_v1_host_prepare.py",
+        "blob": "5d57675ee24dbd620dc790bc82ebeafa88831fce"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2789,
+      "sha": "0dba8d528393b46d28e94a7a3e3fcbb20d6ea087",
+      "parents": [
+        "a4f2a822134370fdae5dc4723620dde32a4a07a5"
+      ],
+      "line": 219,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Rapporte 37 tests locaux, distingue CI du périmètre hôte",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/V1_DEPLOYMENT_CONTINUATION_20261020.md",
+        "blob": "7a3c781961808b96986bda59fd3126970c6b0abb"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2790,
+      "sha": "e20e8530a177ae9e197cf9578fae0a503f3b3d09",
+      "parents": [
+        "0dba8d528393b46d28e94a7a3e3fcbb20d6ea087"
+      ],
+      "line": 220,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Rejet local documenté avant correction du contexte scientifique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_LOCAL_MODEL_FIRST_REJECTION_20261020.md",
+        "blob": "5f4887b68c88ec9ec492d0747774d2890e971f8c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2791,
+      "sha": "f138c980c94eea313fd77532c20857da5c02d3fe",
+      "parents": [
+        "e20e8530a177ae9e197cf9578fae0a503f3b3d09"
+      ],
+      "line": 221,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Échec de cas négatif conservé malgré contrôles partiels réussis",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_LOCAL_MODEL_FIRST_REJECTION_20261020.json",
+        "blob": "f43fa654d2b48281c382cebe5535343d5c6f400b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2792,
+      "sha": "a818869bb4c806c56ef6d71858616c5dd647c716",
+      "parents": [
+        "f138c980c94eea313fd77532c20857da5c02d3fe"
+      ],
+      "line": 222,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Qualification consigne PASS avec décisions BLOCK attendues, aucun feu vert économique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_LOCAL_MODEL_POLICY_QUALIFIED_20261020.json",
+        "blob": "1fe87b5b9101e313504220ffa81760a1c1fb9cfe"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2793,
+      "sha": "66d07b00d643b81f422f0fe6f5ea8cae00adffa6",
+      "parents": [
+        "a818869bb4c806c56ef6d71858616c5dd647c716"
+      ],
+      "line": 223,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Canari borné à la provenance Legacy sans réécriture",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f138c980c94eea31.json",
+        "blob": "71a4d3d8c5dcbecb72958aee1e196699d3f9d094"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2794,
+      "sha": "ea1e1ec181d578ee257316fe3dda17b9d81a6725",
+      "parents": [
+        "66d07b00d643b81f422f0fe6f5ea8cae00adffa6"
+      ],
+      "line": 224,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Réserve génération 1 sur release f138c980",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f138c980c94eea31.json",
+        "blob": "a36fa9a870c914645d67d5901c4c26eaaab72099"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2795,
+      "sha": "d9ff5bc9ff7dfdf7167b2067feb5f77bd9b7bd38",
+      "parents": [
+        "ea1e1ec181d578ee257316fe3dda17b9d81a6725"
+      ],
+      "line": 225,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Nouvelle session g2 du même canari, pas deuxième expérience",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f138c980c94eea31.json",
+        "blob": "674414ade51b39e944ed5d200dd86f49c2efdd8e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2796,
+      "sha": "4490b9b5045f5d3601932ee6eebdc8c62761cb93",
+      "parents": [
+        "d9ff5bc9ff7dfdf7167b2067feb5f77bd9b7bd38"
+      ],
+      "line": 226,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Référence artefact de récupération du canari",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/receipts/AAA-ORACLE-H24-CANARY-f138c980c94eea31/AAA-ORACLE-H24-CANARY-f138c980c94eea31-g2-516c23088e87.json",
+        "blob": "d345a0f94aadb5eb88ab271725986138fb140899"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2797,
+      "sha": "be2053ff9af54d96253c6d814a7e966c15ac74f9",
+      "parents": [
+        "4490b9b5045f5d3601932ee6eebdc8c62761cb93"
+      ],
+      "line": 227,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Réserve g3 pour contrôle de provenance",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f138c980c94eea31.json",
+        "blob": "4f53dd02cc407ed03baed4b2687a94bf112e4f24"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2798,
+      "sha": "003de2226ad2535e090e721c9ce895de15fce9c7",
+      "parents": [
+        "be2053ff9af54d96253c6d814a7e966c15ac74f9"
+      ],
+      "line": 228,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Clôture documentée avec artefact provenance_check",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f138c980c94eea31.json",
+        "blob": "e3632764a71fb3ca419dd1bcd7766098960db72f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2799,
+      "sha": "8fda1d154458074459f721bbeb6d6f208c97a8be",
+      "parents": [
+        "003de2226ad2535e090e721c9ce895de15fce9c7"
+      ],
+      "line": 229,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "PASS préactivation rapportés, timer non démontré",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/artifacts/AAA-ORACLE-H24-CANARY-f138c980c94eea31/qualification-fa6ecb5ec2109f56.json",
+        "blob": "c5c86ea780330c6eea8c360dbe15fab816b33b2b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2800,
+      "sha": "525aed7e4c3a10de5b415614bad4a62bcc67fbc1",
+      "parents": [
+        "8fda1d154458074459f721bbeb6d6f208c97a8be"
+      ],
+      "line": 230,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "CI réussies et reprise rapportée, reboot encore requis",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_NATIVE_GITHUB_CANARY_20261020.md",
+        "blob": "7a9dae7c21bee41434c23710876fbaf0704658b4"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2801,
+      "sha": "1183b203ec474899f1a80cd22a9a2d1cb6711987",
+      "parents": [
+        "525aed7e4c3a10de5b415614bad4a62bcc67fbc1"
+      ],
+      "line": 231,
+      "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b",
+      "decision": "Timer déclaré activé, réveil et reboot en attente",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_TIMER_ENABLED_20261020.json",
+        "blob": "d641e3b0f2ddaed80789e8da9bd0084c82813d2c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2802,
+      "sha": "b58f1d7637ea7c664d4446f8280e3de94ae66f58",
+      "parents": [
+        "1183b203ec474899f1a80cd22a9a2d1cb6711987"
+      ],
+      "line": 2,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Normalise dérivation de remplissage de file et attribution intégrateur",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002.json",
+        "blob": "f332934be85cdbc499909846d7a316f3334f605c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2803,
+      "sha": "554f5646b83f5041154210c9c763c49b6dbef18f",
+      "parents": [
+        "b58f1d7637ea7c664d4446f8280e3de94ae66f58"
+      ],
+      "line": 3,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Associe observation horodatée à commande de sonde",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_LAB_V1_PROGRESS_20261020.json",
+        "blob": "9b50de504ce395fa72a5147d791d05c2acf4614b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2804,
+      "sha": "ad8dd8d20e02259dd590c85aa5f27fb8269b5cfe",
+      "parents": [
+        "554f5646b83f5041154210c9c763c49b6dbef18f"
+      ],
+      "line": 4,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recharge la file avec obligation de consulter le registre Legacy",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "4cb07363dffd48c8465b859a3e808beb4789fb26"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2805,
+      "sha": "5f57bc1a3edb0ce2fd9eed67aa4bc881f75a1ae1",
+      "parents": [
+        "ad8dd8d20e02259dd590c85aa5f27fb8269b5cfe"
+      ],
+      "line": 5,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Documente transaction automatique GitHub distincte des deux CI",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_AUTOMATIC_GITHUB_WAKE_20261020.json",
+        "blob": "12d89768b212bba5f997cb1565c5b29f57046131"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2806,
+      "sha": "f3943830e20b05d926d3013501573b8b21fdace7",
+      "parents": [
+        "5f57bc1a3edb0ce2fd9eed67aa4bc881f75a1ae1"
+      ],
+      "line": 6,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Échec de service après publication, correction de compaction à requalifier",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP3_GIT_MAINTENANCE_REPAIR_20261020.md",
+        "blob": "4e13b2bfc3397b279c7d64830ecaaca03abce234"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2807,
+      "sha": "c5dfb1bcb1cf074525c8eb6effca63e557355be1",
+      "parents": [
+        "f3943830e20b05d926d3013501573b8b21fdace7"
+      ],
+      "line": 7,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve thèse 003 g1 sur ancienne release f138c980",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "e0b942bf7a70ce50c2e8c4478c49c858512fc30f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2808,
+      "sha": "8ababd83f7020cb123d8b939549c6afcf872ba13",
+      "parents": [
+        "c5dfb1bcb1cf074525c8eb6effca63e557355be1"
+      ],
+      "line": 8,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contrôle Legacy rapporte PASS avec identité et essais effectifs inconnus",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/artifacts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003/oracle-worker/legacy_duplicate_check.json",
+        "blob": "9532a714fdf3b8cc7134c5cef880ac349b3a6040"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2809,
+      "sha": "780e2609cf6fc8f52bec50f30f0e310795e60db6",
+      "parents": [
+        "8ababd83f7020cb123d8b939549c6afcf872ba13"
+      ],
+      "line": 9,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Transmet CP4 après quota, CI du correctif rapportée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP4_CHATGPT_HANDOFF_20261020.md",
+        "blob": "44cf88101ee96112acbc3c409e194dc564ce53a3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2810,
+      "sha": "20aeb3ff78d51aef432ba23cb8872c31d24779ce",
+      "parents": [
+        "780e2609cf6fc8f52bec50f30f0e310795e60db6"
+      ],
+      "line": 10,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Maintient décision de déploiement de f3943830 ouverte",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_LAB_V1_ROADMAP.md",
+        "blob": "ab2dd59b6f7696accf51a051e97cb1886287b7f7"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2811,
+      "sha": "8945589e5b9fc9cb7de2550aa154a06431efd535",
+      "parents": [
+        "20aeb3ff78d51aef432ba23cb8872c31d24779ce"
+      ],
+      "line": 11,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve g2 de 003",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "6ab92f912e5cad627f08863b3133c28e2aeaf390"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2812,
+      "sha": "255b4e0e865620c8c26f2e6ace630221c3278279",
+      "parents": [
+        "8945589e5b9fc9cb7de2550aa154a06431efd535"
+      ],
+      "line": 12,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Dossier conserve des inconnues dont révisions estimées",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/artifacts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003/oracle-worker/document_or_fundamental_research.json",
+        "blob": "4f6bc72e2b81c0ce8177e60cd244b493ae5e9d10"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2813,
+      "sha": "a4913df277181be1e5d81dfdadd27970a12eecec",
+      "parents": [
+        "255b4e0e865620c8c26f2e6ace630221c3278279"
+      ],
+      "line": 13,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Privilégie les lots cohérents pour réduire les interruptions",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_LAB_V1_ROADMAP.md",
+        "blob": "281e4e765314c90c01745c5c6bb8a74ab7e79ec0"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2814,
+      "sha": "5f6189f4346ebf2b0cf64d0d96e430369e40c2d2",
+      "parents": [
+        "a4913df277181be1e5d81dfdadd27970a12eecec"
+      ],
+      "line": 14,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Clôt R1 et distingue décision de déploiement avant reboot",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/CP5_R1_R2_PRE_REBOOT_20261020.md",
+        "blob": "bd3d97393bf2974c3cdb10546b350cb53afb9da9"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2815,
+      "sha": "235f8159a54d7f9318a7da17b3578537bc4a147b",
+      "parents": [
+        "5f6189f4346ebf2b0cf64d0d96e430369e40c2d2"
+      ],
+      "line": 15,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Reporte succès gate SEC dans roadmap R2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_LAB_V1_ROADMAP.md",
+        "blob": "c0a11fbc3d36ee96b292b87097f58eee5b80ee1f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2816,
+      "sha": "ffb4d9fc19c897b18b92706d24e9e3b3b4e152ed",
+      "parents": [
+        "235f8159a54d7f9318a7da17b3578537bc4a147b"
+      ],
+      "line": 16,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve g3 de 003",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "acf4baf0bd55f4d33665d9999fd59951dab88577"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2817,
+      "sha": "0fcb807ff2b8f8ea5d3e2d9cfed18b78d5d6b7c9",
+      "parents": [
+        "ffb4d9fc19c897b18b92706d24e9e3b3b4e152ed"
+      ],
+      "line": 17,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Référence artefact de recherche de réfutation sans en déduire validation",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "8df50a75febd20db14c7e2bce7c2af3e8cbbb580"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2819,
+      "sha": "d3ced3e30825743d45a29c253d001700914ca551",
+      "parents": [
+        "0fcb807ff2b8f8ea5d3e2d9cfed18b78d5d6b7c9"
+      ],
+      "line": 19,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Nouveau canari de provenance à portée restreinte",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f3943830e20b05d9.json",
+        "blob": "0653624c6e2b66dd3070585c5065d40ec86e2eba"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2820,
+      "sha": "a6605bc4823c480020a1579532b617c89a0333c2",
+      "parents": [
+        "d3ced3e30825743d45a29c253d001700914ca551"
+      ],
+      "line": 20,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve canari g1 sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f3943830e20b05d9.json",
+        "blob": "50292616bd5ff006208ee583056af67acd6d4efd"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2821,
+      "sha": "9ac654485de05cb2a9b3af210d69ac1f34731f48",
+      "parents": [
+        "a6605bc4823c480020a1579532b617c89a0333c2"
+      ],
+      "line": 21,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Session g2 du même canari",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f3943830e20b05d9.json",
+        "blob": "7a0219e0efc218f88cbd09afce203e3286039f64"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2822,
+      "sha": "6963c44422898193fb1218fb90bd93fa15e95944",
+      "parents": [
+        "9ac654485de05cb2a9b3af210d69ac1f34731f48"
+      ],
+      "line": 22,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Référence artefact de récupération sur release corrigée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/receipts/AAA-ORACLE-H24-CANARY-f3943830e20b05d9/AAA-ORACLE-H24-CANARY-f3943830e20b05d9-g2-f5a87c7870e9.json",
+        "blob": "4813ca1eb1bc94e899e1d12311405adcdedac46e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2823,
+      "sha": "4cbcb1ca6db96ff679cd19c9cb6bd9f85782df5f",
+      "parents": [
+        "6963c44422898193fb1218fb90bd93fa15e95944"
+      ],
+      "line": 23,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Session g3 de vérification",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f3943830e20b05d9.json",
+        "blob": "8dfba665bc67b05ddbca5e4be3469b85d3330d45"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2824,
+      "sha": "69fdb95f96a1ace4e5071202a9b3732ce67f7231",
+      "parents": [
+        "4cbcb1ca6db96ff679cd19c9cb6bd9f85782df5f"
+      ],
+      "line": 24,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Clôture avec artefact de provenance f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/AAA-ORACLE-H24-CANARY-f3943830e20b05d9.json",
+        "blob": "8be3d738142d281371d797a11801616d59c82e1e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2825,
+      "sha": "623864e707871d2e1f6d8a7ce9db5774129b9a3f",
+      "parents": [
+        "69fdb95f96a1ace4e5071202a9b3732ce67f7231"
+      ],
+      "line": 25,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "PASS préactivation consignés avant preuve autonome",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/artifacts/AAA-ORACLE-H24-CANARY-f3943830e20b05d9/qualification-5f9807e6bd84fc5a.json",
+        "blob": "1f4861f595933c38ad915954ffd937dfea917780"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2826,
+      "sha": "51ab3674962b6f920eab4e3b61335fa294d64c11",
+      "parents": [
+        "623864e707871d2e1f6d8a7ce9db5774129b9a3f"
+      ],
+      "line": 26,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Reprise de 003 en g4 sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "5aee42b711fafd0fc5d85d05de53fda53d13b56c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2827,
+      "sha": "c840e4837af985deba70c1eb59b5e2a0f4a91273",
+      "parents": [
+        "51ab3674962b6f920eab4e3b61335fa294d64c11"
+      ],
+      "line": 27,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Gel matérialisé par référence d’artefact, sans résultat",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "f46421165bcb5440159bb84e2c01e7affcc3d8be"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2828,
+      "sha": "b4804c7716e70e8b7c1b852c3043dc108035e47b",
+      "parents": [
+        "c840e4837af985deba70c1eb59b5e2a0f4a91273"
+      ],
+      "line": 28,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "R2–R4 rapportés PASS dont reboot à froid et réveil naturel",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_LAB_V1_ROADMAP.md",
+        "blob": "31609f2a4b333b07d360dfdff7a4216f0385fcf4"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2829,
+      "sha": "ed44270b0e6c2a6077647dd18c059ae13361df2f",
+      "parents": [
+        "b4804c7716e70e8b7c1b852c3043dc108035e47b"
+      ],
+      "line": 29,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Route les sessions vers le cadre de recherche paper/shadow",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CLAUDE.md",
+        "blob": "477f74ee83ed7539b44055a3004457d919ff7be3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2830,
+      "sha": "9b6ffa0ef9da92a870feb1fb8fe64e0a72042d43",
+      "parents": [
+        "ed44270b0e6c2a6077647dd18c059ae13361df2f"
+      ],
+      "line": 30,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve g5 de 003",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003.json",
+        "blob": "a254673c4992ba17ca8e508bd5b1a230c3bc1c50"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2831,
+      "sha": "f64980f5c001c702faa450272926e5de6426e795",
+      "parents": [
+        "9b6ffa0ef9da92a870feb1fb8fe64e0a72042d43"
+      ],
+      "line": 31,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Handoff de validation documenté, sans acceptation finale",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/receipts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-003-g5-a583f3df017c.json",
+        "blob": "e8b51811a262c6775f9e5709db26f2e3bb22a569"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2832,
+      "sha": "b3677d1e2a84bd9cf2e78696ec0cb1a1c8d2daa0",
+      "parents": [
+        "f64980f5c001c702faa450272926e5de6426e795"
+      ],
+      "line": 32,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve validation DOC-FUND g1 sur release corrigée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "32ea19adbc47c77757e08ecd0888a5a245a8bb35"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2833,
+      "sha": "14479dc7649c6126420a9627ad8fec2147e2c335",
+      "parents": [
+        "b3677d1e2a84bd9cf2e78696ec0cb1a1c8d2daa0"
+      ],
+      "line": 33,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation mêle PASS et BLOCK, aucun PASS global déduit",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/receipts/VALIDATE-DOC-FUND-9219d7f488ada3c2/VALIDATE-DOC-FUND-9219d7f488ada3c2-g1-b081ffda6505.json",
+        "blob": "947cd4e1057bbf8963ff412307667d5ed076bbd1"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2834,
+      "sha": "090076945ff4d3e8006757047bbc6d2716d2eea6",
+      "parents": [
+        "df27181887dfa3a0998e54bf1a88cc41cd8047d6"
+      ],
+      "line": 34,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réconcilie CP7–9, sépare qualification et validité scientifique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CHECKPOINT_010.md",
+        "blob": "0ed34c165cb8b839a1e2a9bad891a9859f476360"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2835,
+      "sha": "5048b546ef299f85b296ce622a4b608c3540d6a6",
+      "parents": [
+        "14479dc7649c6126420a9627ad8fec2147e2c335"
+      ],
+      "line": 35,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve g2 de validation",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "66bb70a9e9c5ac162d45f2deede3d9b4e60302f3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2836,
+      "sha": "291540c5d69f0f2b0638dab10ba61862e6715cc4",
+      "parents": [
+        "5048b546ef299f85b296ce622a4b608c3540d6a6"
+      ],
+      "line": 36,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Examen contradictoire conserve un BLOCK parmi les statuts",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "8a2de512478cdd281485cdf5bced8fcf015e202b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2837,
+      "sha": "7ec84e6cfac8fe486581abd47718d4fc08d4f124",
+      "parents": [
+        "291540c5d69f0f2b0638dab10ba61862e6715cc4"
+      ],
+      "line": 37,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du seul fichier tmp, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "tmp",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2838,
+      "sha": "8d898ae709fc2fcc124310c0b363a04457827fbf",
+      "parents": [
+        "09ba64b8bee1419076ec8a30f8d75a916932c2ba"
+      ],
+      "line": 38,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Routage distingue persistance V1 et admissibilité portefeuille",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "governance/CURRENT_PROJECT_STATE_2026-10-20.md",
+        "blob": "186514a4b7a689134b04a29725fcdceac8e2e0e0"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2839,
+      "sha": "b69384ea1efdfb66380397fe27735834a1fc972a",
+      "parents": [
+        "7ec84e6cfac8fe486581abd47718d4fc08d4f124"
+      ],
+      "line": 39,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier tmp, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "tmp",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2840,
+      "sha": "7de36a2ce933f27b3d7c514a4f97b63060785b94",
+      "parents": [
+        "b69384ea1efdfb66380397fe27735834a1fc972a"
+      ],
+      "line": 40,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du seul fichier research/research_os/runtime/.v2-branch-marker, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker",
+        "blob": "e724616202d66e3cc296d7e03baac1edbba16cce"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2841,
+      "sha": "d2ce5ef0a5b0878528fda0adf8d7c31b5890d4ff",
+      "parents": [
+        "7de36a2ce933f27b3d7c514a4f97b63060785b94"
+      ],
+      "line": 41,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du seul fichier research/research_os/runtime/.v2-branch-marker-2, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-2",
+        "blob": "1f86aedd5fcf53a533b4ce254639e18f4e84f9df"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2842,
+      "sha": "9e753f40aba24364bc6fe2f1422c5034410f6665",
+      "parents": [
+        "d2ce5ef0a5b0878528fda0adf8d7c31b5890d4ff"
+      ],
+      "line": 42,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du seul fichier research/research_os/runtime/.v2-branch-marker-3, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-3",
+        "blob": "1e13d54dc116a39589fe17fa039ea518e5527455"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2843,
+      "sha": "83ef4340a0f6ee9ade42a341c8c4c9b6d63c2c06",
+      "parents": [
+        "9e753f40aba24364bc6fe2f1422c5034410f6665"
+      ],
+      "line": 43,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du seul fichier research/research_os/runtime/.v2-branch-marker-4, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-4",
+        "blob": "fc809bbe995c51f01e579134a80b93e8da1d434f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2844,
+      "sha": "a7a330bb4bd6134f3976ec58cf19515e37bc2f14",
+      "parents": [
+        "83ef4340a0f6ee9ade42a341c8c4c9b6d63c2c06"
+      ],
+      "line": 44,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du seul fichier research/research_os/runtime/.v2-branch-marker-5, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-5",
+        "blob": "6d0bb18bcc0999cdc6160601bff6439183c95c4a"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2845,
+      "sha": "e10e1b0cd85c36a818c23e46899af5622a10cedf",
+      "parents": [
+        "8d898ae709fc2fcc124310c0b363a04457827fbf"
+      ],
+      "line": 45,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Politique de retrait conditionnée à préservation des sources",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "governance/REPOSITORY_HYGIENE_V2_2026-10-20.md",
+        "blob": "e9948eb6f8dd297d25f21e1833c2c6a62e3bce89"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2846,
+      "sha": "48d3a1e6ce5ef936fdc3ce6b68c60301ae3f4e9d",
+      "parents": [
+        "a7a330bb4bd6134f3976ec58cf19515e37bc2f14"
+      ],
+      "line": 46,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Lève P0-D pour construction V2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CLAUDE.md",
+        "blob": "7b73f2a069e23c50bfb50e19349ceeea05228dcb"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2847,
+      "sha": "8e8168469fd07446c4c839ff7ffbabe462926c12",
+      "parents": [
+        "e10e1b0cd85c36a818c23e46899af5622a10cedf"
+      ],
+      "line": 47,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Outil de nettoyage avec prérequis Git et plan, exécution inconnue",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "scripts/repository_hygiene_20261020.sh",
+        "blob": "daad23027ce1a2a37e1c55955d55f6fc30a151a5"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2848,
+      "sha": "a597c41a824c07e7c1315fa261de8f8f26119477",
+      "parents": [
+        "8e8168469fd07446c4c839ff7ffbabe462926c12"
+      ],
+      "line": 48,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Portail conserve les échecs comme mémoire scientifique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "README.md",
+        "blob": "9253d31ded0325e2b16c32c5d13bcd52fbfaafb3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2849,
+      "sha": "9bc95b1341f35aed2935ebcea27e41e8e8060bb8",
+      "parents": [
+        "a597c41a824c07e7c1315fa261de8f8f26119477"
+      ],
+      "line": 49,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recale les contrôles sur le mode de défaillance",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CLAUDE.md",
+        "blob": "f3c2235b42f37e895771afe8b907f791b0d3f814"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2850,
+      "sha": "f964bbf8761ec65e7b7f0c4969cb6a94afd8d629",
+      "parents": [
+        "9bc95b1341f35aed2935ebcea27e41e8e8060bb8"
+      ],
+      "line": 50,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Refuse UNKNOWN comme preuve de distinction",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CODEX.md",
+        "blob": "5a52099d2d83204cb87ef8eaca4ac41081fdf88f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2851,
+      "sha": "5f2d875cee22a5a654fddb5224f076f17d1800d3",
+      "parents": [
+        "48d3a1e6ce5ef936fdc3ce6b68c60301ae3f4e9d"
+      ],
+      "line": 51,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Sépare état d’exécution et décision scientifique dans V2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/architecture/ORACLE_V2_CORE_SPEC.md",
+        "blob": "f04f2bb614caaa470975f1af40b0fa01ada531f8"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2852,
+      "sha": "1fe9cf0b271f011ca2e70e8b165edf180e5cc23a",
+      "parents": [
+        "f964bbf8761ec65e7b7f0c4969cb6a94afd8d629"
+      ],
+      "line": 52,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Borne les conclusions de qualification, aucune généralisation à la famille",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "AGENTS.md",
+        "blob": "650c09aed2e165c420f25ea33bf82e72c416df03"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2853,
+      "sha": "5fd17d12a7fa8c254b82363f436969267de8bf2c",
+      "parents": [
+        "1fe9cf0b271f011ca2e70e8b165edf180e5cc23a"
+      ],
+      "line": 53,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Remplace mission figée par routage",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CLAUDE_CURRENT_MISSION.md",
+        "blob": "294659c77aeb1079d2272defbff8cf924ac9c2f9"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2854,
+      "sha": "a0b9ffb604f8cf7496ed998cb4f199d42ff8c10f",
+      "parents": [
+        "5fd17d12a7fa8c254b82363f436969267de8bf2c"
+      ],
+      "line": 54,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Routage exige décisions explicites de rétention ou import",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "NEXT_BUILD_MISSION.md",
+        "blob": "dc2edc9ac83a48adbabadf2f11b02a54b93b3325"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2855,
+      "sha": "6443017be73238fd2b589969348a3e134d937bcd",
+      "parents": [
+        "090076945ff4d3e8006757047bbc6d2716d2eea6"
+      ],
+      "line": 55,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP11 conditionne convergence au traitement des sources",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CHECKPOINT_011.md",
+        "blob": "28693b5d8484508dd8bae6dcfd2a1a570f4f2a3e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2856,
+      "sha": "a08141619eaae855566252fcd014d9682dfeead3",
+      "parents": [
+        "a0b9ffb604f8cf7496ed998cb4f199d42ff8c10f"
+      ],
+      "line": 56,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Pointe vers CP11 pour préservation V2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "governance/CURRENT_PROJECT_STATE_2026-10-20.md",
+        "blob": "ec54168775362462e1210f77beb95678d403bf90"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2857,
+      "sha": "8831d6e8af856e99a597e037bd987f6aaa156517",
+      "parents": [
+        "5f2d875cee22a5a654fddb5224f076f17d1800d3"
+      ],
+      "line": 57,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contrats distinguent valeurs nulles et rejettent horodatage naïf",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/expansion/v2_core.py",
+        "blob": "901d406c1131bea9623eb494002e5003f3382052"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2858,
+      "sha": "0b7cc192f313370b0f190f34a0e064fa96cdee99",
+      "parents": [
+        "a7a330bb4bd6134f3976ec58cf19515e37bc2f14"
+      ],
+      "line": 58,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve g3 de validation DOC-FUND",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "ae5767426a1577633c9d5c3ebc239c64e5ef51e2"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2859,
+      "sha": "d442210cef28f97a4b4205e7af95b4b046bf6456",
+      "parents": [
+        "0b7cc192f313370b0f190f34a0e064fa96cdee99"
+      ],
+      "line": 59,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Red team référence artefact, statuts mixtes dont BLOCK",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "ce3c66afd53e803c66a01cb1a91777ed7211cfc7"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2860,
+      "sha": "0c03463fee1c7ab66edd1273a33ce282413facb3",
+      "parents": [
+        "8831d6e8af856e99a597e037bd987f6aaa156517"
+      ],
+      "line": 60,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Teste le blocage sur extension de famille incompatible",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "tests/test_research_os_v2_core.py",
+        "blob": "7e7568bfc0fbb28d457771dcf2f14341c918daa0"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2861,
+      "sha": "3de1414c800d8bc99f97572dc6b804a23234e9eb",
+      "parents": [
+        "0c03463fee1c7ab66edd1273a33ce282413facb3"
+      ],
+      "line": 61,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Roadmap sépare spécification close et déploiement en attente",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/ORACLE_V2_CORE_ROADMAP.md",
+        "blob": "6d7d3ae40fba6210305924053af719821434d09b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2862,
+      "sha": "55e2c947a7e9e4cffff11d9d5a3e437fa6ced89e",
+      "parents": [
+        "3de1414c800d8bc99f97572dc6b804a23234e9eb"
+      ],
+      "line": 62,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Filtre les champs de résultat et conditionne export à READY",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/expansion/v2_pipeline.py",
+        "blob": "508a8c45a39ab5003c6d209d2872027902c865be"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2863,
+      "sha": "c97e95823e61cf1e385506a8d29bc4be8a091596",
+      "parents": [
+        "55e2c947a7e9e4cffff11d9d5a3e437fa6ced89e"
+      ],
+      "line": 63,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Teste refus d’export si aveuglement rompu",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "tests/test_research_os_v2_pipeline.py",
+        "blob": "66922a67b5a58db69c2b86a018ade0d149555e86"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2864,
+      "sha": "fd450c48c9db23045c71d4c2035159a2e78e556a",
+      "parents": [
+        "c97e95823e61cf1e385506a8d29bc4be8a091596"
+      ],
+      "line": 64,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Politique laisse corrélation empirique inconnue sans rendements admissibles",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/runtime/V2_CORE_POLICY.json",
+        "blob": "abba3e58f97fce8673d5ebb2839c8b0d782f4643"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2865,
+      "sha": "9ace98a45722fcd3101906181997514d2a2e600a",
+      "parents": [
+        "fd450c48c9db23045c71d4c2035159a2e78e556a"
+      ],
+      "line": 65,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker",
+        "blob": "e724616202d66e3cc296d7e03baac1edbba16cce"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2866,
+      "sha": "6f7f779c19f05e52e2a92c162ae629f61a909296",
+      "parents": [
+        "9ace98a45722fcd3101906181997514d2a2e600a"
+      ],
+      "line": 66,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-2, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-2",
+        "blob": "1f86aedd5fcf53a533b4ce254639e18f4e84f9df"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2867,
+      "sha": "972a47049dde9b49bb435cc12e599daa90d8ba24",
+      "parents": [
+        "6f7f779c19f05e52e2a92c162ae629f61a909296"
+      ],
+      "line": 67,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-3, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-3",
+        "blob": "1e13d54dc116a39589fe17fa039ea518e5527455"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2868,
+      "sha": "e42e144e52bdabd03ee12f04c462d0b4292d48b7",
+      "parents": [
+        "972a47049dde9b49bb435cc12e599daa90d8ba24"
+      ],
+      "line": 68,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-4, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-4",
+        "blob": "fc809bbe995c51f01e579134a80b93e8da1d434f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2869,
+      "sha": "b0c08710d14a4cc42714e253e671a448d90450f3",
+      "parents": [
+        "e42e144e52bdabd03ee12f04c462d0b4292d48b7"
+      ],
+      "line": 69,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-5, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-5",
+        "blob": "6d0bb18bcc0999cdc6160601bff6439183c95c4a"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2870,
+      "sha": "983dc0cd6ae4dc93a354aade57f268eb4c8dcd46",
+      "parents": [
+        "b0c08710d14a4cc42714e253e671a448d90450f3"
+      ],
+      "line": 70,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Redirige mission vers V2 Core",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "CLAUDE_CURRENT_MISSION.md",
+        "blob": "0b10b99c8a3aae7cded50d0d67768f3d385b389e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2871,
+      "sha": "88b4f869400bfbbd22efc625525b6e6e0fee49ab",
+      "parents": [
+        "983dc0cd6ae4dc93a354aade57f268eb4c8dcd46"
+      ],
+      "line": 71,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI vérifie autorités fermées dont observation prospective",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": ".github/workflows/oracle-v2-core.yml",
+        "blob": "5cbe1fae9c49a5e0f97b99cd37baa0dd55c08749"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2872,
+      "sha": "f021da4c72dc20892e09e129961749b3a10dca8b",
+      "parents": [
+        "d442210cef28f97a4b4205e7af95b4b046bf6456"
+      ],
+      "line": 72,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker",
+        "blob": "e724616202d66e3cc296d7e03baac1edbba16cce"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2873,
+      "sha": "f65ba30b626ed5f740974de279af6121e6bd6026",
+      "parents": [
+        "f021da4c72dc20892e09e129961749b3a10dca8b"
+      ],
+      "line": 73,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-2, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-2",
+        "blob": "1f86aedd5fcf53a533b4ce254639e18f4e84f9df"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2874,
+      "sha": "6c9c8cbb77c7055188a5eb1c06a7052701ae048c",
+      "parents": [
+        "f65ba30b626ed5f740974de279af6121e6bd6026"
+      ],
+      "line": 74,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-3, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-3",
+        "blob": "1e13d54dc116a39589fe17fa039ea518e5527455"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2875,
+      "sha": "a49e740302951de478a84af66e1c3cc1f2034680",
+      "parents": [
+        "6c9c8cbb77c7055188a5eb1c06a7052701ae048c"
+      ],
+      "line": 75,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-4, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-4",
+        "blob": "fc809bbe995c51f01e579134a80b93e8da1d434f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2876,
+      "sha": "d49b5f10c0a9143afdde1125c3230368a83362e1",
+      "parents": [
+        "a49e740302951de478a84af66e1c3cc1f2034680"
+      ],
+      "line": 76,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retrait du seul fichier research/research_os/runtime/.v2-branch-marker-5, sans preuve de déploiement",
+      "evidence": {
+        "level": "A",
+        "scope": "Unique changement brut premier parent, blob non nul",
+        "path": "research/research_os/runtime/.v2-branch-marker-5",
+        "blob": "6d0bb18bcc0999cdc6160601bff6439183c95c4a"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "EXACT_BOUNDED_DOCUMENTARY_OPERATION"
+    },
+    {
+      "ordinal": 2877,
+      "sha": "316214be91c9cc39371bcfc4571eacec598f6616",
+      "parents": [
+        "88b4f869400bfbbd22efc625525b6e6e0fee49ab"
+      ],
+      "line": 77,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Pont documentaire conserve acteur inconnu à défaut de preuve",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "research/research_os/expansion/v2_bridge.py",
+        "blob": "6690692727c4beb61a9ffea6f918226d0acd2d9d"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2878,
+      "sha": "9e9137f1aaf00eab6f5a45979de7d516628f4436",
+      "parents": [
+        "316214be91c9cc39371bcfc4571eacec598f6616"
+      ],
+      "line": 78,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test synthétique vérifie conservation des blocages du validateur",
+      "evidence": {
+        "level": "B",
+        "scope": "Extraits sélectionnés premier parent, borne documentaire ou technique",
+        "path": "tests/test_research_os_v2_bridge.py",
+        "blob": "60574ed2d67562e91b454ef08776c83256917669"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    }
+  ],
+  "assistant_acceptance": [
+    {
+      "blob": "c60c175cc86ad6df139ad074cbfa3b79d3120623",
+      "range": [
+        5681,
+        5865
+      ],
+      "new": 100,
+      "excluded": 85
+    },
+    {
+      "blob": "0cd3844a19ebfae581cd0d1c2bf5fa215e92f20d",
+      "range": [
+        5866,
+        6041
+      ],
+      "new": 116,
+      "excluded": 60
+    }
+  ],
+  "checks": "361 SHA uniques vérifiés sur CSV 07/08, parents des 216 et 230 associations chemin/blob vérifiés, exclusions comparées aux ensembles Mac. Échantillon 5749–50,5839,5848,5870,5897,5906,6032. 028 corrige 19 empreintes, 035 son curseur. Aucun objet documentaire ajouté au compteur séparé. 5979 est le parent du correctif 5980, le reçu visé est 5978. B4 historique de 6032 reste supersédé selon 0007.",
+  "decision_edges": [
+    [
+      2801,
+      2805,
+      "timer puis transaction rapportée"
+    ],
+    [
+      2805,
+      2806,
+      "limite du succès de publication"
+    ],
+    [
+      2806,
+      2828,
+      "requalification après correction"
+    ],
+    [
+      2828,
+      5839,
+      "état ultérieur inconnu"
+    ],
+    [
+      2827,
+      2831,
+      "gel vers validation"
+    ],
+    [
+      2833,
+      2836,
+      "examen après validation"
+    ],
+    [
+      2836,
+      2859,
+      "red team"
+    ],
+    [
+      5848,
+      5906,
+      "WP2 objections maintenues"
+    ],
+    [
+      5978,
+      5980,
+      "rectification des empreintes"
+    ],
+    [
+      6040,
+      6041,
+      "curseur corrigé"
+    ]
+  ],
+  "limits": "Liens de décision par ordinal, distincts des parents Git. Aucun replay. PNL, coûts réalisés et causalité économique UNKNOWN. Pas de certification exhaustive des diffs ni de la santé actuelle.",
+  "metrics": {
+    "clock": "clock.curr_time UTC 00:42:18–00:45:21 2026-12-12, reprise à contrôle principal inclus, hors publication",
+    "seconds": 183,
+    "principal": 100,
+    "assistant": 216,
+    "individual": 228,
+    "deterministic": 88,
+    "excluded": 148,
+    "accepted_per_minute": 103.61,
+    "tokens": "UNKNOWN",
+    "unresolved_reads": 0,
+    "financial_unknown": 316
+  },
+  "next": {
+    "ordinal": 2879,
+    "sha": "5ff13e24195c76a6bf38a2d9d4578feaba3acf0b",
+    "parents": [
+      "9e9137f1aaf00eab6f5a45979de7d516628f4436"
+    ],
+    "line": 79,
+    "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0"
+  },
+  "assistant_next": {
+    "ordinal": 6042,
+    "sha": "5ec82a5b54c2222166dffb498dba94f8f6695a6a",
+    "parents": [
+      "ee382c179a99b8fc81ebf812c9856393c50f516b"
+    ],
+    "line": 225,
+    "index_blob": "087611267ac12a2fce66a9e3d9d2e4522bcea838"
+  },
+  "totals": {
+    "bounded_individual": 2926,
+    "deterministic": 2439,
+    "disjoint": 5365,
+    "remaining": 1439,
+    "frontier": 2878
+  }
+}
