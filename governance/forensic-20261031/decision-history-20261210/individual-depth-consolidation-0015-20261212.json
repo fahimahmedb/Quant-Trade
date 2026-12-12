@@ -1,0 +1,1895 @@
+{
+  "schema": "quant-trade-history-bounded-interpretation-v1",
+  "role": "PRINCIPAL",
+  "source_project_head": "83cc3991fc2c6d50b07510345a691e9186e80d6f",
+  "previous_receipt_blob": "effc1cb0a3591033585c8b406da9247ee3e18af6",
+  "range": [
+    2879,
+    2978
+  ],
+  "excluded": [],
+  "rows": [
+    {
+      "ordinal": 2879,
+      "sha": "5ff13e24195c76a6bf38a2d9d4578feaba3acf0b",
+      "parents": [
+        "9e9137f1aaf00eab6f5a45979de7d516628f4436"
+      ],
+      "line": 79,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI inclut pont moteur et tests de boucle",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/oracle-v2-core.yml",
+        "blob": "e91b0aa887e15c1c018b65bf3528fd2705431c35"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2880,
+      "sha": "6b304068715b784fd5523c75527f38cf6a165642",
+      "parents": [
+        "5ff13e24195c76a6bf38a2d9d4578feaba3acf0b"
+      ],
+      "line": 80,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Fixture distingue PIT PASS et direction inconnue",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "tests/fixtures/oracle_v2_core_fixture.json",
+        "blob": "89b9490827d822969ebfda590f75cadb758bce52"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2881,
+      "sha": "b887ff7c2e4dd9b4bcdccb8dddba64b90ef7d17a",
+      "parents": [
+        "d49b5f10c0a9143afdde1125c3230368a83362e1"
+      ],
+      "line": 81,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation FUND g4 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "834656326166f43525c18382541dd6fff6cd787f"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2882,
+      "sha": "9eabf743191857651ee31f5ccea9ae2ade2e44ce",
+      "parents": [
+        "6b304068715b784fd5523c75527f38cf6a165642"
+      ],
+      "line": 82,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Générateur de reçu avec empreinte de fichier",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "scripts/qualify_oracle_v2_core.py",
+        "blob": "f7e5bd23418ea7daf7776a5af65a1bd12398b168"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2883,
+      "sha": "0aa502c759b81633399cf9b69075e8947e5e9311",
+      "parents": [
+        "b887ff7c2e4dd9b4bcdccb8dddba64b90ef7d17a"
+      ],
+      "line": 83,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Restriction des affirmations FUND matérialisée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "258e366afb406b9a39d5c6f16ee89a8464131362"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2884,
+      "sha": "f2b12e2635fb4740d42ab78e0c4ddc628f0c9fd6",
+      "parents": [
+        "9eabf743191857651ee31f5ccea9ae2ade2e44ce"
+      ],
+      "line": 84,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Workflow inclut script de qualification avant résultats",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/oracle-v2-core.yml",
+        "blob": "2449069a5356875da8c83513e12939da27c7a162"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2885,
+      "sha": "6c4f4c44d6a4f850854593273fb1352b66a2d73f",
+      "parents": [
+        "f2b12e2635fb4740d42ab78e0c4ddc628f0c9fd6"
+      ],
+      "line": 85,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Époque de recherche déclarée OPEN",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/runtime/V2_ACTIVE_EPOCH.json",
+        "blob": "00914b153f952836fe6d9b1ed29b710e60183bfd"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2886,
+      "sha": "783b92022077e9d8ee5b71c7879eaf74b4462cff",
+      "parents": [
+        "6c4f4c44d6a4f850854593273fb1352b66a2d73f"
+      ],
+      "line": 86,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contrôle discordance hash du candidat V2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/expansion/v2_stage_executor.py",
+        "blob": "280c4d6640ee9165cbff0d5e86c59cd6eecd87f0"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2887,
+      "sha": "f14306e52328637d7e03ad0efdcccf9221807392",
+      "parents": [
+        "783b92022077e9d8ee5b71c7879eaf74b4462cff"
+      ],
+      "line": 87,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Point d’entrée impose configuration V2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/oracle_worker_v2.py",
+        "blob": "677152f69fc35c026a8d80e1c8efea12263d9f37"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2888,
+      "sha": "c296f0bfbf4b332835d4a2d9932df57f425b242b",
+      "parents": [
+        "f14306e52328637d7e03ad0efdcccf9221807392"
+      ],
+      "line": 88,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test de liaison trial/epoch sur snapshot simulé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "tests/test_research_os_v2_worker_integration.py",
+        "blob": "f94457acc2ef490df455348ebba91d77aca21105"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2889,
+      "sha": "59cd2519fe99d228b1a1cf74405233c02ea5377b",
+      "parents": [
+        "c296f0bfbf4b332835d4a2d9932df57f425b242b"
+      ],
+      "line": 89,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI exige époque ouverte et export non accepté",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/oracle-v2-core.yml",
+        "blob": "9d61fd1bd7274a1b6a4e8041cad337b0afc14c5d"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2890,
+      "sha": "8158047b06aba816719f0ce716f218bcbff59950",
+      "parents": [
+        "0aa502c759b81633399cf9b69075e8947e5e9311"
+      ],
+      "line": 90,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation FUND g5 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-FUND-9219d7f488ada3c2.json",
+        "blob": "a241c72d4869cdc7a56702c90ccdbde11b7cd548"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2891,
+      "sha": "ebd0c72d0879151dd3bfff5d72fccc5c5bbc3047",
+      "parents": [
+        "8158047b06aba816719f0ce716f218bcbff59950"
+      ],
+      "line": 91,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Handoff FUND COMPLETE mais PARK sans autorité d’intégration",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/receipts/VALIDATE-DOC-FUND-9219d7f488ada3c2/VALIDATE-DOC-FUND-9219d7f488ada3c2-g5-3c5317ed1773.json",
+        "blob": "a8dbb8b8cabc8918b097a71b93f98e95ce68a65b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2892,
+      "sha": "15ba65d013c0ef354c8a2498c74e5a568b6f9f64",
+      "parents": [
+        "59cd2519fe99d228b1a1cf74405233c02ea5377b"
+      ],
+      "line": 92,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "P0-D levé, réconciliation HEAD encore requise",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/runtime/CODEX_V2_HANDOFF_20261020.md",
+        "blob": "faee90724a51465658ace76a65b57d0718b996f6"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2893,
+      "sha": "824d49d8e5055e9348207c1b321e831c17176d92",
+      "parents": [
+        "15ba65d013c0ef354c8a2498c74e5a568b6f9f64"
+      ],
+      "line": 93,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Routage vers epoch active",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "CLAUDE_CURRENT_MISSION.md",
+        "blob": "073eb656bd1678b7275118fe66ce54c64f0bb79c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2894,
+      "sha": "b425a5a9c84a73fe0b48c055af5ff960753b613f",
+      "parents": [
+        "ebd0c72d0879151dd3bfff5d72fccc5c5bbc3047"
+      ],
+      "line": 94,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "File alimentée pour flux institutionnels",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/events/queue-refill/0572a1399b99c72a7550b8f4a743b96195568030cc46c4131429c4e4f05ff008.json",
+        "blob": "18ecab2b9c7d847d543f56951f38c7d8afb31f9e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2895,
+      "sha": "765154ae168648dd17db479d61ce35724034cb33",
+      "parents": [
+        "a08141619eaae855566252fcd014d9682dfeead3"
+      ],
+      "line": 95,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Décision de tri des PR ouvertes sans preuve de fermeture",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/OPEN_PR_DISPOSITION_2026-10-20.md",
+        "blob": "9e0d1d152ea5f2f4c8c5abe21788c90166740abf"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2896,
+      "sha": "ce60ff34be22094ca25370c74e101499f3f11dec",
+      "parents": [
+        "765154ae168648dd17db479d61ce35724034cb33"
+      ],
+      "line": 96,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Bootstrap de nettoyage avec message de fin, exécution inconnue",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "scripts/run_repository_hygiene_once_20261020.sh",
+        "blob": "dfc4504279c7021df08b0845e97c29b38ab233f8"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2897,
+      "sha": "0946204718572da8f5af18e3eb14bbef4a166e7c",
+      "parents": [
+        "8583ea6e46b123e831e8af489ad1043b810a0cf4"
+      ],
+      "line": 97,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Safari réel reste étape ultérieure",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "CLAUDE_CURRENT_MISSION.md",
+        "blob": "112f720287c727f3b5faac0cd1f187ec59a0fd74"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2898,
+      "sha": "3ef849300f331d2a50006e58e58dfea7e0821da7",
+      "parents": [
+        "0946204718572da8f5af18e3eb14bbef4a166e7c"
+      ],
+      "line": 98,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Interdit inférence Safari depuis Chromium et progression inventée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/LIVE_LAB_CONTINUATION_20261020.md",
+        "blob": "b4141e499edd61a605cd1266c98d52d87d037b05"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2899,
+      "sha": "83c5daa3a0e2c029f570bb1008ee802893dcfabb",
+      "parents": [
+        "ce60ff34be22094ca25370c74e101499f3f11dec"
+      ],
+      "line": 99,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contrôles erreur et état final des branches",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "scripts/run_repository_hygiene_once_20261020.sh",
+        "blob": "194af61473655bc3860543b0edea9d494f743510"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2900,
+      "sha": "28bf306d453ae9f811f7a875104ff004d83ca0d9",
+      "parents": [
+        "3ef849300f331d2a50006e58e58dfea7e0821da7"
+      ],
+      "line": 100,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Distingue audit, persistance et blocage dans les activités",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/core/model.js",
+        "blob": "97746efc35c611c315ee9d0f05661782b2823b6b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2901,
+      "sha": "a313dbe57e47c7cf50802a4b8a118f0dc9e52097",
+      "parents": [
+        "824d49d8e5055e9348207c1b321e831c17176d92"
+      ],
+      "line": 101,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Construction de preuve bornée au SHA et scope",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "scripts/prove_oracle_v2_dry_run.py",
+        "blob": "fcb2ec0184066ebd4a74e58b8f8a76b17807acb2"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2902,
+      "sha": "c735e0cee5a57f131ef5c70976a2358e94f1b09a",
+      "parents": [
+        "28bf306d453ae9f811f7a875104ff004d83ca0d9"
+      ],
+      "line": 102,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Initialise agent IDLE à partir de l’événement",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/core/state-machine.js",
+        "blob": "af54c4861472e8a714349dd59605edd7e06c1d8e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2903,
+      "sha": "9238a85bc83331800f6ab08572ac26555c0d1352",
+      "parents": [
+        "c735e0cee5a57f131ef5c70976a2358e94f1b09a"
+      ],
+      "line": 103,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Adapte événement de début et sépare résultat économique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/adapters/platform-native.js",
+        "blob": "2416b8c83f37ab4cb293df6abd5ffbfe0c59bfaa"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2904,
+      "sha": "5f29b9c255703254360033beccd12ad51851a93b",
+      "parents": [
+        "9238a85bc83331800f6ab08572ac26555c0d1352"
+      ],
+      "line": 104,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Génération mappée sur ideation",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/ui/motion-authority.js",
+        "blob": "5ca0cc1c1ae0dd5213d8de0360cc2672e5c7b584"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2905,
+      "sha": "f07eac74bed1b23446532488612f344c58c74d9e",
+      "parents": [
+        "5f29b9c255703254360033beccd12ad51851a93b"
+      ],
+      "line": 105,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Remplace la représentation par comparaison supportée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/ui/motion-authority.js",
+        "blob": "d6019f6f52650f32f0eecabc4c9bb989a97255cf"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2906,
+      "sha": "2455165b449c30f97d506cd62526c3abed0430d4",
+      "parents": [
+        "f07eac74bed1b23446532488612f344c58c74d9e"
+      ],
+      "line": 106,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test identité worker générique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tests/oracle-native.test.js",
+        "blob": "18502987b9291ae9f4f0143a20467190be809b8e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2907,
+      "sha": "85699b5f035666b6b0ece338a5007774fb680efd",
+      "parents": [
+        "2455165b449c30f97d506cd62526c3abed0430d4"
+      ],
+      "line": 107,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI exige contrat de vérité Oracle",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/live-lab-3d-ci.yml",
+        "blob": "1925d6c39bc9611d0a8996ee0562b6ee49daad3c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2908,
+      "sha": "6f23233de2da1f17aebcc6e906ac1af09988fa05",
+      "parents": [
+        "b425a5a9c84a73fe0b48c055af5ff960753b613f"
+      ],
+      "line": 108,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Reprend UX après rejet du candidat dépouillé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/README.md",
+        "blob": "11c5492b629c32fe1a28a221a8411c7142f20c35"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2909,
+      "sha": "d6a64b03324411513adf451341848fdd2210c4f3",
+      "parents": [
+        "85699b5f035666b6b0ece338a5007774fb680efd"
+      ],
+      "line": 109,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Borne champs ingress dont progrès et autorité trading",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/adapters/oracle-native-contract.js",
+        "blob": "a6e4c5e82d8a6c39025aca871189844e48b99242"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2910,
+      "sha": "492442f882c44e1a214d924dff7e5fe5496351f0",
+      "parents": [
+        "d6a64b03324411513adf451341848fdd2210c4f3"
+      ],
+      "line": 110,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute harness de test du paquet entrant",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tests/oracle-native-contract.test.js",
+        "blob": "7cfa7a45859cff3abaa79655b9f0ade28a7b5f91"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2911,
+      "sha": "21b83c4d028eb57012ed40bdfd37d8a793ec979e",
+      "parents": [
+        "b425a5a9c84a73fe0b48c055af5ff960753b613f"
+      ],
+      "line": 111,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réservation flux institutionnels sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-003.json",
+        "blob": "b3db80782a60a3513f7d834cf3bf85daf535622d"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2912,
+      "sha": "599315e77d9d474e7e61c586c1676792c0f98a8e",
+      "parents": [
+        "21b83c4d028eb57012ed40bdfd37d8a793ec979e"
+      ],
+      "line": 112,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contrôle Legacy laisse essais effectifs inconnus",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-003/oracle-worker/legacy_duplicate_check.json",
+        "blob": "3eaf81a96e74a6baacdbee6e822717063faa2ec7"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2913,
+      "sha": "96b674fb23345a61cfad91438c1aebf4c147d761",
+      "parents": [
+        "492442f882c44e1a214d924dff7e5fe5496351f0"
+      ],
+      "line": 113,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Safari appareil réel explicitement non vérifié",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/ui/scene3d.js",
+        "blob": "685ab3cab3dcc5ba3a7e7218a4b51b359bac9c5b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2914,
+      "sha": "f11ceb08a64c67e82b369a54b593036fa2196c84",
+      "parents": [
+        "96b674fb23345a61cfad91438c1aebf4c147d761"
+      ],
+      "line": 114,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Succès 39357269096 rapporté pour contrat client",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/LIVE_LAB_CONTINUATION_20261020.md",
+        "blob": "9023bab1a01f5251ab5ec58a9e7be7cc57d8e634"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2915,
+      "sha": "ec21e48e5448343236c4f289305501e170a7c636",
+      "parents": [
+        "f11ceb08a64c67e82b369a54b593036fa2196c84"
+      ],
+      "line": 115,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Dissocie activité économique et mode LIVE",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/ui/render.js",
+        "blob": "9b7078f4dd4eafdfd6e710aea3f0d3603b6424ba"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2916,
+      "sha": "f678756d276af0b28b6176ed2df2c709693888c1",
+      "parents": [
+        "ec21e48e5448343236c4f289305501e170a7c636"
+      ],
+      "line": 116,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "HUD affiche UNAVAILABLE si non supporté",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/live.html",
+        "blob": "687790d20c9f3494f72916c81b1da5709afd42e1"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2917,
+      "sha": "43d73bcd7dcccc31676c5d18d222163189593e43",
+      "parents": [
+        "f678756d276af0b28b6176ed2df2c709693888c1"
+      ],
+      "line": 117,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Injecte événement Oracle synthétique pour QA",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tools/native-review.mjs",
+        "blob": "9cee1f4be4917ff7c5cb9643bc58ee7fd47a2cf3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2918,
+      "sha": "dc7fceafcddb6b6d15a9d6bcb5200ca371984898",
+      "parents": [
+        "43d73bcd7dcccc31676c5d18d222163189593e43"
+      ],
+      "line": 118,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Sélection de Chromium disponible pour QA",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tools/browser-qa.mjs",
+        "blob": "b451c595de7f20d5965cbb59d56cdd56fccb3414"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2919,
+      "sha": "8d792b48aa428311f57a7c3f7f9f3c5d72764a1c",
+      "parents": [
+        "dc7fceafcddb6b6d15a9d6bcb5200ca371984898"
+      ],
+      "line": 119,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI installe dépendances épinglées sous délai borné",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/live-lab-3d-ci.yml",
+        "blob": "5a48b7bdeeaedf6ffd4e0755b728963e1d5a687b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2920,
+      "sha": "444a594b7e564c2753873ca64560cefe9f57b3d0",
+      "parents": [
+        "6f23233de2da1f17aebcc6e906ac1af09988fa05"
+      ],
+      "line": 120,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Voies inconnues fermées et étapes non identifiées bornées",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/live_lab_contract.py",
+        "blob": "3f4512a404f363b4660a55699f7ce9f0032f390b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2921,
+      "sha": "362b773690728b5881ced1d4b240510f333db675",
+      "parents": [
+        "444a594b7e564c2753873ca64560cefe9f57b3d0"
+      ],
+      "line": 121,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test connexion distincte du début de travail",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tests/oracle-live-contract.test.js",
+        "blob": "cf2a019ba46dcd5ad313adc93781d788c18bf288"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2922,
+      "sha": "7e683bc623de2585fb68a22026a676a7d52854f3",
+      "parents": [
+        "8d792b48aa428311f57a7c3f7f9f3c5d72764a1c"
+      ],
+      "line": 122,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Page desktop 1440×1000 et source simulée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tools/browser-qa.mjs",
+        "blob": "4a879824960318f0d82693f8173aa78a89524d5b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2923,
+      "sha": "b495bc684a1eb74d2494ff9849a8924260603a75",
+      "parents": [
+        "7e683bc623de2585fb68a22026a676a7d52854f3"
+      ],
+      "line": 123,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Conservation PNG desktop configurée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/live-lab-3d-ci.yml",
+        "blob": "d38bfeb08bb5e02a4cddb4c35fa7f9e2da818c95"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2924,
+      "sha": "076e96cec4367d21cb38db1b358008eba520f319",
+      "parents": [
+        "b495bc684a1eb74d2494ff9849a8924260603a75"
+      ],
+      "line": 124,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Isole panne Site et exige rejet ingress anonyme",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/ORACLE_SITE_BRIDGE_CONTRACT_20261020.md",
+        "blob": "549f4361968569f612adf49da69f8b9b0cb4fb77"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2925,
+      "sha": "d14b96c6517f6a14a28bf67ab98bcfc71f49a3ec",
+      "parents": [
+        "362b773690728b5881ced1d4b240510f333db675"
+      ],
+      "line": 125,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Valeurs inconnues ramenées au générique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/WORK_SITE_HANDOFF_20261020.md",
+        "blob": "8a39246566fda43a5b1e308fd11962e5d9a7506c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2926,
+      "sha": "6e7cdacb1560f48660c4dc90dec071d4c7a2bd5c",
+      "parents": [
+        "076e96cec4367d21cb38db1b358008eba520f319"
+      ],
+      "line": 126,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Masque module économique par défaut",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/live.html",
+        "blob": "e87f9a545a40b6d1bcd4892cac8aa1e6f499c7f6"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2927,
+      "sha": "314f26f79172e856885c30b6c43d0a469b8bce6d",
+      "parents": [
+        "6e7cdacb1560f48660c4dc90dec071d4c7a2bd5c"
+      ],
+      "line": 127,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Masque en LIVE sans activité supportée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/ui/render.js",
+        "blob": "1f0f00d76a38ed4b89125a08a93e7f16b33ca561"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2928,
+      "sha": "33f86687c458c531e132b9c1357972f52a951d6f",
+      "parents": [
+        "314f26f79172e856885c30b6c43d0a469b8bce6d"
+      ],
+      "line": 128,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Assertion UNAVAILABLE et invisibilité en QA",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/live_lab_ux/tools/browser-qa.mjs",
+        "blob": "877ae02891b05baf93f7a0a5d295e756198349eb"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2929,
+      "sha": "7a4196ca739c676d4f2be0bd90a2c0c3d7cdcc33",
+      "parents": [
+        "599315e77d9d474e7e61c586c1676792c0f98a8e"
+      ],
+      "line": 129,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve flux g2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-003.json",
+        "blob": "d0d9c99a28b30c9903fe334293c930d1ce8e32bd"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2930,
+      "sha": "794185aa316b1e21d4c323a514dd31508c03bd26",
+      "parents": [
+        "7a4196ca739c676d4f2be0bd90a2c0c3d7cdcc33"
+      ],
+      "line": 130,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Flux 003 bloqué en recherche de mécanisme sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/receipts/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-003/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-003-g2-be3e248a5988.json",
+        "blob": "a12df61db49ff8e2c06ce2e9d116383b06e7503c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2931,
+      "sha": "a48bbb3594036b1a5c323af42a2723c8defcf555",
+      "parents": [
+        "33f86687c458c531e132b9c1357972f52a951d6f"
+      ],
+      "line": 131,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Prévoit captures avec et sans sélection",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": ".github/workflows/live-lab-3d-ci.yml",
+        "blob": "adcb9494d8c3fd9657437b957df910109464f327"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2932,
+      "sha": "2e1ca3cf0cdbbfdb6a85c4acfa831a001fa91559",
+      "parents": [
+        "6443017be73238fd2b589969348a3e134d937bcd"
+      ],
+      "line": 132,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP12 supplante CP11. F1 B REJECT rapporté moyenne annuelle −1,356922 %, Sharpe −0,448546, coûts doublés −2,957394 %, aucun PNL réalisé déduit",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "CHECKPOINT_012.md",
+        "blob": "24369ef726f05bf5baa94785cc14c44f9de43881"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2933,
+      "sha": "0f237f8f69e22a096b50ee2d5ec25be4cb665269",
+      "parents": [
+        "2e1ca3cf0cdbbfdb6a85c4acfa831a001fa91559"
+      ],
+      "line": 133,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Conditionne suppression à couverture des capacités",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/WORKSTREAM_INDEX_2026-10-20.md",
+        "blob": "252174d0f65faee27ede7d7f551a582f49e78e25"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2934,
+      "sha": "3f2629e36e76c891f6268a9bef39aa5dd33c77cd",
+      "parents": [
+        "0f237f8f69e22a096b50ee2d5ec25be4cb665269"
+      ],
+      "line": 134,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Centralise décisions Owner et critère de richesse nette réelle",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/OWNER_DECISIONS_2026-10-20.md",
+        "blob": "748d5f3b8e5d4db70dae51670db38b129d1fd491"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2935,
+      "sha": "c71ebd721a90d3f81bff35a8b5f7a468cad90e58",
+      "parents": [
+        "3f2629e36e76c891f6268a9bef39aa5dd33c77cd"
+      ],
+      "line": 135,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Demande statut des résultats dans la mémoire scientifique",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/SCIENTIFIC_MEMORY_INDEX_2026-10-20.md",
+        "blob": "51555cbd3e77fc3cfd876e510cc27b055c087afa"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2936,
+      "sha": "cff4dc9e529529b68593879009eac5646da3ffec",
+      "parents": [
+        "c71ebd721a90d3f81bff35a8b5f7a468cad90e58"
+      ],
+      "line": 136,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Classe workflows et exige motif durable",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/WORKFLOW_DISPOSITION_2026-10-20.md",
+        "blob": "121916f66b763925c337da8958ed9bc53d92c7c6"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2937,
+      "sha": "a592107c06543f86febf97479de872b43bb7aaf9",
+      "parents": [
+        "cff4dc9e529529b68593879009eac5646da3ffec"
+      ],
+      "line": 137,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Cartographie des refs à conserver et justificatifs",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/REPOSITORY_AUTHORITY_REGISTRY_2026-10-20.md",
+        "blob": "12986ea4e5e0d24292dfe4a1b2606f3037ccbdde"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2938,
+      "sha": "8d11c6352a81270a2f3a6b90da285b7776d09e6a",
+      "parents": [
+        "83c5daa3a0e2c029f570bb1008ee802893dcfabb"
+      ],
+      "line": 138,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Désactive bootstrap CP11 après audit des capacités restantes",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "scripts/run_repository_hygiene_once_20261020.sh",
+        "blob": "30ecf13aaa4c9f91a43e4fb9049a077a2be70480"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2939,
+      "sha": "b567c607a0947891a1474d83e7f48e34a61b2353",
+      "parents": [
+        "8d11c6352a81270a2f3a6b90da285b7776d09e6a"
+      ],
+      "line": 139,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Désactive moteur CP11 dont la liste de conservation est périmée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "scripts/repository_hygiene_20261020.sh",
+        "blob": "09b37b47994e0082c05fd68524947d3cde7eff45"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2940,
+      "sha": "35cb54f73876da03715b03a0a79d5441dcf482c3",
+      "parents": [
+        "b567c607a0947891a1474d83e7f48e34a61b2353"
+      ],
+      "line": 140,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Renvoie aux registres de disposition CP12",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/CURRENT_PROJECT_STATE_2026-10-20.md",
+        "blob": "c66652d116ee3e88aa6207c8daeb013711c84436"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2941,
+      "sha": "8a082b498ab96abc3c72e9bb7fa06c1405aac788",
+      "parents": [
+        "35cb54f73876da03715b03a0a79d5441dcf482c3"
+      ],
+      "line": 141,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Demande audit puis import ou rejet explicite",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "README.md",
+        "blob": "b39f681d9a4b82d8fc51ca6ecaedace5e98be7fb"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2942,
+      "sha": "9026e4d83d0b3d67637ca8e8437125a372109369",
+      "parents": [
+        "8a082b498ab96abc3c72e9bb7fa06c1405aac788"
+      ],
+      "line": 142,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Étend routage CP12 au mandat Claude",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "CLAUDE.md",
+        "blob": "0dc20cc5e6ca00bc28e67a13f24ae2b62e9258d7"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2943,
+      "sha": "56cdecb41dba44ad5ff4d2e9c049463291b8d8d7",
+      "parents": [
+        "a592107c06543f86febf97479de872b43bb7aaf9"
+      ],
+      "line": 143,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "File exige résolution des PENDING avant manifeste",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/V2_RECONCILIATION_QUEUE_2026-10-20.json",
+        "blob": "3a03098972c26d3cbe0c4e8de600c57454f32878"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2944,
+      "sha": "42c1b25e4fb25d464d070ee8b6b92096cde13613",
+      "parents": [
+        "56cdecb41dba44ad5ff4d2e9c049463291b8d8d7"
+      ],
+      "line": 144,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Classe familles de branches et preuves",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/BRANCH_FAMILY_DISPOSITION_2026-10-20.md",
+        "blob": "6e6e4a43282f6fbbbf53c532f0a2ef332b4bd4c1"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2945,
+      "sha": "8cf549b5218c93960c1d7b56e664ee694ce6311b",
+      "parents": [
+        "42c1b25e4fb25d464d070ee8b6b92096cde13613"
+      ],
+      "line": 145,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Deuxième passe pour branches parallèles et gouvernance",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/BRANCH_SECOND_PASS_2026-10-20.md",
+        "blob": "a4053f609328ba9ce4f41d946925bd60c523f051"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2946,
+      "sha": "476c0fd7a4622c30fb78e9b0b8a381a409a6cfcd",
+      "parents": [
+        "794185aa316b1e21d4c323a514dd31508c03bd26"
+      ],
+      "line": 146,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recharge file avec consultation Legacy préalable",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-QUANT-MECHANISM-DISTINCT-003.json",
+        "blob": "c0d9060990ecf5eeff37744a3092028a7c3fec21"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2947,
+      "sha": "b6fa5adef715f4259bc2ba88acd93ef554304588",
+      "parents": [
+        "8cf549b5218c93960c1d7b56e664ee694ce6311b"
+      ],
+      "line": 147,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Liste de retraits sans import, aucune autorisation destructive",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "governance/NO_IMPORT_DELETE_READY_2026-10-20.md",
+        "blob": "d5df4b51bfcde287ad6509d7666cc2da69f89f22"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2948,
+      "sha": "26d48f6457fdc0cb3d0da0a167f8b04c25270f8a",
+      "parents": [
+        "476c0fd7a4622c30fb78e9b0b8a381a409a6cfcd"
+      ],
+      "line": 148,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve mécanisme quantitatif sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-QUANT-MECHANISM-DISTINCT-003.json",
+        "blob": "9662d2bef376634b1ea094390be22cab13fbbd1b"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2949,
+      "sha": "9c01381c3d8e7401703ff9e1cc4c6d135866b802",
+      "parents": [
+        "26d48f6457fdc0cb3d0da0a167f8b04c25270f8a"
+      ],
+      "line": 149,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Legacy conserve essais effectifs inconnus",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/FRONTIER-QUANT-MECHANISM-DISTINCT-003/oracle-worker/legacy_duplicate_check.json",
+        "blob": "0149b3f6ac4090e28dc6c3d6557c7c8d4ef86390"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2950,
+      "sha": "8af3ac7ef37d3a29897ad79a0d93aae6d7665f38",
+      "parents": [
+        "a313dbe57e47c7cf50802a4b8a118f0dc9e52097"
+      ],
+      "line": 150,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Roadmap borne implémentation des contrats et provenance",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/runtime/ORACLE_V2_CORE_ROADMAP.md",
+        "blob": "fd145131b6bc9de43bcf36f3525c7c3cf1933e1d"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2951,
+      "sha": "a67ffec48fff895d5edc42171855e2213e49cf0d",
+      "parents": [
+        "8af3ac7ef37d3a29897ad79a0d93aae6d7665f38"
+      ],
+      "line": 151,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test avec processus simulé, pas déploiement",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "tests/test_oracle_v2_deploy.py",
+        "blob": "373936dd232934a8297122cf630761a2d6a95709"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2952,
+      "sha": "e334e446d13cb11889136d12eb1da3e2780c5dd1",
+      "parents": [
+        "9c01381c3d8e7401703ff9e1cc4c6d135866b802"
+      ],
+      "line": 152,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve quantitatif 003 g2",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-QUANT-MECHANISM-DISTINCT-003.json",
+        "blob": "a1ec4fd573b74106be4b1f80dbe50699604e9d6a"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2953,
+      "sha": "83b21eb46bb62d8db132b820e690fad2efdb74ce",
+      "parents": [
+        "e334e446d13cb11889136d12eb1da3e2780c5dd1"
+      ],
+      "line": 153,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recherche de mécanisme quantitatif bloquée sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/receipts/FRONTIER-QUANT-MECHANISM-DISTINCT-003/FRONTIER-QUANT-MECHANISM-DISTINCT-003-g2-6d593d32d31e.json",
+        "blob": "5996e7275dd259e7e4f3b49f28631353bfceb144"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2954,
+      "sha": "2439f8649dab29ecee983ff30c7a1426603d376a",
+      "parents": [
+        "a67ffec48fff895d5edc42171855e2213e49cf0d"
+      ],
+      "line": 154,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Qualification en lecture seule a67ffec PASS, préparation root requise",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/runtime/v2_evidence/ORACLE_READONLY_A67FFEC_TRANSPORT.json",
+        "blob": "5629da088255d74df5b399131a3e4533a7d27f3e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2955,
+      "sha": "7ef18268c3c26a3a9daeee265ccee1310b31f91b",
+      "parents": [
+        "83b21eb46bb62d8db132b820e690fad2efdb74ce"
+      ],
+      "line": 155,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Nouveau remplissage sous contrainte Legacy",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004.json",
+        "blob": "da1f1e2bacfa57d98c5a748d621e1f28fd155fef"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2956,
+      "sha": "a67f5c66441ffd40664dfe42eec1d08dd32540f0",
+      "parents": [
+        "7ef18268c3c26a3a9daeee265ccee1310b31f91b"
+      ],
+      "line": 156,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve dossier événement sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004.json",
+        "blob": "0fca479a4729fa522a498c240cef70333772de46"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2957,
+      "sha": "45005efb3f237f67c54e362e2576e5d6f9fa0f69",
+      "parents": [
+        "a67f5c66441ffd40664dfe42eec1d08dd32540f0"
+      ],
+      "line": 157,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Legacy conserve essais effectifs inconnus",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004/oracle-worker/legacy_duplicate_check.json",
+        "blob": "e67d9114fb189192ed7392c44a492ee18519c297"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2958,
+      "sha": "f9e2f50e77934d4090d0322f04b3ecef6bfa85b9",
+      "parents": [
+        "45005efb3f237f67c54e362e2576e5d6f9fa0f69"
+      ],
+      "line": 158,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Événement 004 g2 réservé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004.json",
+        "blob": "7c7da5e95d75f42f30b9fda4d1babd587fdc4b36"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2959,
+      "sha": "d14286707457d1316ce9c33b3ca8e12f0605e4f4",
+      "parents": [
+        "f9e2f50e77934d4090d0322f04b3ecef6bfa85b9"
+      ],
+      "line": 159,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Référence publication Apple Q2, portée documentaire",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004/oracle-worker/document_or_fundamental_research.json",
+        "blob": "ce942f777da71d04bf7fda9185737d1cc6bba420"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2960,
+      "sha": "8741545e596f44c813a405af890ac3bfd80d5f99",
+      "parents": [
+        "d14286707457d1316ce9c33b3ca8e12f0605e4f4"
+      ],
+      "line": 160,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Événement 004 g3 réservé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004.json",
+        "blob": "47e597a54ec67ca24c241c022d56418d9e3e2942"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2961,
+      "sha": "6f1c53224286c9874fea2bb28a69842ac7d55726",
+      "parents": [
+        "8741545e596f44c813a405af890ac3bfd80d5f99"
+      ],
+      "line": 161,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réfutation READY mais affirmation non vérifiée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004/oracle-worker/disconfirmation.json",
+        "blob": "564119410986decacb198ecb0c0c85f8361eac42"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2962,
+      "sha": "f87e91d6beffdad09507f477021f87e85ec0a5b1",
+      "parents": [
+        "6f1c53224286c9874fea2bb28a69842ac7d55726"
+      ],
+      "line": 162,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Événement 004 g4 réservé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004.json",
+        "blob": "0632fef4e843becef9844528f6d398df7d0002ac"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2963,
+      "sha": "55c84757085e00630706a71c38344ee9af8dfb80",
+      "parents": [
+        "f87e91d6beffdad09507f477021f87e85ec0a5b1"
+      ],
+      "line": 163,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Gel du périmètre de réfutation et limites de négociabilité",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/hypotheses/DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "3ce314eec14381ee45e97118cb61de27d8c659d3"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2964,
+      "sha": "f48113ef7734af0965e660cbd87db0ae682b10fe",
+      "parents": [
+        "55c84757085e00630706a71c38344ee9af8dfb80"
+      ],
+      "line": 164,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Événement 004 g5 réservé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004.json",
+        "blob": "f1a76b57c4dbb5e961f45ae3ad8ae5f89a1287b4"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2965,
+      "sha": "75ad5926f5f2b84bef2862f9d80a132796d474dd",
+      "parents": [
+        "f48113ef7734af0965e660cbd87db0ae682b10fe"
+      ],
+      "line": 165,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Transmet à validation par référence d’artefact",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/receipts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-004-g5-6ddec5c07a3e.json",
+        "blob": "547b36590aa14047ad293ddc41de69ff13c1ce6e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2966,
+      "sha": "1825bcb7d44b87177691dd7c7be95f7e6e7e3161",
+      "parents": [
+        "75ad5926f5f2b84bef2862f9d80a132796d474dd"
+      ],
+      "line": 166,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation EVENT g1 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "8d1cf4e89732acd3204106e215a577d3216d82bc"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2967,
+      "sha": "de00b68c15606783eed0c9c30b9e14d800a3f63b",
+      "parents": [
+        "1825bcb7d44b87177691dd7c7be95f7e6e7e3161"
+      ],
+      "line": 167,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Référence résultat de validation indépendante sans promotion",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/receipts/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce-g1-cecafe4e8360.json",
+        "blob": "1debd6d7faed27494d2654ce7fc214466c399f12"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2968,
+      "sha": "5158f0a47821379cb1a99aee43851215cdb975f4",
+      "parents": [
+        "de00b68c15606783eed0c9c30b9e14d800a3f63b"
+      ],
+      "line": 168,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation EVENT g2 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "fdffbb2b397dd3f439111428d6fddc3d014f1ea5"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2969,
+      "sha": "aa748516794833a7de588bbd4c0f3b6ff66129ff",
+      "parents": [
+        "5158f0a47821379cb1a99aee43851215cdb975f4"
+      ],
+      "line": 169,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contestation hausse AAPL 0,01 USD non vérifiée et implémentabilité bloquée malgré READY",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce/oracle-worker/cross_examination.json",
+        "blob": "be56379331a541ed2d0c770a9543f17d7cf8aa08"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2970,
+      "sha": "5947a7b51c1fc5cbbeb3cdd9818e64e841ceba62",
+      "parents": [
+        "aa748516794833a7de588bbd4c0f3b6ff66129ff"
+      ],
+      "line": 170,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation EVENT g3 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "2cadaa524facc57f3e3ff7e4688a897081864997"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2971,
+      "sha": "58f927ccc740efa25020fc6be8c7f79732e19528",
+      "parents": [
+        "5947a7b51c1fc5cbbeb3cdd9818e64e841ceba62"
+      ],
+      "line": 171,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Artefact red team référencé",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "468201c032cd4d527378fbd9a2e263e8295cd098"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2972,
+      "sha": "42aa2520570f2511581c8a29a538dd8a8f966f7a",
+      "parents": [
+        "58f927ccc740efa25020fc6be8c7f79732e19528"
+      ],
+      "line": 172,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation EVENT g4 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "c1e849df70d4e7b7c97afaf227f5da2a3fba5d7c"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2973,
+      "sha": "4e7242f0af9d26b73bab49144fb19650a7f2c00b",
+      "parents": [
+        "42aa2520570f2511581c8a29a538dd8a8f966f7a"
+      ],
+      "line": 173,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Restriction READY pour transmission",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "4e42c908a9e338eeae2b704dbc06fcff79e6b590"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2974,
+      "sha": "1e883a0dea7998566d7b6d5b0217381a637fdd58",
+      "parents": [
+        "4e7242f0af9d26b73bab49144fb19650a7f2c00b"
+      ],
+      "line": 174,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Validation EVENT g5 réservée",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce.json",
+        "blob": "4cef6de6d07849db2ad1a64dea3b4b71e86f0058"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2975,
+      "sha": "5f72c037f199bc55dbed96c966ac41353447df6d",
+      "parents": [
+        "1e883a0dea7998566d7b6d5b0217381a637fdd58"
+      ],
+      "line": 175,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Handoff EVENT PARK sans autorité, blocages coûts, PIT et multiplicité entre autres",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/receipts/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce/VALIDATE-DOC-EVENT-d8d19dbf0b1291ce-g5-043de7e5c5a3.json",
+        "blob": "3fa4b2528a43e99402ddfe02b72f19cc3b72671e"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2976,
+      "sha": "8d7e20ec3828f5af52e6e6b0fff2c5620ee31ac9",
+      "parents": [
+        "5f72c037f199bc55dbed96c966ac41353447df6d"
+      ],
+      "line": 176,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recharge file avec consultation Legacy",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-004.json",
+        "blob": "db4adfca5df97213ef4e583267b36c7839b48273"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2977,
+      "sha": "d0903e78d6905b4567554351abaa7431251b1dd1",
+      "parents": [
+        "8d7e20ec3828f5af52e6e6b0fff2c5620ee31ac9"
+      ],
+      "line": 177,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réserve dossier fondamental sur f3943830",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-004.json",
+        "blob": "3937e08da283e5024bf188a3fa09398345370249"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 2978,
+      "sha": "15e141350c57c0c6be5c2265341c46c7600dee05",
+      "parents": [
+        "d0903e78d6905b4567554351abaa7431251b1dd1"
+      ],
+      "line": 178,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Contrôle doublons conserve essais effectifs inconnus",
+      "evidence": {
+        "level": "B",
+        "scope": "Extrait premier parent ou diff Git ciblé",
+        "path": "research/research_os/artifacts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-004/oracle-worker/legacy_duplicate_check.json",
+        "blob": "86eee5999ec467bd6808857cdf1c952ca8442ba5"
+      },
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    }
+  ],
+  "checks": "CSV 05 vs caches texte et brut, parents et associations Git vérifiés. Diffs directs pour 2891,2916–18,2922,2926,2928,2930,2932,2938–39,2953,2961,2969,2973,2975. 2954 checkpoint complémentaire 8b8e3bcc78a686377ad6c59ec1c523a438063804.",
+  "decision_edges": [
+    [
+      2859,
+      2883,
+      "restriction FUND"
+    ],
+    [
+      2883,
+      2891,
+      "transmission PARK"
+    ],
+    [
+      2904,
+      2905,
+      "remplacement rendu"
+    ],
+    [
+      2916,
+      2926,
+      "masquage"
+    ],
+    [
+      2926,
+      2928,
+      "test synthétique"
+    ],
+    [
+      2855,
+      2932,
+      "supersession CP11"
+    ],
+    [
+      2932,
+      2938,
+      "désactivation bootstrap"
+    ],
+    [
+      2932,
+      2939,
+      "désactivation moteur"
+    ],
+    [
+      2961,
+      2963,
+      "gel malgré réserve"
+    ],
+    [
+      2969,
+      2975,
+      "blocage conservé"
+    ]
+  ],
+  "limits": "Liens de décision par ordinal, distincts des parents Git. Aucun replay. PNL, coûts réalisés et causalité économique UNKNOWN. Pas de certification exhaustive des diffs ni de la santé actuelle.",
+  "metrics": {
+    "clock": "clock.curr_time UTC 00:46:07–00:47:13 2026-12-12 collecte à vérification, hors publication",
+    "seconds": 66,
+    "principal": 100,
+    "individual": 100,
+    "deterministic": 0,
+    "excluded": 0,
+    "accepted_per_minute": 90.91,
+    "tokens": "UNKNOWN",
+    "unresolved_reads": 0,
+    "financial_unknown": 100
+  },
+  "next": {
+    "ordinal": 2979,
+    "sha": "ed01767af6c35bbc87f20953b2334ca135fec772",
+    "parents": [
+      "15e141350c57c0c6be5c2265341c46c7600dee05"
+    ],
+    "line": 179,
+    "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0"
+  },
+  "totals": {
+    "bounded_individual": 3026,
+    "deterministic": 2439,
+    "disjoint": 5465,
+    "remaining": 1339,
+    "frontier": 2978
+  }
+}
