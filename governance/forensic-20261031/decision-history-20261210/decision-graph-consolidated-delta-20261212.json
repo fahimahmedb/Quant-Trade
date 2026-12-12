@@ -1,13 +1,13 @@
 {
   "schema": "quant-trade-decision-graph-consolidated-delta-v1",
   "status": "PARTIAL_NOT_CLOSED",
-  "source_head": "fb96a56106fc30c880df85466eba4fd261582b95",
+  "source_head": "9ca8172db5f5356bf3a77c214f75e1cc3b112f65",
   "coverage": {
-    "dispositions": 6712,
+    "dispositions": 6729,
     "frozen_total": 6804,
-    "remaining": 92,
+    "remaining": 75,
     "frontier": 4017,
-    "delta_rows": 891
+    "delta_rows": 908
   },
   "existing_graphs": [
     {
@@ -84,6 +84,14 @@
     {
       "path": "assistant-history-3942-4017-8683aa0db1db.json",
       "blob": "264d6072fcc24be9abad09ccbead5365aaa581a9"
+    },
+    {
+      "path": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "path": "assistant-history-validation-4289-4451-20261212.json",
+      "blob": "16560dff2e0d5cab5c6210623d212ea5e082875e"
     }
   ],
   "node_refs": [
@@ -7214,6 +7222,142 @@
       "receipt": "assistant-history-3942-4017-8683aa0db1db.json",
       "blob": "264d6072fcc24be9abad09ccbead5365aaa581a9",
       "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4289,
+      "sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "decision": "Répare l'alias mutable des preuves PIT et des legs d'actions corporate par copie en tuples à l'admission. La validation des conteneurs reste incomplète à ce SHA (contre-épreuve 4291).",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4291,
+      "sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "decision": "Corrige la première réparation 4289 : seuls list/tuple admissibles pour lineage, preuves et legs; mapping/set refusés pour éviter perte silencieuse de métadonnées/ordre.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4293,
+      "sha": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "decision": "CP043 atteste la falsification de la première réparation puis la correction 4291 : logs historiques avant 34 failed/13 passed, après 78 passed; première réparation échoue sur 14 adversaires de forme. Qualification synthétique PIT bornée, pas de nouveau marché.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4435,
+      "sha": "696e330000eeae1f4fa17efbb63706db83f9a259",
+      "decision": "Sérialise les mises à jour d'activité et de pause par RLock, interdit réouverture de PAUSED/STOPPED, recontrôle avant réservation; settlement/ACK perdu ne doit pas annuler le contrôle opérateur. Un worker déjà réservé peut finir.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4436,
+      "sha": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "decision": "CP044 rattache à 4435 le contrôle synthétique de pause, dispatch et settlement; logs historiques 31 failed/6 passed avant, 85 passed après. La première réparation est falsifiée par deux cas supplémentaires. Pause ≠ annulation du travail déjà réservé.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4437,
+      "sha": "4868b150c1020b54f1814c9173ed188d98da5b32",
+      "decision": "Durées finies non négatives et horloges UTC qualifiées; absence, horloge future/naïve et égalité à expiration rendent la lease stale. Diagnostic conservateur, pas révocation/retry ni liveness de production.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4439,
+      "sha": "b4eeceb1f9637a0ed153da25be1e83d269d945c2",
+      "decision": "CP045 rattache à 4437 une qualification historique de watchdog : 43 failed/13 passed avant, 138 passed après, sept mutations de garde détectées selon rapport. Aucun worker réel exécuté.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4440,
+      "sha": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+      "decision": "Remplace le chargement permissif de la queue par lecture stricte sans champs dupliqués, nombres non finis, snapshot détaché et fencing/recovery; le traitement du null et champs racine inconnus reste à corriger en 4441.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4441,
+      "sha": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+      "decision": "Distingue fichier absent et racine JSON invalide : objet strict version/tasks; null et champ inconnu refusés sans réécriture du fichier. Correction de la réparation 4440.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4442,
+      "sha": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "decision": "CP046 rapporte 45 failed/4 passed avant et 159 passed après 4441; six adversaires null/root ont falsifié la première réparation. STOP demandé par Owner après ce checkpoint, pas d'extension de la preuve à un runtime de production.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4444,
+      "sha": "5d628db2949144ca6abf94327de3146f3983ecea",
+      "decision": "Consolide l'arrêt CP046 et la couverture par capacité sans assimiler profondeur locale à module entier; sélection/claim local non atomique, reboot production non prouvé. Synthèse documentaire des mêmes preuves, pas nouveau test.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4445,
+      "sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "decision": "GIGA Q construit réparation des handoffs vérité, mémoire, outcome, queue et qualification exact-head sur branche dédiée; workflows et logs de falsification archivés, mais qualification globale/production non inférée. Corpus CP043 référencé explicitement.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4446,
+      "sha": "37082255db99b24b71ccb40353063ecb0e240721",
+      "decision": "Empêche l'expression gelée d'écraser l'identité documentaire exacte : overlay uniquement si synthetic_only true et candidate_hash concordant. Matrices déclarent liaison documentaire/native encore ouverte; aucun avantage économique prouvé.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4447,
+      "sha": "02919f9f0ce0c5dc226c30531d0d2729238080f9",
+      "decision": "Construit GIGA F registre de seeds, exposition, ingestion bornée et feeder ; politique IDEA_FEED_POLICY enabled=false au commit. Configuration et workflow ne prouvent pas activation ni exploitation.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4448,
+      "sha": "63baf2cb82d8892841932f394a58e351be960414",
+      "decision": "Refuse exécution si source/cohorte hors policy ou task_id non lié au hash; recontrôle budgets source et cohorte avant lecture, retourne NOOP_BACKPRESSURE. Ne prouve pas exécution réelle du feeder.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4449,
+      "sha": "79329f15bbf02c25fa61e5d5ef6028e5abfb1493",
+      "decision": "Refuse horodatage source non texte/vide via INVALID_TIMESTAMP; test du published_at numérique. Pas preuve de l'exactitude de l'horloge source.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4451,
+      "sha": "4efadddf694eff0c0df00925b5b4b89194f32f8e",
+      "decision": "Répare verify_p0.py : les sous-processus python3 utilisent sys.executable malgré PATH contraint. Log historique red 1 failed puis 110 passed/44 subtests au focused runtime. Correction d'environnement de qualification, pas résultat économique.",
+      "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "financial_impact": "UNKNOWN"
     }
   ],
   "git_parent_edges": [
@@ -12598,6 +12742,108 @@
       "child": "82244483f5dfcb581b3dfbf23fb636c65d868f7d",
       "child_ordinal": 4017,
       "receipt_blob": "264d6072fcc24be9abad09ccbead5365aaa581a9"
+    },
+    {
+      "parent": "2fce769a8ad8622b5c82e80d95dba3a58823bcef",
+      "child": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "child_ordinal": 4289,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "child": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "child_ordinal": 4291,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "child": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "child_ordinal": 4293,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "child": "696e330000eeae1f4fa17efbb63706db83f9a259",
+      "child_ordinal": 4435,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "696e330000eeae1f4fa17efbb63706db83f9a259",
+      "child": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "child_ordinal": 4436,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "child": "4868b150c1020b54f1814c9173ed188d98da5b32",
+      "child_ordinal": 4437,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "4868b150c1020b54f1814c9173ed188d98da5b32",
+      "child": "b4eeceb1f9637a0ed153da25be1e83d269d945c2",
+      "child_ordinal": 4439,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "b4eeceb1f9637a0ed153da25be1e83d269d945c2",
+      "child": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+      "child_ordinal": 4440,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+      "child": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+      "child_ordinal": 4441,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+      "child": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "child_ordinal": 4442,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "child": "5d628db2949144ca6abf94327de3146f3983ecea",
+      "child_ordinal": 4444,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "ebc72b9fd14f91420c37e0b7607f9bfb584a289a",
+      "child": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "child_ordinal": 4445,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "child": "37082255db99b24b71ccb40353063ecb0e240721",
+      "child_ordinal": 4446,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "ebc72b9fd14f91420c37e0b7607f9bfb584a289a",
+      "child": "02919f9f0ce0c5dc226c30531d0d2729238080f9",
+      "child_ordinal": 4447,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "02919f9f0ce0c5dc226c30531d0d2729238080f9",
+      "child": "63baf2cb82d8892841932f394a58e351be960414",
+      "child_ordinal": 4448,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "63baf2cb82d8892841932f394a58e351be960414",
+      "child": "79329f15bbf02c25fa61e5d5ef6028e5abfb1493",
+      "child_ordinal": 4449,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "37082255db99b24b71ccb40353063ecb0e240721",
+      "child": "4efadddf694eff0c0df00925b5b4b89194f32f8e",
+      "child_ordinal": 4451,
+      "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
     }
   ],
   "decision_edges": [
@@ -15876,61 +16122,279 @@
       "source_decision_receipt": "264d6072fcc24be9abad09ccbead5365aaa581a9",
       "target_decision_receipt": "264d6072fcc24be9abad09ccbead5365aaa581a9",
       "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4289,
+      "from_sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "to": 4291,
+      "to_sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4291,
+      "from_sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "to": 4289,
+      "to_sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4293,
+      "from_sha": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "to": 4289,
+      "to_sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4293,
+      "from_sha": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "to": 4291,
+      "to_sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4436,
+      "from_sha": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "to": 4435,
+      "to_sha": "696e330000eeae1f4fa17efbb63706db83f9a259",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4436,
+      "from_sha": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "to": 4286,
+      "to_sha": "58ff147aa515a632189fa7e04b460eb586064a4f",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4436,
+      "from_sha": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "to": 4287,
+      "to_sha": "2fce769a8ad8622b5c82e80d95dba3a58823bcef",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4439,
+      "from_sha": "b4eeceb1f9637a0ed153da25be1e83d269d945c2",
+      "to": 4437,
+      "to_sha": "4868b150c1020b54f1814c9173ed188d98da5b32",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4441,
+      "from_sha": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+      "to": 4440,
+      "to_sha": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4442,
+      "from_sha": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "to": 4440,
+      "to_sha": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4442,
+      "from_sha": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "to": 4441,
+      "to_sha": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4444,
+      "from_sha": "5d628db2949144ca6abf94327de3146f3983ecea",
+      "to": 4442,
+      "to_sha": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4445,
+      "from_sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "to": 4293,
+      "to_sha": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4446,
+      "from_sha": "37082255db99b24b71ccb40353063ecb0e240721",
+      "to": 4445,
+      "to_sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4448,
+      "from_sha": "63baf2cb82d8892841932f394a58e351be960414",
+      "to": 4447,
+      "to_sha": "02919f9f0ce0c5dc226c30531d0d2729238080f9",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4449,
+      "from_sha": "79329f15bbf02c25fa61e5d5ef6028e5abfb1493",
+      "to": 4448,
+      "to_sha": "63baf2cb82d8892841932f394a58e351be960414",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4451,
+      "from_sha": "4efadddf694eff0c0df00925b5b4b89194f32f8e",
+      "to": 4445,
+      "to_sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "relation": "documented related change / proposed causal edge; not parent inference",
+      "status": "PROPOSED_SEMANTIC_LINK_IDENTITY_VERIFIED",
+      "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
+      "economic_causality": "UNKNOWN"
     }
   ],
   "unresolved_edge_endpoints": [],
-  "cross_range_links_pending": [
-    [
-      3296,
-      "3f8555c92609efa4884627176f799b0353895e39",
-      4883,
-      "a06fa2d7c79f6b562101e15f555cb56bb1d025fe",
-      "research/research_os/expansion/v2_core.py",
-      "735e87bdc921be9dbce8b43c3bd1fd25b29ef93a",
-      "abfbd0d3019b42f6b98bbdd1906a0227063c44d2",
-      "Adds half-open epoch window and proposal binding on CP053 preimage."
-    ],
-    [
-      3810,
-      "4e12f66ba65f6586b43fbc480c2bf26f9da82432",
-      4913,
-      "a8339a02f070a9697172dfa3cbe1d4d9bacf96ba",
-      "research/research_os/expansion/scientific_adjudication.py",
-      "7ca2c4ae464421196844a4c43a78cb38f725deb0",
-      "58c720185b89e83eedbc41bac80bb4b82404fa4a",
-      "Separates semantic confirmation count and structural PASS; hash not author authentication."
-    ],
-    [
-      3509,
-      "1467336cd062ffb4759f8822b027083216cd3142",
-      5833,
-      "583a86589e502c8659a8886edd0c81a05b494f69",
-      "research/research_os/expansion/experiment_outcome_firewall.py",
-      "c62eaf8cf2250ce578e9e37479b48161b3ad934b",
-      "8c946d9bb6d74ffba0830358caa5b4c2218730a8",
-      "Normalizes outcome firewall keys and rejects uninspectable values."
-    ],
-    [
-      3466,
-      "dc00f2958aa83bfa7fd53105fc17aff7fab57692",
-      6131,
-      "255136feeb585bf4bb2358c3e7919ce00ee8c3cc",
-      ".github/workflows/oracle-v2-core.yml",
-      "c35a5c24bfc1ecfcde02aa5ba1f577f3d8cad1e3",
-      "3c389d44864ed33c80f82d23dff9641cba708c58",
-      "Rebinds workflow triggers to code/canonical; not actual host migration."
-    ],
-    [
-      3278,
-      "d6557df14ad4f3b9c24105ddd72d4fb977db17df",
-      6437,
-      "4ab3f9fbe34a68a20153d4850845bcdedb117ed1",
-      "tests/test_research_os_v2_pipeline.py",
-      "4f298f4c4bce4afcd6924185606d12e3f7a60a99",
-      "515bf22f98a37e90a657bcd890312b45c49f6eae",
-      "Adds proposal identity and foreign proposal rejection regression test."
-    ]
-  ],
+  "cross_range_links_pending": [],
   "economic_causal_edges": [],
-  "limits": "Delta references existing canonical evidence, no second disposition ledger. Parent edge distinct from decision edge and economic causality. Reported tests and simulated metrics are historical. No new economic causal claims or real PNL. Missing 92 transferred dispositions and final historical graph reconciliation remain open."
+  "limits": "Delta references existing canonical evidence, no second disposition ledger. Parent edge distinct from decision edge, version continuity and economic causality. Reported tests and simulated metrics are historical. No new economic causal claims or real PNL. Missing 75 transferred dispositions and final historical graph reconciliation remain open.",
+  "cross_range_links_verified": [
+    {
+      "from_ordinal": 3296,
+      "from_sha": "3f8555c92609efa4884627176f799b0353895e39",
+      "to_ordinal": 4883,
+      "to_sha": "a06fa2d7c79f6b562101e15f555cb56bb1d025fe",
+      "path": "research/research_os/expansion/v2_core.py",
+      "source_post": "735e87bdc921be9dbce8b43c3bd1fd25b29ef93a",
+      "target_pre": "735e87bdc921be9dbce8b43c3bd1fd25b29ef93a",
+      "target_post": "abfbd0d3019b42f6b98bbdd1906a0227063c44d2",
+      "git_ancestry": true,
+      "exact_preimage_continuity": true,
+      "status": "VERSION_CONTINUITY_CONFIRMED",
+      "decision_claim": "Adds half-open epoch window and proposal binding on CP053 preimage.",
+      "semantic_status": "PROPOSED_UNLESS_SEPARATELY_PROVED",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from_ordinal": 3810,
+      "from_sha": "4e12f66ba65f6586b43fbc480c2bf26f9da82432",
+      "to_ordinal": 4913,
+      "to_sha": "a8339a02f070a9697172dfa3cbe1d4d9bacf96ba",
+      "path": "research/research_os/expansion/scientific_adjudication.py",
+      "source_post": "7ca2c4ae464421196844a4c43a78cb38f725deb0",
+      "target_pre": "7ca2c4ae464421196844a4c43a78cb38f725deb0",
+      "target_post": "58c720185b89e83eedbc41bac80bb4b82404fa4a",
+      "git_ancestry": true,
+      "exact_preimage_continuity": true,
+      "status": "VERSION_CONTINUITY_CONFIRMED",
+      "decision_claim": "Separates semantic confirmation count and structural PASS; hash not author authentication.",
+      "semantic_status": "PROPOSED_UNLESS_SEPARATELY_PROVED",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from_ordinal": 3509,
+      "from_sha": "1467336cd062ffb4759f8822b027083216cd3142",
+      "to_ordinal": 5833,
+      "to_sha": "583a86589e502c8659a8886edd0c81a05b494f69",
+      "path": "research/research_os/expansion/experiment_outcome_firewall.py",
+      "source_post": "c62eaf8cf2250ce578e9e37479b48161b3ad934b",
+      "target_pre": "c62eaf8cf2250ce578e9e37479b48161b3ad934b",
+      "target_post": "8c946d9bb6d74ffba0830358caa5b4c2218730a8",
+      "git_ancestry": true,
+      "exact_preimage_continuity": true,
+      "status": "VERSION_CONTINUITY_CONFIRMED",
+      "decision_claim": "Normalizes outcome firewall keys and rejects uninspectable values.",
+      "semantic_status": "PROPOSED_UNLESS_SEPARATELY_PROVED",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from_ordinal": 3466,
+      "from_sha": "dc00f2958aa83bfa7fd53105fc17aff7fab57692",
+      "to_ordinal": 6131,
+      "to_sha": "255136feeb585bf4bb2358c3e7919ce00ee8c3cc",
+      "path": ".github/workflows/oracle-v2-core.yml",
+      "source_post": "c35a5c24bfc1ecfcde02aa5ba1f577f3d8cad1e3",
+      "target_pre": "c35a5c24bfc1ecfcde02aa5ba1f577f3d8cad1e3",
+      "target_post": "3c389d44864ed33c80f82d23dff9641cba708c58",
+      "git_ancestry": true,
+      "exact_preimage_continuity": true,
+      "status": "VERSION_CONTINUITY_CONFIRMED",
+      "decision_claim": "Rebinds workflow triggers to code/canonical; not actual host migration.",
+      "semantic_status": "PROPOSED_UNLESS_SEPARATELY_PROVED",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from_ordinal": 3278,
+      "from_sha": "d6557df14ad4f3b9c24105ddd72d4fb977db17df",
+      "to_ordinal": 6437,
+      "to_sha": "4ab3f9fbe34a68a20153d4850845bcdedb117ed1",
+      "path": "tests/test_research_os_v2_pipeline.py",
+      "source_post": "4f298f4c4bce4afcd6924185606d12e3f7a60a99",
+      "target_pre": "4f298f4c4bce4afcd6924185606d12e3f7a60a99",
+      "target_post": "515bf22f98a37e90a657bcd890312b45c49f6eae",
+      "git_ancestry": true,
+      "exact_preimage_continuity": true,
+      "status": "VERSION_CONTINUITY_CONFIRMED",
+      "decision_claim": "Adds proposal identity and foreign proposal rejection regression test.",
+      "semantic_status": "PROPOSED_UNLESS_SEPARATELY_PROVED",
+      "economic_causality": "UNKNOWN"
+    }
+  ]
 }
