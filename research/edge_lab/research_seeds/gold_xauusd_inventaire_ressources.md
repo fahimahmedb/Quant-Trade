@@ -288,9 +288,9 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | ID Astra | Ressource | Statut | Trace / limite |
 |---|---|---|---|
 | A001 | COMEX Gold Futures (GC) | C | Official GC July21/Dec8 preliminary curve snapshots; public 2541-row sparse GC sample lacks contract ID, rejected for active-future replay. Journal OR commit 1ea3f24c. |
-| A002 | LBMA Gold Price AM et PM | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A002 | LBMA Gold Price AM et PM | E | PM USD secondaire uniquement: 14544 dates, replay commun 343 semaines avec SGE; AM, provenance primaire et droits non certifiés; aucun edge robuste. Journal 922cdb7b. |
 | A003 | Dukascopy XAU/USD | E | Prix spot et contrôles de source; replays minute et journaliers |
-| A004 | Shanghai Gold Exchange (SGE) | C | Spécifications et références de place documentées; pas de série empirique propre |
+| A004 | Shanghai Gold Exchange (SGE) | E | Au99.99 physique secondaire 2929 lignes acceptées, replay commun 343 semaines; écart Londres non synchrone, pas arbitrage; primaire et benchmark synchronisé manquants. Journal 922cdb7b. |
 | A005 | Shanghai Futures Exchange, future or AU et horaires officiels | C | Spécifications et références de place documentées; pas de série empirique propre |
 | A006 | MCX Gold, Inde | C | MCX official GOLD contract quote: trading unit 1kg and quoted 10g; USD/oz conversion defined; historical synchronized prices pending; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A007 | JPX / Osaka Exchange Gold Standard Futures | C | JPX specs 1kg, JPY/gram, day/night sessions; synchronized series pending; journal OR 2026-12-11 financement/crédit/pétrole. |
@@ -302,12 +302,12 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A013 | BLS, Consumer Price Index | E | Existing CPI/FOMC replay enriched with primary Philly first-vintage vs current CPI/core CPI comparison:24/260 and2/260 sign flips; no PIT guarantee. Journal OR commit 717f97f4. |
 | A014 | BLS, Employment Situation | E | 98/102 primary BLS archives accepted after parser repair; 77 usable sequences, 67 common A/B (40 train,27 test), labour/price/interaction replay and recent C fixed rules; no robust net increment; consensus and certified PIT absent; journal OR institutional extensions. |
 | A015 | BEA, Personal Income and Outlays et PIB | E | Philadelphia Fed official first-release GDP, real consumption and core PCE,188 monthly A/B origins, lagged macro interactions, revision diagnostics; no robust increment; personal income and exact release surprise untested. Journal OR commit 717f97f4. |
-| A016 | Cleveland Fed Inflation Nowcasting | C | Sources macro identifiées et rôles documentés; pas de replay propre certifié |
+| A016 | Cleveland Fed Inflation Nowcasting | E | Archives publiques Cleveland MoM/YoY 162 mois, 45200 prévisions liées; 502 semaines A/B +67 C récentes; CPI137/PCE136 événements max. Replay réel, pas de lift robuste ni consensus marché; timestamps historiques non certifiés. Journal 922cdb7b. |
 | A017 | Reuters Polls, consensus macro | B | Consensus historique certifié, actualités horodatées ou droits d'accès non établis |
 | A018 | San Francisco Fed, U.S. Monetary Policy Event-Study Database | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A019 | TreasuryDirect, adjudications des Treasuries | E | Treasury API 304 raw, 202 nominal+100 TIPS after excluding two contaminated nominal rows; 178/85 common origins, demand/price/interactions and delay stress; weak TIPS exploratory 12/50, recent delay fragility, no qualification; journal OR institutional extensions. |
 | A020 | ALFRED, versions historiques des séries | C | ALFRED primary GDP and PCE release date calendars acquired; nine individual vintage queries timed out; no ALFRED vintage values or replay; Philadelphia Fed distinct evidence. Journal OR commit 717f97f4. |
-| A021 | National Bureau of Statistics of China | C | NBS 2026 release calendar verified; historical surprises/replay pending; journal OR 2026-12-11 financement/crédit/pétrole. |
+| A021 | National Bureau of Statistics of China | E | 51 publications PMI NBS, 48 tables complètes, 471 comparaisons concordantes; 110 mois A/B +14 C récents. Replay partiel PMI, gain historique non confirmé récemment; autres séries/consensus non qualifiés. Journal 922cdb7b. |
 | A022 | Décisions de la BCE et cours de l’euro | E | JK ECB 312 events, 624 decomposition checks, frozen-vintage comparison, 188 common A/B, price/FX/shock interaction replay; no robust net increment, PIT not certified. Journal OR commit cc45f328. |
 | A023 | Taux réel américain à 10 ans, FRED DFII10 | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
 | A024 | Taux américain à 2 ans et futures sur Treasuries | E | Événements CPI/FOMC, surprises et taux; replays V4/V5; accès PIT incomplet |
@@ -477,3 +477,8 @@ Journal OR commit 0b7a1e4a5c247cb80467c9d05843e3ba7d7793dc blob cd83dd7b521ca23e
 ### Checkpoint courant — analystes LBMA, futures et options CME
 
 Journal OR commit 1ea3f24c25d35716b9a45105b531ca327a258320, blob ed43e821b987f7c893cb093aee780c164c77b298. A083 C→E; A001/A062/A065/A057/A058/A059/A061 enrichis sans changement de statut, deux instantanés ne constituent pas une série historique. E68 C23 B26 P0=117; E58,12%, élargi74/124=59,68%, LuxAlgo exact6/7 et108 exécutions déjà acquises, aucune qualification. 32 prévisions annuelles comparées, 52 échéances GC, 40 observations options, quatre configurations spot sur deux événements. Correction de la transcription OI et distinction dates bulletin texte/screenshot, pas d'IV risk reversal inféré des primes. Échantillon GC sparse sans identifiant rejeté. A104 B, installation container non disponible. Code HEAD8a7ee84a inchangé; aucune action capital. Prochaine action: historiques datés GC/options et sous-jacent synchronisé, sans refaire les essais précédents.
+
+
+### Checkpoint courant — Shanghai/Londres, PMI chinois et nowcast Cleveland
+
+Journal OR commit 922cdb7b1620930f329d8a1f132f2674e4c76140 blob aa2222f40dba0a639998668c2700cf288a601f33. A002/A004/A016/A021 C→E partiels uniquement; E72 C19 B26 P0=117 (61,54% expérimentés partiellement), élargi78/124=62,90% avec six LuxAlgo techniques déjà exécutés, aucune nouvelle exécution LuxAlgo ni qualification. 343 semaines Shanghai/Londres,110 mois PMI A/B+14 C,502 semaines nowcast A/B+67 C et replays CPI/PCE; tests effectués, gains historiques fragiles/non confirmés, pas de promotion. Source secondaire PM/Au99.99, consensus non certifié, délais sensibles, multiplicité non corrigée, archives Cleveland publiques mais vintages exactes non indépendamment certifiées. WGC volume page HTTP200 sans série; GC download403 sans contournement. Code HEAD8a7ee84a inchangé, aucun capital engagé. Prochaine action distincte: sources primaires régionales datées, volumes WGC, historiques GC/options synchronisés, éviter retuning des holdouts déjà exposés.
