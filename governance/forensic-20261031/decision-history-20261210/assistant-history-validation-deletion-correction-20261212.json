@@ -1,0 +1,178 @@
+{
+  "schema": "quant-trade-history-assistant-validation-correction-v1",
+  "source_validation_blob": "ca5e7c85db9c3338e38e59c84412f55111927b3b",
+  "source_project_head": "abdd9ea884f3821864c17bed63ab8d70827f6a66",
+  "reason": "Le SHA nul est une sentinelle de suppression, pas un objet. Ancien blob et extraits vérifiés, mode destination 000000 et statut D.",
+  "accepted": [
+    {
+      "ordinal": 3655,
+      "sha": "9106afd1322c54608ae257150ececa1122a37352",
+      "decision": "Retire le fichier de tests E de l'inventaire racine; suppression bornée, continuité de la relocation au 3656.",
+      "source_receipt": "assistant-history-3645-3700-03db3db57fa6.json",
+      "path_pre_post_modes": {
+        "tests/test_mega_e_live_receipt_reconciliation.py": [
+          "c39d10789502b70db20ab4df005307a23b5b5d86",
+          "0000000000000000000000000000000000000000",
+          "000000",
+          "D"
+        ]
+      },
+      "selected": [
+        {
+          "path": "tests/test_mega_e_live_receipt_reconciliation.py",
+          "blob": "c39d10789502b70db20ab4df005307a23b5b5d86",
+          "side": "before",
+          "extracts": [
+            [
+              "-",
+              30,
+              "def commit(self, snapshot, writes, *, create_only=(), message, **kwargs):"
+            ],
+            [
+              "-",
+              12,
+              "class FakeSnapshot:"
+            ],
+            [
+              "-",
+              13,
+              "def __init__(self, values):"
+            ]
+          ]
+        }
+      ],
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 3693,
+      "sha": "bfc9fad9c36790abce71f80aead2485d6e022cdb",
+      "decision": "Supprime checkpoint B supersédé après seal 3690; suppression documentaire et non perte d'autorité démontrée.",
+      "source_receipt": "assistant-history-3645-3700-03db3db57fa6.json",
+      "path_pre_post_modes": {
+        "handoff/MEGA_B_CP_002_20261021.md": [
+          "7bed08a2c08ac1c4b876c83d1fbff5d187ac4e19",
+          "0000000000000000000000000000000000000000",
+          "000000",
+          "D"
+        ]
+      },
+      "selected": [
+        {
+          "path": "handoff/MEGA_B_CP_002_20261021.md",
+          "blob": "7bed08a2c08ac1c4b876c83d1fbff5d187ac4e19",
+          "side": "before",
+          "extracts": [
+            [
+              "-",
+              61,
+              "The following are fail-closed Discovery blockers rather than favorable interpretations:"
+            ],
+            [
+              "-",
+              76,
+              "- unknown identity being promoted to novelty;"
+            ],
+            [
+              "-",
+              105,
+              "- fail-closed SEC identity check;"
+            ]
+          ]
+        }
+      ],
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 3738,
+      "sha": "66bdd16085a57e324f92cab4346362acf52d6f93",
+      "decision": "Sépare preuve structurelle de revue sémantique explicitement affirmée; défaut NOT_PROVEN par défaut, retire workflow ponctuel.",
+      "source_receipt": "assistant-history-3702-3764-6d9dc40b5833.json",
+      "path_pre_post_modes": {
+        ".github/workflows/mega-c0-semantic-hardening-once.yml": [
+          "98d7aca4f50b2fd1259c39128cb3c552c676c287",
+          "0000000000000000000000000000000000000000",
+          "000000",
+          "D"
+        ],
+        "research/research_os/expansion/scientific_adjudication.py": [
+          "3f0e1b7bae53e9513f0061cabcfae2505a6795f3",
+          "d19b8679ace7b6867af0d517b537f872a3f09edd",
+          "100644",
+          "M"
+        ],
+        "tests/test_mega_c0_scientific_adjudication.py": [
+          "ae37f0cb0de69a33b2895befd7914b0999048928",
+          "475c7e2d32c96aa47e202906f610d865b5d36971",
+          "100644",
+          "M"
+        ]
+      },
+      "selected": [
+        {
+          "path": ".github/workflows/mega-c0-semantic-hardening-once.yml",
+          "blob": "98d7aca4f50b2fd1259c39128cb3c552c676c287",
+          "side": "before",
+          "extracts": [
+            [
+              "-",
+              40,
+              "assert old in code, 'independence confirmation assignment not found'"
+            ],
+            [
+              "-",
+              52,
+              "assert old in code, 'independence ref fields not found'"
+            ],
+            [
+              "-",
+              56,
+              "'    if ref.get(\"support_relation\") in {\"DUPLICATE\", \"WRAPPER_EQUIVALENT\", \"UNKNOWN\"}:\\n'"
+            ]
+          ]
+        },
+        {
+          "path": "research/research_os/expansion/scientific_adjudication.py",
+          "blob": "d19b8679ace7b6867af0d517b537f872a3f09edd",
+          "side": "after",
+          "extracts": [
+            [
+              "+",
+              418,
+              "semantic_diverse_review = record.get(\"semantic_diverse_review\", \"NOT_PROVEN\")"
+            ],
+            [
+              "-",
+              418,
+              "independent_confirmation = structural_proven and support_relation == \"PRIMARY_SOURCE_RECONSTRUCTION\""
+            ],
+            [
+              "+",
+              419,
+              "semantic_review_proven = semantic_diverse_review == \"PROVEN_INDEPENDENT_SEMANTIC_REVIEW\""
+            ]
+          ]
+        }
+      ],
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    }
+  ],
+  "total": 6712,
+  "remaining": 92,
+  "frontier": 4017,
+  "next": {
+    "sha": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e",
+    "committer_utc": "2026-10-21T20:04:30Z",
+    "parents": "3fd35279559a01dad0433ecf59bfdeff5669a82d",
+    "title": "ci(wave2): bind final gate to nested outcome firewall repair",
+    "refs": "project",
+    "semantic_status": "UNREVIEWED_BY_DEFAULT",
+    "financial_impact": "UNKNOWN",
+    "ordinal": 4018,
+    "index": "05-20261020-20261021.csv",
+    "line": 1218,
+    "object_state": "commit"
+  }
+}
