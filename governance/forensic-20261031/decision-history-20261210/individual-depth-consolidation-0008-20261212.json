@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-12",
+  "previous_receipt_blob": "38b686cf5e275985363e1c4b20ac60b9631d3619",
+  "index_blob": "85f188cfc9fe479884dfd04c0dca6cf20f0cd3df",
+  "range": [
+    2166,
+    2220
+  ],
+  "individual_new": 46,
+  "excluded_preclassified": [
+    2166,
+    2188,
+    2191,
+    2193,
+    2195,
+    2211,
+    2216,
+    2217,
+    2218
+  ],
+  "exclusion_sources": [
+    "047690b47d20e6853684ffa9d05ac2974a38596f",
+    "6f97a58dc293264090c855a6725404767728d95a"
+  ],
+  "rows": [
+    {
+      "ordinal": 2167,
+      "sha": "c32d77b91d20d0e062d897591b7d86953de21770",
+      "csv_line": 411,
+      "raw": "\"c32d77b91d20d0e062d897591b7d86953de21770\",\"2026-10-15T11:48:19Z\",\"016a779eddc8fb085111a8faaf411868838c984d\",\"research os: add final architecture simulation test\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Architecture simulation test source: preprod registry, authority flags false; not execution.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2168,
+      "sha": "c7e7a859ede45f4e9b674add5c79a632a4bc9efe",
+      "csv_line": 412,
+      "raw": "\"c7e7a859ede45f4e9b674add5c79a632a4bc9efe\",\"2026-10-15T11:48:24Z\",\"3cd572a8062ffc4bb7739f8cb249ec9c81ed97aa\",\"reconcile: add legacy hypothesis ancestry\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Legacy ancestry: material generations versus nonmaterial parser amendments; uncertain relations explicit.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2169,
+      "sha": "7e0847c7d714b382326dac3a2000f5220eb15642",
+      "csv_line": 413,
+      "raw": "\"7e0847c7d714b382326dac3a2000f5220eb15642\",\"2026-10-15T11:48:27Z\",\"c32d77b91d20d0e062d897591b7d86953de21770\",\"research os: run full preprod simulation suite\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "CI workflow adds preprod node tests; no execution inferred from title.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2170,
+      "sha": "35633a76115005639bdde5ed20cc0a3cce42a5fc",
+      "csv_line": 414,
+      "raw": "\"35633a76115005639bdde5ed20cc0a3cce42a5fc\",\"2026-10-15T11:48:54Z\",\"7e0847c7d714b382326dac3a2000f5220eb15642\",\"research os: add scientific ledger index contract\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Scientific ledger entry schema with lifecycle and decision refs.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2171,
+      "sha": "9c82a95e501f2aad3b0d7bf1da20cfd1a8885071",
+      "csv_line": 415,
+      "raw": "\"9c82a95e501f2aad3b0d7bf1da20cfd1a8885071\",\"2026-10-15T11:48:54Z\",\"c7e7a859ede45f4e9b674add5c79a632a4bc9efe\",\"reconcile: add legacy duplication and rediscovery map\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Legacy duplication map: B2/sector shock variants; broad futures trend/carry not equivalent to B4; VX repair not independent trial.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2172,
+      "sha": "62d7758b9a2affab371ed7a06d3ca2e62338a62b",
+      "csv_line": 416,
+      "raw": "\"62d7758b9a2affab371ed7a06d3ca2e62338a62b\",\"2026-10-15T11:49:12Z\",\"35633a76115005639bdde5ed20cc0a3cce42a5fc\",\"research os: add negative knowledge contract\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Negative knowledge schema requires falsification scope; may_kill_family optional.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2173,
+      "sha": "04114c610fec0a29e3631d436647bd46ffa92341",
+      "csv_line": 417,
+      "raw": "\"04114c610fec0a29e3631d436647bd46ffa92341\",\"2026-10-15T11:49:26Z\",\"62d7758b9a2affab371ed7a06d3ca2e62338a62b\",\"research os: add preprod control plane\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Preprod control plane one task per wake, current blob SHA lease, no invented work/follow-up.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2174,
+      "sha": "da5d4c90908596c2521ccaa169d6fc6709d60bb7",
+      "csv_line": 418,
+      "raw": "\"da5d4c90908596c2521ccaa169d6fc6709d60bb7\",\"2026-10-15T11:49:37Z\",\"9c82a95e501f2aad3b0d7bf1da20cfd1a8885071\",\"reconcile: add legacy negative knowledge\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Negative knowledge repeats stale B4 family rejection, scoped to 3 ETFs; conflicts with Oct 8 correction.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2175,
+      "sha": "2478086e6c5a7559c81560d90d04e4fdf8912711",
+      "csv_line": 419,
+      "raw": "\"2478086e6c5a7559c81560d90d04e4fdf8912711\",\"2026-10-15T11:49:48Z\",\"04114c610fec0a29e3631d436647bd46ffa92341\",\"research os: add parallel multi-role simulation\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Synthetic parallel roles fixture with four candidates and cross-overlap gate.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2176,
+      "sha": "f60e69ed39f348f330da14369efbd548747a1380",
+      "csv_line": 420,
+      "raw": "\"f60e69ed39f348f330da14369efbd548747a1380\",\"2026-10-15T11:49:58Z\",\"2478086e6c5a7559c81560d90d04e4fdf8912711\",\"research os: define final thin-backbone architecture\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Thin target architecture DEVELOPMENT/SIMULATION ONLY.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2177,
+      "sha": "51ac1dedbf4fdd561d8f7588f4deca81d573dc8a",
+      "csv_line": 421,
+      "raw": "\"51ac1dedbf4fdd561d8f7588f4deca81d573dc8a\",\"2026-10-15T11:50:07Z\",\"f60e69ed39f348f330da14369efbd548747a1380\",\"research os: test parallel multi-role orchestration\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Control-plane routing/no invented tasks tests added, not executed here.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2178,
+      "sha": "7ac9251b0d3f8277a908526f506d5ae7a3259d75",
+      "csv_line": 422,
+      "raw": "\"7ac9251b0d3f8277a908526f506d5ae7a3259d75\",\"2026-10-15T11:50:08Z\",\"51ac1dedbf4fdd561d8f7588f4deca81d573dc8a\",\"research os: add simulated worker registry\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Seven simulated worker roles, no production scheduling or economic authority.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2179,
+      "sha": "c3269f1f96a682bd25690fb2438adf61e1822b7f",
+      "csv_line": 423,
+      "raw": "\"c3269f1f96a682bd25690fb2438adf61e1822b7f\",\"2026-10-15T11:50:10Z\",\"da5d4c90908596c2521ccaa169d6fc6709d60bb7\",\"reconcile: add legacy evidence gaps and blocker map\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Evidence gaps Box Office and MLB/soccer/weather explicit UNKNOWN; no recreation.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2180,
+      "sha": "dcce2e8dc2919beef02e445ac9b7c1f2fa97ea6f",
+      "csv_line": 424,
+      "raw": "\"dcce2e8dc2919beef02e445ac9b7c1f2fa97ea6f\",\"2026-10-15T11:50:34Z\",\"7ac9251b0d3f8277a908526f506d5ae7a3259d75\",\"research os: add economic reality contract\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Economic reality contract separates instruments/data/borrow/capacity/implementability from research worth.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2181,
+      "sha": "7abdf553067c8cd94b2400df6cc0e747e6dc04d1",
+      "csv_line": 425,
+      "raw": "\"7abdf553067c8cd94b2400df6cc0e747e6dc04d1\",\"2026-10-15T11:50:47Z\",\"dcce2e8dc2919beef02e445ac9b7c1f2fa97ea6f\",\"research os: add full-pipeline synthetic fixture\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Full pipeline synthetic margin scenario fixture, not economic effect.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2182,
+      "sha": "69369f89f6478adcfe81eb09adfec5338d364f5e",
+      "csv_line": 426,
+      "raw": "\"69369f89f6478adcfe81eb09adfec5338d364f5e\",\"2026-10-15T11:50:49Z\",\"7abdf553067c8cd94b2400df6cc0e747e6dc04d1\",\"research os: add shadow observation contract\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Shadow observation schema defines outcomes; capital authority NONE.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2183,
+      "sha": "4be25219c08189440af8c8db272c154ac3e3df65",
+      "csv_line": 427,
+      "raw": "\"4be25219c08189440af8c8db272c154ac3e3df65\",\"2026-10-15T11:51:01Z\",\"c3269f1f96a682bd25690fb2438adf61e1822b7f\",\"reconcile: add legacy migration recommendation and decision matrix\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Immutable-ledger migration recommendation repeats stale B4 killed scoped family/window; not implementation authorization.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2184,
+      "sha": "fdc09157fcfc56e5a819e8866153ef16b49e4c85",
+      "csv_line": 428,
+      "raw": "\"fdc09157fcfc56e5a819e8866153ef16b49e4c85\",\"2026-10-15T11:51:02Z\",\"69369f89f6478adcfe81eb09adfec5338d364f5e\",\"research os: add deterministic final-shape simulation\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Full pipeline simulator asserts false authority and appends deterministic trace; not actual multi-agent execution.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2185,
+      "sha": "a714941e507f58998555cadbe1052cb2797d6ece",
+      "csv_line": 429,
+      "raw": "\"a714941e507f58998555cadbe1052cb2797d6ece\",\"2026-10-15T11:51:18Z\",\"fdc09157fcfc56e5a819e8866153ef16b49e4c85\",\"ci: add research os final-shape simulation\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "CI configuration for simulator, no run verified.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2186,
+      "sha": "059829812f3a4867988b01621572a1e78ffe5373",
+      "csv_line": 430,
+      "raw": "\"059829812f3a4867988b01621572a1e78ffe5373\",\"2026-10-15T11:52:30Z\",\"4be25219c08189440af8c8db272c154ac3e3df65\",\"reconcile: finalize legacy research inventory and verdict\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Final inventory PARTIAL_WITH_EXPLICIT_GAPS, not full recovery.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2187,
+      "sha": "9c7ecdbb478c16c067b20798800aebcf266be89c",
+      "csv_line": 431,
+      "raw": "\"9c7ecdbb478c16c067b20798800aebcf266be89c\",\"2026-10-15T11:52:41Z\",\"06e84d7db884519ad4f4992cc0f72a5438935b8e\",\"research: clear AITX 8-K from prospective admission queue\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "AITX documentary exclusion, no economic payload; historical source receipt.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2189,
+      "sha": "183ad65ff260b903a16548ce37948f54d47a9ec8",
+      "csv_line": 433,
+      "raw": "\"183ad65ff260b903a16548ce37948f54d47a9ec8\",\"2026-10-15T11:53:43Z\",\"059829812f3a4867988b01621572a1e78ffe5373\",\"reconcile: final checkpoint legacy economic reconciliation\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Legacy checkpoint partial gaps; missing primary outcomes and global effective trial count UNKNOWN.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2190,
+      "sha": "8370d789099d52a27dd21c92bfed5fd8cf6f59ce",
+      "csv_line": 434,
+      "raw": "\"8370d789099d52a27dd21c92bfed5fd8cf6f59ce\",\"2026-10-15T11:54:55Z\",\"2d831f8d67e9d58348b90ca1515f89a5a681c3f8\",\"research: park Calamos 497 primary-source gate without outcome access\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Calamos 497 primary source gate PARK, no economic payload.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2192,
+      "sha": "dcf89cf826fc32170b069ed79a18f637ce94b101",
+      "csv_line": 436,
+      "raw": "\"dcf89cf826fc32170b069ed79a18f637ce94b101\",\"2026-10-15T11:55:41Z\",\"5eae823522050bfa4f16bb34c8968975faf9d576\",\"research: clear SK Telecom 6-K from prospective admission queue\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "SK Telecom 6-K documentary clearance, zero economic payload.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2194,
+      "sha": "3ac5f848779340bbb9f0083736167df36df819d6",
+      "csv_line": 438,
+      "raw": "\"3ac5f848779340bbb9f0083736167df36df819d6\",\"2026-10-15T11:56:28Z\",\"c81381976bdef7a62e704e7e26af715909790ff4\",\"research: clear FortuneX merger-amendment 8-K from SPAC redemption admission\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "FortuneX merger amendment 8-K not fresh SPAC admission, zero payload.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2196,
+      "sha": "bf35202ef251754ee9bfd8ec94dd1e91f1fcd855",
+      "csv_line": 440,
+      "raw": "\"bf35202ef251754ee9bfd8ec94dd1e91f1fcd855\",\"2026-10-15T12:05:53Z\",\"a714941e507f58998555cadbe1052cb2797d6ece\",\"research os: freeze engine adapter boundary\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Engine adapter schema synthetic_only true, required refs.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2197,
+      "sha": "99d9cc80f7c7f9f15f0f415e7b2e35287c29526f",
+      "csv_line": 441,
+      "raw": "\"99d9cc80f7c7f9f15f0f415e7b2e35287c29526f\",\"2026-10-15T12:06:05Z\",\"bf35202ef251754ee9bfd8ec94dd1e91f1fcd855\",\"research os: add common engine protocol\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Common engine protocol and required candidate fields.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2198,
+      "sha": "0ae576e0961dc46db2edef02f2d03381d72677c2",
+      "csv_line": 442,
+      "raw": "\"0ae576e0961dc46db2edef02f2d03381d72677c2\",\"2026-10-15T12:06:21Z\",\"99d9cc80f7c7f9f15f0f415e7b2e35287c29526f\",\"research os: add initial discovery engines\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Synthetic builtin mechanisms scoped, not economic discovery.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2199,
+      "sha": "bb7fc556d2876895933e0a1e1a183b53f361b846",
+      "csv_line": 443,
+      "raw": "\"bb7fc556d2876895933e0a1e1a183b53f361b846\",\"2026-10-15T12:06:34Z\",\"0ae576e0961dc46db2edef02f2d03381d72677c2\",\"research os: add validator and red team\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Validator/redteam implementation checks fields and observation auth, not independent empirical review.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2200,
+      "sha": "48c15049aa2e6a747d17cbcb998062b7c9117e37",
+      "csv_line": 444,
+      "raw": "\"48c15049aa2e6a747d17cbcb998062b7c9117e37\",\"2026-10-15T12:06:44Z\",\"bb7fc556d2876895933e0a1e1a183b53f361b846\",\"research os: add economic identity and portfolio map\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Portfolio economic identity and tag Jaccard overlap, not measured correlation.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2201,
+      "sha": "9860cd0dbab11552e0b48cde46f9af78294f000f",
+      "csv_line": 445,
+      "raw": "\"9860cd0dbab11552e0b48cde46f9af78294f000f\",\"2026-10-15T12:06:54Z\",\"48c15049aa2e6a747d17cbcb998062b7c9117e37\",\"research os: add shadow registry boundary\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Shadow registry DRAFT_ONLY, authorization false, observation not started.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2202,
+      "sha": "f5c13b73dd31d4e75e9cbeece9a43b7333008ac6",
+      "csv_line": 446,
+      "raw": "\"f5c13b73dd31d4e75e9cbeece9a43b7333008ac6\",\"2026-10-15T12:07:04Z\",\"9860cd0dbab11552e0b48cde46f9af78294f000f\",\"research os: emit native live lab worker events\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Native-shaped event generation from stages; not native worker execution.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2203,
+      "sha": "409a700930f7940c7b09d28ff547c55cee66f369",
+      "csv_line": 447,
+      "raw": "\"409a700930f7940c7b09d28ff547c55cee66f369\",\"2026-10-15T12:07:17Z\",\"f5c13b73dd31d4e75e9cbeece9a43b7333008ac6\",\"research os: compose multi-engine research pipeline\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Four-engine pipeline with synthetic_only True.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2204,
+      "sha": "ff2a4493c3499198e54ab1df2364a3f5e4367f73",
+      "csv_line": 448,
+      "raw": "\"ff2a4493c3499198e54ab1df2364a3f5e4367f73\",\"2026-10-15T12:07:25Z\",\"409a700930f7940c7b09d28ff547c55cee66f369\",\"research os: add multi-engine synthetic fixture\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Four synthetic source URI fixtures.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2205,
+      "sha": "9c2a4dbdb80cfb1ea773bab3201413865a8b07cd",
+      "csv_line": 449,
+      "raw": "\"9c2a4dbdb80cfb1ea773bab3201413865a8b07cd\",\"2026-10-15T12:07:33Z\",\"ff2a4493c3499198e54ab1df2364a3f5e4367f73\",\"research os: package engine modules\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Package initializer development/simulation only.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2206,
+      "sha": "2004b297bc41209dd885029d070b95e33f215128",
+      "csv_line": 450,
+      "raw": "\"2004b297bc41209dd885029d070b95e33f215128\",\"2026-10-15T12:07:44Z\",\"9c2a4dbdb80cfb1ea773bab3201413865a8b07cd\",\"research os: test multi-engine architecture\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Pipeline tests source asserts PASS/synthetic-only, not rerun.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2207,
+      "sha": "549f147dd3d7070c8be492f33787fe4dce551c5f",
+      "csv_line": 451,
+      "raw": "\"549f147dd3d7070c8be492f33787fe4dce551c5f\",\"2026-10-15T12:07:53Z\",\"2004b297bc41209dd885029d070b95e33f215128\",\"research os: verify live lab mapper compatibility\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Mapper check reads simulated results and asserts mapping >=14 events; not delivery.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2208,
+      "sha": "1f12633b0a4d4cfa4f5a7d400bb629cc2428385c",
+      "csv_line": 452,
+      "raw": "\"1f12633b0a4d4cfa4f5a7d400bb629cc2428385c\",\"2026-10-15T12:08:03Z\",\"549f147dd3d7070c8be492f33787fe4dce551c5f\",\"ci: add multi-engine research os validation\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Multi-engine CI configuration, not run evidence.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2209,
+      "sha": "9e12d4d935f3734c99d9cd817a58f80f9c4c2b47",
+      "csv_line": 453,
+      "raw": "\"9e12d4d935f3734c99d9cd817a58f80f9c4c2b47\",\"2026-10-15T12:08:11Z\",\"e7b9add14d84c697ceb99598b95d3e48fd4efb6a\",\"research: clear Pharming 6-K from prospective queue\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Pharming clinical 6-K INELIGIBLE_DOCUMENT across A-E/CEF; historical receipt zero economic payload; Calamos remains earlier blocker.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2210,
+      "sha": "cae73077f01ac931170833cecc7bde2eea08fabb",
+      "csv_line": 454,
+      "raw": "\"cae73077f01ac931170833cecc7bde2eea08fabb\",\"2026-10-15T12:08:27Z\",\"9e12d4d935f3734c99d9cd817a58f80f9c4c2b47\",\"research: clear Verastem 8-K from prospective queue\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Verastem CEO/clinical 8-K INELIGIBLE_DOCUMENT, zero economic payload; earlier blockers unchanged.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2212,
+      "sha": "1718f378baf93275ccc52ac8d8e91b22023349e8",
+      "csv_line": 456,
+      "raw": "\"1718f378baf93275ccc52ac8d8e91b22023349e8\",\"2026-10-15T12:08:33Z\",\"1f12633b0a4d4cfa4f5a7d400bb629cc2428385c\",\"research os: add cross-engine examination\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Cross-engine shared tags produce challenge-only questions; no hypothesis mutation/creation.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2213,
+      "sha": "ae241202b2da8e74dcc596b06a9fafc973d6b316",
+      "csv_line": 457,
+      "raw": "\"ae241202b2da8e74dcc596b06a9fafc973d6b316\",\"2026-10-15T12:08:41Z\",\"1718f378baf93275ccc52ac8d8e91b22023349e8\",\"research os: add learning telemetry\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Learning telemetry counts candidate outputs and resolved validations, effective trials UNKNOWN; costs/time not measured in synthetic build.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2214,
+      "sha": "fd6396e86f2ca48ea2d7afc297468573b5e16565",
+      "csv_line": 458,
+      "raw": "\"fd6396e86f2ca48ea2d7afc297468573b5e16565\",\"2026-10-15T12:08:44Z\",\"13a02b06c69676639676ff670631b4d7fad8cca2\",\"research: clear Transocean merger proxy from prospective queue\",\"project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Transocean merger proxy fractional cash not reverse split; documentary exclusion, zero payload, no merger-arb verdict.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2215,
+      "sha": "0a2d651c8407dde7ab3be83e2bfcd30f9665c0ed",
+      "csv_line": 459,
+      "raw": "\"0a2d651c8407dde7ab3be83e2bfcd30f9665c0ed\",\"2026-10-15T12:08:49Z\",\"ae241202b2da8e74dcc596b06a9fafc973d6b316\",\"research os: add decay monitor guard\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Decay monitor returns inactive zero observations absent authority/start; raises if both true in dev build.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2219,
+      "sha": "390607ace4f4ec2f833227d31fed38266f234a53",
+      "csv_line": 463,
+      "raw": "\"390607ace4f4ec2f833227d31fed38266f234a53\",\"2026-10-15T12:10:22Z\",\"0a2d651c8407dde7ab3be83e2bfcd30f9665c0ed\",\"research os: pin reconciled legacy corpus\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Pins legacy source commit 183ad65ff260b903a16548ce37948f54d47a9ec8 and blob ba9b165aaf96956776672df51233bb9bf1e6cbc9.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    },
+    {
+      "ordinal": 2220,
+      "sha": "fa0486291ca13821a667250f8a5ac2a02abc6713",
+      "csv_line": 464,
+      "raw": "\"fa0486291ca13821a667250f8a5ac2a02abc6713\",\"2026-10-15T12:10:37Z\",\"390607ace4f4ec2f833227d31fed38266f234a53\",\"research os: add pinned legacy anti-restart gate\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\"",
+      "interpretation": "Legacy anti-restart gate exact-ID duplicate block and lexical overlap review, distinct from economic falsification.",
+      "economic_result": "NOT_NEWLY_DEMONSTRATED",
+      "evidence": "historical commit patch inspected; bounded interpretation"
+    }
+  ],
+  "totals": {
+    "individual": 2098,
+    "disjoint_dispositions": 4449,
+    "frozen_total": 6804,
+    "remaining": 2355
+  },
+  "next": {
+    "ordinal": 2221,
+    "sha": "0c159b644e2cc50f5986f53184b90b4f21d800cd",
+    "csv_line": 465,
+    "raw": "\"0c159b644e2cc50f5986f53184b90b4f21d800cd\",\"2026-10-15T12:10:59Z\",\"fa0486291ca13821a667250f8a5ac2a02abc6713\",\"research os: integrate legacy gate, cross-exam, telemetry and decay\",\"code project\",\"UNREVIEWED_BY_DEFAULT\",\"UNKNOWN\""
+  },
+  "blocker": "Next commit 2221 previously returned 422 via connector; exact object previously acquired locally; Mac timeout. Do not equate inaccessible diff to missing acquisition.",
+  "material_finding": {
+    "status": "DOCUMENTARY_AND_STATIC_CODE_CONTRADICTION; RUNTIME_IMPACT_UNKNOWN",
+    "historical_correction": "c4aa45988722ccf576ee83337c1aaec30ac73d6b",
+    "legacy_source": "183ad65ff260b903a16548ce37948f54d47a9ec8",
+    "code_head": "8a7ee84a8e74f23f269e0a1a3d22f785f68fb415",
+    "blobs": {
+      "imported_ledger": "ba9b165aaf96956776672df51233bb9bf1e6cbc9",
+      "manifest": "50e4e9088b9ce68336cf2ca34fd02882af44ea5e",
+      "legacy": "c196f65181ac94434f9017be9d5607e1a3289b09",
+      "normalizer": "4f4e862cdfd6c6331f4947b663f391f9fad74e95",
+      "feedback": "67f9f48824a5427e7fbd5949a20bb844de047991",
+      "intelligence": "57f6bd926cd1dc5c527276dbb6f554ff31e2533d",
+      "planner": "c4bc3a0de18df1922a0aac721a0404a71120760a"
+    },
+    "observation": "B4 raw record still FAMILY_REJECTED/KILL despite Oct 8 INCONCLUSIVE_UNDERPOWERED family correction. Static normalizer maps FAMILY_REJECTED to NEGATIVE/KNOWN_NEGATIVE/NEGATIVE_SCOPE_ONLY. Qualified same-family negative may route NO_BUILD. Counterexample: raw B4 lacks payer, constrained_actor, timing_clock, economic_exposure; current same-family rule rejects unknown core dimensions, so raw record alone cannot prove wrongful suppression of a different candidate. Exact ID duplicate prevention remains legitimate. No runtime test performed.",
+    "decision": "Preserve original ledger and spent window; if repair authorized use explicit supersession through existing scientific memory law, no new architecture, no reopening spent B4. No code change in this audit."
+  }
+}
