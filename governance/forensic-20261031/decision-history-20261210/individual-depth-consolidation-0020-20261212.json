@@ -1,0 +1,4752 @@
+{
+  "schema": "quant-trade-history-bounded-interpretation-v1",
+  "role": "PRINCIPAL",
+  "source_project_head": "94abfc84c94d3dd28e38bbb0fbe2a03f394dae15",
+  "previous_receipt_blob": "c92b58bdaea69b9a23be01defb9d6837e4ea4851",
+  "range": [
+    3484,
+    3644
+  ],
+  "excluded": [
+    {
+      "ordinal": 3496,
+      "sha": "b0ddf189eb81bba296caa092d9ef53ee1b1baaec",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3507,
+      "sha": "7d50a63caf21c93fe5ecc57881e70d569e3cd68c",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3515,
+      "sha": "15d7e89567558e533a765f35abe956cd08cf8f8e",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3522,
+      "sha": "18f10181dfbb16e68e404b00c5f2fec05e66ffa0",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3525,
+      "sha": "1c652b01ea821d9e99248f8971147e3adc9d3c56",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3530,
+      "sha": "8d11df02575b03b1c200ffd91b34b7380ad445e8",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3535,
+      "sha": "504386df8bc342737320f1c89d2950ca8e5757be",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3546,
+      "sha": "dbec82751e51888ccdedd544cee9c33f8a344260",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3567,
+      "sha": "2b4b9a95ff94f215c24997e8440be1641e7d43aa",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3573,
+      "sha": "a223f1f9950d770a6f1e066dd2c476a5ba624ec6",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3580,
+      "sha": "361084c98175e1c2252553fce6224106db810d07",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3598,
+      "sha": "f455cf5157ad66aa658bad89568684588821bb6e",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3613,
+      "sha": "5043d8c9161fe6522c3e8fd7fd49a12d9e74317b",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3627,
+      "sha": "744939cd24436a0642471ccb48d5f409f90a2d04",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3628,
+      "sha": "c8b50869afeef20e66972285a8f9b912940e3497",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3629,
+      "sha": "f406e4f9ebd42577fd93fab3f5e106d3dc7ce7f8",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3630,
+      "sha": "65062378c582ac90220a7572839cbb51bf54eae0",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3631,
+      "sha": "4bf9fb5b5e99d3fe8429c4de5738da3b4ae2a917",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3632,
+      "sha": "7b32113211f91f91bec2191a42846f0f6ae87c1c",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    },
+    {
+      "ordinal": 3641,
+      "sha": "dca0a6189582fd3eebececcce2aa90f03da07359",
+      "basis": "déjà déterministe; aucune nouvelle disposition"
+    }
+  ],
+  "rows": [
+    {
+      "ordinal": 3484,
+      "sha": "3fca202bb73464bd1327adbcfb3325f35395dde7",
+      "parents": [
+        "cf593275e41d21435ac308a144570e1451148815"
+      ],
+      "line": 684,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP001 admet lanes sur base CP079 et préserve autorité et UNKNOWN.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/CONVERGENCE_CP079_W2_CP_001_20261021.md",
+            "431b8174d0e3d26f0a88e223040cb2275325c484"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3485,
+      "sha": "d76fdefb3b54c0cd498590392bcdb20bb75605e5",
+      "parents": [
+        "2d86bca4ce9b72af3eaeecfdb16324e1afd5f10b"
+      ],
+      "line": 685,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajout du marqueur temporaire .convergence-factory-placeholder, aucune fonction.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/.convergence-factory-placeholder",
+            "51b7cb51b8411d5c9d2d15c65401298b38e5ea0a"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3486,
+      "sha": "5c101f48846ce72faa8d017ab7a1257c57f05c80",
+      "parents": [
+        "3fca202bb73464bd1327adbcfb3325f35395dde7"
+      ],
+      "line": 686,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Port mémoire scientifique sur CP079, maintien distinctions épistémiques.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/archaeology.py",
+            "5d94d184bbed28fc7e11e5b0f928aab2884183e2"
+          ],
+          [
+            "research/research_os/contracts/scientific-memory.schema.json",
+            "edf5cd879703d5fca8f61aa86a2e364064ab5fdb"
+          ],
+          [
+            "research/research_os/legacy.py",
+            "1048319236e366a996f7ac63f874d825b6756d1c"
+          ],
+          [
+            "research/research_os/legacy.py [first-parent]",
+            "a237d9a5de15b4ec9637c9cba815e192db34b435"
+          ],
+          [
+            "research/research_os/legacy/archaeology_source_catalog.json",
+            "5330f9f9874a0263fe524bd5d7db3704091bbc33"
+          ],
+          [
+            "research/research_os/memory_archaeology_bridge.py",
+            "9eef2b6a9dbdbfa7868612bbfd66aa7cf7c60b6b"
+          ],
+          [
+            "research/research_os/scientific_memory.py",
+            "4f4e862cdfd6c6331f4947b663f391f9fad74e95"
+          ],
+          [
+            "research/research_os/tests/contract-smoke.test.mjs",
+            "f653984be8327a3c442ca09766f56b12ee1ad05a"
+          ],
+          [
+            "research/research_os/tests/contract-smoke.test.mjs [first-parent]",
+            "bc813f51367152f44f8a7102724b8c5f76bd501b"
+          ],
+          [
+            "research/research_os/tests/test_archaeology.py",
+            "360156769afb8eb140739c8a12f405592e2309df"
+          ],
+          [
+            "research/research_os/tests/test_legacy_scientific_memory.py",
+            "b4d675dc379db705a0cebfd471c7bdc6a05fcbfe"
+          ],
+          [
+            "research/research_os/tests/test_memory_archaeology_bridge.py",
+            "9c5222be26c56d48090b3c1e1beee73694c1c4b4"
+          ],
+          [
+            "research/research_os/tests/test_scientific_memory.py",
+            "e7431d55911c6f34c9ddd9cb9d0435b06172f592"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3487,
+      "sha": "cd9e7ec357689baf6002cba24913afc9e9855903",
+      "parents": [
+        "d76fdefb3b54c0cd498590392bcdb20bb75605e5"
+      ],
+      "line": 687,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Suppression du marqueur introduit en 3485.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/.convergence-factory-placeholder [first-parent]",
+            "51b7cb51b8411d5c9d2d15c65401298b38e5ea0a"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3488,
+      "sha": "2911c5f74edcf4244a9878f07d855ecc283b2e93",
+      "parents": [
+        "cd9e7ec357689baf6002cba24913afc9e9855903"
+      ],
+      "line": 688,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Lie lineage accounting enrichi au candidat gelé, mismatch BLOCK.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/validation_v2.py",
+            "fd018cc82db8aa545e7b01769beca40822417d8c"
+          ],
+          [
+            "research/research_os/expansion/validation_v2.py [first-parent]",
+            "dffadf71f2188f05bf2bcac829967c4faf610110"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3489,
+      "sha": "017b6e43d2944a4091748065362106e5ad402837",
+      "parents": [
+        "2911c5f74edcf4244a9878f07d855ecc283b2e93"
+      ],
+      "line": 689,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests drift accounting et compatibilité legacy sans lineage.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_trial_accounting_identity_binding.py",
+            "4acf2cfa3bd307b11b23f5a598c487d016a17eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3490,
+      "sha": "5b90a8a57df621e27526a297dbf63016ff7bec06",
+      "parents": [
+        "be16ea5d89846f465d3220b06df5a1622436f87b"
+      ],
+      "line": 690,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP081 préserve portée documentaire dans projections portefeuille, corrige CP080.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/oracle-v2-core.yml",
+            "8eca787fbaaef6e4b2a44281f2c950fc4849931e"
+          ],
+          [
+            ".github/workflows/oracle-v2-core.yml [first-parent]",
+            "c35a5c24bfc1ecfcde02aa5ba1f577f3d8cad1e3"
+          ],
+          [
+            "STATE.md",
+            "836f21bdfbecb0cf2b06b2fa6d8f320ab1252407"
+          ],
+          [
+            "STATE.md [first-parent]",
+            "107bc582f8f7a0f3752fae66767a0fec5645ec9b"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_081_DOCUMENTARY_PORTFOLIO_SCOPE_20261021.md",
+            "d00936d08389f85e80a34a572dc813c3baa961dc"
+          ],
+          [
+            "research/research_os/expansion/portfolio_v2.py",
+            "d8a54f6c267c3390cb4f2864d4620265ba9b4a32"
+          ],
+          [
+            "research/research_os/expansion/portfolio_v2.py [first-parent]",
+            "06c5009022abeb11fe767c89d13d191867426a92"
+          ],
+          [
+            "tests/test_research_os_documentary_portfolio_scope.py",
+            "f1427f230430f659e881d1e4c785435393057feb"
+          ],
+          [
+            "tests/test_research_os_structural_unknown_evidence.py",
+            "2311705552a27c8c3b2537f2207f2d595be94924"
+          ],
+          [
+            "tests/test_research_os_structural_unknown_evidence.py [first-parent]",
+            "25cd43a61c3f15899a5b694360764ce26bfe1f31"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3491,
+      "sha": "69ec5f92c85a88477248615e4199d697cf3229c1",
+      "parents": [
+        "017b6e43d2944a4091748065362106e5ad402837"
+      ],
+      "line": 691,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retire ancien emplacement test trial identity, blob exact.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_trial_accounting_identity_binding.py [first-parent]",
+            "4acf2cfa3bd307b11b23f5a598c487d016a17eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3492,
+      "sha": "ddc6cea5715b544f47faa9524d1888b9c4577e33",
+      "parents": [
+        "69ec5f92c85a88477248615e4199d697cf3229c1"
+      ],
+      "line": 692,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute test lineage dans suite CI.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_trial_accounting_identity_binding.py",
+            "4acf2cfa3bd307b11b23f5a598c487d016a17eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3493,
+      "sha": "3804833e46b448c4f9c3f41c7a89cdd0f5a7f66c",
+      "parents": [
+        "ddc6cea5715b544f47faa9524d1888b9c4577e33"
+      ],
+      "line": 693,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ancienne convergence CP069 limitée au diagnostic, identité accounting legacy insuffisante.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/CP069_HISTORICAL_DIAGNOSTIC_CONVERGENCE_20261021.md",
+            "0c3c16d3ded7090481660fbbcd4e9555adf461f9"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3494,
+      "sha": "36848796973625c4d8d14bad17a1198c71cb21b0",
+      "parents": [
+        "5c101f48846ce72faa8d017ab7a1257c57f05c80"
+      ],
+      "line": 694,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP002 rapporte qualification port mémoire CP079, UNKNOWN non imputé.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/CONVERGENCE_CP079_W2_CP_002_MEMORY_20261021.md",
+            "f8ed9c2af54b3ca007f7151de6042e72e6f37ced"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3495,
+      "sha": "6e99ce39a70ac835347317439947dd5add50aa6d",
+      "parents": [
+        "36848796973625c4d8d14bad17a1198c71cb21b0"
+      ],
+      "line": 695,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Port W1 data evidence/PIT et suite focalisée sur CP079.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "b5a7f865bb0442a1dd46ad9ce8094f093f469776"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "0b1aaed2938cfd8f51d9e3764a7e8a1723098837"
+          ],
+          [
+            "research/research_os/tests/test_w1_data_evidence_ingest.py",
+            "df4bfbd175c705b355c1581ee5d08d8a6d7cdbc5"
+          ],
+          [
+            "research/research_os/tests/test_w1_data_pit_strict.py",
+            "8b8b39b6d2d5edd81b7a17f46cc026c19f7c531d"
+          ],
+          [
+            "schemas/dataset_record.schema.json",
+            "970d6c7bedd929c7892b7f518e4571c3cb7cc4e9"
+          ],
+          [
+            "schemas/dataset_record.schema.json [first-parent]",
+            "fe33a0909a32dd295c8b8b18327cc4779931c589"
+          ],
+          [
+            "src/quant/dataplane/adapters.py",
+            "a4ace01258e252c024aabbb8b0f64764a559559c"
+          ],
+          [
+            "src/quant/dataplane/adapters.py [first-parent]",
+            "01e4593bb0e9fd0155f9586df050ca929ed7ebd6"
+          ],
+          [
+            "src/quant/dataplane/identity.py",
+            "8200dcb947df424c6936f2baae79cd5c1f40aa75"
+          ],
+          [
+            "src/quant/dataplane/identity.py [first-parent]",
+            "8566e8f990d6e01a0d797f27e1d44efb9161a084"
+          ],
+          [
+            "src/quant/dataplane/ingest.py",
+            "e131bf8f05066143a12c7d27b54f274cda6c6656"
+          ],
+          [
+            "src/quant/dataplane/ingest.py [first-parent]",
+            "d755c01df7d53833a4aac56cb2844a8d7d6a87fc"
+          ],
+          [
+            "src/quant/dataplane/registry.py",
+            "3b42a9de9c1c40882f045d69c1f9a8e93ebe9083"
+          ],
+          [
+            "src/quant/dataplane/registry.py [first-parent]",
+            "8dd88540191c822c0ada640e5144d76cbdf6dd1b"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3497,
+      "sha": "b46265bb7767aeaac34a4f256040060f863b5863",
+      "parents": [
+        "3804833e46b448c4f9c3f41c7a89cdd0f5a7f66c"
+      ],
+      "line": 697,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute marqueur temporaire trial-binding CI.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/.trial-binding-ci-repair-marker",
+            "6972b3fc25b200931bcb347526cb1722c043ca2c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3498,
+      "sha": "278a58012ec28ad1041547cf42ed877f5284c1c8",
+      "parents": [
+        "b46265bb7767aeaac34a4f256040060f863b5863"
+      ],
+      "line": 698,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Relocalise preuve trial binding.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_convergence_trial_accounting_identity_binding.py",
+            "4acf2cfa3bd307b11b23f5a598c487d016a17eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3499,
+      "sha": "8a169ed42e94317cebd0485e86c3c4a4a86bc747",
+      "parents": [
+        "278a58012ec28ad1041547cf42ed877f5284c1c8"
+      ],
+      "line": 699,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI invoque test ciblé hors inventaire V1.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "a1282e2753e54c3b8866935153c54832c9e3397d"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "b5a7f865bb0442a1dd46ad9ce8094f093f469776"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3500,
+      "sha": "92584c5607a715239905a909774e65fab2ea3f7b",
+      "parents": [
+        "8a169ed42e94317cebd0485e86c3c4a4a86bc747"
+      ],
+      "line": 700,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retire ancien test root pour inventaire stable.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_trial_accounting_identity_binding.py [first-parent]",
+            "4acf2cfa3bd307b11b23f5a598c487d016a17eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3501,
+      "sha": "9e86117284e76bfb9520d4b62c8d24eb49dfd422",
+      "parents": [
+        "92584c5607a715239905a909774e65fab2ea3f7b"
+      ],
+      "line": 701,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Supprime marqueur trial-binding de 3497.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/.trial-binding-ci-repair-marker [first-parent]",
+            "6972b3fc25b200931bcb347526cb1722c043ca2c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3502,
+      "sha": "2dcc193af70e914e0154010074531060c764c89e",
+      "parents": [
+        "9e86117284e76bfb9520d4b62c8d24eb49dfd422"
+      ],
+      "line": 702,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Aligne diagnostic et référence de preuve CI ciblée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/CP069_HISTORICAL_DIAGNOSTIC_CONVERGENCE_20261021.md",
+            "ea9b51f0912281f498706fdef258c5bc7dd39f86"
+          ],
+          [
+            "handoff/CP069_HISTORICAL_DIAGNOSTIC_CONVERGENCE_20261021.md [first-parent]",
+            "0c3c16d3ded7090481660fbbcd4e9555adf461f9"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3503,
+      "sha": "3348508aff8305bc5806b54a71763270dd07e9e4",
+      "parents": [
+        "6e99ce39a70ac835347317439947dd5add50aa6d"
+      ],
+      "line": 703,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP003 rapporte qualification Data Evidence/PIT, échec historique inventaire CP069.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/CONVERGENCE_CP079_W2_CP_003_DATA_20261021.md",
+            "13647e70f3e49c4aa34e78266381d124c3ffbf2d"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3504,
+      "sha": "515ca10249a78dc714725d8f26172382939a7446",
+      "parents": [
+        "2dcc193af70e914e0154010074531060c764c89e"
+      ],
+      "line": 704,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute marqueur .factory-object-staging-not-used sans capacité.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/.factory-object-staging-not-used",
+            "b3a425249b207819e63bf9a2716fd16f63b0f7b7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3505,
+      "sha": "a71317bd81a498d4db6c72f7b3ba3a7827d031ba",
+      "parents": [
+        "5b90a8a57df621e27526a297dbf63016ff7bec06"
+      ],
+      "line": 705,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP082 rapporte qualification exacte et portée UNKNOWN, suites chevauchantes.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_082_CP081_EXACT_SOURCE_QUALIFICATION_20261021.json",
+            "5253e5902fed58cc375e70761181f0d1fc894e96"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_082_DOCUMENTARY_SCOPE_REASSESSMENT_20261021.md",
+            "4dd4ea00603dc5482e405a462957aa49aad987ae"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3506,
+      "sha": "1760ffea2955d65199ff4dd9d5093490f9384438",
+      "parents": [
+        "515ca10249a78dc714725d8f26172382939a7446"
+      ],
+      "line": 706,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Supprime marqueur ajouté en 3504.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/.factory-object-staging-not-used [first-parent]",
+            "b3a425249b207819e63bf9a2716fd16f63b0f7b7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3508,
+      "sha": "ac50b0c357113c63c3aab375f9016d9bcc732bcc",
+      "parents": [
+        "1760ffea2955d65199ff4dd9d5093490f9384438"
+      ],
+      "line": 708,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Adapte W1 Factory sur rail CP069 diagnostic, schéma et suite focalisée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "40bc8783b0309d74b0a4bd4b1d9177248c58c160"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "a1282e2753e54c3b8866935153c54832c9e3397d"
+          ],
+          [
+            "research/research_os/contracts/experiment-infrastructure.schema.json",
+            "28a65b1883e381b9bac7bbfdd2e57b4b5cbc2687"
+          ],
+          [
+            "research/research_os/expansion/_economic_test_readiness_cp069.py",
+            "505214f7c78c6d311c1fc11f1c13a05bbdb81af1"
+          ],
+          [
+            "research/research_os/expansion/_economic_test_readiness_factory.py",
+            "f514c5dfa835e3310c1bd53776952a77c122f084"
+          ],
+          [
+            "research/research_os/expansion/_validation_readiness_cp069.py",
+            "124cf80bf272cdcd2f09e6879782f03058d647a5"
+          ],
+          [
+            "research/research_os/expansion/_validation_readiness_factory.py",
+            "7a1cb31518f8026e60fe961303754e7576793a6b"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py",
+            "314265f38445e4ff477389b68b1b7c7357c616a3"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py [first-parent]",
+            "505214f7c78c6d311c1fc11f1c13a05bbdb81af1"
+          ],
+          [
+            "research/research_os/expansion/experiment_geometry.py",
+            "071606505c69cfee80aa0b6e234f3451a3a6ae98"
+          ],
+          [
+            "research/research_os/expansion/experiment_infrastructure.py",
+            "b224a4be2c356d66ed8385992f8fd4bb64c11fcf"
+          ],
+          [
+            "research/research_os/expansion/experiment_outcome_firewall.py",
+            "c62eaf8cf2250ce578e9e37479b48161b3ad934b"
+          ],
+          [
+            "research/research_os/expansion/experiment_power.py",
+            "d55217c747ab694bdf50c34cd3cf6f01bcee50ac"
+          ],
+          [
+            "research/research_os/expansion/experiment_registry.py",
+            "542d1d53d226d7ec7510453a11e95d68a791ca7e"
+          ],
+          [
+            "research/research_os/expansion/experiment_runner.py",
+            "04688b39b5aed52b88748160854b203c1e8428ac"
+          ],
+          [
+            "research/research_os/expansion/experiment_runner.py [first-parent]",
+            "a6669bdd005715b7eee833bc10e3fab5374d649d"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py",
+            "dbab982958db6ac49f1be56e7ac5bfbe4688e3df"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py [first-parent]",
+            "124cf80bf272cdcd2f09e6879782f03058d647a5"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_economic_integration.py",
+            "3f0d420a13ea1b80cb5504426d1b45eaf647e856"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_experiment_bridge.py",
+            "5b5eeb78497d1738ca0d13585a431bcced74862d"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_experiment_infrastructure.py",
+            "faf61c5d3d78683077c81e14fd2ae73275f70fc1"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_firewall_hardening.py",
+            "b4d2d80dd660196b3f6ff0790dc5a8489a30b2c8"
+          ],
+          [
+            "src/quant/factory/experiments.py",
+            "c85275a957fefd15b58c2283ce954ef45e403802"
+          ],
+          [
+            "src/quant/factory/geometry.py",
+            "b7190cb22d2332b393537269356241eacb65cad4"
+          ],
+          [
+            "src/quant/factory/outcome_firewall.py",
+            "5ab3dc3d2a299f28c6ea205769b1efe9c1273c6c"
+          ],
+          [
+            "src/quant/factory/power.py",
+            "72f1d54c6d657cf4f2afc80af4187a8d8efc2070"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3509,
+      "sha": "1467336cd062ffb4759f8822b027083216cd3142",
+      "parents": [
+        "3348508aff8305bc5806b54a71763270dd07e9e4"
+      ],
+      "line": 709,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Prépare primitives Factory sur CP079, construction.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/W1_FACTORY_FINAL_20261021.md",
+            "9c38caa021de5654275f701c47e24ebe77fc78aa"
+          ],
+          [
+            "research/research_os/contracts/experiment-infrastructure.schema.json",
+            "28a65b1883e381b9bac7bbfdd2e57b4b5cbc2687"
+          ],
+          [
+            "research/research_os/expansion/experiment_geometry.py",
+            "071606505c69cfee80aa0b6e234f3451a3a6ae98"
+          ],
+          [
+            "research/research_os/expansion/experiment_infrastructure.py",
+            "b224a4be2c356d66ed8385992f8fd4bb64c11fcf"
+          ],
+          [
+            "research/research_os/expansion/experiment_outcome_firewall.py",
+            "c62eaf8cf2250ce578e9e37479b48161b3ad934b"
+          ],
+          [
+            "research/research_os/expansion/experiment_power.py",
+            "d55217c747ab694bdf50c34cd3cf6f01bcee50ac"
+          ],
+          [
+            "research/research_os/expansion/experiment_registry.py",
+            "542d1d53d226d7ec7510453a11e95d68a791ca7e"
+          ],
+          [
+            "research/research_os/expansion/experiment_runner.py",
+            "04688b39b5aed52b88748160854b203c1e8428ac"
+          ],
+          [
+            "research/research_os/expansion/experiment_runner.py [first-parent]",
+            "a6669bdd005715b7eee833bc10e3fab5374d649d"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_economic_integration.py",
+            "3f0d420a13ea1b80cb5504426d1b45eaf647e856"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_experiment_bridge.py",
+            "5b5eeb78497d1738ca0d13585a431bcced74862d"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_experiment_infrastructure.py",
+            "faf61c5d3d78683077c81e14fd2ae73275f70fc1"
+          ],
+          [
+            "research/research_os/tests/test_w1_factory_firewall_hardening.py",
+            "b4d2d80dd660196b3f6ff0790dc5a8489a30b2c8"
+          ],
+          [
+            "src/quant/factory/experiments.py",
+            "c85275a957fefd15b58c2283ce954ef45e403802"
+          ],
+          [
+            "src/quant/factory/geometry.py",
+            "b7190cb22d2332b393537269356241eacb65cad4"
+          ],
+          [
+            "src/quant/factory/outcome_firewall.py",
+            "5ab3dc3d2a299f28c6ea205769b1efe9c1273c6c"
+          ],
+          [
+            "src/quant/factory/power.py",
+            "72f1d54c6d657cf4f2afc80af4187a8d8efc2070"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3510,
+      "sha": "465901e3f0051198201877867cdde29480051af5",
+      "parents": [
+        "1467336cd062ffb4759f8822b027083216cd3142"
+      ],
+      "line": 710,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Compose Factory avec readiness existante, accounting UNKNOWN préservé.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py",
+            "90cbe89aecba477470f8472442cee5daceecc10d"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py [first-parent]",
+            "505214f7c78c6d311c1fc11f1c13a05bbdb81af1"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3511,
+      "sha": "aae2e15c3437a82a525d520b6b99af1cede90108",
+      "parents": [
+        "a71317bd81a498d4db6c72f7b3ba3a7827d031ba"
+      ],
+      "line": 711,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP083 documente perte de déclaration gelée dans portfolio, horizon/hash/identité.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_083_FROZEN_EXPRESSION_PORTFOLIO_AUDIT_20261021.md",
+            "b65350ce60955bf41fb7f5464e20286b11cda485"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3512,
+      "sha": "710f9c269e18b38e0f9d9f4a1f2c73959effa26f",
+      "parents": [
+        "465901e3f0051198201877867cdde29480051af5"
+      ],
+      "line": 712,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Compose membrane CP079 et Factory.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/validation_readiness.py",
+            "1e61e2009792f48b7491e36235b053a1012daa4f"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py [first-parent]",
+            "1ab3eb59fe5caac5c85682a647950a4e1ba15a64"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3513,
+      "sha": "13c659ff5514ba2590b4df349cf660d06acb9fec",
+      "parents": [
+        "710f9c269e18b38e0f9d9f4a1f2c73959effa26f"
+      ],
+      "line": 713,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Lie trial lineage et qualification cumulative, workflow.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "59a3ecc65ef44ea75cbb264bbfdc6cc111477ff8"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "b5a7f865bb0442a1dd46ad9ce8094f093f469776"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py",
+            "52117ded49ed725d39fea5fb3aaec572125324ac"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py [first-parent]",
+            "1e61e2009792f48b7491e36235b053a1012daa4f"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3514,
+      "sha": "82c5e9711fb5613f83f7a49edda678b81ff187af",
+      "parents": [
+        "13c659ff5514ba2590b4df349cf660d06acb9fec"
+      ],
+      "line": 714,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute tests synthétiques du Validator composé.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_economic_readiness_validation.py",
+            "e888550dc29303e393c3128def24075b68dce718"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_validation.py [first-parent]",
+            "1c0e851df33731b0c4dc88de71af9b90f3762ce3"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3516,
+      "sha": "e2527237336290bddeb508902abda3596499ea14",
+      "parents": [
+        "aae2e15c3437a82a525d520b6b99af1cede90108"
+      ],
+      "line": 716,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP084 préserve déclarations gelées dans portfolio, réparation CP083.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/oracle-v2-core.yml",
+            "9128fe01e2378a319b6764f9ea8ca60f3b09c8c4"
+          ],
+          [
+            ".github/workflows/oracle-v2-core.yml [first-parent]",
+            "8eca787fbaaef6e4b2a44281f2c950fc4849931e"
+          ],
+          [
+            "STATE.md",
+            "7c28233d3bba8d8b0e30871e4a3abe3d8b4c4b35"
+          ],
+          [
+            "STATE.md [first-parent]",
+            "836f21bdfbecb0cf2b06b2fa6d8f320ab1252407"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_084_FROZEN_PORTFOLIO_DECLARATIONS_20261021.md",
+            "d4b3529e1b7351190ab8bbd936ed3056a6a4d8f5"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py",
+            "92d2e22b546cee7773e340baef31fe217dd0009f"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py [first-parent]",
+            "505214f7c78c6d311c1fc11f1c13a05bbdb81af1"
+          ],
+          [
+            "research/research_os/expansion/final_shape.py",
+            "7bd901a42b31a24cfd5e9808539a649df1650ceb"
+          ],
+          [
+            "research/research_os/expansion/final_shape.py [first-parent]",
+            "ed55c528f99d0e13ed326784f8611c31ddfd9998"
+          ],
+          [
+            "research/research_os/expansion/portfolio_v2.py",
+            "a85eb1788ec6bae27f59b722013f34987957ca66"
+          ],
+          [
+            "research/research_os/expansion/portfolio_v2.py [first-parent]",
+            "d8a54f6c267c3390cb4f2864d4620265ba9b4a32"
+          ],
+          [
+            "tests/test_research_os_frozen_portfolio_declarations.py",
+            "e72c3dcaa19158a0d66b7a511e11a4ba87036cfc"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3517,
+      "sha": "7043f6fe7dbfce6a24e368195fb14b96c3e36801",
+      "parents": [
+        "82c5e9711fb5613f83f7a49edda678b81ff187af"
+      ],
+      "line": 717,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Maintient compatibilité readiness directe et vérifie attestation fournie; 3524 durcit.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/validation_readiness.py",
+            "4bb19dbfc4f4d80e367343bd040a146a128b88e2"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py [first-parent]",
+            "52117ded49ed725d39fea5fb3aaec572125324ac"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3518,
+      "sha": "0bed6cde4ea20b4640754c19b3a8460f25029586",
+      "parents": [
+        "7043f6fe7dbfce6a24e368195fb14b96c3e36801"
+      ],
+      "line": 718,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Helper fixture rebind Factory, aucun changement de preuve réelle.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/factory_infrastructure_fixture.py",
+            "669ded49eb7b67e585521b60e524c5d118e90d89"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3519,
+      "sha": "716b411de3af3dd72974deba53c71ecd77420348",
+      "parents": [
+        "0bed6cde4ea20b4640754c19b3a8460f25029586"
+      ],
+      "line": 719,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réatteste fixtures frozen input pour isoler contrôle visé.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_research_os_frozen_readiness_inputs.py",
+            "bdbf46d49b621ca8091e2b2378cab21e9acd3c89"
+          ],
+          [
+            "tests/test_research_os_frozen_readiness_inputs.py [first-parent]",
+            "cb8d5a478cc51504a8896a9ddf57736796ba5e04"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3520,
+      "sha": "2b318db4395447a7c9ecf6d528f23aeaa3c953d1",
+      "parents": [
+        "716b411de3af3dd72974deba53c71ecd77420348"
+      ],
+      "line": 720,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réatteste fixtures déclarations.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_research_os_readiness_declarations.py",
+            "028f89241a099bbded83d14f57c0c3611be32944"
+          ],
+          [
+            "tests/test_research_os_readiness_declarations.py [first-parent]",
+            "43e7cfb13df717158218c0e589283e30b9d66103"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3521,
+      "sha": "9081253f3755586775a817c6ea907977ff1b5061",
+      "parents": [
+        "2b318db4395447a7c9ecf6d528f23aeaa3c953d1"
+      ],
+      "line": 721,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Réatteste fixtures provenance.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_research_os_readiness_provenance_admission.py",
+            "c38789c21cb07665e6d2478e1694f9bbeeda60e5"
+          ],
+          [
+            "tests/test_research_os_readiness_provenance_admission.py [first-parent]",
+            "9684e07411f3e7c76e56fa6f0d6c7d0709105f30"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3523,
+      "sha": "01c2e520fa4116645870f96acf6770ea83f1881c",
+      "parents": [
+        "e2527237336290bddeb508902abda3596499ea14"
+      ],
+      "line": 723,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP085 rapporte qualification et limite couverture North Star; pas nouvelle capture.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_085_CP084_EXACT_SOURCE_QUALIFICATION_20261021.json",
+            "a88a7632947be7a01c82bced63a914b84ed0384c"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_085_NORTH_STAR_SOURCE_COVERAGE_20261021.json",
+            "4baa27a76e5955d26719e1e72196cae0de0e99bb"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_085_WHOLE_NORTH_STAR_COVERAGE_20261021.md",
+            "daff518bb86eef0f07b30a7c696ad8316a62792c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3524,
+      "sha": "7016c8d40d241cf4746fb90340612300ed8bec3e",
+      "parents": [
+        "9081253f3755586775a817c6ea907977ff1b5061"
+      ],
+      "line": 724,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Exige attestation infrastructure Factory exacte, remplace optionnalité.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/validation_readiness.py",
+            "52117ded49ed725d39fea5fb3aaec572125324ac"
+          ],
+          [
+            "research/research_os/expansion/validation_readiness.py [first-parent]",
+            "4bb19dbfc4f4d80e367343bd040a146a128b88e2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3526,
+      "sha": "bb6450c0bfac9b3bbb6e905a400d75af3d0bf847",
+      "parents": [
+        "7016c8d40d241cf4746fb90340612300ed8bec3e"
+      ],
+      "line": 726,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute placeholder vide _tmp_do_not_commit.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "_tmp_do_not_commit",
+            "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3527,
+      "sha": "af4951545d44178ae022208ed0c010f810d08573",
+      "parents": [
+        "bb6450c0bfac9b3bbb6e905a400d75af3d0bf847"
+      ],
+      "line": 727,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Supprime placeholder 3526.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "_tmp_do_not_commit [first-parent]",
+            "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3528,
+      "sha": "8340dd9a2445472b27e1e08fdcc4f2d26d1e0e31",
+      "parents": [
+        "af4951545d44178ae022208ed0c010f810d08573"
+      ],
+      "line": 728,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Intègre profondeur W1 ECON portefeuille, provenance inconnue non inventée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/final_shape.py",
+            "3dfb008016595c13ef481017140f994e6967cb89"
+          ],
+          [
+            "research/research_os/expansion/final_shape.py [first-parent]",
+            "ed55c528f99d0e13ed326784f8611c31ddfd9998"
+          ],
+          [
+            "research/research_os/expansion/portfolio_v2.py",
+            "519b3092252c40b8a2b15869bc83bcdcccf84d0d"
+          ],
+          [
+            "research/research_os/expansion/portfolio_v2.py [first-parent]",
+            "06c5009022abeb11fe767c89d13d191867426a92"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_memory_context_w1.py",
+            "ef2ba1c354d416793f1acf9701d542f5542f9b88"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_depth_w1.py",
+            "ab2457a325238fc02769b7cac896a64d82e0ba3b"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_frontier_w1.py",
+            "e3299e1671dbcbf760424fd48513b510b8beaee6"
+          ],
+          [
+            "tests/test_research_os_structural_unknown_evidence.py",
+            "2aa275af360a47227d32b07c1ad0590f5482d625"
+          ],
+          [
+            "tests/test_research_os_structural_unknown_evidence.py [first-parent]",
+            "25cd43a61c3f15899a5b694360764ce26bfe1f31"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3529,
+      "sha": "f617109a9df6fa9b55bdebbeae099fb092d14069",
+      "parents": [
+        "8340dd9a2445472b27e1e08fdcc4f2d26d1e0e31"
+      ],
+      "line": 729,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI ajoute qualification cumulative ciblée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "94e24333adddff581412f4f247c292ea2f80d874"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "59a3ecc65ef44ea75cbb264bbfdc6cc111477ff8"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3531,
+      "sha": "e8bdcb5302be0e1b95db1f5663d4e23d2e66d9a3",
+      "parents": [
+        "f617109a9df6fa9b55bdebbeae099fb092d14069"
+      ],
+      "line": 731,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute sentinelle DO_NOT_USE.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "DO_NOT_USE",
+            "c1b0730e0133447badcfd47fd144e254807b06e1"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3532,
+      "sha": "d3fbf86d49af0afe98ec03efe9f9e088fcb03a34",
+      "parents": [
+        "e8bdcb5302be0e1b95db1f5663d4e23d2e66d9a3"
+      ],
+      "line": 732,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Supprime sentinelle 3531.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "DO_NOT_USE [first-parent]",
+            "c1b0730e0133447badcfd47fd144e254807b06e1"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3533,
+      "sha": "3cb0b3ba9229c47d762aeb38429ecf2d926a15fb",
+      "parents": [
+        "01c2e520fa4116645870f96acf6770ea83f1881c"
+      ],
+      "line": 733,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP086 audit absence de mémoire blocage données; distinct du négatif économique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_086_BLOCKED_HISTORY_TO_SCREEN_AUDIT_20261021.md",
+            "7c039c3e5417f892313b74a41d690bc6294e0626"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3534,
+      "sha": "4a28e8a0fb6fa5c243d2b066285f310fa2784c24",
+      "parents": [
+        "3cb0b3ba9229c47d762aeb38429ecf2d926a15fb"
+      ],
+      "line": 734,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP087 raccorde screening historique des blocages data.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/oracle-v2-core.yml",
+            "323c28208951f02cb490c9e713315b2dc4093317"
+          ],
+          [
+            ".github/workflows/oracle-v2-core.yml [first-parent]",
+            "9128fe01e2378a319b6764f9ea8ca60f3b09c8c4"
+          ],
+          [
+            "STATE.md",
+            "15f54a2ff09e72ffe7b5a45b2a702e28597b7bf8"
+          ],
+          [
+            "STATE.md [first-parent]",
+            "7c28233d3bba8d8b0e30871e4a3abe3d8b4c4b35"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_087_BLOCKED_HISTORY_SOURCE_BINDINGS_20261021.json",
+            "8e8b864c4548c52ce0bbe79f4f11108c2e34d4e9"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_087_HISTORICAL_DATA_BLOCK_REVIEWS_20261021.md",
+            "54422fd7206c45c281b3549e4d13ea9bde0fd670"
+          ],
+          [
+            "research/research_os/legacy.py",
+            "8fd0816172c0104c4a99385100ec73446aafc5e3"
+          ],
+          [
+            "research/research_os/legacy.py [first-parent]",
+            "a237d9a5de15b4ec9637c9cba815e192db34b435"
+          ],
+          [
+            "research/research_os/legacy/source_manifest.json",
+            "07631ffe60af44bd224fd23d764029c2290b423d"
+          ],
+          [
+            "research/research_os/legacy/source_manifest.json [first-parent]",
+            "50e4e9088b9ce68336cf2ca34fd02882af44ea5e"
+          ],
+          [
+            "tests/test_research_os_historical_data_block_review.py",
+            "87024c684f3a9cbbb2e5fa1ccb93d9bcefab6887"
+          ],
+          [
+            "tests/test_research_os_historical_source_recovery.py",
+            "c7c80fd31e7643cad1f335a939eb079a60079eff"
+          ],
+          [
+            "tests/test_research_os_historical_source_recovery.py [first-parent]",
+            "b6b64f227f4a2122b56e7347b1ccdb6aff796020"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3536,
+      "sha": "c309fec531b402012fc4efeae4a541e03727f689",
+      "parents": [
+        "01c2e520fa4116645870f96acf6770ea83f1881c"
+      ],
+      "line": 736,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Book refuse stale writes et retries via état durable, detached readonly.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/book/ledger.py",
+            "499df2c784e59a5923aa648f6acb3c55f9dccc2a"
+          ],
+          [
+            "src/quant/book/ledger.py [first-parent]",
+            "75acb9d6103af87158324c633c9e8656a31baf96"
+          ],
+          [
+            "tests/test_vertical_book_depth.py",
+            "4a3c3f73517e90b5cd3ad07b4aa1f2c5dc47b0ef"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3537,
+      "sha": "8b664251f620534fd2b079e0c036705759e521ac",
+      "parents": [
+        "c309fec531b402012fc4efeae4a541e03727f689"
+      ],
+      "line": 737,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP001 vertical rapporte 109 PASS et contre-exemple persistence.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP001_20261021.md",
+            "297eed9d855e0bdacbe73cfacf962c642230689a"
+          ],
+          [
+            "research/vertical_depth/20261021/CP001_after.txt",
+            "1c64ea23d46362986f2ea9f8d8a69ff9f72e8230"
+          ],
+          [
+            "research/vertical_depth/20261021/CP001_before.txt",
+            "b2ca413dad6ecfeeeffc0cab9777b01605e102d4"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3538,
+      "sha": "0c7b259580763916eff60519d51c846cb386d0cd",
+      "parents": [
+        "8b664251f620534fd2b079e0c036705759e521ac"
+      ],
+      "line": 738,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Stabilise hash replay en excluant hash propre antérieur; contrôle outcome des tuples sérialisés.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/v2_core.py",
+            "eb609351d37b96bb3bd4d18c67b9387f1b0afe09"
+          ],
+          [
+            "research/research_os/expansion/v2_core.py [first-parent]",
+            "735e87bdc921be9dbce8b43c3bd1fd25b29ef93a"
+          ],
+          [
+            "research/research_os/expansion/v2_pipeline.py",
+            "f211c5b310124ee5c953dfc0fafc10e87cbc91a9"
+          ],
+          [
+            "research/research_os/expansion/v2_pipeline.py [first-parent]",
+            "52225ddb974237f83404e84e321c88ce755c0e21"
+          ],
+          [
+            "tests/test_vertical_core_depth.py",
+            "bc4ef8b822c724a1cfe9a1a9eb860a3267c0c0aa"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3539,
+      "sha": "14d5c8d9416740f1051fc0eee41695ca4f113a3f",
+      "parents": [
+        "0c7b259580763916eff60519d51c846cb386d0cd"
+      ],
+      "line": 739,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP002 vertical rapporte 78 tests et 250 subtests PASS, réparation tuples.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP002_20261021.md",
+            "5ce1f6e3f3ab48b4c2d91afdae529bc4c6d3d75a"
+          ],
+          [
+            "research/vertical_depth/20261021/CP002_after.txt",
+            "9f49ade0bedd1836285b3d3aeabfcf1abcbaec79"
+          ],
+          [
+            "research/vertical_depth/20261021/CP002_before.txt",
+            "eaec170745264c4222d374bce443059661ccafca"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3540,
+      "sha": "832dd19ee79d9c48d3167a224614dec8f72d8832",
+      "parents": [
+        "14d5c8d9416740f1051fc0eee41695ca4f113a3f"
+      ],
+      "line": 740,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Sérialise publication index evidence, vérifie identité record, lock.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/dataplane/evidence.py",
+            "166ab7a7c83f2b3bc73ae002f1babfab3094d018"
+          ],
+          [
+            "src/quant/dataplane/evidence.py [first-parent]",
+            "1942c52f53987e0d96b690395a821803dd44bfae"
+          ],
+          [
+            "tests/test_vertical_evidence_depth.py",
+            "02df1e38b8740ee5d32ce42130346ed888c49a76"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3541,
+      "sha": "f4be6953e3ec71eae38bd99903b3787a542c615c",
+      "parents": [
+        "d3fbf86d49af0afe98ec03efe9f9e088fcb03a34"
+      ],
+      "line": 741,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Intègre Mega-A intelligence et contexte Legacy, CI.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "b6d93f3c2ab2e0cb2ea06126c7311f6cbe7f2a42"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "94e24333adddff581412f4f247c292ea2f80d874"
+          ],
+          [
+            "research/research_os/legacy.py",
+            "f761c4276a14836bc980e6ead290193cf61ef660"
+          ],
+          [
+            "research/research_os/legacy.py [first-parent]",
+            "1048319236e366a996f7ac63f874d825b6756d1c"
+          ],
+          [
+            "research/research_os/oracle_worker_v2.py",
+            "d7eb5b965f814b47c671945949dc37ffe65683fe"
+          ],
+          [
+            "research/research_os/oracle_worker_v2.py [first-parent]",
+            "5b480534f19226f2da1ef5905290e304e3c9c58c"
+          ],
+          [
+            "research/research_os/queue_replenisher.py",
+            "d548587ea8310d3da0873770cb712f815852c7cc"
+          ],
+          [
+            "research/research_os/queue_replenisher.py [first-parent]",
+            "38636083b8b3a2f880018bb3fcc973654b5be952"
+          ],
+          [
+            "research/research_os/research_action_planner.py",
+            "48e2674c3f819ba6dd5a8a8fa615c3a0aeb72bc9"
+          ],
+          [
+            "research/research_os/research_chain.py",
+            "b54fd32b487a51b4bedff601782dc2d9fe4f4d65"
+          ],
+          [
+            "research/research_os/research_intelligence.py",
+            "c125b5999306c9524d83d0d389e0bacd26848eee"
+          ],
+          [
+            "research/research_os/research_refill_policy.py",
+            "2db8e818a02bfe82f61eaa4c9a2d95bf8613e20a"
+          ],
+          [
+            "research/research_os/scientific_memory_feedback.py",
+            "67f9f48824a5427e7fbd5949a20bb844de047991"
+          ],
+          [
+            "research/research_os/tests/test_legacy_memory_compatibility.py",
+            "cdaed0890f8088333532e711cc94e4e90095ad25"
+          ],
+          [
+            "research/research_os/tests/test_research_action_planner.py",
+            "0d09ba2322f1aa56c8795d4329bf9bb340270774"
+          ],
+          [
+            "research/research_os/tests/test_research_chain.py",
+            "8a0f695e025d3eac52756b4f6249346a23d92175"
+          ],
+          [
+            "research/research_os/tests/test_research_intelligence.py",
+            "537a66f727fefa79c33689e8e3b14d8a3df58943"
+          ],
+          [
+            "research/research_os/tests/test_research_refill_policy.py",
+            "f2ea6e7f6980554e3221dc085f1e1f66b0068d2f"
+          ],
+          [
+            "research/research_os/tests/test_scientific_memory_feedback.py",
+            "2b2750dd95e0a622706e4e0114293692d26b7216"
+          ],
+          [
+            "tests/mega_a_research_intelligence_contracts.py",
+            "347cb082389ba9b605c498a0be589cb2c591b374"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3542,
+      "sha": "062a13fb31ab965a7bccffa375a5c803a9aa870a",
+      "parents": [
+        "832dd19ee79d9c48d3167a224614dec8f72d8832"
+      ],
+      "line": 742,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP003 rapporte 13 échecs initiaux puis 39 tests/29 subtests.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP003_20261021.md",
+            "58d7484dcf7d831bf0c76a78ef8a99383d358555"
+          ],
+          [
+            "research/vertical_depth/20261021/CP003_after.txt",
+            "63a5545e8acc5d2ca18091d4c2584648117e2770"
+          ],
+          [
+            "research/vertical_depth/20261021/CP003_before.txt",
+            "1e95398f49b3e706789528426ba913cb9fa5d43a"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3543,
+      "sha": "4a95a83bbe5ba5b9ec54c136a1bf4b63d8623cf1",
+      "parents": [
+        "062a13fb31ab965a7bccffa375a5c803a9aa870a"
+      ],
+      "line": 743,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Learning conserve identités traitées après rétention affichage, récupération persistence.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/learning/store.py",
+            "b7e3d36d0a74f60b475e6611aba033434a0d9d0d"
+          ],
+          [
+            "src/quant/learning/store.py [first-parent]",
+            "6af7e8457538874c8ae22141231f9458164bd262"
+          ],
+          [
+            "tests/test_vertical_learning_depth.py",
+            "502f4ef6cf0a6395c745e3815c022d64e52b0094"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3544,
+      "sha": "eaa95985e0a8f59ade93fa3ce697c296d52dee1d",
+      "parents": [
+        "4a28e8a0fb6fa5c243d2b066285f310fa2784c24"
+      ],
+      "line": 744,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP088 PARK_DATA distinct de KILL, blocage non échec économique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_088_CP087_EXACT_SOURCE_QUALIFICATION_20261021.json",
+            "e6534858b83c4f3d78bd2262ba644ac25b4face9"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_088_HISTORICAL_MEMORY_REASSESSMENT_20261021.md",
+            "886421cc988406425045fc74c3f997020ef939a3"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3545,
+      "sha": "feb37fa4f44fcb2e245577a256222ae2feef26fb",
+      "parents": [
+        "4a95a83bbe5ba5b9ec54c136a1bf4b63d8623cf1"
+      ],
+      "line": 745,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP004 rapporte 102 PASS.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP004_20261021.md",
+            "e41ac19413f433e04749e585e5b29c4984462e05"
+          ],
+          [
+            "research/vertical_depth/20261021/CP004_after.txt",
+            "92f1595519bbcfecf6d46dad4840e68a836b13f5"
+          ],
+          [
+            "research/vertical_depth/20261021/CP004_before.txt",
+            "f59dca0eae05af74e25158248c5d937c927e0e91"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3547,
+      "sha": "2fdf893568352966a8e20106ec940e1fb1688620",
+      "parents": [
+        "01c2e520fa4116645870f96acf6770ea83f1881c"
+      ],
+      "line": 747,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Queue compte FAILED et inconnus explicitement, pas faux EMPTY.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_CP001_20261021.md",
+            "f0d31652794ea4a21491118f79201a581b220fbf"
+          ],
+          [
+            "research/research_os/queue_replenisher.py",
+            "91a9487890f18c7cab2f79a2b974434965f369cf"
+          ],
+          [
+            "research/research_os/queue_replenisher.py [first-parent]",
+            "38636083b8b3a2f880018bb3fcc973654b5be952"
+          ],
+          [
+            "research/research_os/tests/test_oracle_worker.py",
+            "d327bdc5933bbd426ad7da71340123e406db666d"
+          ],
+          [
+            "research/research_os/tests/test_oracle_worker.py [first-parent]",
+            "52e7508678b1a770d8c41d6f2782c82e9ff02443"
+          ],
+          [
+            "research/research_os/tests/test_queue_replenisher.py",
+            "778c2f1d024c32086870ebb87d7af17088230428"
+          ],
+          [
+            "research/research_os/tests/test_queue_replenisher.py [first-parent]",
+            "e20b400c15d336fc3acb35339987d0e72868c489"
+          ],
+          [
+            "tests/test_research_os_v2_worker_integration.py",
+            "ee630d394bd79074b54f8cacd9a2e26f7efddd98"
+          ],
+          [
+            "tests/test_research_os_v2_worker_integration.py [first-parent]",
+            "237799c07ddfee97880082c70d817c21db9696ad"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3548,
+      "sha": "6de784d4e29af7a27c679a8738c9a5316a473b93",
+      "parents": [
+        "feb37fa4f44fcb2e245577a256222ae2feef26fb"
+      ],
+      "line": 748,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Journal protège lecture tronquée et append invalide avant recovery.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/state.py",
+            "16f9802566e60fed48a3c7fba2bf9814f47c909d"
+          ],
+          [
+            "src/quant/state.py [first-parent]",
+            "a4ab38fa67ee7f25c4d9528b28992afdd8944ffe"
+          ],
+          [
+            "tests/test_vertical_journal_depth.py",
+            "6a5529aea80f2f38042b590e53e8af0cdcb5b4dd"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3549,
+      "sha": "32fcd2a5c3338c3eae2b333cc933effb4e106e18",
+      "parents": [
+        "6de784d4e29af7a27c679a8738c9a5316a473b93"
+      ],
+      "line": 749,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP005 rapporte 282 PASS, 101 subtests, 2 warnings.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP005_20261021.md",
+            "5b44232dffca589277b180cc16d3eb9d84d1b420"
+          ],
+          [
+            "research/vertical_depth/20261021/CP005_after.txt",
+            "e798a250a8aa880d3b993cfacd938dedd7a903bc"
+          ],
+          [
+            "research/vertical_depth/20261021/CP005_before.txt",
+            "b3ad8fdb70e25f6f5f3f7d8c3995b546752211e6"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3550,
+      "sha": "30bd72452273afb3e8177939b969e4d3a540caf7",
+      "parents": [
+        "2fdf893568352966a8e20106ec940e1fb1688620"
+      ],
+      "line": 750,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Inventaire 35 modules horizontal, compteur 808→809 découvert, non exécution.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "STATE.md",
+            "78efe519a1a6ec23496b7f380a74698832d7d9bb"
+          ],
+          [
+            "STATE.md [first-parent]",
+            "7c28233d3bba8d8b0e30871e4a3abe3d8b4c4b35"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_COVERAGE_MATRIX_20261021.json",
+            "ed070169f23238595b2436ec2bb6806f0b27e331"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_COVERAGE_MATRIX_20261021.md",
+            "7a63863c95554fa729f2e326f85e76cbeb029ecc"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_FINDINGS_20261021.md",
+            "dc1367cb5acdadb67c54f83d2afe68c53480fe31"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3551,
+      "sha": "44122017f3f984600e227b33d286ccfd8e1e8480",
+      "parents": [
+        "32fcd2a5c3338c3eae2b333cc933effb4e106e18"
+      ],
+      "line": 751,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Risk refuse entrées non finies avant projection/approbation.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/desk/risk.py",
+            "564c27b34128ef01dced890d7e10730bac78e6bb"
+          ],
+          [
+            "src/quant/desk/risk.py [first-parent]",
+            "6a4b545edef648a5d0e207d96aa97aa9cf782cae"
+          ],
+          [
+            "tests/test_vertical_risk_depth.py",
+            "764635ee41d6c59197fe26ae6041ced361329665"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3552,
+      "sha": "4be45d23fb8a8c33d92532c7758b470468ffcd81",
+      "parents": [
+        "44122017f3f984600e227b33d286ccfd8e1e8480"
+      ],
+      "line": 752,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP006 rapporte 112 PASS.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP006_20261021.md",
+            "d934f2beab93a647d52cd1991c9f29ed505d7133"
+          ],
+          [
+            "research/vertical_depth/20261021/CP006_after.txt",
+            "e0b74069fac5af45da3210b6fcc740603704abad"
+          ],
+          [
+            "research/vertical_depth/20261021/CP006_before.txt",
+            "4a3461933c5e57cbef75585a9eb9987d434902b7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3553,
+      "sha": "09aaf510a064bee60739f2c98b259a3c35d40421",
+      "parents": [
+        "eaa95985e0a8f59ade93fa3ce697c296d52dee1d"
+      ],
+      "line": 753,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP089 reproduit lacune attribution proposal avant export.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_089_TRIAL_PROPOSAL_EXPORT_AUDIT_20261021.md",
+            "719e21cefa386ed484d87c3828b521b748440260"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3554,
+      "sha": "e102e4702d25e9765316009fab6c8555349d905c",
+      "parents": [
+        "d3fbf86d49af0afe98ec03efe9f9e088fcb03a34"
+      ],
+      "line": 754,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute __scratch_do_not_commit, sentinelle non fonctionnelle.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "__scratch_do_not_commit",
+            "c1b0730e0133447badcfd47fd144e254807b06e1"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3555,
+      "sha": "3adbcd2ef3fe969f7f69b1f463e23ecaca7ee843",
+      "parents": [
+        "30bd72452273afb3e8177939b969e4d3a540caf7"
+      ],
+      "line": 755,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Horizontal H001/H002 qualification et replay rapportés, FAILED/unknown_count.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_COVERAGE_MATRIX_20261021.json",
+            "d8ecd6af6a3a04cd96d90dfab40b7c6fcc002e98"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_COVERAGE_MATRIX_20261021.json [first-parent]",
+            "ed070169f23238595b2436ec2bb6806f0b27e331"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_COVERAGE_MATRIX_20261021.md",
+            "2f17959a749d4404408183696cf98c604ea97e2f"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_COVERAGE_MATRIX_20261021.md [first-parent]",
+            "7a63863c95554fa729f2e326f85e76cbeb029ecc"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_CP002_20261021.md",
+            "34927406826b67dcb31020ec1005f34d139147ab"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_FINDINGS_20261021.md",
+            "6850c1d307d595686b7af890ee5e2c47bac5ca2d"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_FINDINGS_20261021.md [first-parent]",
+            "dc1367cb5acdadb67c54f83d2afe68c53480fe31"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_VALIDATION_20261021.json",
+            "9a5d226f5c3ad1770a8d4f42681573e78452e7a7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3556,
+      "sha": "30bb6f09fda7a2639415ea8b48b082e9fba7040c",
+      "parents": [
+        "f4be6953e3ec71eae38bd99903b3787a542c615c"
+      ],
+      "line": 756,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Préflight seal Wave2, delta tardif CP079→CP088 de neuf commits.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/WAVE2_SEAL_PREFLIGHT_CP001_20261021.md",
+            "e40cbe34338ba4421f88d4a8d1d9ff993e52ecf3"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3557,
+      "sha": "e3142ed5d839513c3920ecc991466d8639952371",
+      "parents": [
+        "30bb6f09fda7a2639415ea8b48b082e9fba7040c"
+      ],
+      "line": 757,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI exact-base vérifie autorités fermées, membrane scellée et no outcome.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml",
+            "4d0a6bec4418aa74b15394c06213c0cb77d75ea4"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3558,
+      "sha": "ce63857a8f13d8122927b7e71ae49ead3ca2d799",
+      "parents": [
+        "4be45d23fb8a8c33d92532c7758b470468ffcd81"
+      ],
+      "line": 758,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Queue compare UTC instants et récupère publication locale échouée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/autonomous_research/runtime.py",
+            "f0def24dbbd5707440b50456e9cae1e45f2b2ccd"
+          ],
+          [
+            "src/autonomous_research/runtime.py [first-parent]",
+            "6016798ad16d5ae17518f7a1b546f40bf0ac75a7"
+          ],
+          [
+            "tests/test_vertical_queue_depth.py",
+            "9dbc34824bf5290785d0f50ffb6eed53ac3e8047"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3559,
+      "sha": "7aaeea99d51d3ab53c4d7cc2b73b67a7cee2c76f",
+      "parents": [
+        "3adbcd2ef3fe969f7f69b1f463e23ecaca7ee843"
+      ],
+      "line": 759,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Diagnostic horizontal phase A final, frontière phase B, suites recouvrantes.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "HORIZONTAL_PREWAVE2_FINAL_20261021.md",
+            "0b1e4738e16395cec17d40e30c0965c6470b8fb7"
+          ],
+          [
+            "research/research_os/architecture/horizontal/HORIZONTAL_CP003_20261021.md",
+            "aa3207e6019ad55343422c28e33c902b823492aa"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3560,
+      "sha": "532a39bc59e44e9953ccf7e46aa587f47d7d4ca1",
+      "parents": [
+        "ce63857a8f13d8122927b7e71ae49ead3ca2d799"
+      ],
+      "line": 760,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP007 rapporte 314/96 PASS, reload après failed add et horloge égale due.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP007_20261021.md",
+            "5216943a31711ec1888f15c1f6da2e77e64a7adc"
+          ],
+          [
+            "research/vertical_depth/20261021/CP007_after.txt",
+            "b149b412e7a1808c14871623847016f71f3f13db"
+          ],
+          [
+            "research/vertical_depth/20261021/CP007_before.txt",
+            "79d3e586310070801fbd7830c35a09edffefa185"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3561,
+      "sha": "00627411f2b64c1ea45af813d6cabaf9b3947c98",
+      "parents": [
+        "532a39bc59e44e9953ccf7e46aa587f47d7d4ca1"
+      ],
+      "line": 761,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Execution impose fills causaux, capacité positive finie et participation bornée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/desk/execution.py",
+            "789d2ffcca6feb2b7a0d15da234960a19d216cb1"
+          ],
+          [
+            "src/quant/desk/execution.py [first-parent]",
+            "d7624c51d03f02c68ceedd8a8e04bdbfb99af3e4"
+          ],
+          [
+            "tests/test_vertical_execution_depth.py",
+            "54ac2b17428f7d4f36359ce2c5f7535c33ac7004"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3562,
+      "sha": "97165db2faa3300cef1f23de0045ed93d25eb9cb",
+      "parents": [
+        "f4be6953e3ec71eae38bd99903b3787a542c615c"
+      ],
+      "line": 762,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Overlap lexical review seulement, pas décision négative.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/legacy.py",
+            "c196f65181ac94434f9017be9d5607e1a3289b09"
+          ],
+          [
+            "research/research_os/legacy.py [first-parent]",
+            "f761c4276a14836bc980e6ead290193cf61ef660"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3563,
+      "sha": "b0cfd6e80823493856d6e9940e056f87731f8a63",
+      "parents": [
+        "00627411f2b64c1ea45af813d6cabaf9b3947c98"
+      ],
+      "line": 763,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP008 rapporte 17 échecs/2 PASS puis 105 PASS.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP008_20261021.md",
+            "c83d5ae8e04811ac526cbffb8beadd5ed92a7904"
+          ],
+          [
+            "research/vertical_depth/20261021/CP008_after.txt",
+            "990199e6066ed02115fee1b7e35b9baf30b87298"
+          ],
+          [
+            "research/vertical_depth/20261021/CP008_before.txt",
+            "64aec6ccb885220e6de47739065ea2b1df36c7ab"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3564,
+      "sha": "c0fe614dd6bab1cca0c84ae49212b8f55f8db362",
+      "parents": [
+        "b0cfd6e80823493856d6e9940e056f87731f8a63"
+      ],
+      "line": 764,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Corporate actions ordre UTC instant, rejette consideration invalide.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "src/quant/dataplane/corporate_actions.py",
+            "bcdc00c4cffbeb2bf112e432716afce1de59ec31"
+          ],
+          [
+            "src/quant/dataplane/corporate_actions.py [first-parent]",
+            "0bdafad5cf0c2825f234142ba67a9bf1feae8659"
+          ],
+          [
+            "tests/test_vertical_pit_actions_depth.py",
+            "2305b997aa916baeabd580968a6a9a3a7a8fe56f"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3565,
+      "sha": "2732aa286116e6144033a41f4a43e33fff82bdde",
+      "parents": [
+        "c0fe614dd6bab1cca0c84ae49212b8f55f8db362"
+      ],
+      "line": 765,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP009 rapporte 14 échecs/1 PASS puis 40/52 PASS.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP009_20261021.md",
+            "cfd9317131ae3dc277a3434f7cd7252a0dcecea3"
+          ],
+          [
+            "research/vertical_depth/20261021/CP009_after.txt",
+            "b4158e7ec5491873cac08563f0cbe3231e88eb05"
+          ],
+          [
+            "research/vertical_depth/20261021/CP009_before.txt",
+            "2a529970a9224752422f883e2d0cae700fbdb4aa"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3566,
+      "sha": "3d5aed4bcc1f395e979cc378968d5b5d3e1d81f7",
+      "parents": [
+        "e3142ed5d839513c3920ecc991466d8639952371"
+      ],
+      "line": 766,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Répare topologie suites préflight; contrôle/refill auth max1 non autorité économique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml",
+            "703fb9c15b21fa21a1f1be963357d0060f2b0104"
+          ],
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml [first-parent]",
+            "4d0a6bec4418aa74b15394c06213c0cb77d75ea4"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3568,
+      "sha": "d620b01aeca82883c320049758a138dcb2b25f67",
+      "parents": [
+        "09aaf510a064bee60739f2c98b259a3c35d40421"
+      ],
+      "line": 768,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP090 assert_trial_proposal_binding partagé pipeline et challenge natif, correction wrong-subject CP089.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/oracle-v2-core.yml",
+            "d3e084bf2c24737257e8e4cdf9a69305c221c6bc"
+          ],
+          [
+            ".github/workflows/oracle-v2-core.yml [first-parent]",
+            "323c28208951f02cb490c9e713315b2dc4093317"
+          ],
+          [
+            "STATE.md",
+            "d7b0c02bf4f41df89646561a017706c24e7f3482"
+          ],
+          [
+            "STATE.md [first-parent]",
+            "15f54a2ff09e72ffe7b5a45b2a702e28597b7bf8"
+          ],
+          [
+            "research/research_os/architecture/work_receipts/BUILDER_CP_090_TRIAL_PROPOSAL_EXPORT_BINDING_20261021.md",
+            "b5d016494eeead90e1248c876ad32c720a0c5909"
+          ],
+          [
+            "research/research_os/expansion/v2_core.py",
+            "9d8a8412369a386fd3d144de41c521cf8b47f449"
+          ],
+          [
+            "research/research_os/expansion/v2_core.py [first-parent]",
+            "735e87bdc921be9dbce8b43c3bd1fd25b29ef93a"
+          ],
+          [
+            "research/research_os/expansion/v2_pipeline.py",
+            "3a02ce9609800c9e524a02bdc34e300806d485c1"
+          ],
+          [
+            "research/research_os/expansion/v2_pipeline.py [first-parent]",
+            "52225ddb974237f83404e84e321c88ce755c0e21"
+          ],
+          [
+            "research/research_os/expansion/v2_stage_executor.py",
+            "a8402d1fff0ad2dfa6ca6d9737eb9a4daab81b1e"
+          ],
+          [
+            "research/research_os/expansion/v2_stage_executor.py [first-parent]",
+            "83cdccf8cb3584974e7fc4b1d6f65e236b358c78"
+          ],
+          [
+            "tests/fixtures/oracle_v2_core_fixture.json",
+            "b8db7927d38e65cf68196699c67ac44764e717bd"
+          ],
+          [
+            "tests/fixtures/oracle_v2_core_fixture.json [first-parent]",
+            "fd662269c29850edeed6f5e751fe84314f0cc349"
+          ],
+          [
+            "tests/test_research_os_canonical_identity.py",
+            "f30113254081a04c5ecb18071816028def93ca7d"
+          ],
+          [
+            "tests/test_research_os_canonical_identity.py [first-parent]",
+            "3cd92bcf2dd8c4f7fc7d848895ff820503b2ad25"
+          ],
+          [
+            "tests/test_research_os_epoch_blinding_admission.py",
+            "76f17775fed03752b481d95e75d86b15991c0fa8"
+          ],
+          [
+            "tests/test_research_os_epoch_blinding_admission.py [first-parent]",
+            "29fa70fd3d37b03fc40c7a68c3f220c1d66e4123"
+          ],
+          [
+            "tests/test_research_os_trial_proposal_export_binding.py",
+            "0c9b943f5d095b5ed5694ba5909ae84e5d363bfc"
+          ],
+          [
+            "tests/test_research_os_v2_pipeline.py",
+            "14d14c5f3be3c1b94754829ceee488aa6182682a"
+          ],
+          [
+            "tests/test_research_os_v2_pipeline.py [first-parent]",
+            "4f298f4c4bce4afcd6924185606d12e3f7a60a99"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3569,
+      "sha": "d0064cfcaa7a61030de3ca26c0fa346ea1c1fee4",
+      "parents": [
+        "2732aa286116e6144033a41f4a43e33fff82bdde"
+      ],
+      "line": 769,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Remplace assertions optimisables par checks explicites admission decay sous Python -O/-OO.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/final_shape.py",
+            "3f343cb389a9714f3fe4caaacac998876eb7b341"
+          ],
+          [
+            "research/research_os/expansion/final_shape.py [first-parent]",
+            "7bd901a42b31a24cfd5e9808539a649df1650ceb"
+          ],
+          [
+            "tests/test_vertical_authority_depth.py",
+            "360047c2aedf7ba6e38f2ddeaf81adce53c5e30e"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3570,
+      "sha": "6ff6ec4a2697e5085c0cace494403724f3ac2208",
+      "parents": [
+        "d0064cfcaa7a61030de3ca26c0fa346ea1c1fee4"
+      ],
+      "line": 770,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP010 documente falsification optimized interpreter, preuve historique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP010_20261021.md",
+            "ade8484eed7af659cb7108258c8b1173a6fc00f9"
+          ],
+          [
+            "research/vertical_depth/20261021/CP010_after.txt",
+            "7de6cbd158730873b3e43fe9ea340068c77cccf8"
+          ],
+          [
+            "research/vertical_depth/20261021/CP010_before.txt",
+            "4d98c0ac40d510a7609eb4ab2d71517bd062e875"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3571,
+      "sha": "3f9be8339fae39f9d6a49e293cf887027cf63e70",
+      "parents": [
+        "6ff6ec4a2697e5085c0cace494403724f3ac2208"
+      ],
+      "line": 771,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Attestation qualif exige HEAD exécutable exact et checkout propre.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "scripts/qualify_oracle_v2_core.py",
+            "a0c773011d1400248c0f59927f90241320e51d03"
+          ],
+          [
+            "scripts/qualify_oracle_v2_core.py [first-parent]",
+            "f7e5bd23418ea7daf7776a5af65a1bd12398b168"
+          ],
+          [
+            "tests/test_vertical_qualification_depth.py",
+            "1296ebe72ebf4b36e13051af72abc33721fa293f"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3572,
+      "sha": "10ce1b3b249b8969a36d719357c09fcbc74342be",
+      "parents": [
+        "3f9be8339fae39f9d6a49e293cf887027cf63e70"
+      ],
+      "line": 772,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP011 documente défaut ancien d'attestation source et réparation.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "VERTICAL_CP011_20261021.md",
+            "f8c87d6143991752b9a8b06d90b510b55838f8c4"
+          ],
+          [
+            "research/vertical_depth/20261021/CP011_after.txt",
+            "a33d7ce3aa4a079a8f940d97b9050c20cb24a62c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP011_before.txt",
+            "a708017ec176a52412fa302bfb9f010be8097f71"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3574,
+      "sha": "620c5a8d5aa163f35e02ea8a610270ea3f851bbf",
+      "parents": [
+        "f4be6953e3ec71eae38bd99903b3787a542c615c"
+      ],
+      "line": 774,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Restaure ledger legacy exact ba9b165a, non nouvelle observation.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/legacy/LEGACY_RESEARCH_LEDGER.imported.json",
+            "ba9b165aaf96956776672df51233bb9bf1e6cbc9"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3575,
+      "sha": "2669f973887dde95451cecdb1a0e0f9ad9fa8c8a",
+      "parents": [
+        "97165db2faa3300cef1f23de0045ed93d25eb9cb"
+      ],
+      "line": 775,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Mega-B CP001 fixe départ 97165db2 et frontière discovery, seal alors non acquis.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/MEGA_B_CP_001_20261021.md",
+            "5db5c052779992baa86111060503bb07bec279e4"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3576,
+      "sha": "e9268c89c3307e47b810add2719d1c1c76df8a44",
+      "parents": [
+        "97165db2faa3300cef1f23de0045ed93d25eb9cb"
+      ],
+      "line": 776,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Mega-D0 CP001 fixe même départ et lifecycle downstream.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_CP_001_20261021.md",
+            "cc11e78e3e2e7545ef7175f587ea1ea0362cc44c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3577,
+      "sha": "50bf2a7e4cc15eba7c56e05e54eebfc7d35fa82f",
+      "parents": [
+        "620c5a8d5aa163f35e02ea8a610270ea3f851bbf"
+      ],
+      "line": 777,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Lexical et structurel restent métadonnées review, pas équivalence scientifique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/legacy.py",
+            "c196f65181ac94434f9017be9d5607e1a3289b09"
+          ],
+          [
+            "research/research_os/legacy.py [first-parent]",
+            "f761c4276a14836bc980e6ead290193cf61ef660"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3578,
+      "sha": "c704599f2f0a73864f480943d5a9a4b65cad303a",
+      "parents": [
+        "50bf2a7e4cc15eba7c56e05e54eebfc7d35fa82f"
+      ],
+      "line": 778,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ré-ancre tests ECON identités partielles UNKNOWN.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_readiness.py",
+            "4c163e5c1276e4909b4be3e97990e899c9079234"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_readiness.py [first-parent]",
+            "e8b200c5a6507497b9ec08f9a6952019d0da0692"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3579,
+      "sha": "a19ee49a6e87b3d95fa95b4c9f0e7b334a47d193",
+      "parents": [
+        "c704599f2f0a73864f480943d5a9a4b65cad303a"
+      ],
+      "line": 779,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Aligne assertions readiness sur RELATED_EXPOSURE_REVIEW explicite.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py",
+            "8b64c95695abfc661e636b20deb20713d391d5e5"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py [first-parent]",
+            "612ab38f27e59077a8ebd418195ebc3e52d35432"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3581,
+      "sha": "3d2eebd269ad4517bdf93ad4ff1d4a944a88729d",
+      "parents": [
+        "3d5aed4bcc1f395e979cc378968d5b5d3e1d81f7"
+      ],
+      "line": 781,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI pin exact a19ee49a, configure qualification, non résultat.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml",
+            "2ebe702c590209817090bccf30eed8a2e9f6c403"
+          ],
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml [first-parent]",
+            "703fb9c15b21fa21a1f1be963357d0060f2b0104"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3582,
+      "sha": "1c8d0f42e3fec62705ce397530cd060f0c8ea6cd",
+      "parents": [
+        "97165db2faa3300cef1f23de0045ed93d25eb9cb"
+      ],
+      "line": 782,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Foreman CP001 marque base formelle UNPROVEN_SEAL.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/WAVE2_C2_FOREMAN_CP001_20261021.md",
+            "2ebea1fa156565ad64c31b7e65ec87190da5474d"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3583,
+      "sha": "f89c94516bd821cad4127082ca07ea7558f35354",
+      "parents": [
+        "e9268c89c3307e47b810add2719d1c1c76df8a44"
+      ],
+      "line": 783,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Construit lifecycle D0 downstream W1 ECON, opaque refs seulement, outcome-blind.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/economic_lifecycle.py",
+            "83f7dc6cd77a8718e8c321dfc5aad117ccc5b831"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3584,
+      "sha": "3eae6d7511c001bd88927ac8a0284b9b4bb6b8f7",
+      "parents": [
+        "f89c94516bd821cad4127082ca07ea7558f35354"
+      ],
+      "line": 784,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute falsifications synthétiques lifecycle et authority.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_mega_d0_economic_lifecycle.py",
+            "678daaae9ba272f6e82b25dd30dffa9bd66b7c14"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3585,
+      "sha": "d37e42a41712b3bff1e6773e8f21ef1df096efba",
+      "parents": [
+        "2669f973887dde95451cecdb1a0e0f9ad9fa8c8a"
+      ],
+      "line": 785,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Discovery B consomme RUN_PRODUCER qualifié et enrichit candidat, sans scheduler.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/discovery_engine.py",
+            "21524a38b93ca29ef7d425af938c91dfd83158be"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3586,
+      "sha": "e57b635e171ae790571464ce72c00c0122d56bd6",
+      "parents": [
+        "3eae6d7511c001bd88927ac8a0284b9b4bb6b8f7"
+      ],
+      "line": 786,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Construit lifecycle_v1 concurrent, downstream et outcome-blind.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/economic_lifecycle_v1.py",
+            "ac6b7061c37de84d6373390c7dc73b7ced6266c2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3587,
+      "sha": "15efd5aa2eea2bbd2e9f33703e1ee229e32253bd",
+      "parents": [
+        "d37e42a41712b3bff1e6773e8f21ef1df096efba"
+      ],
+      "line": 787,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests adversariaux discovery famille/gates.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_discovery_engine.py",
+            "4f8d65014abd6eb67409f8ced35f0aba1a45961f"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3588,
+      "sha": "efa94b29bf444068db021f06e6ca1b1174f0c4fe",
+      "parents": [
+        "e57b635e171ae790571464ce72c00c0122d56bd6"
+      ],
+      "line": 788,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests lifecycle_v1 concurrent.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_economic_lifecycle_v1.py",
+            "a75afa58c3795479e18e4896f787e2997acfb9c7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3589,
+      "sha": "b43ec72b9a74f9b8e17cf2045ec63617c1ac2f0c",
+      "parents": [
+        "1c8d0f42e3fec62705ce397530cd060f0c8ea6cd"
+      ],
+      "line": 789,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Board préparation foreman, seal non prouvé à ce stade.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "WAVE2_CONVERGENCE2_READINESS.md",
+            "11107c1cbf0bd02b07abf1f2bad54c834249a883"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3590,
+      "sha": "8327ae1317e787b808b5c6d104fe88836749b55a",
+      "parents": [
+        "b43ec72b9a74f9b8e17cf2045ec63617c1ac2f0c"
+      ],
+      "line": 790,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Matrice conflits pré-convergence; UNKNOWN pas défaut sibling.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "WAVE2_SHARED_CONTRACT_CONFLICT_MATRIX.md",
+            "a9cda056eded430a23a533146962ae109cce2446"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3591,
+      "sha": "ea6fba3d9ae3e2d22495b4eda8a9f2e03057e167",
+      "parents": [
+        "15efd5aa2eea2bbd2e9f33703e1ee229e32253bd"
+      ],
+      "line": 791,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Sépare research origin id et producer hypothesis id; mismatch BLOCK.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/discovery_engine.py",
+            "b134972239586e25d7db43d440769d56f89c83d0"
+          ],
+          [
+            "research/research_os/discovery_engine.py [first-parent]",
+            "21524a38b93ca29ef7d425af938c91dfd83158be"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3592,
+      "sha": "8eac6b4dce52068ecf02d0436bc795c9d700d2de",
+      "parents": [
+        "ea6fba3d9ae3e2d22495b4eda8a9f2e03057e167"
+      ],
+      "line": 792,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test explicite origin distinct du producer.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_discovery_engine.py",
+            "4d0aa71847de8d846af908d39015bd1085f5e0b9"
+          ],
+          [
+            "research/research_os/tests/test_mega_b_discovery_engine.py [first-parent]",
+            "4f8d65014abd6eb67409f8ced35f0aba1a45961f"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3593,
+      "sha": "0e8c768bdacafb8ae376426001442ce36cf44199",
+      "parents": [
+        "efa94b29bf444068db021f06e6ca1b1174f0c4fe"
+      ],
+      "line": 793,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute workflow D0 exact-head read-only.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml",
+            "ac1d49ba9fb04148f5e850d016ed2c4679aeb02c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3594,
+      "sha": "ac91722cdca36c3669e26a2096b1ee51e9db1077",
+      "parents": [
+        "8327ae1317e787b808b5c6d104fe88836749b55a"
+      ],
+      "line": 794,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Plan seams cross-lane identité/provenance/PIT, non intégration.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "WAVE2_CROSS_LANE_BINDING_PLAN.md",
+            "459a5bebdb1434e9b2ef53dc610e21fc47461381"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3595,
+      "sha": "2b99d8aeb8a342f1ef32544247d366cb8a26037e",
+      "parents": [
+        "97165db2faa3300cef1f23de0045ed93d25eb9cb"
+      ],
+      "line": 795,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Répare base convergence avec ledger exact et attentes ECON review.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/legacy/LEGACY_RESEARCH_LEDGER.imported.json",
+            "ba9b165aaf96956776672df51233bb9bf1e6cbc9"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_readiness.py",
+            "4c163e5c1276e4909b4be3e97990e899c9079234"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_readiness.py [first-parent]",
+            "e8b200c5a6507497b9ec08f9a6952019d0da0692"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py",
+            "8b64c95695abfc661e636b20deb20713d391d5e5"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py [first-parent]",
+            "612ab38f27e59077a8ebd418195ebc3e52d35432"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3596,
+      "sha": "4651105825eda35b703e567e9daeee50850bd5af",
+      "parents": [
+        "3d2eebd269ad4517bdf93ad4ff1d4a944a88729d"
+      ],
+      "line": 796,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI pin exact 2b99d8ae, configuration seule.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml",
+            "7d84f08b6cdf2227cf3900a1203d17fed047bf6b"
+          ],
+          [
+            ".github/workflows/wave2-seal-preflight-exact-base.yml [first-parent]",
+            "2ebe702c590209817090bccf30eed8a2e9f6c403"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3597,
+      "sha": "199f692827a4615e23337a89bd318c1001929a82",
+      "parents": [
+        "8eac6b4dce52068ecf02d0436bc795c9d700d2de"
+      ],
+      "line": 797,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Thin chain exécute action déjà qualifiée, source injectée, pas réseau ni queue.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/discovery_chain.py",
+            "cff4d97db4ebbc49bf5e16adfb98a30ded135d39"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3599,
+      "sha": "8fe9d1da2575c1c111b3fd5bbae445963c4aa3a8",
+      "parents": [
+        "199f692827a4615e23337a89bd318c1001929a82"
+      ],
+      "line": 799,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests chaîne synchrone et absence scheduler secondaire.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_discovery_chain.py",
+            "c2f9794388e95c6775ceeb2654090574ffb79eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3600,
+      "sha": "9acf14266565f32bad5fc3e177360de38e6608ad",
+      "parents": [
+        "0e8c768bdacafb8ae376426001442ce36cf44199"
+      ],
+      "line": 800,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Durcit D0 authority, lineage remplacement et refs W1 par hash.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/economic_lifecycle.py",
+            "996cf0e9f6315a0fd78eee65368283c5b1866e3c"
+          ],
+          [
+            "research/research_os/expansion/economic_lifecycle.py [first-parent]",
+            "83f7dc6cd77a8718e8c321dfc5aad117ccc5b831"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3601,
+      "sha": "cfe3d2f80b5a1bf63cb6211768202c868ef8586d",
+      "parents": [
+        "8fe9d1da2575c1c111b3fd5bbae445963c4aa3a8"
+      ],
+      "line": 801,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Exige selected_action RUN_PRODUCER, sinon BLOCK.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/discovery_chain.py",
+            "37614fa00aea8c0049b4464fa27225674be2d377"
+          ],
+          [
+            "research/research_os/discovery_chain.py [first-parent]",
+            "cff4d97db4ebbc49bf5e16adfb98a30ded135d39"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3602,
+      "sha": "7f547bfb60a3c37ce5f3693b4dfc1f83495ad8ac",
+      "parents": [
+        "9acf14266565f32bad5fc3e177360de38e6608ad"
+      ],
+      "line": 802,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI differential W1 sur base scellée, worktree et corpus épinglés.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml",
+            "c4ba4fcde817d586b75c8c27cf9ba83302f2149c"
+          ],
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml [first-parent]",
+            "ac1d49ba9fb04148f5e850d016ed2c4679aeb02c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3603,
+      "sha": "ae01e43f5fe0cef2e9242f2f691d7ccd5badc55a",
+      "parents": [
+        "cfe3d2f80b5a1bf63cb6211768202c868ef8586d"
+      ],
+      "line": 803,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test sélection action non RUN_PRODUCER refusée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_discovery_chain.py",
+            "fe3cf8af163c98791525eb920ed821da312b91cc"
+          ],
+          [
+            "research/research_os/tests/test_mega_b_discovery_chain.py [first-parent]",
+            "c2f9794388e95c6775ceeb2654090574ffb79eb2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3604,
+      "sha": "dd6faf99bfae091dabe680c79c1c8850e76fe028",
+      "parents": [
+        "7f547bfb60a3c37ce5f3693b4dfc1f83495ad8ac"
+      ],
+      "line": 804,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests shadow refs, révision, remplacement et admission.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_mega_d0_economic_lifecycle.py",
+            "f1c7bd8e8c6fc80031dd63ceb868cc80e72402b6"
+          ],
+          [
+            "tests/test_mega_d0_economic_lifecycle.py [first-parent]",
+            "678daaae9ba272f6e82b25dd30dffa9bd66b7c14"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3605,
+      "sha": "6ac61242c37d890ba57f291d7ccb5cfdcda68abb",
+      "parents": [
+        "dd6faf99bfae091dabe680c79c1c8850e76fe028"
+      ],
+      "line": 805,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Supprime lifecycle_v1 concurrent au profit de canonical economic_lifecycle.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/economic_lifecycle_v1.py [first-parent]",
+            "ac6b7061c37de84d6373390c7dc73b7ced6266c2"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3606,
+      "sha": "3916211eddf9052d5c7d50c54f392363b2c3a74a",
+      "parents": [
+        "6ac61242c37d890ba57f291d7ccb5cfdcda68abb"
+      ],
+      "line": 806,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retire suite concurrente correspondante.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_economic_lifecycle_v1.py [first-parent]",
+            "a75afa58c3795479e18e4896f787e2997acfb9c7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3607,
+      "sha": "d855d421c553f68a5dd6f531d8e30d5a39927d6b",
+      "parents": [
+        "3916211eddf9052d5c7d50c54f392363b2c3a74a"
+      ],
+      "line": 807,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Normalise comptage tests différentiels depuis logs.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml",
+            "13f5c0b5a240af99492d498a632c0c6fe505c0c9"
+          ],
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml [first-parent]",
+            "c4ba4fcde817d586b75c8c27cf9ba83302f2149c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3608,
+      "sha": "ba3d65e945b7f757a6b4052e0312193da5d26c88",
+      "parents": [
+        "d855d421c553f68a5dd6f531d8e30d5a39927d6b"
+      ],
+      "line": 808,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Workflow qualifie kernel unique et frontière W1, pas exécution déduite.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml",
+            "b9a48fb8f76664dacfe96491d26a7d7690ad0e0d"
+          ],
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml [first-parent]",
+            "13f5c0b5a240af99492d498a632c0c6fe505c0c9"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3609,
+      "sha": "148c8d88369d6b7f21f45610184794e63561dc71",
+      "parents": [
+        "ae01e43f5fe0cef2e9242f2f691d7ccd5badc55a"
+      ],
+      "line": 809,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Étend firewall B aliases outcome (alpha, pnl, returns, response).",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/discovery_engine.py",
+            "4e01a16e06c45d3a67d7b73dd1fc41b526d866df"
+          ],
+          [
+            "research/research_os/discovery_engine.py [first-parent]",
+            "b134972239586e25d7db43d440769d56f89c83d0"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3610,
+      "sha": "1afe5e468238216b5d0c1d9f759c8bd4d4e46a54",
+      "parents": [
+        "148c8d88369d6b7f21f45610184794e63561dc71"
+      ],
+      "line": 810,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests paramétrés aliases outcome.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_outcome_firewall.py",
+            "fb67a2a61600b6b52c1004e5a5c337f92bb2637f"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3611,
+      "sha": "2116a473e360cde99a25fb11995a3df64c87bb7d",
+      "parents": [
+        "1afe5e468238216b5d0c1d9f759c8bd4d4e46a54"
+      ],
+      "line": 811,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests quatre routes producer via chaîne unique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_all_producer_routes.py",
+            "a2ae484d023a2d9771cc29e1208877f072adbed0"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3612,
+      "sha": "190339bae2f62b6c2ed580471e28a7a9163734cf",
+      "parents": [
+        "ba3d65e945b7f757a6b4052e0312193da5d26c88"
+      ],
+      "line": 812,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Normalise compte tests W1 canonical dans workflow.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml",
+            "60a34aec962291572e1417dfb5804d2eb9a83f52"
+          ],
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml [first-parent]",
+            "b9a48fb8f76664dacfe96491d26a7d7690ad0e0d"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3614,
+      "sha": "d5c39d7e367c59ba715a32e4f290ffaf82f4b66f",
+      "parents": [
+        "190339bae2f62b6c2ed580471e28a7a9163734cf"
+      ],
+      "line": 814,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CI exige worktree propre exact-head.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml",
+            "abb1f7eedb3ad6347590212c5ffe2ffe49c36a9d"
+          ],
+          [
+            ".github/workflows/mega-d0-exact-head-qualification.yml [first-parent]",
+            "60a34aec962291572e1417dfb5804d2eb9a83f52"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3615,
+      "sha": "db7ff86ef2e41b919f3a3b276afbf96437fd98ad",
+      "parents": [
+        "d5c39d7e367c59ba715a32e4f290ffaf82f4b66f"
+      ],
+      "line": 815,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP002 D0 référence qualif historique code d5c39d7e, base 97165db2.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_CP_002_20261021.md",
+            "9a45db483e3ee9080015d1eaafa96befe37e03c6"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3616,
+      "sha": "ece62c2041bba7c7b9e6e58628f028ba02e0e1ef",
+      "parents": [
+        "db7ff86ef2e41b919f3a3b276afbf96437fd98ad"
+      ],
+      "line": 816,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Durcit firewall D0 contre séries PNL/prix/fills/outcome.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/expansion/economic_lifecycle.py",
+            "a56b042ae52edf4b59e5d1b36b148b9bca440cbd"
+          ],
+          [
+            "research/research_os/expansion/economic_lifecycle.py [first-parent]",
+            "996cf0e9f6315a0fd78eee65368283c5b1866e3c"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3617,
+      "sha": "a61ed7946f0bee05aa0d394c344a9ab784d48a47",
+      "parents": [
+        "ece62c2041bba7c7b9e6e58628f028ba02e0e1ef"
+      ],
+      "line": 817,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "FINAL documentaire fixe code qualifié d5c39d7e, pas SHA auto-référent.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_FINAL_20261021.md",
+            "7beef7f38c516a5950afd580da75d1a9490df4ef"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3618,
+      "sha": "84aa0f5ff74a701130c3a8a1cc5ef7c52e197db0",
+      "parents": [
+        "a61ed7946f0bee05aa0d394c344a9ab784d48a47"
+      ],
+      "line": 818,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Test récursif nouveaux aliases outcome.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_mega_d0_economic_lifecycle.py",
+            "238bea82f1c440e15f56711cc350463aa51c6ff9"
+          ],
+          [
+            "tests/test_mega_d0_economic_lifecycle.py [first-parent]",
+            "f1c7bd8e8c6fc80031dd63ceb868cc80e72402b6"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3619,
+      "sha": "a50771f666d39e6cb0cc7dd8a38d346f3596a605",
+      "parents": [
+        "84aa0f5ff74a701130c3a8a1cc5ef7c52e197db0"
+      ],
+      "line": 819,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP003 rapporte durcissement tardif ece62c20, preuve tests suivante distincte.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_CP_003_20261021.md",
+            "7c24118c598257591dfc17805f40e90aafd41d58"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3620,
+      "sha": "bed1e03ef9d9ea771a8693e019fd0df46ba03da4",
+      "parents": [
+        "2116a473e360cde99a25fb11995a3df64c87bb7d"
+      ],
+      "line": 820,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute bridge discovery dans root suite.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_mega_b_discovery.py",
+            "152b66edda35d1ed1e586cc3faeaf7f28aee7e20"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3621,
+      "sha": "391ee2562047d9043d5754f86564bb7a437ce664",
+      "parents": [
+        "a50771f666d39e6cb0cc7dd8a38d346f3596a605"
+      ],
+      "line": 821,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "FINAL ré-ancre sur code durci ece62c20, déclaration historique.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_FINAL_20261021.md",
+            "2da289ccfa95a2d1219c4fc1937ee679f27150c7"
+          ],
+          [
+            "MEGA_D0_FINAL_20261021.md [first-parent]",
+            "7beef7f38c516a5950afd580da75d1a9490df4ef"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3622,
+      "sha": "e4b96f181f83336187854c4466b2dcb41e64c342",
+      "parents": [
+        "391ee2562047d9043d5754f86564bb7a437ce664"
+      ],
+      "line": 822,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "CP004 corrige sujet qualification vers code+tests 84aa0f5f.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_CP_004_20261021.md",
+            "6a9f2c6e545fac0fee4316634e2dcf9b692cf00a"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3623,
+      "sha": "4262462e0c853d917f32e8f87c2423f93a313167",
+      "parents": [
+        "e4b96f181f83336187854c4466b2dcb41e64c342"
+      ],
+      "line": 823,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "FINAL reseal sur 84aa0f5f, 33 tests rapportés, pas live.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "MEGA_D0_FINAL_20261021.md",
+            "16232febc7116517c85943142f7ab486412ff21b"
+          ],
+          [
+            "MEGA_D0_FINAL_20261021.md [first-parent]",
+            "2da289ccfa95a2d1219c4fc1937ee679f27150c7"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3624,
+      "sha": "1b607ee7fcb5a546f2732c49234d41e4114d1af5",
+      "parents": [
+        "bed1e03ef9d9ea771a8693e019fd0df46ba03da4"
+      ],
+      "line": 824,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Retire bridge root Mega-B pour inventaire V1 stable.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "tests/test_mega_b_discovery.py [first-parent]",
+            "152b66edda35d1ed1e586cc3faeaf7f28aee7e20"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3625,
+      "sha": "6ae8ecc229dc68fa30128de6272e49919e384fcd",
+      "parents": [
+        "1b607ee7fcb5a546f2732c49234d41e4114d1af5"
+      ],
+      "line": 825,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute suite canonique discovery ciblée.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_canonical_gate.py",
+            "f37970d1591d9134faa4289c2a5b0ee53894dcc3"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3626,
+      "sha": "ba80b8cd717a3239d92a005248a326462d6a5744",
+      "parents": [
+        "6ae8ecc229dc68fa30128de6272e49919e384fcd"
+      ],
+      "line": 826,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Workflow invoque explicitement suite discovery.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "95ea56a1bafbca8c2a7651769a72e17bd82aa31e"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml [first-parent]",
+            "b6d93f3c2ab2e0cb2ea06126c7311f6cbe7f2a42"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3633,
+      "sha": "2bcf3bcd539b8d9937d50d12804e4c987363fbd5",
+      "parents": [
+        "ac91722cdca36c3669e26a2096b1ee51e9db1077",
+        "2b99d8aeb8a342f1ef32544247d366cb8a26037e"
+      ],
+      "line": 833,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Foreman rebind rail pré-convergence à base corrigée ledger exact.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/legacy/LEGACY_RESEARCH_LEDGER.imported.json",
+            "ba9b165aaf96956776672df51233bb9bf1e6cbc9"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_readiness.py",
+            "4c163e5c1276e4909b4be3e97990e899c9079234"
+          ],
+          [
+            "research/research_os/tests/test_economic_identity_portfolio_readiness.py [first-parent]",
+            "e8b200c5a6507497b9ec08f9a6952019d0da0692"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py",
+            "8b64c95695abfc661e636b20deb20713d391d5e5"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py [first-parent]",
+            "612ab38f27e59077a8ebd418195ebc3e52d35432"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3634,
+      "sha": "c969bf3503dd1853512250fe061a5528e33a72d0",
+      "parents": [
+        "2bcf3bcd539b8d9937d50d12804e4c987363fbd5"
+      ],
+      "line": 834,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Board fixe base scellée 2b99d8ae/tree ba41b099, ancien 97165db2 reste branches.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "WAVE2_CONVERGENCE2_READINESS.md",
+            "ffee3745e6e600189e9cb4069b4d107b83914d33"
+          ],
+          [
+            "WAVE2_CONVERGENCE2_READINESS.md [first-parent]",
+            "11107c1cbf0bd02b07abf1f2bad54c834249a883"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3635,
+      "sha": "706cc0cd6c2cc7267a7e924ce079b651fe7a2f75",
+      "parents": [
+        "c969bf3503dd1853512250fe061a5528e33a72d0"
+      ],
+      "line": 835,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Matrice actualise drift base et conflits B/D0, diagnostic seulement.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "WAVE2_SHARED_CONTRACT_CONFLICT_MATRIX.md",
+            "5a85b6c13e695a7d231aee7e047cbd42a866e6a1"
+          ],
+          [
+            "WAVE2_SHARED_CONTRACT_CONFLICT_MATRIX.md [first-parent]",
+            "a9cda056eded430a23a533146962ae109cce2446"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3636,
+      "sha": "f1bdab16434e861b59d7823cd2d50c1568cc1102",
+      "parents": [
+        "706cc0cd6c2cc7267a7e924ce079b651fe7a2f75"
+      ],
+      "line": 836,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recette rebind D0 vers base scellée, non exécutée par document.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/WAVE2_C2_D0_BASE_REBIND_20261021.md",
+            "7d3427c5afa10748c4501f290c776357e3d6c77d"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3637,
+      "sha": "89a712035c4cbf47a88536b6959a7ca2f8657cc2",
+      "parents": [
+        "f1bdab16434e861b59d7823cd2d50c1568cc1102"
+      ],
+      "line": 837,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Recette port B vers base scellée, non exécutée par document.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/WAVE2_C2_B_BASE_REBIND_20261021.md",
+            "2ee60509fb9a83d717d55b8bb3203b1c3d4ff63e"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3638,
+      "sha": "006d9945a5ad8c1bdb485ba18e9fa1a5eaee2969",
+      "parents": [
+        "89a712035c4cbf47a88536b6959a7ca2f8657cc2"
+      ],
+      "line": 838,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Alerte sibling drift exact, aucun mouvement ref.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "handoff/WAVE2_C2_SIBLING_BASE_DRIFT_ALERT_20261021.md",
+            "a0e1a8fe5101f69021cac500dc1b86e952eaa0da"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3639,
+      "sha": "0577c8a76809e213e9b74ccb03754b968b8d4352",
+      "parents": [
+        "006d9945a5ad8c1bdb485ba18e9fa1a5eaee2969"
+      ],
+      "line": 839,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Ajoute workflow préflight sibling, read-only.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-convergence2-foreman-preflight.yml",
+            "0d9d8bab68bb6ca2162ff24cb85d3171bed72ba8"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3640,
+      "sha": "fe34a6982a63e1e288623ef9e0575e990ef86bcb",
+      "parents": [
+        "0577c8a76809e213e9b74ccb03754b968b8d4352"
+      ],
+      "line": 840,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Répare dépendances pytest et harness de qualification.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-convergence2-foreman-preflight.yml",
+            "9268a9d024d0631fea428f777b01a8df8a8889c5"
+          ],
+          [
+            ".github/workflows/wave2-convergence2-foreman-preflight.yml [first-parent]",
+            "0d9d8bab68bb6ca2162ff24cb85d3171bed72ba8"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3642,
+      "sha": "c75aa809647c44cdd6bccef366e7bf45bdc02ed1",
+      "parents": [
+        "fe34a6982a63e1e288623ef9e0575e990ef86bcb"
+      ],
+      "line": 842,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Exécute contrôles authority depuis worktrees B/D0 respectifs, configuration.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            ".github/workflows/wave2-convergence2-foreman-preflight.yml",
+            "92bdcb50b88b52c6bcc4d7fc7a0a4b4b21f3fa8d"
+          ],
+          [
+            ".github/workflows/wave2-convergence2-foreman-preflight.yml [first-parent]",
+            "9268a9d024d0631fea428f777b01a8df8a8889c5"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3643,
+      "sha": "60967354efef0251ff4f54cc060926710253b237",
+      "parents": [
+        "ba80b8cd717a3239d92a005248a326462d6a5744"
+      ],
+      "line": 843,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Durcit clocks et handoff B tamper-evident, versions binding, outcome fermé.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/discovery_engine.py",
+            "2712e4e3b60df2a8a5e31bfb5dc968f634aa884a"
+          ],
+          [
+            "research/research_os/discovery_engine.py [first-parent]",
+            "4e01a16e06c45d3a67d7b73dd1fc41b526d866df"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    },
+    {
+      "ordinal": 3644,
+      "sha": "c54030f45cdc8eadb01d0e313bb3583772f4b1e2",
+      "parents": [
+        "60967354efef0251ff4f54cc060926710253b237"
+      ],
+      "line": 844,
+      "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0",
+      "decision": "Tests falsifient clocks, aliases récursifs, validation handoff.",
+      "evidence": {
+        "level": "B",
+        "scope": "Commit et blobs sélectionnés vérifiés SHA-1 sur archive locale; transition JSON exacte ou extrait de diff ciblé; pas certification exhaustive",
+        "path_blobs": [
+          [
+            "research/research_os/tests/test_mega_b_canonical_gate.py",
+            "56665118cd95d71d41f37756f2bd0f62c5efb360"
+          ],
+          [
+            "research/research_os/tests/test_mega_b_canonical_gate.py [first-parent]",
+            "f37970d1591d9134faa4289c2a5b0ee53894dcc3"
+          ]
+        ],
+        "fields": {}
+      },
+      "technical_impact": "Borné au changement/transition documenté; qualification/intégration/activation séparées",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION"
+    }
+  ],
+  "checks": {
+    "frozen_index_raw_commit_parent_identity": 141,
+    "remote_csv_identity": 141,
+    "unique": 141,
+    "exact_exclusions": 20,
+    "verified_git_objects": 447,
+    "groups": {
+      "manual": 141
+    },
+    "assigned_range": [
+      3081,
+      3644
+    ]
+  },
+  "decision_edges": [
+    [
+      3483,
+      3490,
+      "scope documentaire audit puis correction"
+    ],
+    [
+      3485,
+      3487,
+      "marqueur ajouté puis retiré"
+    ],
+    [
+      3497,
+      3501,
+      "marqueur ajouté puis retiré"
+    ],
+    [
+      3504,
+      3506,
+      "marqueur ajouté puis retiré"
+    ],
+    [
+      3526,
+      3527,
+      "placeholder ajouté puis retiré"
+    ],
+    [
+      3531,
+      3532,
+      "sentinelle ajoutée puis retirée"
+    ],
+    [
+      3511,
+      3516,
+      "perte déclaration puis réparation"
+    ],
+    [
+      3517,
+      3524,
+      "attestation fournie puis obligatoire"
+    ],
+    [
+      3533,
+      3534,
+      "blocage mémoire puis raccord"
+    ],
+    [
+      3553,
+      3568,
+      "attribution proposal puis binding"
+    ],
+    [
+      3569,
+      3570,
+      "correctif puis reçu"
+    ],
+    [
+      3571,
+      3572,
+      "correctif puis reçu"
+    ],
+    [
+      3583,
+      3600,
+      "kernel puis hardening"
+    ],
+    [
+      3586,
+      3605,
+      "kernel concurrent retiré"
+    ],
+    [
+      3588,
+      3606,
+      "suite concurrente retirée"
+    ],
+    [
+      3585,
+      3591,
+      "discovery puis identité lineage"
+    ],
+    [
+      3597,
+      3601,
+      "chaîne puis contrôle sélection"
+    ],
+    [
+      3609,
+      3610,
+      "firewall puis tests"
+    ],
+    [
+      3616,
+      3618,
+      "hardening puis tests"
+    ],
+    [
+      3617,
+      3621,
+      "final ré-ancré"
+    ],
+    [
+      3621,
+      3623,
+      "final code+test ré-ancré"
+    ],
+    [
+      3620,
+      3624,
+      "bridge root retiré"
+    ],
+    [
+      3624,
+      3625,
+      "suite dédiée"
+    ],
+    [
+      3625,
+      3626,
+      "suite puis CI"
+    ],
+    [
+      3589,
+      3634,
+      "seal non prouvé puis base scellée rapportée"
+    ],
+    [
+      3634,
+      3636,
+      "drift puis recette D0"
+    ],
+    [
+      3634,
+      3637,
+      "drift puis recette B"
+    ],
+    [
+      3639,
+      3642,
+      "preflight puis binding sibling"
+    ],
+    [
+      3643,
+      3644,
+      "hardening puis falsification"
+    ]
+  ],
+  "limits": "Preuves historiques, pas de nouveau test, pas de PNL réel. Liens de décision distincts des parents Git et de causalité économique. Reçus CI non relus pour ce lot sauf leurs blobs historiques.",
+  "metrics": {
+    "clock": "time.perf_counter lecture/validation (inclut lecture distant; exclut interprétation manuelle préalable/publication)",
+    "seconds": 2.5006877160049044,
+    "principal": 141,
+    "individual": 141,
+    "deterministic": 0,
+    "excluded": 20,
+    "tokens": "UNKNOWN",
+    "financial_unknown": 141
+  },
+  "next": {
+    "ordinal": 3645,
+    "sha": "03db3db57fa685a0d7e1d0aeea72b6402cf47aec",
+    "line": 845,
+    "index_blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0"
+  },
+  "totals": {
+    "bounded_individual": 3897,
+    "deterministic": 2465,
+    "disjoint": 6362,
+    "remaining": 442,
+    "frontier": 3644
+  }
+}
