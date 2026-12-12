@@ -287,7 +287,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 
 | ID Astra | Ressource | Statut | Trace / limite |
 |---|---|---|---|
-| A001 | COMEX Gold Futures (GC) | C | Official GC July21/Dec8 preliminary curve snapshots; public 2541-row sparse GC sample lacks contract ID, rejected for active-future replay. Journal OR commit 1ea3f24c. |
+| A001 | COMEX Gold Futures (GC) | E | Selected GC contract historical prices PySystemTrade 51853 rows,11911 daily; 291 rolls challenged, 601 spot replay weeks; third-party, no volume/OI or exact exchange settlement clock. Journal 951224c0. |
 | A002 | LBMA Gold Price AM et PM | E | PM USD secondaire uniquement: 14544 dates, replay commun 343 semaines avec SGE; AM, provenance primaire et droits non certifiés; aucun edge robuste. Journal 922cdb7b. |
 | A003 | Dukascopy XAU/USD | E | Prix spot et contrôles de source; replays minute et journaliers |
 | A004 | Shanghai Gold Exchange (SGE) | E | Au99.99 physique secondaire 2929 lignes acceptées, replay commun 343 semaines; écart Londres non synchrone, pas arbitrage; primaire et benchmark synchronisé manquants. Journal 922cdb7b. |
@@ -348,7 +348,7 @@ Totaux E=44, C=27, B=26, P=20, somme=117; couverture avec trace expérimentale a
 | A059 | Grecs des options et positions ouvertes par strike | B | Selected official delta/OI anchors, delta-complement checks pass; no historical Greeks/OI panel, gamma or calibrated surface. Journal OR commit 1ea3f24c. |
 | A060 | Écart entre volatilité implicite et réalisée | E | GVZ/variance réalisée; replays et scores de risque, pas prime de variance tradée |
 | A061 | Risk reversal à 25 delta | B | Near-25-delta raw premium differences −5.30/+1.30 USD/oz not IV risk reversal; matching futures/IV history remains absent. Journal OR commit 1ea3f24c. |
-| A062 | Courbe GC, écarts entre échéances et roulement | C | 52 dated GC expiry observations on two CME preliminary snapshots; exact volume/OI totals and near/far slope computed; historical curve panel pending. Journal OR commit 1ea3f24c. |
+| A062 | Courbe GC, écarts entre échéances et roulement | E | 11839 valid near/forward pairs 1975–2024; same-pair slope/change replay601 weeks, 582 funding/cost challenge; slope candidate, no robust incremental gain beyond rates. Journal 951224c0. |
 | A063 | Base Londres–COMEX et exchange for physical (EFP) | C | LBMA OTC guide and CME EFP documentation inspected: settlement, rates, transport, purity and taxes; true EFP transactions not acquired; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A064 | Forwards, swaps et prêts d’or de gré à gré | C | LBMA forward/lease/swap conventions and ACT/360 numerical example checked; historical metal-rate curve pending; journal OR 2026-12-11 TPO/attribution/RSI. |
 | A065 | Volumes et intérêt ouvert GC par échéance | B | Two CME official per-expiry volume/OI snapshots (27/25 contracts), six exact total checks; historical contract-ID series still absent. Journal OR commit 1ea3f24c. |
@@ -487,3 +487,8 @@ Journal OR commit 922cdb7b1620930f329d8a1f132f2674e4c76140 blob aa2222f40dba0a63
 ### Checkpoint courant — quantiles de risque adaptatifs
 
 Journal OR commit 3f19dcde1fd374b9e7c99e458b5c88b1340a10f1, blob eabe65c5016ec3655d012ddc8046b96739751082 relu. A088/A089/A090/A096/A097/A116 enrichis, aucun changement de statut ni double comptage. Deux calculs JS exécutés sur quatre blobs prix vérifiés: 395 semaines calibration puis 286/212 A/B et76 C; contre-épreuve toutes séances 2307 calibration,1547/1143 A/B,389 C. Quantiles empiriques fixes vs EWMA/range, 95/99%, 1/5 jours; 4000 bootstrap mensuels, intervalles ajustés dans famille. Amélioration pinball historique récurrente, C 95% positive mais 99% incertaine; contre-exemple 5j99 EWMA score dégradé et abstention totale à distance4.0625%. C95 dépassements39/15/23 sur389; pas de garantie prospective, de gain net ni de probabilité de KO. A005/A007/GC restent sans nouvel historique; ODEX CSV route distincte identifiée non acquise, JPX publication documentée. Aucun DC, capital, production ou nouvel achat. Au checkpoint précédent E72/C19/B26/P0=117, élargi78/124=62.90%; cette session n'ajoute aucune entrée expérimentée. Prochaine action: preuve prospective distincte avec source indépendante, ou déblocage historique GC/options/WGC sans retuning. 
+
+
+### Checkpoint — GC courbe historique et contre-épreuve taux
+
+Journal 951224c07f9afb478bf1bb7766e0b63f61008028 blob 5cbb039ad4cf30cbabc158a166a6a649a9d91832. A001/A062 C→E partiels; E74 C17 B26 P0=117; élargi 80/124 (six LuxAlgo techniques acquis, pas de qualification). 51853 lignes futures,11911 quotidiennes,291 changements contrat,601 semaines communes puis582 avec taux/coûts. 25 rolls non exactement rapprochés,72 paires invalides exclues. Pente améliore net relatif prix seul mais pas de gain incrémental stable au-delà des taux; historique arrêté mars2024. Source secondaire, pas de chaines complètes ni volume/OI ni prix de règlement CME certifiés. A065 B, A009/A063/A064/A069 C maintenus. Travaux concurrents sur risque conservés sans double compte. Prochaine action: obtenir données récentes par échéance, WGC volume et autres sources réellement nouvelles; pas de retuning. Aucun capital ni code de production.
