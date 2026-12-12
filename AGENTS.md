@@ -19,6 +19,10 @@ The receipt must bind fresh canonical identities, exact mission/subject, blocker
 
 Do not use the repository default branch, old Blue/V1/V2 handoffs, `NEXT_BUILD_MISSION.md`, historical branches, stale prompts, local checkout state or chat memory as current authority.
 
+## Role and research navigation
+
+Role definitions and reusable skills live once in `code/canonical:AGENTS.md` and `code/canonical:.claude/skills/`. Load only the relevant skill. For documentary economic recovery, use [the existing value-recovery backlog view](governance/value-recovery/ECONOMIC_FOCUS_BACKLOG.md) to locate original evidence and previous results. It is not a new experiment register, authority, scheduler or a substitute for the current router and exact admission.
+
 ## Authority split
 
 - `project/canonical` owns objective, current router, decisions, scientific memory, evidence/receipts, blockers and next action.
