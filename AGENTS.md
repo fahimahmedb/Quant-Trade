@@ -21,6 +21,7 @@ For every material AI mission, before substantive mutation:
 - validate that real receipt with `scripts/validate_ai_working_method.py --admission ...` against the fresh identities;
 - if either canonical head or router identity moves before publication, reconcile and regenerate the admission instead of reusing it;
 - include a matching `Mission-ID: <mission_id>` commit trailer for a material code change.
+- before push, inspect the candidate commit trailer and both remote heads; qualify a material code push against the admitted project SHA before publishing a project-side follow-up. If the project SHA moves, renew the receipt against fresh heads; never weaken the gate or retroactively label the failed SHA PASS.
 
 A copied/stale receipt is not admission. Material code/workflow changes that do not update the receipt are non-authoritative and the canonical method workflow must reject them. Pure `data/feeds/**` ingestion updates are exempt because they are not AI project missions.
 
