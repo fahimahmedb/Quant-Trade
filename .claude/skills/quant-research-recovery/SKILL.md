@@ -7,8 +7,11 @@ disable-model-invocation: true
 # Research recovery (documentary until separately admitted)
 
 Follow AGENTS.md, the current router, scientific exposure accounting and
-AI_WORKING_METHOD_V1 sections 5.1 and 5.2. Start from the closed
-project/canonical historical register at
+AI_WORKING_METHOD_V1 sections 5.1 and 5.2. Use the existing project/canonical:
+governance/value-recovery/ECONOMIC_FOCUS_BACKLOG.md as the first navigation
+view; load the relevant row and its decisive primary evidence, not all annexes.
+The derived view is not a new experiment register or admission. For missing
+lineage, use the closed project/canonical historical register at
 governance/forensic-20261031/decision-history-20261210/README.md, its
 local-economic-result-register-20261212.json, the existing scientific memory
 index/ledgers and research/edge_lab/discovery results. Use the same candidate

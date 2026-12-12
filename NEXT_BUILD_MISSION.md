@@ -1,9 +1,7 @@
-# Current Build / Mission Router
+# Historical Build / Mission Router
 
-> **CURRENT AUTHORITY — 2026-09-21**
->
-> Historical routing remains available in Git history. This file is intentionally kept
-> compact and should describe only the live routing surface.
+> **HISTORICAL EVIDENCE ONLY — snapshot 2026-09-21.**
+> Not a current mission, bootstrap, admission or source of authority. Use [the current project router](https://github.com/fahimahmedb/Quant-Trade/blob/project/canonical/governance/CURRENT_PROJECT_STATE.md) and [AGENTS.md](AGENTS.md). The old body is retained for its requirements and proof lineage.
 
 ## North Star
 
