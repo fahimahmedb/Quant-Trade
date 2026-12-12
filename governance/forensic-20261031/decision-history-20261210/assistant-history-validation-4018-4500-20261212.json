@@ -1,0 +1,564 @@
+{
+  "schema": "quant-trade-history-assistant-final-validation-v1",
+  "source_project_head": "c55732aa9c965f9e768af71f28daecd7a6470f2a",
+  "prior_validation_blob": "ca5e7c85db9c3338e38e59c84412f55111927b3b",
+  "correction_blob": "ea693407fa3805a09bab7756066812f818adbfa0",
+  "receipts": [
+    {
+      "path": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "path": "assistant-history-4289-4451-10a8740d85b5.json",
+      "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    }
+  ],
+  "accepted": [
+    {
+      "ordinal": 4018,
+      "sha": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4019,
+      "sha": "9ddc7a01e300372a15b06727a0e4e70386973d48",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4020,
+      "sha": "bab911f45e6fe8a889c5acb8da24bc48790c1f50",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4021,
+      "sha": "c1f0ae08a0b148b89c6f328e5064f2fd002a0525",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4022,
+      "sha": "b8110b39d611c7813b937cacb5727247149a516e",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4023,
+      "sha": "aa92f38f17f61c8a3c1ef72e91b43e3d30b11485",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4024,
+      "sha": "a52d924299481f8ef73ea90541ea05a93fab0257",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4025,
+      "sha": "699256f7de051c3f7271bd64713f2739c47ac889",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4026,
+      "sha": "08246ef163117afc3fd9cda5f625f7f213d116da",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4027,
+      "sha": "79562f2d6c12c09381c9e45f4f7dee288f1d8e18",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4029,
+      "sha": "a20983f151bcd95197164fa1844b1933687e4d76",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4030,
+      "sha": "a905acf1a76eb0759224793d669caa6ea2974903",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4031,
+      "sha": "9b93d5249aa0f50e617a6aee6de9ee5c0289166c",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4032,
+      "sha": "67cebd3db4d264bae95e69bede73c85cf2a380b4",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4033,
+      "sha": "92073b18da6e7c0448380e309accd9dfa0721f14",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4034,
+      "sha": "f49bedd242bc18c4e176a2167d2a09ad69a6b97a",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4035,
+      "sha": "00a3a4fb7aa34949be24dd51aafc4078fd9a7e3e",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4037,
+      "sha": "c4b023c82b4e9c11ee5ca0078aad2b4cfaadab4f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4038,
+      "sha": "26715e3ca08de4568eb68a9d61f6bb0d69362b90",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4039,
+      "sha": "c9753460eeabfe2315e05a90495f319e57083ea3",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4040,
+      "sha": "6f2f2279fba6f6b18a763930482fb77e15d61f81",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4041,
+      "sha": "3b41e3831aabeff5fced5bd8741471a58e1b29c1",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4042,
+      "sha": "be3513a72637c3790fc417bc9e8a9e363aa99b0c",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4044,
+      "sha": "5ed85857e988ef86c0f08f930dd8f37cfa9b9305",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4045,
+      "sha": "e15740a0a933a3f15c8e4d6b2825bb35203788bf",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4046,
+      "sha": "b14ebad070dd6d1d52139b34a69788085a3baffc",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4047,
+      "sha": "e43615ba46a26e0eaba9dd458525659fc18798f0",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4048,
+      "sha": "4886a620be3ff77cffcce9e15889cf6754e13396",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4049,
+      "sha": "f968226a3a1f4677a0d5e0579c032105fae40dc8",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4050,
+      "sha": "4f17c8a30c0e4345ad054a37e2fa922d50310446",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4051,
+      "sha": "e90c2b2fc9cc6259d04a411cb94cc3db638485af",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4052,
+      "sha": "3b13a86248bd77a28e568a2324a1ed91301e1a93",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4053,
+      "sha": "5bc467ad1b5f4948470a7f084646466ff00999be",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4055,
+      "sha": "3b89e67cb18a5bebf13f21907299bfab8441c1cb",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4056,
+      "sha": "f37cf4cab9f316a92bf4435ef45d784f7c172d0d",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4057,
+      "sha": "9a9a1738f4a6e08f428adb7ee2bafb766024747b",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4058,
+      "sha": "79fa904e109332ac4dd6070491be44521ef32c15",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4059,
+      "sha": "7d7c7af5dc0f401de4ab532287bc1b42126182c7",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4062,
+      "sha": "bbdea6a794377f8cab54fa8bcb6ad2242616e426",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4087,
+      "sha": "2c129a64f299d89d95350be017e32828a924a200",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4088,
+      "sha": "a7bd3e79f75b63058608f9e2f5626887e07e7790",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4089,
+      "sha": "08585a1a25ae8baa4eb61c0268ba3ef74533abc8",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4090,
+      "sha": "bb513a0cda2defab06ca3d29ab185562b37c13ef",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4092,
+      "sha": "5b1128928a233731f27cbb503ad668d6e226db6f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4093,
+      "sha": "9e606c6cf585852e440ddf1818ed9931247176a3",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4094,
+      "sha": "f298e0654a23d6b6f9e4148bfd94207e908f7889",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4095,
+      "sha": "f6f0cc84a156c33de68875573a404c203182726f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4096,
+      "sha": "28fc242b2bdb8a55bc5f2fb680c8973b24351b9f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4097,
+      "sha": "56744528c74f9f514e0540d2237fb7d88c6c6d1f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4098,
+      "sha": "c56007c5fc27284a9721f33850e407f30a11da5f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4100,
+      "sha": "ef85ec5172abc9094fd0f8a28de6bf73e387148b",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4101,
+      "sha": "ea50f6cf1caa1eba6eb141d9d62aa0107de91300",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4207,
+      "sha": "352bd51cb638cb4e829d9d136e1a3a412b2cb8c2",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4209,
+      "sha": "b5a35ef7560cc031becf4440e6f0ab3d9e3af8d2",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4210,
+      "sha": "44bc9206b009c1ba1e3c96f480f820fd4c5ff9e7",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4256,
+      "sha": "f54985e0ab1e16dbd326d4dcb25ce0602ca58bcc",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4258,
+      "sha": "ebc72b9fd14f91420c37e0b7607f9bfb584a289a",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4259,
+      "sha": "7c975dd728c199638dbc42010206258c577d5ec4",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4260,
+      "sha": "9eecfc9d1faa3e15727016f117760637ecfe0573",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4261,
+      "sha": "6e3517e231312811d51f9ab7bd95fafb660d2f0b",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4262,
+      "sha": "ff29ff04a0524e1170ddb781f40c9491b369848e",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4264,
+      "sha": "d15c2588a39928643c5f299790dc1abb886e1534",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4265,
+      "sha": "2c899f8df8a0e6488ec3b3437a09d6758ff42ead",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4266,
+      "sha": "97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4270,
+      "sha": "18beb0fb823199074a3d563e2daa1d33d25f600e",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4272,
+      "sha": "8ebd4f8b60735ce6264138bb57f1dc8b72aa93ae",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4274,
+      "sha": "bd86b47eb71b96ec3ed4b5d4a2299b9079cc4bcf",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4276,
+      "sha": "d0ba3db096fda73b57720437909f3b127e966d29",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4278,
+      "sha": "e7e73e79989e8125b0801ef961bd06b4918a3782",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4279,
+      "sha": "628d78150800b58286882b170bf5c497069daa40",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4280,
+      "sha": "1cc7aba361d33d58ab5c9229fda59ba2303a59ab",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4282,
+      "sha": "ad8b2d3d039b2c87af1bd12a25ccd95f634cd1fc",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4283,
+      "sha": "f39b1bbce95942f2cd719ed719f3427f0944ccb2",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4286,
+      "sha": "58ff147aa515a632189fa7e04b460eb586064a4f",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4287,
+      "sha": "2fce769a8ad8622b5c82e80d95dba3a58823bcef",
+      "source_receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "financial_impact": "UNKNOWN"
+    }
+  ],
+  "rejected": [],
+  "supplemental_duplicate_rows": [],
+  "supplemental_rejected": [],
+  "checks": {
+    "exact_objects": 195,
+    "transferred_unique": 442,
+    "exact_prior_exclusions": 414,
+    "transferred_total": 856,
+    "new_unique": 75,
+    "duplicate_additions": 0,
+    "supplemental_duplicate_count": 17,
+    "remaining_in_transfer": 0
+  },
+  "totals": {
+    "individual": 4339,
+    "deterministic": 2465,
+    "total": 6804,
+    "remaining": 0,
+    "frontier": 6804
+  },
+  "limits": "Full assigned-range coverage verified; global historical disposition-set proof and final graph reconciliation remain separate. No economic proof or new tests."
+}
