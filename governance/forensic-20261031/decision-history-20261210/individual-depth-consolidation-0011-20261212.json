@@ -1,0 +1,2811 @@
+{
+  "schema": "quant-trade-history-bounded-interpretation-v1",
+  "role": "PRINCIPAL",
+  "date": "2026-12-12",
+  "source_project_head": "e405bbb7fe62fb558c6e1e07acd5fe65ed1fc3b5",
+  "previous_receipt_blob": "5e680e94904afeb17de3abb2cdc5290de6bb8dfe",
+  "index_blobs": [
+    "85f188cfc9fe479884dfd04c0dca6cf20f0cd3df"
+  ],
+  "range": [
+    2451,
+    2551
+  ],
+  "excluded": [
+    {
+      "ordinal": 2498,
+      "sha": "01df94b940d1a8e4111d784752e9900913b7be4f",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    }
+  ],
+  "rows": [
+    {
+      "ordinal": 2451,
+      "sha": "1c5668b2ce58ba6afe66eafad253a3a9d079f787",
+      "parents": [
+        "971bd339f56c9683bd362fa85c38f17177de48f5"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 695,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/WORK_CONTINUOUS_BUILD_WORKFLOW_20261015.md",
+          "old_blob": "bc541798c6090ffab50fb3417f80903706597575",
+          "new_blob": "be5b70a6d0d2d9392e056fdcf8ee706238aa9cfd"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a936e7349dcf98ca2f50fcb79420f45228ac4f0f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Persists bounded build queue and qualification state. Primary rule adapters pending and relay gated on recorded state.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2452,
+      "sha": "8423962e61fc6cbb9b0b8a3c283c42fb925d7cc8",
+      "parents": [
+        "1c5668b2ce58ba6afe66eafad253a3a9d079f787"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 696,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "6ec03b617aff81a60e3713258fdad3c82d0d16be"
+        },
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_RELAY_PROMPT_20261015.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "de4d276bb4f8ae52b4d5d2c129b02b1025e2f021"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "a936e7349dcf98ca2f50fcb79420f45228ac4f0f",
+          "new_blob": "3c0012443cfcc93e79228c929bcf3566d916aabd"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records build qualification and schedule quota limits. Resume exact pending qualification and qualify primary providers individually.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2453,
+      "sha": "52d87985aa50e47cb8d1911573cb587d93964443",
+      "parents": [
+        "8423962e61fc6cbb9b0b8a3c283c42fb925d7cc8"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 697,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "6ec03b617aff81a60e3713258fdad3c82d0d16be",
+          "new_blob": "49fd79300224cfcd37c24d67cde51d56147f9466"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "3c0012443cfcc93e79228c929bcf3566d916aabd",
+          "new_blob": "086f11329a67118cdfc6d50ebc239caf875d2aa6"
+        },
+        {
+          "path": "research/research_os/sources/apple_dividend_announcements_capture.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9a7d714ea1066be311cb3c5b66d20ea32c43c2e2"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "DOCUMENTED_PASS",
+      "change_and_technical_impact": "Records QUALIFIED_FOR_BUILD_REVIEW and eight observed CI runs on code candidate. Captured Apple distributions remain documentary.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2454,
+      "sha": "c90a8c99bf0835112eb5a5b6e19e82ff044aa25c",
+      "parents": [
+        "0822d55dd2080f50cc354b60d699be99191313d1"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 698,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-001.json",
+          "old_blob": "8b3e37fdfbf11c7be0af8aae4d76aab6c6a27c0e",
+          "new_blob": "1d6ba83e1a17612d6092f658ea0fa61dea238ee2"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "First frontier event-document task moves READY → CLAIMED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2455,
+      "sha": "492f6ae9d42db73e976bf982ca43546feae11a22",
+      "parents": [
+        "c90a8c99bf0835112eb5a5b6e19e82ff044aa25c"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 699,
+      "proof": [
+        {
+          "path": "research/research_os/hypotheses/EVENT-STAPLED-CVR-PRV-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fbcca705fc9ebcf03185f15b874ab8c56bc27170"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HYPOTHESIS_FROZEN",
+      "change_and_technical_impact": "Freezes stapled CVR/PRV thesis with idiosyncrasy and causal duplication disqualifiers.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2456,
+      "sha": "fcc339de0126144a0e36b0ea60f9f0e72a1111e5",
+      "parents": [
+        "492f6ae9d42db73e976bf982ca43546feae11a22"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 700,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-EVENT-STAPLED-CVR-PRV-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "76e0df6ab0f15eb1e8ae9791034ff02bd98915cc"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Hands frozen CVR to independent document validation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2457,
+      "sha": "3350d468dee219a220b41d3d8bf75ecbb65afce6",
+      "parents": [
+        "fcc339de0126144a0e36b0ea60f9f0e72a1111e5"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 701,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-001/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fb6f18808711f14bd9e93ee238f5d63c52a012f7"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists producer receipt referencing EVENT-STAPLED-CVR-PRV-001.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2458,
+      "sha": "6178773902e3e591e8e6996f596aaae4df6184fc",
+      "parents": [
+        "3350d468dee219a220b41d3d8bf75ecbb65afce6"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 702,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-001/001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "ce8d6e963f49feb6696e28df220f756ec77aaaf1"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Persists frontier document producer action-start event. Commit date follows receipt commit, so event chronology needs payload identity.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2459,
+      "sha": "ce0f0c008d8ee1972c4de3cdedc002d97d827b95",
+      "parents": [
+        "6178773902e3e591e8e6996f596aaae4df6184fc"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 703,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-001/002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "66c39f7672036f93459f7627b769fff08c49082d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Persists frontier document producer action-completed event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2460,
+      "sha": "fd606b83cdd0a8f8d5b521758e20d24becde0604",
+      "parents": [
+        "ce0f0c008d8ee1972c4de3cdedc002d97d827b95"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 704,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-001.json",
+          "old_blob": "1d6ba83e1a17612d6092f658ea0fa61dea238ee2",
+          "new_blob": "f28e3a8ec6323c4d99e996f7d182c7dce4d787a6"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes event-document frontier task with linked receipt.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2461,
+      "sha": "db879246753f512b40de87da5faeea267da96c4d",
+      "parents": [
+        "09ba64b8bee1419076ec8a30f8d75a916932c2ba"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 705,
+      "proof": [
+        {
+          "path": "ux-intake/index.html",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "18b1f3ddc081cfdd41eeec9729f7706e7ae441be"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds interactive UX perception-intake page.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2462,
+      "sha": "ecd613c3f160f014952638e466f8d886f22ee85b",
+      "parents": [
+        "52d87985aa50e47cb8d1911573cb587d93964443"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 706,
+      "proof": [
+        {
+          "path": "research/research_os/engines/protocol.py",
+          "old_blob": "a12fcc00514ee73c8324e5e63da5107fa0034d37",
+          "new_blob": "72b1c24f480d31e3333de98585ed3ac04822dec9"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "e9935895a029b06cd90a25a483bd86b4b7a5c512",
+          "new_blob": "3f532b5d76d2fd20384289a217bd0fa297fc428f"
+        },
+        {
+          "path": "research/research_os/expansion/source_adapters_v1.py",
+          "old_blob": "b701b4df94f304f198ed5c89220fe84b41a1dfa5",
+          "new_blob": "3d541104d747dd28973ca4e1c2ee5b495dc54291"
+        },
+        {
+          "path": "research/research_os/sources/apple_dividend_announcements.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e3b39bce63d171fb41b090db9d49690d0266ac7d"
+        },
+        {
+          "path": "research/research_os/tests/test_primary_event_admission.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a63b1481522d7cacb416998ba379d68dc0a3c516"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Admits captured distribution announcements only when facts, references and magnitudes match the captured declarations.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2463,
+      "sha": "6e1d13f3f09cce4037f54cf41d2de7b917942e34",
+      "parents": [
+        "fd606b83cdd0a8f8d5b521758e20d24becde0604"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 707,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/core/model.js",
+          "old_blob": "5227b1bcefdd44d3bbbc76e0c64a07f47a9e6064",
+          "new_blob": "065a694c1fd65d9284744149d95cfe9918cdaffe"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CONTRACT",
+      "change_and_technical_impact": "Adds explicit queue/system state enum and defaults unrecognized payloads to UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2464,
+      "sha": "d8b621a639fa6cc44d0a2caf76c27725817ce3f0",
+      "parents": [
+        "6e1d13f3f09cce4037f54cf41d2de7b917942e34"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 708,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/core/state-machine.js",
+          "old_blob": "e0aa2cda374726358569f427ccb45d71a5dacad0",
+          "new_blob": "07fc0e9c92d6cd755745c716b59e5144510444fb"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Tracks system queue separately from individual worker idle in the reducer.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2465,
+      "sha": "a9054b497ebb11e42c0c85247566a090b6fdb937",
+      "parents": [
+        "d8b621a639fa6cc44d0a2caf76c27725817ce3f0"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 709,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/adapters/platform-native.js",
+          "old_blob": "33d8f45cfa184516b85ff791f3548ea2039fb99f",
+          "new_blob": "1f74e1211dd576831fa8ef935667495a967d2381"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Maps native payloads to system queue state with UNKNOWN/WAITING fallback rules.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2466,
+      "sha": "930179810ca6c91eea7aa643607d31c0916443f9",
+      "parents": [
+        "a9054b497ebb11e42c0c85247566a090b6fdb937"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 710,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/tests/platform-native.test.js",
+          "old_blob": "6d8a25bb874b89c369cf80260772c803c1bb4d0c",
+          "new_blob": "e5cc8f264cd9f13699c9eec3d125027be2006ffe"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds regression case where worker completion leaves system queue UNKNOWN when proof missing.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2467,
+      "sha": "b3b04efd99d18cbcefd0256d6f6f8ff3a69a1522",
+      "parents": [
+        "930179810ca6c91eea7aa643607d31c0916443f9"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 711,
+      "proof": [
+        {
+          "path": "research/research_os/runtime/SCHEDULED_WORKER_PROTOCOL.md",
+          "old_blob": "4376b55cd40348ad4f3c15bc438abce6c063c0fd",
+          "new_blob": "521aa933bce6dd964c715d10a6c1b0b6b407ac99"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "PROTOCOL",
+      "change_and_technical_impact": "Requires fresh queue observation before terminal worker event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2468,
+      "sha": "3128e001ae5fcfa203322d4ead33a7315b2809c1",
+      "parents": [
+        "b3b04efd99d18cbcefd0256d6f6f8ff3a69a1522"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 712,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-EVENT-STAPLED-CVR-PRV-001.json",
+          "old_blob": "76e0df6ab0f15eb1e8ae9791034ff02bd98915cc",
+          "new_blob": "6fa9fc55c9a012f84b615334243f77c08ac722a7"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "CVR validation task moves READY → CLAIMED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2469,
+      "sha": "6102583019c1d638518dad11726996e73310462c",
+      "parents": [
+        "db879246753f512b40de87da5faeea267da96c4d"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 713,
+      "proof": [
+        {
+          "path": "ux-intake-round2/index.html",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "380e95a22acf90e6a85a7b4821cb8e349e544364"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds second UX intake/calibration questionnaire page.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2470,
+      "sha": "b59afbcbe6d7126ac77d8d1a2f3dcd7926c52c08",
+      "parents": [
+        "3128e001ae5fcfa203322d4ead33a7315b2809c1"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 714,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-EVENT-STAPLED-CVR-PRV-001/001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "2ef7d7c2ad3cda02452dc743ea22a445b50c1e4b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records independent CVR validation action start.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2471,
+      "sha": "323cd0f907e593727651332e783839864d387437",
+      "parents": [
+        "b59afbcbe6d7126ac77d8d1a2f3dcd7926c52c08"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 715,
+      "proof": [
+        {
+          "path": "research/research_os/assessments/VALIDATE-EVENT-STAPLED-CVR-PRV-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "315497315627bbd20c9d71331a80fc32e20b3236"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "PARK",
+      "change_and_technical_impact": "CVR documentary challenge finds eligible population cannot be established and records PARK_DATA_POPULATION_BLOCK.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2472,
+      "sha": "55595da292421b65f3cbca14ca35bc42452ee2df",
+      "parents": [
+        "323cd0f907e593727651332e783839864d387437"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 716,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/VALIDATE-EVENT-STAPLED-CVR-PRV-001/VALIDATE-EVENT-STAPLED-CVR-PRV-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "005dab5bce36d38b8b02034c7c3916f2fd01ee35"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists CVR validation receipt referencing both action events.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2473,
+      "sha": "9e5b754f5937efb8daf653b38c1d595edf3cf776",
+      "parents": [
+        "55595da292421b65f3cbca14ca35bc42452ee2df"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 717,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-EVENT-STAPLED-CVR-PRV-001/002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "2c64391f7e31092a864dfaa58f18eb2bb7ed3216"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records CVR validation completion with queue state UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2474,
+      "sha": "28074eb00b72488b7d8209e595387cf163896ad1",
+      "parents": [
+        "9e5b754f5937efb8daf653b38c1d595edf3cf776"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 718,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-EVENT-STAPLED-CVR-PRV-001.json",
+          "old_blob": "6fa9fc55c9a012f84b615334243f77c08ac722a7",
+          "new_blob": "0fe3df9756e48c4aa2fdfff0770313eb6036758a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes CVR validation with challenge receipt. The population blocker remains.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2475,
+      "sha": "cdf3e4d9f45c766e5ba6e4d532b2d56875eb449d",
+      "parents": [
+        "ecd613c3f160f014952638e466f8d886f22ee85b"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 719,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/PRIMARY_DOCUMENTARY_BUILD_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fbfe6dcf9291a600d941dea66bb574726389bcf6"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "3f532b5d76d2fd20384289a217bd0fa297fc428f",
+          "new_blob": "eeb5e8fe54b64d8cc49130a9ce9e99364ec3e125"
+        },
+        {
+          "path": "research/research_os/expansion/portfolio_v2.py",
+          "old_blob": "82e583b29f76b5d7c47f3ccc19b9c278aaeddbdf",
+          "new_blob": "9bd8db9948d9c23ef706aa76a9260c26e699eaaf"
+        },
+        {
+          "path": "research/research_os/expansion/source_adapters_v1.py",
+          "old_blob": "3d541104d747dd28973ca4e1c2ee5b495dc54291",
+          "new_blob": "eb2819502f6edef8e357b89bcfcfb32c2a97a609"
+        },
+        {
+          "path": "research/research_os/expansion/validation_v2.py",
+          "old_blob": "3ce022e0cf5e6f5801456de579cc632d309bb311",
+          "new_blob": "b91db3b50954d1f5761077a1bb1b8bb3096f932b"
+        },
+        {
+          "path": "research/research_os/simulations/primary_documentary_build.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "48b47c1335574df83de6107160c369347a7ceb5c"
+        },
+        {
+          "path": "research/research_os/sources/sec_t1_staff_faq.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "55426f2fbe007b4501c76a45f244eae2adb80170"
+        },
+        {
+          "path": "research/research_os/tests/test_primary_documentary_build.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f1a71e951a4231fa22764a671a34ef82a86cad49"
+        },
+        {
+          "path": "research/research_os/tests/test_primary_flow_and_challenge.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "49b83dfb081171252030bb698ca83b3905bf4709"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "DOCUMENTARY_BUILD",
+      "change_and_technical_impact": "Adds captured-rule checks for settlement standard and deterministic challenge across three documented sources, with unproved readiness blocked.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2476,
+      "sha": "df6b77041a8513d568274dabfadb0438eccc1021",
+      "parents": [
+        "cdf3e4d9f45c766e5ba6e4d532b2d56875eb449d"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 720,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/PRIMARY_DOCUMENTARY_BUILD_FINAL_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9821c4378a48f41bc8a12a242510be199b4313e0"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "eeb5e8fe54b64d8cc49130a9ce9e99364ec3e125",
+          "new_blob": "a58b4f52720455e5c34f468fa346764f713ede16"
+        },
+        {
+          "path": "research/research_os/tests/test_primary_documentary_build.py",
+          "old_blob": "f1a71e951a4231fa22764a671a34ef82a86cad49",
+          "new_blob": "c8c8cb2a5c0026edbee9d8c93ebdb514548c944b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Rejects undeclared fields and mismatched source-wrapper references in documentary admission.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2477,
+      "sha": "6a3d76ef1d5ff5cb8458c01fcce32b34180814e7",
+      "parents": [
+        "df6b77041a8513d568274dabfadb0438eccc1021"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 721,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "49fd79300224cfcd37c24d67cde51d56147f9466",
+          "new_blob": "8dd9492d0e49d8874f595a56add47b363f7f5655"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/BUILD_DOCUMENTARY_DEPTH_002_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "429250ae4656a1ab2c7f5f43399610972d1bdb13"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "086f11329a67118cdfc6d50ebc239caf875d2aa6",
+          "new_blob": "382c6af63940b39edf28bf5ade89d0b425968f6d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records completed documentary work and exact-head CI pending for the new increment. Older readiness remains a distinct candidate.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2478,
+      "sha": "5e6c32f65c29971b83c9196f2f751eb3af18225a",
+      "parents": [
+        "6a3d76ef1d5ff5cb8458c01fcce32b34180814e7"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 722,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "8dd9492d0e49d8874f595a56add47b363f7f5655",
+          "new_blob": "07794edb28bf07c310144b6442be3ee658bf8b31"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/BUILD_DOCUMENTARY_DEPTH_002_20261015.json",
+          "old_blob": "429250ae4656a1ab2c7f5f43399610972d1bdb13",
+          "new_blob": "6845f8d8e737ff9a20a34d1168be42b5fd6eaae9"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "382c6af63940b39edf28bf5ade89d0b425968f6d",
+          "new_blob": "85ff6bf8aaa3ea2d319dbb9a3ea1932ff79e7a73"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "DOCUMENTED_PASS",
+      "change_and_technical_impact": "Records eight exact-head gates for offline Event/Flow documentary depth and classifies predecessor 539-unit result as local proof.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2479,
+      "sha": "bce4f2a6e67cef4cc49ed263cb4258bb69569b57",
+      "parents": [
+        "28074eb00b72488b7d8209e595387cf163896ad1"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 723,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "04734868726d54dc06d322fe28e1c61e833a6f25"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Refills empty queue with one fundamental frontier task.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2480,
+      "sha": "3110a06a4ea4af8dae5e7199ad2ea816ebe47661",
+      "parents": [
+        "bce4f2a6e67cef4cc49ed263cb4258bb69569b57"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 724,
+      "proof": [
+        {
+          "path": "research/research_os/events/QUEUE-REFILL-FUNDAMENTAL-DISTINCT-THESIS-001/001-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "2282a2005b0a4b0f382075c25b9ee025c537a489"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "EVENT_RECORDED",
+      "change_and_technical_impact": "Persists matching fundamental refill event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2481,
+      "sha": "a3c675e05b1270dd36258da816ac4e6b7579080e",
+      "parents": [
+        "3110a06a4ea4af8dae5e7199ad2ea816ebe47661"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 725,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/QUEUE-REFILL-FUNDAMENTAL-DISTINCT-THESIS-001/QUEUE-REFILL-FUNDAMENTAL-DISTINCT-THESIS-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "af69f595fb77db0f45b57f8423de640e85514c8d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists receipt linked to fundamental refill completion.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2482,
+      "sha": "96f4bf57f80bb1016fb0d9c6c3dd2e17706febc4",
+      "parents": [
+        "a3c675e05b1270dd36258da816ac4e6b7579080e"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 726,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001.json",
+          "old_blob": "04734868726d54dc06d322fe28e1c61e833a6f25",
+          "new_blob": "adba53c8f3cfaf059d71e9d3f7def0c39bb31e20"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Fundamental frontier task moves READY → CLAIMED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2483,
+      "sha": "defa7e56c94005b781dd79b2625512bdda368842",
+      "parents": [
+        "96f4bf57f80bb1016fb0d9c6c3dd2e17706febc4"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 727,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001/001-action-started-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "55e8459733e06488275a7687a243c8969154a368"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records generation-one fundamental frontier action start.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2484,
+      "sha": "de5717718d1ac921025da130fff4ab9aa4afa7eb",
+      "parents": [
+        "defa7e56c94005b781dd79b2625512bdda368842"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 728,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001/legacy-screen.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a95234fd3c0a67c7de7ce8f1c9eff6f138991234"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "SCREEN_RECORDED",
+      "change_and_technical_impact": "Persists causal Legacy screen for the fundamental frontier task.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2485,
+      "sha": "d6a0146fdeec334380b8b24a8c1332adaf04e600",
+      "parents": [
+        "de5717718d1ac921025da130fff4ab9aa4afa7eb"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 729,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001/research-and-disconfirmation.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "62fdbe56293a69b470a424f7c772f964c84edd86"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "DOCUMENTARY_ASSESSMENT",
+      "change_and_technical_impact": "Documents current ASML sales and 57.5% quarter margin against 52.8% FY2025 margin and backlog as disconfirmation context.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2486,
+      "sha": "5eca067f5bbf91103713bd97bf6658b6ae87226c",
+      "parents": [
+        "d6a0146fdeec334380b8b24a8c1332adaf04e600"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 730,
+      "proof": [
+        {
+          "path": "research/research_os/hypotheses/FUND-ASML-CAPACITY-PRICING-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8f9b41bbc4ab8b2325ecc31bb5a9b28956357369"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HYPOTHESIS_FROZEN",
+      "change_and_technical_impact": "Freezes distinct ASML capacity-pricing thesis with generic-AI and export-control falsifiers.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2487,
+      "sha": "f01ff6cf4207a00b4873bf61e6f082588bac30b2",
+      "parents": [
+        "5eca067f5bbf91103713bd97bf6658b6ae87226c"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 731,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FUND-ASML-CAPACITY-PRICING-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9250b7fea77dd2b1c3ae1013c738593752365bb2"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Hands separate frozen ASML pricing thesis to independent validation with claim restriction authority.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2488,
+      "sha": "7c9b41b62e84c11dbf22075790448f36d3c09487",
+      "parents": [
+        "f01ff6cf4207a00b4873bf61e6f082588bac30b2"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 732,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "3ccdef88537ee4c9d230d207d94b0b181ffdcd84"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists generation-one ASML fundamental frontier receipt.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2489,
+      "sha": "92104ed2e1a701e82c8b3b581152dba2c4c3ae3f",
+      "parents": [
+        "7c9b41b62e84c11dbf22075790448f36d3c09487"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 733,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001/002-action-completed-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e666be509a0f6b8aeb5b480c0ae4eafd5dbd9b30"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records ASML fundamental action completion.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2490,
+      "sha": "4c6df5dec6354f62b33cb11ecbec1467be83913a",
+      "parents": [
+        "92104ed2e1a701e82c8b3b581152dba2c4c3ae3f"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 734,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-001.json",
+          "old_blob": "adba53c8f3cfaf059d71e9d3f7def0c39bb31e20",
+          "new_blob": "e6ec5d8811fb41fe8e8e9aa65c280e0325acd685"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes fundamental frontier task and binds terminal event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2491,
+      "sha": "30338f197f5ce439c468b7ca2d81d576674580b1",
+      "parents": [
+        "4c6df5dec6354f62b33cb11ecbec1467be83913a"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 735,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FUND-ASML-CAPACITY-PRICING-001.json",
+          "old_blob": "9250b7fea77dd2b1c3ae1013c738593752365bb2",
+          "new_blob": "ad5294b8d5fd74560394730e1bc426c44f96e80f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Handles ASML capacity-pricing challenge with separate Legacy distinctness and evidence check.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2492,
+      "sha": "b7c6d189e3dbcb3ebdc1a2f1b5a01bbd4814e468",
+      "parents": [
+        "30338f197f5ce439c468b7ca2d81d576674580b1"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 736,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-FUND-ASML-CAPACITY-PRICING-001/001-action-started-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "93c26a293500f69a5f1dfb5e2c1cb51581ac541d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records capacity-pricing challenge start.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2493,
+      "sha": "1b49af4b8a2abfeb660cf41d1a4837c46fecd5ff",
+      "parents": [
+        "b7c6d189e3dbcb3ebdc1a2f1b5a01bbd4814e468"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 737,
+      "proof": [
+        {
+          "path": "research/research_os/assessments/VALIDATE-FUND-ASML-CAPACITY-PRICING-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "47d34831698a96bcce15d3598518f5794fa9fa7a"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "BOUNDED_PASS",
+      "change_and_technical_impact": "Accepts bounded ASML capacity-scarcity mechanism, blocks stronger claim and explicitly denies integration handoff.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2494,
+      "sha": "9850ff8ef5b1610c783f9a3ea5520e79ed75fa3b",
+      "parents": [
+        "1b49af4b8a2abfeb660cf41d1a4837c46fecd5ff"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 738,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/VALIDATE-FUND-ASML-CAPACITY-PRICING-001/VALIDATE-FUND-ASML-CAPACITY-PRICING-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "bf13037235fb8fb32d0671dab8058d8972dc7a3c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists ASML pricing challenger receipt with supporting artifacts.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2495,
+      "sha": "6529f497491dea1eac6dbb4c4a1c0430ecfaab12",
+      "parents": [
+        "9850ff8ef5b1610c783f9a3ea5520e79ed75fa3b"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 739,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-FUND-ASML-CAPACITY-PRICING-001/002-action-completed-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "75ffaea58f36e4256d87dbfcd19551fd25484a83"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records ASML pricing challenge completion with queue UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2496,
+      "sha": "002c871a9d103e51d3cf732f80001aab5f34d79d",
+      "parents": [
+        "6529f497491dea1eac6dbb4c4a1c0430ecfaab12"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 740,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FUND-ASML-CAPACITY-PRICING-001.json",
+          "old_blob": "ad5294b8d5fd74560394730e1bc426c44f96e80f",
+          "new_blob": "cccb66fddc5ac05594a9999a3d936ef23221d1ab"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes ASML pricing validation with matching receipt and timestamp.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2497,
+      "sha": "dc57f1ea8f6f6742025aaa830f6b8fef9d2e439c",
+      "parents": [
+        "5e6c32f65c29971b83c9196f2f751eb3af18225a"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 741,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "07794edb28bf07c310144b6442be3ee658bf8b31",
+          "new_blob": "5e3789df3c59f450223726a07a82c2a39aee018e"
+        },
+        {
+          "path": "research/research_os/architecture/WORK_CONTINUOUS_BUILD_WORKFLOW_20261015.md",
+          "old_blob": "be5b70a6d0d2d9392e056fdcf8ee706238aa9cfd",
+          "new_blob": "5cc3992434edb33215c1e1a2096ec40c5e45a404"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "85ff6bf8aaa3ea2d319dbb9a3ea1932ff79e7a73",
+          "new_blob": "5dec60f8c96f7181ace5f8c979aecf85cdb16ce7"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Reports finite continuation queue complete and tracks remaining partial Research OS depth. Prospective activation remains separate.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2499,
+      "sha": "34100841fc94d913eb1afe248d94d0b22e05156b",
+      "parents": [
+        "6076774f52ca2e619caaab57fb6a278f47608349"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 743,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/OWNER_UX_REBUILD_CHECKPOINT_20261015.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "bcd846987e5216d2fa5564f45fbf6af39f5c9356"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "DESIGN_CHECKPOINT",
+      "change_and_technical_impact": "Records Owner-calibrated visual direction with UNKNOWN progress and reducer-backed explicit decisions.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2500,
+      "sha": "28a1b41cfa64baae00aef3d7c612bdc782a3bd5e",
+      "parents": [
+        "34100841fc94d913eb1afe248d94d0b22e05156b"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 744,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/owner_rebuild_preview/preview.html",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a7b5e29b17e564d4046c59e61d9d2cc7370e8cef"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds isolated Owner-calibrated WebGL preview HTML shell.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2501,
+      "sha": "83f39cd479f6106952af0febd156e9ee6f6c10dc",
+      "parents": [
+        "dc57f1ea8f6f6742025aaa830f6b8fef9d2e439c"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 745,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_FUNDAMENTAL_DOSSIER_002_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "56075e69351a2dd79a9d5b542dc766907fe51d38"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "5dec60f8c96f7181ace5f8c979aecf85cdb16ce7",
+          "new_blob": "fdf01baad0387f1e7c7228322cc06eb3a880a330"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "a58b4f52720455e5c34f468fa346764f713ede16",
+          "new_blob": "61c0d6dea5d3b73553a5ee4fa078a58b996f15f2"
+        },
+        {
+          "path": "research/research_os/tests/test_documentary_dossier_depth.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "12083ffd939403bc932cb9e5533023520013d557"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Binds fundamental dossier support to documentary evidence and retains unsupported values as UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2502,
+      "sha": "62df6fe979912e0c4e1a1e0ffcf32490af951348",
+      "parents": [
+        "28a1b41cfa64baae00aef3d7c612bdc782a3bd5e"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 746,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/owner_rebuild_preview/preview.css",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "87e230573887ea6b32095a0c7f42cb05e6646a79"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds preview styling for Owner-calibrated WebGL shell.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2503,
+      "sha": "84dee4d05b12ebffcd8dd6eb9b14e80bea683665",
+      "parents": [
+        "62df6fe979912e0c4e1a1e0ffcf32490af951348"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 747,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/owner_rebuild_preview/preview.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f6d1f916c63898735e5e40926c3956bc74705df6"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds WebGL preview prototype bound to canvas and display zones.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2504,
+      "sha": "d37c50b145ca7a97628e01078999b2a2b6e43841",
+      "parents": [
+        "84dee4d05b12ebffcd8dd6eb9b14e80bea683665"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 748,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/OWNER_UX_REBUILD_CHECKPOINT_HEAD_20261015.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "5cc5b2a410e29280091006b03fbfc822ec8a6d98"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HANDOFF",
+      "change_and_technical_impact": "Pins exact UX rebuild continuation branch in checkpoint.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2505,
+      "sha": "ec60c349436afe465e1c8c3fe1c3e825141d6102",
+      "parents": [
+        "83f39cd479f6106952af0febd156e9ee6f6c10dc"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 749,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/NEXT_CODEX_DEPTH_PROMPT_20261015.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "3ccc6b9ea175bce9886d1d5ac0973e2326b84240"
+        },
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "5e3789df3c59f450223726a07a82c2a39aee018e",
+          "new_blob": "b64f6c440357ae97abf35b6c6f03c8d66992d5fb"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_FUNDAMENTAL_DOSSIER_002_RECEIPT_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "265f17d28343f6ce64c594a32b5546796f17bc10"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "fdf01baad0387f1e7c7228322cc06eb3a880a330",
+          "new_blob": "f7806d92ee8369ba1c708e74046b89955b5a60cd"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records 127 local Research OS tests and four new dossier tests. Unsupported and partial cells stay UNKNOWN/PARTIAL, economic dossier BLOCK.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2506,
+      "sha": "2498ad2b2e23a482dc0795b7d2beee00a46944c8",
+      "parents": [
+        "d37c50b145ca7a97628e01078999b2a2b6e43841"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 750,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/.gitignore",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fd3807ca8043d38c7d9fd69b8df07c8bc564a9f0"
+        },
+        {
+          "path": "research/live_lab_ux/app.js",
+          "old_blob": "6793262a6d854263350242fd17204a30aa8a85c0",
+          "new_blob": "351cb13f9ba19898994e00dc54bcac31509dbc26"
+        },
+        {
+          "path": "research/live_lab_ux/docs/CANONICAL_UX_CONSTITUTION.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "6e092404443c7823a2cf8443e528bc8449372d5e"
+        },
+        {
+          "path": "research/live_lab_ux/docs/INTEGRATION_CHECKPOINT.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "813e63b3daa74fb4516fc01a6fbff8ce8a732e5b"
+        },
+        {
+          "path": "research/live_lab_ux/index.html",
+          "old_blob": "ae7d493ecfd66640918cb561c3c2d026962b93e6",
+          "new_blob": "97478ef0aab7eda30827b5684e04e9d24b917060"
+        },
+        {
+          "path": "research/live_lab_ux/live-app.js",
+          "old_blob": "8a1976f6463d5b24b714b81338a20d694d3a4c58",
+          "new_blob": "06913598d9dc7d7b918a8e794985bd6be0feec97"
+        },
+        {
+          "path": "research/live_lab_ux/live.html",
+          "old_blob": "69b596f6724b79e9af1217ef6a2d8c4b1623f039",
+          "new_blob": "b53dadb87b0afcd6a6aaaf2f37ecc4e0e87e3e59"
+        },
+        {
+          "path": "research/live_lab_ux/package-lock.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e4800d5c86b675b2928a2ad65a41737c0a27a687"
+        },
+        {
+          "path": "research/live_lab_ux/package.json",
+          "old_blob": "6116db61bc1eda8d26ad511ac4ca5a205aa37350",
+          "new_blob": "aae106931f8c9f24b59380449c119cb6e8387335"
+        },
+        {
+          "path": "research/live_lab_ux/styles.css",
+          "old_blob": "8672a79204a85e38e67d480faa645c3ca3821646",
+          "new_blob": "5c1dd765b87ce400cc9adc8ffbf76d5e30d2df9f"
+        },
+        {
+          "path": "research/live_lab_ux/tools/create-shell.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "c559027f4754fef744db47adc2ed88bd83951994"
+        },
+        {
+          "path": "research/live_lab_ux/ui/architecture.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "30bfc32c5b71557b503ffc15d967687ca7414d10"
+        },
+        {
+          "path": "research/live_lab_ux/ui/interface.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "b7a2455925ee069e762d732f450574a2c06424bf"
+        },
+        {
+          "path": "research/live_lab_ux/ui/render.js",
+          "old_blob": "b1b6007868caac2af88be677fa1948ce63e2b9da",
+          "new_blob": "39d7b19d21d178e6f7e2935a82c88ebf90446e9a"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d-policy.js",
+          "old_blob": "2731327e37465b5f4cb29ab98595d780f828efe5",
+          "new_blob": "455ab979b24b41e3f857d6c5de9f05ee5449397e"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d.css",
+          "old_blob": "95fbf5906de843dce359c071a2145a81d2b8fc2f",
+          "new_blob": "d59756852be77c39d55cd88a3e36bd46187be53a"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d.js",
+          "old_blob": "e2bba8915bb1b610938f95c2a9cfcb6933e9fa6a",
+          "new_blob": "fc90fa98f6e969f5cd35b824d6e3f9f9a89de9dd"
+        },
+        {
+          "path": "research/live_lab_ux/ui/vendor/THREE-LICENSE.txt",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9"
+        },
+        {
+          "path": "research/live_lab_ux/ui/vendor/three.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "b1d8c3a105ba4a04fc1d6c3a1d4450a89d8cdc61"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "WIRE",
+      "change_and_technical_impact": "Integrates Owner visual direction with factual-state mapping and a separately labelled synthetic review entry point.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2507,
+      "sha": "a22ca035cfe13b6bf5411407b979151529dd041e",
+      "parents": [
+        "ec60c349436afe465e1c8c3fe1c3e825141d6102"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 751,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_EVENT_DOSSIER_002_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f57e99df5609944a6c60eff6055c9e2347f3dd36"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "61c0d6dea5d3b73553a5ee4fa078a58b996f15f2",
+          "new_blob": "8986bfe5ec33bec9980328330fb772b73823cea6"
+        },
+        {
+          "path": "research/research_os/tests/test_documentary_dossier_depth.py",
+          "old_blob": "12083ffd939403bc932cb9e5533023520013d557",
+          "new_blob": "e8df8b97a3aaf622dfcc456ac3204dde32c0ba46"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "DOCUMENTARY_BUILD",
+      "change_and_technical_impact": "Adds captured Apple announcement comparisons. Consensus, concurrent news and payment receipt UNKNOWN, price response NOT_OBSERVED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2508,
+      "sha": "751c6ea8d4ccf5d132b95a90be7ec5f6b5b4d5fb",
+      "parents": [
+        "a22ca035cfe13b6bf5411407b979151529dd041e"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 752,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_EVENT_DOSSIER_002_RECEIPT_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "c85fc8ea3a4eb3d6202ef39be8a3441366954a86"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "f7806d92ee8369ba1c708e74046b89955b5a60cd",
+          "new_blob": "3221e29a278da34527d0115ee972d8188463e924"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records 130-test Event dossier implementation and exact-SHA qualification receipts.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2509,
+      "sha": "33ff6c9a5c63a327984229c77825d6040487eca0",
+      "parents": [
+        "751c6ea8d4ccf5d132b95a90be7ec5f6b5b4d5fb"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 753,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_QUANT_FLOW_RULE_002_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8a88a200efebdd166e05b6aeb92fdbdd0ad53584"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "8986bfe5ec33bec9980328330fb772b73823cea6",
+          "new_blob": "ac86a3ae087fb5b26b67788083f49f6cfc08f86a"
+        },
+        {
+          "path": "research/research_os/expansion/source_adapters_v1.py",
+          "old_blob": "eb2819502f6edef8e357b89bcfcfb32c2a97a609",
+          "new_blob": "4a0d603f74e72d774b57c458574588f89000765b"
+        },
+        {
+          "path": "research/research_os/sources/captures/sec_15c6_1_2025.xml",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "60c476eabb6c970af5705de54f7eb1875ce5b179"
+        },
+        {
+          "path": "research/research_os/sources/sec_t1_operative_rule.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "4f4c98030520e5a0aaa7cf0320ade5ae377a78e7"
+        },
+        {
+          "path": "research/research_os/tests/test_operative_rule_depth.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "6a0179d595f5bf60b8a3b10360a1067d8913c287"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "DOCUMENTARY_ASSESSMENT",
+      "change_and_technical_impact": "Qualifies operative T+1 text and conditional legal actor scope. Actual constrained actor, forced quantity and payoff stay UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2510,
+      "sha": "128ebb3762a12c54e2d81bdbe32bead54a627c53",
+      "parents": [
+        "33ff6c9a5c63a327984229c77825d6040487eca0"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 754,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_QUANT_FLOW_RULE_002_RECEIPT_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fd9b3f85b444033e87cc9344d8d326a410fb27a1"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "3221e29a278da34527d0115ee972d8188463e924",
+          "new_blob": "72260db6a83fc5aaa22347a46840efeb120e9c3c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records 135-test rule-depth implementation and exact-SHA CI references.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2511,
+      "sha": "2ebc13c583b137fbcd05bc77955c7cac7600d80f",
+      "parents": [
+        "2498ad2b2e23a482dc0795b7d2beee00a46944c8"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 755,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/docs/INTEGRATION_CHECKPOINT.md",
+          "old_blob": "813e63b3daa74fb4516fc01a6fbff8ce8a732e5b",
+          "new_blob": "1aff105c98f6055f39b88dd4097ec88fdccd009d"
+        },
+        {
+          "path": "research/live_lab_ux/tests/motion-authority.test.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "78fc943f79cac777fa5c2c4d93328e87068edc83"
+        },
+        {
+          "path": "research/live_lab_ux/tools/capture-review.mjs",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "802b2fc2e4b53beddcc60ceeb8b36395fab929a0"
+        },
+        {
+          "path": "research/live_lab_ux/tools/vendor-entry.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9b76f78cd2001e6073a35317bf3feb70c47d7742"
+        },
+        {
+          "path": "research/live_lab_ux/ui/architecture.js",
+          "old_blob": "30bfc32c5b71557b503ffc15d967687ca7414d10",
+          "new_blob": "eefbda1e631aa750b90b20d22c4130ea7fc90c3a"
+        },
+        {
+          "path": "research/live_lab_ux/ui/motion-authority.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "7f2c7fdda3621cca256df5c3ac02cd40c73ab753"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d-policy.js",
+          "old_blob": "455ab979b24b41e3f857d6c5de9f05ee5449397e",
+          "new_blob": "acbeb7af4d647ce7ae3233c13d3bb2b2781c8282"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d.js",
+          "old_blob": "fc90fa98f6e969f5cd35b824d6e3f9f9a89de9dd",
+          "new_blob": "39abafd5277f7e004320fa5ad95524aef4124b59"
+        },
+        {
+          "path": "research/live_lab_ux/ui/static-batch.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "b3879cd2c7501730e8f1510e26bfad6a6151c16a"
+        },
+        {
+          "path": "research/live_lab_ux/ui/vendor/three.js",
+          "old_blob": "b1d8c3a105ba4a04fc1d6c3a1d4450a89d8cdc61",
+          "new_blob": "0f957f16ace401e543d2ed33d8831505cdb3330f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD_AND_TEST",
+      "change_and_technical_impact": "Adjusts camera/light after Owner feedback and tests gesture allowance, preserving actual activity semantics.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2512,
+      "sha": "a0c3292caa9e9b4cc7ccd6eb3afd441990eb12a5",
+      "parents": [
+        "128ebb3762a12c54e2d81bdbe32bead54a627c53"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 756,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_DOSSIER_CHALLENGE_PORTFOLIO_003_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "2a38526ab977379016836326bc1d35c658a6623c"
+        },
+        {
+          "path": "research/research_os/expansion/canonical_depth_v1.py",
+          "old_blob": "ed13771657256251d0f174ff29eeb382b524a173",
+          "new_blob": "7aa10f144d4e4fab75421256e90d4bbb575e922a"
+        },
+        {
+          "path": "research/research_os/expansion/engine_dossiers_v1.py",
+          "old_blob": "ac86a3ae087fb5b26b67788083f49f6cfc08f86a",
+          "new_blob": "e9399e5cde42e640d3de73a90ab619a319e61536"
+        },
+        {
+          "path": "research/research_os/expansion/final_shape.py",
+          "old_blob": "5d4200847f4adfc755a16f9c9e5f6f6aa1fe63fc",
+          "new_blob": "ad26e120e150f40d5d27110f996f56d95ff25011"
+        },
+        {
+          "path": "research/research_os/expansion/portfolio_v2.py",
+          "old_blob": "9bd8db9948d9c23ef706aa76a9260c26e699eaaf",
+          "new_blob": "ff659f03d4a3c4540b0ab0aa5962ba1d8cab991f"
+        },
+        {
+          "path": "research/research_os/expansion/validation_v2.py",
+          "old_blob": "b91db3b50954d1f5761077a1bb1b8bb3096f932b",
+          "new_blob": "6a39ef8493055542ecc58d93d4e5ef72271d210f"
+        },
+        {
+          "path": "research/research_os/simulations/primary_documentary_build.py",
+          "old_blob": "48b47c1335574df83de6107160c369347a7ceb5c",
+          "new_blob": "65360ba13126d9ca7b2c285d09129296a2b12d95"
+        },
+        {
+          "path": "research/research_os/tests/test_dossier_consumers.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "b430ae73a8246398758e5633f9a9e1f0c55ea4cb"
+        },
+        {
+          "path": "research/research_os/tests/test_primary_flow_and_challenge.py",
+          "old_blob": "49b83dfb081171252030bb698ca83b3905bf4709",
+          "new_blob": "3306d8f1369adca64b07af4c6f874c161d73b062"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "WIRE",
+      "change_and_technical_impact": "Feeds strengthened dossiers into canonical Validator/Red Team and Economic Identity/Portfolio consumers, preserving UNKNOWN fields.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2513,
+      "sha": "6d95661570fc60d0db2345d2a38340c213e596f0",
+      "parents": [
+        "a0c3292caa9e9b4cc7ccd6eb3afd441990eb12a5"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 757,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_DOSSIER_CHALLENGE_PORTFOLIO_003_RECEIPT_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f131cea2ebc24a00dcafdaa590db1c5d5c3579bd"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_FUNDAMENTAL_DOSSIER_002_RECEIPT_20261015.json",
+          "old_blob": "265f17d28343f6ce64c594a32b5546796f17bc10",
+          "new_blob": "8647a99ff302d6ff71e487803f85f2d8fe06fc47"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "72260db6a83fc5aaa22347a46840efeb120e9c3c",
+          "new_blob": "c73294fd34e55ea3e351fd1d361dcd8b913d69b5"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records 139-test consumer implementation and exact Fundamental candidate status.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2514,
+      "sha": "33a013dc14f02b85af9127e44ef8c0b60e7ce372",
+      "parents": [
+        "002c871a9d103e51d3cf732f80001aab5f34d79d"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 758,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "d0f261467f8e141a3953e34fafded00503334a21"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Refills frontier with one institutional-flow discovery task.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2515,
+      "sha": "d184ead4ec195373d5d1451226566d5501aee8b2",
+      "parents": [
+        "33a013dc14f02b85af9127e44ef8c0b60e7ce372"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 759,
+      "proof": [
+        {
+          "path": "research/research_os/events/QUEUE-REFILL-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001/001-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "be789857eb5cce816cf5e993d4235edabd263279"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "EVENT_RECORDED",
+      "change_and_technical_impact": "Persists institutional-flow refill event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2516,
+      "sha": "b69558a467a6a8a6db4e791d1a2e4e3fa1410a78",
+      "parents": [
+        "d184ead4ec195373d5d1451226566d5501aee8b2"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 760,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/QUEUE-REFILL-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001/QUEUE-REFILL-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9afce85a30048858c7db76c585d1bbcd2e361a2a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists institutional-flow refill receipt linked to completion event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2517,
+      "sha": "64a6c4556abaa4ed1e2c2cf0ee7037f623fb2491",
+      "parents": [
+        "6d95661570fc60d0db2345d2a38340c213e596f0"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 761,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_QUALIFICATION_003_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "827bfcc9c3569873350b4457f0d523061306a66e"
+        },
+        {
+          "path": "research/research_os/simulations/primary_documentary_build.py",
+          "old_blob": "65360ba13126d9ca7b2c285d09129296a2b12d95",
+          "new_blob": "0010f121d447dede4c986293fe447869c844cc8b"
+        },
+        {
+          "path": "research/research_os/tests/test_depth_qualification.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9bce9f5bd22b2a3296a6918d32f18f7c87f2044b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Pins consumer code hashes for dossier replay and documents interruption recovery.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2518,
+      "sha": "5d5f145ea459d80863ef1234c602bd34609be939",
+      "parents": [
+        "64a6c4556abaa4ed1e2c2cf0ee7037f623fb2491"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 762,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_QUALIFICATION_003_RECEIPT_20261015.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "cbdda1111347dded089c012ddc3df6e792f29684"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "c73294fd34e55ea3e351fd1d361dcd8b913d69b5",
+          "new_blob": "458d3cfc98e259ca4dae7a1ad8a7a7c59fbcc57a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Records 142 local tests and still-pending exact implementation CI.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2519,
+      "sha": "b29b65b03d1f8519abe8c056a16d8131e7995048",
+      "parents": [
+        "2ebc13c583b137fbcd05bc77955c7cac7600d80f"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 763,
+      "proof": [
+        {
+          "path": ".github/workflows/live-lab-3d-ci.yml",
+          "old_blob": "d8f75b96b2882406f080be414ac4dd9391eec5a5",
+          "new_blob": "32385f1b2af34d083e2b9642681c51910d0a2799"
+        },
+        {
+          "path": "research/live_lab_ux/core/state-machine.js",
+          "old_blob": "e0aa2cda374726358569f427ccb45d71a5dacad0",
+          "new_blob": "4c4d15a72ccc8a8c7ced95c940f2e49536d513f6"
+        },
+        {
+          "path": "research/live_lab_ux/docs/INTEGRATION_CHECKPOINT.md",
+          "old_blob": "1aff105c98f6055f39b88dd4097ec88fdccd009d",
+          "new_blob": "62edfc5411f5af651a47c0be3974c14aed5fe70c"
+        },
+        {
+          "path": "research/live_lab_ux/package.json",
+          "old_blob": "aae106931f8c9f24b59380449c119cb6e8387335",
+          "new_blob": "0042fdbc6d11a5bc40c4e45690c4c9b7bb528a5e"
+        },
+        {
+          "path": "research/live_lab_ux/tests/motion-authority.test.js",
+          "old_blob": "78fc943f79cac777fa5c2c4d93328e87068edc83",
+          "new_blob": "71282d3ef509c137388b05c22215a35b6a5a9da5"
+        },
+        {
+          "path": "research/live_lab_ux/tools/browser-qa.mjs",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fddfc661a5bf46a235e262ebebf0c4579525e13a"
+        },
+        {
+          "path": "research/live_lab_ux/tools/capture-review.mjs",
+          "old_blob": "802b2fc2e4b53beddcc60ceeb8b36395fab929a0",
+          "new_blob": "9aae3188b0c7342b5cf249332359b88c47e2bb78"
+        },
+        {
+          "path": "research/live_lab_ux/tools/native-review.mjs",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "4a56430f921321b2d09b321dc7b7a5d7f8e4a778"
+        },
+        {
+          "path": "research/live_lab_ux/tools/vendor-entry.js",
+          "old_blob": "9b76f78cd2001e6073a35317bf3feb70c47d7742",
+          "new_blob": "c6082ac41eb38e27c9219932cc1d18ef297dc558"
+        },
+        {
+          "path": "research/live_lab_ux/ui/architecture.js",
+          "old_blob": "eefbda1e631aa750b90b20d22c4130ea7fc90c3a",
+          "new_blob": "d54657f38e68eeaac6af868479016894106f58b3"
+        },
+        {
+          "path": "research/live_lab_ux/ui/illustrated-actors.js",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "7ef291dff04e617e5f9855e389ea6153f84812bc"
+        },
+        {
+          "path": "research/live_lab_ux/ui/interface.js",
+          "old_blob": "b7a2455925ee069e762d732f450574a2c06424bf",
+          "new_blob": "2046f5da65f4d29aca095ddd27fc2c4f74744332"
+        },
+        {
+          "path": "research/live_lab_ux/ui/render.js",
+          "old_blob": "39d7b19d21d178e6f7e2935a82c88ebf90446e9a",
+          "new_blob": "2aaab4b68f10a548c91de0905d01552c20871223"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d.css",
+          "old_blob": "d59756852be77c39d55cd88a3e36bd46187be53a",
+          "new_blob": "30e0bae16f4a39b9a790a9356c0122a5c2fe9172"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d.js",
+          "old_blob": "39abafd5277f7e004320fa5ad95524aef4124b59",
+          "new_blob": "c4aa17414075f7e20cb5827078180a41ebc5c94d"
+        },
+        {
+          "path": "research/live_lab_ux/ui/vendor/three.js",
+          "old_blob": "0f957f16ace401e543d2ed33d8831505cdb3330f",
+          "new_blob": "4d1afcb07319fbf4d5c3b14c244eaa589741e3aa"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds illustrated fallback, cinematic focus, integrated replay harness and syntax-only CI check.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2520,
+      "sha": "b570973836e0e7daf50ca095a7559d63328f0a57",
+      "parents": [
+        "5d5f145ea459d80863ef1234c602bd34609be939"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 764,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/NEXT_CODEX_DEPTH_PROMPT_20261015.md",
+          "old_blob": "3ccc6b9ea175bce9886d1d5ac0973e2326b84240",
+          "new_blob": "ce748af4ee37063dae7dc74288426e7e74c5053c"
+        },
+        {
+          "path": "research/research_os/architecture/WORK_BUILD_QUALIFICATION_20261015.md",
+          "old_blob": "b64f6c440357ae97abf35b6c6f03c8d66992d5fb",
+          "new_blob": "a6cf8826d367889a792e99e702391cd8dfda07cd"
+        },
+        {
+          "path": "research/research_os/architecture/WORK_CONTINUOUS_BUILD_WORKFLOW_20261015.md",
+          "old_blob": "5cc3992434edb33215c1e1a2096ec40c5e45a404",
+          "new_blob": "407f74f3095b321b34b9988f6da471406b713280"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_DOSSIER_CHALLENGE_PORTFOLIO_003_RECEIPT_20261015.json",
+          "old_blob": "f131cea2ebc24a00dcafdaa590db1c5d5c3579bd",
+          "new_blob": "24ca336a2c09a556688e00f11005de17aefa160b"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_EVENT_DOSSIER_002_RECEIPT_20261015.json",
+          "old_blob": "c85fc8ea3a4eb3d6202ef39be8a3441366954a86",
+          "new_blob": "5e59be448f3701d6885e22745b6da98de6af510a"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_FUNDAMENTAL_DOSSIER_002_RECEIPT_20261015.json",
+          "old_blob": "8647a99ff302d6ff71e487803f85f2d8fe06fc47",
+          "new_blob": "aaed89e59c26744a69ed2a8f81ca36672ec36574"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_QUALIFICATION_003_RECEIPT_20261015.json",
+          "old_blob": "cbdda1111347dded089c012ddc3df6e792f29684",
+          "new_blob": "f9c486b33dff7a8d0b85578871a6b442b6b3fd8f"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/DEPTH_QUANT_FLOW_RULE_002_RECEIPT_20261015.json",
+          "old_blob": "fd9b3f85b444033e87cc9344d8d326a410fb27a1",
+          "new_blob": "bbfc5394b2a472bb1207205c215265ef9d17d040"
+        },
+        {
+          "path": "research/research_os/architecture/work_receipts/WORK_BUILD_STATE.json",
+          "old_blob": "458d3cfc98e259ca4dae7a1ad8a7a7c59fbcc57a",
+          "new_blob": "81fc792edf514e8b5b12dd6664b1176c5cd96ccf"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "DOCUMENTED_PASS",
+      "change_and_technical_impact": "Records completion of bounded real documentary dossier batches and eight exact-SHA gates. Three documentary candidates stay BLOCK/NOT_READY.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2521,
+      "sha": "d915dfb0ceb03f4be007d209c4ed8ecd7122ed6d",
+      "parents": [
+        "b29b65b03d1f8519abe8c056a16d8131e7995048"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 765,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/OWNER_UX_REBUILD_CHECKPOINT_HEAD_20261015.md",
+          "old_blob": "5cc5b2a410e29280091006b03fbfc822ec8a6d98",
+          "new_blob": "e1cf450ce72fbbab199067691fb540dc9f5f3111"
+        },
+        {
+          "path": "research/live_lab_ux/README.md",
+          "old_blob": "f74f7bf391e96eb443841649c1f0f2cd404eb99d",
+          "new_blob": "0404d42c37c4c1bfec491a600e9c3fc4772a3e15"
+        },
+        {
+          "path": "research/live_lab_ux/assets/laboratory-idle-mobile.webp",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "cdab8171d3433088bc64e64c3c7cc28e5d4c1603"
+        },
+        {
+          "path": "research/live_lab_ux/assets/laboratory-idle.webp",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "d9b647b79f821dea21b82e0350766154b19a2037"
+        },
+        {
+          "path": "research/live_lab_ux/docs/CANONICAL_UX_CONSTITUTION.md",
+          "old_blob": "6e092404443c7823a2cf8443e528bc8449372d5e",
+          "new_blob": "402eb4f670abde46ee44fddd677c72b7055edffe"
+        },
+        {
+          "path": "research/live_lab_ux/docs/INTEGRATION_CHECKPOINT.md",
+          "old_blob": "62edfc5411f5af651a47c0be3974c14aed5fe70c",
+          "new_blob": "c812ce8c2c651e38a2b4211695fb0694144742e0"
+        },
+        {
+          "path": "research/live_lab_ux/docs/VISUAL_REVIEW.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "0b1450de24111d2b08937d548fe483df4ec1cbf9"
+        },
+        {
+          "path": "research/live_lab_ux/live.html",
+          "old_blob": "b53dadb87b0afcd6a6aaaf2f37ecc4e0e87e3e59",
+          "new_blob": "5edd5206069edd11b6d84e5ba82531d5c09fbd0f"
+        },
+        {
+          "path": "research/live_lab_ux/review/A_IDLE.png",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "3aef73403eeee97fff5df334a3ce44472a13149c"
+        },
+        {
+          "path": "research/live_lab_ux/review/B_ACTIVE.png",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "75180fd4e5adb65ac4341f6b138d1e7791a10002"
+        },
+        {
+          "path": "research/live_lab_ux/review/C_SELECTED.png",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9d9697acb79b70de707583af95d666ea2fb808ff"
+        },
+        {
+          "path": "research/live_lab_ux/review/D_ECONOMIC.png",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "5fc076a56576a9281007f083e8f944c2b0a8c3b0"
+        },
+        {
+          "path": "research/live_lab_ux/review/E_IPHONE.png",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e51bff6b42d5a0faaba2d42ddf72e40896022697"
+        },
+        {
+          "path": "research/live_lab_ux/review/F_FALLBACK.png",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "725bfec2526e39a9efa7f471bdda5d77c9c0e9f6"
+        },
+        {
+          "path": "research/live_lab_ux/review/browser-qa.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "acc5d96ec045555c2e5a59205c9f8bec774e6986"
+        },
+        {
+          "path": "research/live_lab_ux/review/capture-manifest.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e65b386ebd3f68fd32f8cd0fba86289f4a1a91f9"
+        },
+        {
+          "path": "research/live_lab_ux/review/index.html",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "bbdc2ee289214cee0f7a0e7c801af3e04848a536"
+        },
+        {
+          "path": "research/live_lab_ux/tools/create-shell.py",
+          "old_blob": "c559027f4754fef744db47adc2ed88bd83951994",
+          "new_blob": "b7d66ce8de5049a888d3d7990c4fcdb209dcb0ba"
+        },
+        {
+          "path": "research/live_lab_ux/tools/prepare-review.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "69a39a722ccf1f791928f9082d012ff9edf8c889"
+        },
+        {
+          "path": "research/live_lab_ux/ui/scene3d.js",
+          "old_blob": "c4aa17414075f7e20cb5827078180a41ebc5c94d",
+          "new_blob": "3a8f9bb0d5ccf3855d2fabb3e509aae5e0c94fd7"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Packages synthetic visual review cases and reports 40 isolated tests and Live Lab CI success. Preview has no SSE or ingress, separate SEC gate issue retained.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2522,
+      "sha": "c774ac2f9644adb96bdbb874326cc24d82c961fe",
+      "parents": [
+        "b69558a467a6a8a6db4e791d1a2e4e3fa1410a78"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 766,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001.json",
+          "old_blob": "d0f261467f8e141a3953e34fafded00503334a21",
+          "new_blob": "67259f8ec0aacd99834a53797327084334439fac"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Institutional-flow frontier task moves READY → CLAIMED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2523,
+      "sha": "942eeabb4461074593dd42952bac4026c9f15ffd",
+      "parents": [
+        "c774ac2f9644adb96bdbb874326cc24d82c961fe"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 767,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001/001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "cfa08f5bd39c3032f4da45f839093e18b7e5079c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records institutional-flow frontier action start.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2524,
+      "sha": "4d6b4c452d77da4148e21b1a5d2ad36d587aa444",
+      "parents": [
+        "942eeabb4461074593dd42952bac4026c9f15ffd"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 768,
+      "proof": [
+        {
+          "path": "research/research_os/hypotheses/FLOW-RUSSELL-RECON-CLOSE-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "516b02669eb86d45655014f28f23ff8828192d27"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HYPOTHESIS_FROZEN",
+      "change_and_technical_impact": "Freezes Russell reconstitution forced-flow thesis requiring documentary predicates before candidate returns.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2525,
+      "sha": "698417769e6b9ad47e7c1333e8c62bcb1ee2b950",
+      "parents": [
+        "4d6b4c452d77da4148e21b1a5d2ad36d587aa444"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 769,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FLOW-RUSSELL-RECON-CLOSE-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "180c375be8e12f46b3b0b36d1738e473f4ebf3a4"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Hands frozen Russell mechanism to independent documentary validator.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2526,
+      "sha": "d7ee988125b30d53776d5bf19cf404f8ac718102",
+      "parents": [
+        "698417769e6b9ad47e7c1333e8c62bcb1ee2b950"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 770,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "37250de3fbecb364dd079ca8a53b8a783d4c9cfc"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists flow discovery receipt and FTSE Russell schedule references.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2527,
+      "sha": "7c5360ca7246490c6f94511bf714cf1e4ff6eb34",
+      "parents": [
+        "d7ee988125b30d53776d5bf19cf404f8ac718102"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 771,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001/002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "d2e1782d1c96c8370121204cbc1c711b399bf15b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records institutional frontier action completion.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2528,
+      "sha": "1f366ea9fa4c1cb17f0dc8940de87e92fb0c6845",
+      "parents": [
+        "7c5360ca7246490c6f94511bf714cf1e4ff6eb34"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 772,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-001.json",
+          "old_blob": "67259f8ec0aacd99834a53797327084334439fac",
+          "new_blob": "f6a63db5dc7e400257c0263f7a1cba1b6580368b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes institutional frontier task with exact receipt reference.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2529,
+      "sha": "a2f7359dbe89cbc165527dbea28ac08dd901dadb",
+      "parents": [
+        "b570973836e0e7daf50ca095a7559d63328f0a57"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 773,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/economic_test_readiness_v1.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "af90f2a41a3d7cae7425c5d19f5bd671178e6a08"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds fail-closed economic test-readiness package rejecting placeholders such as UNKNOWN and TBD.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2530,
+      "sha": "f9e461f8d0769aadd722efed75a33d36b2530f56",
+      "parents": [
+        "b570973836e0e7daf50ca095a7559d63328f0a57"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 774,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/portfolio_v2.py",
+          "old_blob": "ff659f03d4a3c4540b0ab0aa5962ba1d8cab991f",
+          "new_blob": "9a0f6aca093414444f8e531d6e405eab5e17a19c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Strengthens structural economic identity diagnostics and excludes unknown/unqualified states from known matches.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2531,
+      "sha": "d6ccdf54e663804fe3a8b755ead17246ebc50b75",
+      "parents": [
+        "f9e461f8d0769aadd722efed75a33d36b2530f56"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 775,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_identity_portfolio_readiness.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e8b200c5a6507497b9ec08f9a6952019d0da0692"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds identity and portfolio-readiness boundary tests.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2532,
+      "sha": "c55f7e039ba571cad06809df9bb3fbbdb9f2ecaa",
+      "parents": [
+        "a2f7359dbe89cbc165527dbea28ac08dd901dadb"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 776,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_test_readiness_v1.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "c6f21d890628ebb49018c921a0853a85d60fb16d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds fail-closed readiness-binding tests.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2533,
+      "sha": "16a024dde95cab352c0086429a2d61eb4aaf6f63",
+      "parents": [
+        "b570973836e0e7daf50ca095a7559d63328f0a57"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 777,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/implementability_depth.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "18966c114425a858b9fd09f994fe69944af0ab03"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds bounded implementability-depth helper with explicit tri-state treatment.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2534,
+      "sha": "db04769ef4af5d3f82849d4f6f77a970cb058974",
+      "parents": [
+        "b570973836e0e7daf50ca095a7559d63328f0a57"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 778,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/validation_readiness.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "3d0c411b4d282e9e3cf86b3a678d9b51a23df965"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds deterministic economic-readiness validator with BLOCK verdict.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2535,
+      "sha": "c6cac0fc99f21e496055a7d641ef3e4e3caec785",
+      "parents": [
+        "db04769ef4af5d3f82849d4f6f77a970cb058974"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 779,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/red_team_v2.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "0cc03398e9ff19de287152b2effb4621300d29d9"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds Red Team diagnostic checks limited to blocking/restricting authority.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2536,
+      "sha": "64bcac8ce2b33868c165a7901d08a9af38acf466",
+      "parents": [
+        "16a024dde95cab352c0086429a2d61eb4aaf6f63"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 780,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/final_shape.py",
+          "old_blob": "ad26e120e150f40d5d27110f996f56d95ff25011",
+          "new_blob": "30b20da36d5ea41a37758654beefd73534b941bd"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "WIRE",
+      "change_and_technical_impact": "Routes implementability through depth helper and keeps missing capacity observable UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2537,
+      "sha": "0f0fd343cbe69a573ff8d1e17c22426ab8f96f4e",
+      "parents": [
+        "c6cac0fc99f21e496055a7d641ef3e4e3caec785"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 781,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_readiness_validation.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8d1aa79ade5b9aa2fc982c077296c6b5b4ae8d99"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds economic readiness validation assertions.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2538,
+      "sha": "84a0f697aaa94ad3e2b827bf5dd94a086b4ef7ca",
+      "parents": [
+        "64bcac8ce2b33868c165a7901d08a9af38acf466"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 782,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_implementability_depth.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9af5106e11296db16cebfdb2c45661eaff5bba0c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds implementability readiness gate tests with synthetic candidate.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2539,
+      "sha": "ea304ad93d9a58e800d17423d37c6079a339c49d",
+      "parents": [
+        "d6ccdf54e663804fe3a8b755ead17246ebc50b75"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 783,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/portfolio_v2.py",
+          "old_blob": "9a0f6aca093414444f8e531d6e405eab5e17a19c",
+          "new_blob": "4d421f5af0b89eb204c499c21ef653b660c63bf8"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Maintains compatibility for portfolio v2 while bounding identity-match score with unknown weighted terms.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2540,
+      "sha": "f46e657ae25a48525dcc038adebe4574908c2fba",
+      "parents": [
+        "84a0f697aaa94ad3e2b827bf5dd94a086b4ef7ca"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 784,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/implementability_depth.py",
+          "old_blob": "18966c114425a858b9fd09f994fe69944af0ab03",
+          "new_blob": "2c2761a43a71325f26d77d80bc63f6359d135b54"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Makes authoritative implementability_status fail closed on UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2541,
+      "sha": "079eb93e42238c3b0ba8faacf686747f94e958cd",
+      "parents": [
+        "f46e657ae25a48525dcc038adebe4574908c2fba"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 785,
+      "proof": [
+        {
+          "path": "research/research_os/simulations/aggressive_architecture_fixture.json",
+          "old_blob": "4d9ab1ef5d7e51a297570855c8646a326500f311",
+          "new_blob": "bd14093a36420d3f80a3a6dbdf50d0bd19e60d29"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "FIXTURE",
+      "change_and_technical_impact": "Defines synthetic universe and capacity-data contract needed to exercise strict implementability.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2542,
+      "sha": "6d5fed75d0748661138ed335f6dcee7251ca801d",
+      "parents": [
+        "0f0fd343cbe69a573ff8d1e17c22426ab8f96f4e"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 786,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/validation_v2.py",
+          "old_blob": "6a39ef8493055542ecc58d93d4e5ef72271d210f",
+          "new_blob": "dffadf71f2188f05bf2bcac829967c4faf610110"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "WIRE",
+      "change_and_technical_impact": "Exposes frozen candidate economic readiness through canonical validator entry point.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2543,
+      "sha": "c5a7183fa40430c6b8f776f4a88c2bff7aabf4e4",
+      "parents": [
+        "079eb93e42238c3b0ba8faacf686747f94e958cd"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 787,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_aggressive_architecture.py",
+          "old_blob": "2b23f6c61eb372ca1710b51a97f57c0f045212bd",
+          "new_blob": "3b75778e49cb48f80f79d34805cf7680e7e3c161"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_CHANGED",
+      "change_and_technical_impact": "Tightens synthetic flow expectation from PARK_IMPLEMENTABILITY to BLOCK_IMPLEMENTABILITY.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2544,
+      "sha": "71267d09b6fc0ea0d822bd35268c151f740a943d",
+      "parents": [
+        "ea304ad93d9a58e800d17423d37c6079a339c49d"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 788,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/ECON_READINESS_IDENTITY_PORTFOLIO_20261016.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "23d6a1d567dc4e1495f61f2bc3c238e354cc3f37"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Records bounded portfolio/identity engineering checks while preserving absent candidate and source hashes as UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2545,
+      "sha": "49091b1f863ff120bb0f789c9541d05ff98dcc28",
+      "parents": [
+        "6d5fed75d0748661138ed335f6dcee7251ca801d"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 789,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_readiness_validation.py",
+          "old_blob": "8d1aa79ade5b9aa2fc982c077296c6b5b4ae8d99",
+          "new_blob": "b4f860c316b125e8a2bb884778d4579d9426eaef"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Exercises economic readiness via primary validator API.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2546,
+      "sha": "d441bb083a1da680fff24eb9330af76afdab10b0",
+      "parents": [
+        "c55f7e039ba571cad06809df9bb3fbbdb9f2ecaa"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 790,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/economic_test_readiness_v1.py",
+          "old_blob": "af90f2a41a3d7cae7425c5d19f5bd671178e6a08",
+          "new_blob": "c79dd5302e6a366ea1344f4d0cb7ec4a0b547054"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CONTRACT",
+      "change_and_technical_impact": "Makes early implementability contract explicit without granting new readiness.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2547,
+      "sha": "43ed98dcab5e8108ee5190a4a53fc7f511fe41e0",
+      "parents": [
+        "d441bb083a1da680fff24eb9330af76afdab10b0"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 791,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_test_readiness_contract_v1.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "df4f7aeed6e638e08ca83325c84be299d7ebd3af"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Checks presence of all required implementability fields and lack of blocker for valid synthetic contract.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2548,
+      "sha": "20118372276e0d38cc3b10852903019528d93cf6",
+      "parents": [
+        "49091b1f863ff120bb0f789c9541d05ff98dcc28"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 792,
+      "proof": [
+        {
+          "path": ".github/workflows/econ-readiness-validation-ci.yml",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "46da29765dda5bc1c7a1467a4f7f5ed1873af414"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CI_CONFIG",
+      "change_and_technical_impact": "Adds workflow assertions for READY_FOR_AUTHORIZED_ECONOMIC_TEST and explicit blocker vocabulary.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2549,
+      "sha": "d19d464e991f069a9bfd6aa7bf2358cd22fef423",
+      "parents": [
+        "b570973836e0e7daf50ca095a7559d63328f0a57"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 793,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/experiment_runner.py",
+          "old_blob": "8ae6295d76f779616dc8fbf657183d2301550a88",
+          "new_blob": "8c038e0ae961fb15a977c9a45b46715ee5e1a8a7"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds pre-outcome frozen experiment protocol and binding error.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2550,
+      "sha": "d1bad68041434add55141b5bf72da7cb7e0a6ba4",
+      "parents": [
+        "d19d464e991f069a9bfd6aa7bf2358cd22fef423"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 794,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_experiment_runner_frozen_protocol.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e2788f509432f466b2d6834283b986ec80b8f839"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds frozen experiment-runner test fixture and assertions.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2551,
+      "sha": "8eb01c5163e43b8d23ee977d68c71770b6b25c26",
+      "parents": [
+        "d1bad68041434add55141b5bf72da7cb7e0a6ba4"
+      ],
+      "index": "03-20261011-20261015.csv",
+      "csv_line": 795,
+      "proof": [
+        {
+          "path": ".github/workflows/econ-readiness-experiment-ci.yml",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "c38682c7ceb2dfe00352cc317e675f29fd02818d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CI_CONFIG",
+      "change_and_technical_impact": "Defines economic readiness experiment CI workflow.",
+      "economic_impact": "UNKNOWN"
+    }
+  ],
+  "decision_edges": [
+    {
+      "from": "492f6ae9d42db73e976bf982ca43546feae11a22",
+      "to": "fcc339de0126144a0e36b0ea60f9f0e72a1111e5",
+      "from_ordinal": 2455,
+      "to_ordinal": 2456,
+      "type": "handoff",
+      "basis": "Frozen event hypothesis referenced by validation task"
+    },
+    {
+      "from": "fcc339de0126144a0e36b0ea60f9f0e72a1111e5",
+      "to": "323cd0f907e593727651332e783839864d387437",
+      "from_ordinal": 2456,
+      "to_ordinal": 2471,
+      "type": "blocked_assessment",
+      "basis": "Exact CVR task, documentary population block"
+    },
+    {
+      "from": "6e1d13f3f09cce4037f54cf41d2de7b917942e34",
+      "to": "d8b621a639fa6cc44d0a2caf76c27725817ce3f0",
+      "from_ordinal": 2463,
+      "to_ordinal": 2464,
+      "type": "state_model",
+      "basis": "Reducer tracks queue enum independently from worker state"
+    },
+    {
+      "from": "d8b621a639fa6cc44d0a2caf76c27725817ce3f0",
+      "to": "930179810ca6c91eea7aa643607d31c0916443f9",
+      "from_ordinal": 2464,
+      "to_ordinal": 2466,
+      "type": "test_target",
+      "basis": "Regression retains UNKNOWN when worker completed absent queue observation"
+    },
+    {
+      "from": "a9054b497ebb11e42c0c85247566a090b6fdb937",
+      "to": "b3b04efd99d18cbcefd0256d6f6f8ff3a69a1522",
+      "from_ordinal": 2465,
+      "to_ordinal": 2467,
+      "type": "producer_contract",
+      "basis": "Protocol adds fresh queue observation before terminal event"
+    },
+    {
+      "from": "ecd613c3f160f014952638e466f8d886f22ee85b",
+      "to": "5e6c32f65c29971b83c9196f2f751eb3af18225a",
+      "from_ordinal": 2462,
+      "to_ordinal": 2478,
+      "type": "bounded_qualification",
+      "basis": "Exact implementation scope for captured documentary Event"
+    },
+    {
+      "from": "5eca067f5bbf91103713bd97bf6658b6ae87226c",
+      "to": "f01ff6cf4207a00b4873bf61e6f082588bac30b2",
+      "from_ordinal": 2486,
+      "to_ordinal": 2487,
+      "type": "handoff",
+      "basis": "Distinct ASML pricing thesis frozen then handed to independent challenge"
+    },
+    {
+      "from": "f01ff6cf4207a00b4873bf61e6f082588bac30b2",
+      "to": "1b49af4b8a2abfeb660cf41d1a4837c46fecd5ff",
+      "from_ordinal": 2487,
+      "to_ordinal": 2493,
+      "type": "claim_restriction",
+      "basis": "Exact G1 assessment blocks claims and integration handoff"
+    },
+    {
+      "from": "83f39cd479f6106952af0febd156e9ee6f6c10dc",
+      "to": "ec60c349436afe465e1c8c3fe1c3e825141d6102",
+      "from_ordinal": 2501,
+      "to_ordinal": 2505,
+      "type": "bounded_checkpoint",
+      "basis": "Fundamental documentary support and UNKNOWN surfaces"
+    },
+    {
+      "from": "a22ca035cfe13b6bf5411407b979151529dd041e",
+      "to": "751c6ea8d4ccf5d132b95a90be7ec5f6b5b4d5fb",
+      "from_ordinal": 2507,
+      "to_ordinal": 2508,
+      "type": "bounded_checkpoint",
+      "basis": "Captured Event dossier complexity and exact qualification recorded"
+    },
+    {
+      "from": "33ff6c9a5c63a327984229c77825d6040487eca0",
+      "to": "128ebb3762a12c54e2d81bdbe32bead54a627c53",
+      "from_ordinal": 2509,
+      "to_ordinal": 2510,
+      "type": "bounded_checkpoint",
+      "basis": "Conditional T+1 rule qualification distinct from actual trade"
+    },
+    {
+      "from": "a0c3292caa9e9b4cc7ccd6eb3afd441990eb12a5",
+      "to": "b570973836e0e7daf50ca095a7559d63328f0a57",
+      "from_ordinal": 2512,
+      "to_ordinal": 2520,
+      "type": "bounded_qualification",
+      "basis": "Consumer batch COMPLETE while economic candidates BLOCK"
+    },
+    {
+      "from": "4d6b4c452d77da4148e21b1a5d2ad36d587aa444",
+      "to": "698417769e6b9ad47e7c1333e8c62bcb1ee2b950",
+      "from_ordinal": 2524,
+      "to_ordinal": 2525,
+      "type": "handoff",
+      "basis": "Russell forced-flow hypothesis bound to validation task"
+    },
+    {
+      "from": "64bcac8ce2b33868c165a7901d08a9af38acf466",
+      "to": "f46e657ae25a48525dcc038adebe4574908c2fba",
+      "from_ordinal": 2536,
+      "to_ordinal": 2540,
+      "type": "guard_hardening",
+      "basis": "Authoritative implementability fails closed on UNKNOWN"
+    },
+    {
+      "from": "f46e657ae25a48525dcc038adebe4574908c2fba",
+      "to": "c5a7183fa40430c6b8f776f4a88c2bff7aabf4e4",
+      "from_ordinal": 2540,
+      "to_ordinal": 2543,
+      "type": "test_target",
+      "basis": "Strict UNKNOWN boundary updates synthetic flow expectation"
+    },
+    {
+      "from": "6d5fed75d0748661138ed335f6dcee7251ca801d",
+      "to": "49091b1f863ff120bb0f789c9541d05ff98dcc28",
+      "from_ordinal": 2542,
+      "to_ordinal": 2545,
+      "type": "test_target",
+      "basis": "Readiness binding tested through validator surface"
+    },
+    {
+      "from": "d19d464e991f069a9bfd6aa7bf2358cd22fef423",
+      "to": "d1bad68041434add55141b5bf72da7cb7e0a6ba4",
+      "from_ordinal": 2549,
+      "to_ordinal": 2550,
+      "type": "test_target",
+      "basis": "Frozen experiment runner tests added"
+    }
+  ],
+  "limits": [
+    "Git ancestry is given by the parents array. Typed decision links refer to documentary identity or a named contract; economic causality is UNKNOWN.",
+    "Static configuration, added tests and recorded events do not establish deployment or successful historical runs. No new market tests. Actual PNL UNKNOWN."
+  ],
+  "validation": {
+    "exact_frozen_csv_join": "PASS",
+    "unique_new_shas": 100,
+    "disjoint_from_prior_known_dispositions": "PASS",
+    "local_batch_sha256": "8ee98a95b4f1ee088361d916ea2ff86ad6b71bb3f3c402d71a960a1095494c8d",
+    "local_deterministic_source_blobs": {
+      "local-worker-wake-exact-receipts-20261212.jsonl.gz": "569aad9b4615e63fb7495d8805da4c646a30f45e",
+      "heartbeat-classification-20261212.json": "047690b47d20e6853684ffa9d05ac2974a38596f",
+      "feed-receipt-classification-20261212.json": "6f97a58dc293264090c855a6725404767728d95a",
+      "tree-identity-and-feed-exception-20261212.json": "21bd2d80668ba11842e43e82bd4079f451dcab53"
+    }
+  },
+  "metrics": {
+    "wall_seconds": 328.173,
+    "wall_start": "beginning of shared extraction wave for lots 0010 and 0011",
+    "wall_end": "candidate receipt assembled after semantic review, prior to publication",
+    "new_individual": 100,
+    "exact_exclusions": 1,
+    "local_extraction_seconds": 0.44718428095802665,
+    "bounded_interpretations_per_wall_minute": 18.283039738186872,
+    "tokens": "UNKNOWN",
+    "comparison_limit": "Wall interval overlaps review and publication of lot 0010; no isolated active interpretation-rate estimate."
+  },
+  "next": {
+    "ordinal": 2552,
+    "sha": "e2de423e79b3aa7ecc5ae3ac7560fb255b779b8e",
+    "utc": "2026-10-15T22:23:16Z",
+    "parents": [
+      "b570973836e0e7daf50ca095a7559d63328f0a57"
+    ],
+    "title": "Add producer economic-test readiness qualification",
+    "refs": "project",
+    "index": "03-20261011-20261015.csv",
+    "csv_line": 796,
+    "index_blob": "85f188cfc9fe479884dfd04c0dca6cf20f0cd3df"
+  }
+}
