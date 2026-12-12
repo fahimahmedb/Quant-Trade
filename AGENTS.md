@@ -133,8 +133,10 @@ same project method and admission gate; no role or skill grants permissions.
 | Independent Reviewer | Read-only challenge of the exact published subject; scoped evidence-based verdict, not repeated global audit. | quant-audit, quant-proof |
 | Operator | Existing runbook and authorized runtime actions only; report actual host evidence, not CI as deployment. | quant-proof, quant-handoff |
 
-For any AI host, read the selected `.claude/skills/<name>/SKILL.md` directly if
-automatic skill discovery is unavailable. These are reusable instructions, not
+Claude uses `.claude/skills/<name>/SKILL.md`; Codex discovers the same files via
+`.agents/skills/<name>` relative symlinks. Each skill retains explicit invocation
+(policy allow_implicit_invocation: false for Codex). For any host without
+native discovery, read the selected canonical SKILL.md directly. No copies. These are reusable instructions, not
 a second router, role registry, or permission layer. Do not load all skills.
 Do not start a subagent or paid dispatch merely because a role is listed.
 

@@ -10,6 +10,9 @@ Follow AGENTS.md, the current router, scientific exposure accounting and
 AI_WORKING_METHOD_V1 sections 5.1 and 5.2. Use the existing project/canonical:
 governance/value-recovery/ECONOMIC_FOCUS_BACKLOG.md as the first navigation
 view; load the relevant row and its decisive primary evidence, not all annexes.
+Follow its linked evidence annexes and PR1 detail only for the selected lineage.
+Check superseding registry entries (including imported IDs) before interpreting
+old report verdicts; preserve separate report, test and economic conclusions.
 The derived view is not a new experiment register or admission. For missing
 lineage, use the closed project/canonical historical register at
 governance/forensic-20261031/decision-history-20261210/README.md, its

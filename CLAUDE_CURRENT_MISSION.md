@@ -1,3 +1,7 @@
+# Historical Claude mission router — archived navigation only
+
+> HISTORICAL. The branch-specific instructions below do not grant current authority. Start from AGENTS.md and project/canonical governance/CURRENT_PROJECT_STATE.md. Preserve the original text as evidence.
+
 # Claude Current Mission Router
 
 This file is a router, not a frozen task specification.
