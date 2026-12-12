@@ -1,0 +1,2321 @@
+{
+  "schema": "quant-trade-history-bounded-interpretation-v1",
+  "role": "PRINCIPAL",
+  "date": "2026-12-12",
+  "source_project_head": "ff52e372893af15e858f4de6e1033227c45904c2",
+  "previous_receipt_blob": "f90867d32b7109727498c2f09ace050144540994",
+  "index_blobs": [
+    "983b6828010cc9870585ede8bc44fb4ce2579e8b"
+  ],
+  "range": [
+    2669,
+    2775
+  ],
+  "excluded": [
+    {
+      "ordinal": 2719,
+      "sha": "443e4f14ad51e06d432c7c4786a8c4628609ac2a",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2720,
+      "sha": "0fc7922be8b9659c7bbc70c9ddae24844a5f5c15",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2723,
+      "sha": "eac4d35fc6f205360aab0eed90cf23ab8f966b73",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2724,
+      "sha": "5554851d3e39b307284b040df62087f8a09eb57a",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2725,
+      "sha": "55066ed4322f51798a3252a90e976e01d3281276",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2726,
+      "sha": "7e24f372caee9349913f57cff8651d4b33bcf4fe",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    },
+    {
+      "ordinal": 2727,
+      "sha": "fc243f9a786e13220fe283c5bd0a6d74f7def5b5",
+      "receipt_blob": "6f97a58dc293264090c855a6725404767728d95a"
+    }
+  ],
+  "rows": [
+    {
+      "ordinal": 2669,
+      "sha": "90c092b7d4d09b86cb1060b07db92b3a528affd2",
+      "parents": [
+        "f48bcd0760776ac4e7ead415c3ad58802ce38aec"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 99,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "699a9976d78cf1115cde272a1c047f8aa85fcc2d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Hands frozen TSMC N2 thesis to independent documentary validator with restricted claim rights.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2670,
+      "sha": "3a157d93eebe1bcbabdb1b778ebc6e545030aace",
+      "parents": [
+        "90c092b7d4d09b86cb1060b07db92b3a528affd2"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 100,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-002/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-002-g2.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "80ed518b6fa021c8a2629cee0909c6cc41ebd0a8"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists fundamental wake receipt linking produced artifacts.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2671,
+      "sha": "2c1ba3e88bbd250f1466ee5af3f08eb62047846e",
+      "parents": [
+        "3a157d93eebe1bcbabdb1b778ebc6e545030aace"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 101,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-002/002-action-completed-g2.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "4013ec0c5aed29fb8653c740f7cb0cc5bb6572e8"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records completion event for reclaimed fundamental producer lineage.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2672,
+      "sha": "5b3c8ed1657d7225e546061a3dff7002c78f01e7",
+      "parents": [
+        "2c1ba3e88bbd250f1466ee5af3f08eb62047846e"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 102,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-FUNDAMENTAL-DISTINCT-THESIS-002.json",
+          "old_blob": "1981cc5346fd577b8e8444f2e23fc98e99608c5b",
+          "new_blob": "8d14cbf9b935ce3af7eba364747c3c8500fc9a1a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes TSMC producer referencing both generation-two actions.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2673,
+      "sha": "25405918c1d65f4a4153565c54e6b1a635918d16",
+      "parents": [
+        "5b3c8ed1657d7225e546061a3dff7002c78f01e7"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 103,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001.json",
+          "old_blob": "699a9976d78cf1115cde272a1c047f8aa85fcc2d",
+          "new_blob": "f219b9aa68bdba0c22efe9548ac757b9d74f051b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Introduces leased claim for TSMC N2 validation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2674,
+      "sha": "0bc958617dad0d77e811238dff954ea7eced99d6",
+      "parents": [
+        "25405918c1d65f4a4153565c54e6b1a635918d16"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 104,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "c133ab3f727b0ac2efb5682be5744c1eee78cf1b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records TSMC N2 validation start action.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2675,
+      "sha": "49c97a1ffe1c3014e7e732c30276935f2190b6b6",
+      "parents": [
+        "0bc958617dad0d77e811238dff954ea7eced99d6"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 105,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/independent-validation-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "889eb5e137331946b04fa3c17cdf6a06a6b96cc9"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BOUNDED_ASSESSMENT",
+      "change_and_technical_impact": "Passes documentary operating premise only.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2676,
+      "sha": "9bd5391471f6cfc2cb4730c124dd8d38e39b0020",
+      "parents": [
+        "49c97a1ffe1c3014e7e732c30276935f2190b6b6"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 106,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/cross-examination-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "35df1b7ed197750c0f26ef9ea0d057e0643e4024"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHALLENGE",
+      "change_and_technical_impact": "Records independent cross-examination of TSMC N2 thesis.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2677,
+      "sha": "13e3cd6c8644549297d25272b9a4238458933f45",
+      "parents": [
+        "9bd5391471f6cfc2cb4730c124dd8d38e39b0020"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 107,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/red-team-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "816460a024d050bf8cdf53f1da41d6115bd49968"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RESTRICTED",
+      "change_and_technical_impact": "Red Team accepts bounded N2 ramp learning mechanism but blocks stronger claim.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2678,
+      "sha": "53f948b6b0ce6f81904164487d4c519cc2e97bd2",
+      "parents": [
+        "13e3cd6c8644549297d25272b9a4238458933f45"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 108,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/claim-restriction-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "4460f079421defc754b1fe02fe15294087991a05"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "CLAIM_RESTRICTED",
+      "change_and_technical_impact": "Limits allowed claim to commercially material N2 ramp and current margin dilution; no demonstrated pricing or payoff.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2679,
+      "sha": "369221c2cfbd5d487249d7cfcea5d06b88bc6287",
+      "parents": [
+        "53f948b6b0ce6f81904164487d4c519cc2e97bd2"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 109,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/independent-challenge-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "579486d45f109566d5df02dc83ad67d9f9bd3d03"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists exact bounded TSMC verdict in validation receipt.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2680,
+      "sha": "9c59e8cbe7931587672689c268d5d00e90740b4b",
+      "parents": [
+        "369221c2cfbd5d487249d7cfcea5d06b88bc6287"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 110,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001/002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "699bc8d3138dfda1cc12258acf282ff5a1e4fc20"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records TSMC validation completion with queue UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2681,
+      "sha": "0e58014421b6795b12908015ad57dc2798afb5f9",
+      "parents": [
+        "9c59e8cbe7931587672689c268d5d00e90740b4b"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 111,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FUND-TSMC-N2-MARGIN-LEARNING-001.json",
+          "old_blob": "f219b9aa68bdba0c22efe9548ac757b9d74f051b",
+          "new_blob": "970c9aa453a472a3ec29d956a3709c244037d64a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes TSMC validation while retaining BLOCK_CLAIM_LEVEL.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2682,
+      "sha": "8c3094eaa819889a0bf38011b1232566e51e1cd8",
+      "parents": [
+        "0e58014421b6795b12908015ad57dc2798afb5f9"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 112,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002/0000-queue-refill.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "48c0f3f86120cf2d99990c12a2adf14ea5a0a6b0"
+        },
+        {
+          "path": "research/research_os/receipts/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002/queue-refill.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "19297090d859f221cb92b03dd4889f036e1d6448"
+        },
+        {
+          "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8e736e0a5da48d6c119726a66d6320c7bc14cf88"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Adds second institutional frontier task and matching refill event, with Legacy screening required.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2683,
+      "sha": "5ca1375f1756a270d85fa50a68d20a043d7089b2",
+      "parents": [
+        "8c3094eaa819889a0bf38011b1232566e51e1cd8"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 113,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002.json",
+          "old_blob": "8e736e0a5da48d6c119726a66d6320c7bc14cf88",
+          "new_blob": "29587e506fed872433960eaaf54430039cc9ad41"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Second institutional flow task transitions from READY under generation-one lease.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2684,
+      "sha": "549c316cb6f8145ae647c388ca7e7b3429d0e97c",
+      "parents": [
+        "5ca1375f1756a270d85fa50a68d20a043d7089b2"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 114,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002/0001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "600227dd870f9d727364f26038d2752a40cb0e08"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records second institutional flow start with exact session identity.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2685,
+      "sha": "14200e42d440e29ff9b0111cc65032b373727491",
+      "parents": [
+        "549c316cb6f8145ae647c388ca7e7b3429d0e97c"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 115,
+      "proof": [
+        {
+          "path": "research/research_os/hypotheses/FLOW-UST-PRIMARY-DEALER-AUCTION-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "ba92efb4475db4883dc3dfb9f0cd979ba7a6de03"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HYPOTHESIS_FROZEN",
+      "change_and_technical_impact": "Freezes Treasury primary-dealer auction constraint candidate with official offered amount and auction clock and marks other demand unknown pre-close.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2686,
+      "sha": "fecda17966adf888292fdda2157f925a8e7141e0",
+      "parents": [
+        "14200e42d440e29ff9b0111cc65032b373727491"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 116,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f041ac37114b75bd65cfac0dfeecf1008855764b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists second institutional flow receipt with Legacy distinctness recorded.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2687,
+      "sha": "948adf7d0ff6595ac839359c5bd100dbf43b0a5b",
+      "parents": [
+        "fecda17966adf888292fdda2157f925a8e7141e0"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 117,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002/0002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e607a67c86c600a0e9f9fdcc3a7eba09c5889e6c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records second flow action completion and queue UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2688,
+      "sha": "1d30b1a7297f5ddf91d03307203a189b33d607c6",
+      "parents": [
+        "948adf7d0ff6595ac839359c5bd100dbf43b0a5b"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 118,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-INSTITUTIONAL-FLOW-DISTINCT-MECHANISM-002.json",
+          "old_blob": "29587e506fed872433960eaaf54430039cc9ad41",
+          "new_blob": "59279a13d6a99fa6ed9539c562416c959c10936c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes second institutional flow with completed Legacy screen and distinctness report linkage.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2689,
+      "sha": "63fa2c617d08936a687cd56dcfdf48ac7aafe188",
+      "parents": [
+        "1d30b1a7297f5ddf91d03307203a189b33d607c6"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 119,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-QUANT-MECHANISM-DISTINCT-002/0000-queue-refill.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "53071f60731fe6857b009d65551bc312b2c34213"
+        },
+        {
+          "path": "research/research_os/receipts/FRONTIER-QUANT-MECHANISM-DISTINCT-002/queue-refill.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "27913f83afbc677ddbcf519c4c16d5afc64bbf1c"
+        },
+        {
+          "path": "research/research_os/tasks/FRONTIER-QUANT-MECHANISM-DISTINCT-002.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "ea22b4040eb45b1ec16551ab01fe2a201603c88d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Adds second numbered quant frontier and matching typed refill event/receipt.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2690,
+      "sha": "01c313677693ae0bdf7755f8415edaaa1ba3b6a0",
+      "parents": [
+        "63fa2c617d08936a687cd56dcfdf48ac7aafe188"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 120,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-QUANT-MECHANISM-DISTINCT-002.json",
+          "old_blob": "ea22b4040eb45b1ec16551ab01fe2a201603c88d",
+          "new_blob": "6596feb66be56c10db6f838d1a55993edd462b2f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Updates exact second quant task to a claimed generation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2691,
+      "sha": "29ccc0f9e1a719fa597cb7426113083453cb80ec",
+      "parents": [
+        "01c313677693ae0bdf7755f8415edaaa1ba3b6a0"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 121,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-QUANT-MECHANISM-DISTINCT-002/0001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "40bed846977e6734c06f77cf7644bfe440c2ee79"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records second quant frontier start action.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2692,
+      "sha": "178bdd2ca720bf2c116b8b948ac50d6e9b7b2b72",
+      "parents": [
+        "29ccc0f9e1a719fa597cb7426113083453cb80ec"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 122,
+      "proof": [
+        {
+          "path": "research/research_os/hypotheses/QUANT-LETF-DAILY-RESET-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e93cb0ebb8826eba7867f5dc3c66f561f4e0ac28"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HYPOTHESIS_FROZEN",
+      "change_and_technical_impact": "Freezes leveraged fund daily reset flow candidate.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2693,
+      "sha": "81a3cffc38aad67ef400ed52af3d7820efc1fa16",
+      "parents": [
+        "178bdd2ca720bf2c116b8b948ac50d6e9b7b2b72"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 123,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-QUANT-LETF-DAILY-RESET-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "63617e4dff092b64a6bfc273e922e989e71c91a4"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Hands frozen LETF daily-reset identity to independent documentary validation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2694,
+      "sha": "aa072ce898fec05e46f5eb867eac26b18eed919c",
+      "parents": [
+        "81a3cffc38aad67ef400ed52af3d7820efc1fa16"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 124,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-QUANT-MECHANISM-DISTINCT-002/FRONTIER-QUANT-MECHANISM-DISTINCT-002-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "87bf5c21d8fbd395950535ee7a2e058936ac9153"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists quant frontier generation receipt with authority scope.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2695,
+      "sha": "5194f244eb255866c389c382a5bea04a2eaf1b3b",
+      "parents": [
+        "aa072ce898fec05e46f5eb867eac26b18eed919c"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 125,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-QUANT-MECHANISM-DISTINCT-002/0002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8e003077c1fe79d2a9a8c2c20201d364e6c3495e"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records second quant frontier producer completion.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2696,
+      "sha": "6925bf77fe62c43a6cfb611c0a343d16bb92b989",
+      "parents": [
+        "5194f244eb255866c389c382a5bea04a2eaf1b3b"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 126,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-QUANT-MECHANISM-DISTINCT-002.json",
+          "old_blob": "6596feb66be56c10db6f838d1a55993edd462b2f",
+          "new_blob": "6e7406f49d4ce23aaa59d8b40eabe9341d062980"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes second quant task with exact receipt and end timestamp.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2697,
+      "sha": "735f810275a0616fb024d20e9f42db5a19e477ff",
+      "parents": [
+        "6925bf77fe62c43a6cfb611c0a343d16bb92b989"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 127,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-QUANT-LETF-DAILY-RESET-001.json",
+          "old_blob": "63617e4dff092b64a6bfc273e922e989e71c91a4",
+          "new_blob": "4e47b4df181a31d32fecc52a9f6c45cfaa321f3b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Claims LETF reset validation task.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2698,
+      "sha": "b11f2ef01a827c3bde469b26e926e40a916e8a5c",
+      "parents": [
+        "735f810275a0616fb024d20e9f42db5a19e477ff"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 128,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-QUANT-LETF-DAILY-RESET-001/001-action-started.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "c46fb45615d116be97ea7eb3c059e39c8c663949"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records LETF validation start action.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2699,
+      "sha": "f0db2eff875514f4fb2ec6b3262a2a81d73b6c66",
+      "parents": [
+        "b11f2ef01a827c3bde469b26e926e40a916e8a5c"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 129,
+      "proof": [
+        {
+          "path": "research/research_os/assessments/VALIDATE-QUANT-LETF-DAILY-RESET-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e863ba9d1e4808c285c8df92d987387a458302b3"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "PARK",
+      "change_and_technical_impact": "Accepts bounded LETF reset mechanism while parking data and blocking further claims.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2700,
+      "sha": "f69cfc50a33475098eb4a26607daf9a8cee523f5",
+      "parents": [
+        "f0db2eff875514f4fb2ec6b3262a2a81d73b6c66"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 130,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/VALIDATE-QUANT-LETF-DAILY-RESET-001/VALIDATE-QUANT-LETF-DAILY-RESET-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f9ceabeb028139888c00e9da961499fd00c10d2b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists LETF validation receipt with linked start event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2701,
+      "sha": "9e4619dd9f935d8e68d0e4f1769d433e28435f56",
+      "parents": [
+        "f69cfc50a33475098eb4a26607daf9a8cee523f5"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 131,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-QUANT-LETF-DAILY-RESET-001/002-action-completed.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "277295971534296cf9b6abc02b73a2125cb22bb0"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records LETF validation completion with queue UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2702,
+      "sha": "79db772c99f0f470d759d7cb21067df101942d74",
+      "parents": [
+        "9e4619dd9f935d8e68d0e4f1769d433e28435f56"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 132,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-QUANT-LETF-DAILY-RESET-001.json",
+          "old_blob": "4e47b4df181a31d32fecc52a9f6c45cfaa321f3b",
+          "new_blob": "a5684a077376b08d926c97ba503b55aa6755819a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes LETF validation with linked receipt.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2703,
+      "sha": "c3af205ebfaf4487ace6c285f6d945a6b7b1cd13",
+      "parents": [
+        "79db772c99f0f470d759d7cb21067df101942d74"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 133,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "04a95491ac1d33f244b4e05de23a4d9ad3034041"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Adds third numbered event/document frontier task.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2704,
+      "sha": "c5c08be6f46d23248c9312ef0bcf56625e0092d5",
+      "parents": [
+        "c3af205ebfaf4487ace6c285f6d945a6b7b1cd13"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 134,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003/0000-queue-refill.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "15d4985f21773fda912cba0e0997bb99da6d5c9b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "EVENT_RECORDED",
+      "change_and_technical_impact": "Persists third event/document refill event.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2705,
+      "sha": "c4bb729f8d09c6b879ac64a55a15137abac19757",
+      "parents": [
+        "c5c08be6f46d23248c9312ef0bcf56625e0092d5"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 135,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003/queue-refill.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "0943bf4cf3f6478062552752d18cac5dcec53b64"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists third event/document refill receipt.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2706,
+      "sha": "81bad6d16a6432fee45d27a799eec29b26f59cb4",
+      "parents": [
+        "c4bb729f8d09c6b879ac64a55a15137abac19757"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 136,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003.json",
+          "old_blob": "04a95491ac1d33f244b4e05de23a4d9ad3034041",
+          "new_blob": "361af86026fa869d8355ec34b045aede1137db3e"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "Third event/document task moves READY → CLAIMED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2707,
+      "sha": "0a9828dd5a479e785b68aba89ab727dad27e0e54",
+      "parents": [
+        "81bad6d16a6432fee45d27a799eec29b26f59cb4"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 137,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003/001-action-started-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "54d616392a546be39de193662c08e2eee2e63eb8"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records third event/document frontier start action.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2708,
+      "sha": "63321b90c062df4b39395c0e8554bf1aaa057cb6",
+      "parents": [
+        "0a9828dd5a479e785b68aba89ab727dad27e0e54"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 138,
+      "proof": [
+        {
+          "path": "research/research_os/hypotheses/EVENT-FDA-ADCOM-BRIEFING-CLOCK-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "95f5bf93826f775bafaf06376c905f7feccd8c56"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HYPOTHESIS_FROZEN",
+      "change_and_technical_impact": "Freezes FDA advisory briefing thesis with exact first-public timestamp falsifier.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2709,
+      "sha": "660383ecec530dcf2bf88b0eca4aad4e9354e360",
+      "parents": [
+        "63321b90c062df4b39395c0e8554bf1aaa057cb6"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 139,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a9f3126c3e6527d8bac4ac75a9c9e62a6efb5b84"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUEUED",
+      "change_and_technical_impact": "Hands immutable FDA briefing candidate to independent validation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2710,
+      "sha": "4b9f539c64b469c6e4056314cd95fa25b423cf7d",
+      "parents": [
+        "660383ecec530dcf2bf88b0eca4aad4e9354e360"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 140,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f3110fbe0805d381836a4eb0d97fdb8cb8545f55"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Records third producer receipt with exact task reference.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2711,
+      "sha": "2047ec9b28543a74b0e6f0d4e375ae30d79f618a",
+      "parents": [
+        "4b9f539c64b469c6e4056314cd95fa25b423cf7d"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 141,
+      "proof": [
+        {
+          "path": "research/research_os/events/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003/002-action-completed-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "2a45d7bce56113b0e7c4d7191c6558ee67a9a178"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records third event/document producer completion.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2712,
+      "sha": "f1d4ac20bae441557a6e03179bd3b959c17467ec",
+      "parents": [
+        "2047ec9b28543a74b0e6f0d4e375ae30d79f618a"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 142,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/FRONTIER-EVENT-DOCUMENT-DISTINCT-MECHANISM-003.json",
+          "old_blob": "361af86026fa869d8355ec34b045aede1137db3e",
+          "new_blob": "a7807b8420cfdb901d6ed0dbf0a8edb674fcd6bd"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes third producer linking frozen FDA artifact.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2713,
+      "sha": "b3c915a0ffd388f2336f93e1978cbca6405138a5",
+      "parents": [
+        "f1d4ac20bae441557a6e03179bd3b959c17467ec"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 143,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001.json",
+          "old_blob": "a9f3126c3e6527d8bac4ac75a9c9e62a6efb5b84",
+          "new_blob": "b42bb6d56bf189d92921c6b23bc7a4bd52c3476a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CLAIM_RECORDED",
+      "change_and_technical_impact": "FDA advisory briefing validator moves READY → CLAIMED.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2714,
+      "sha": "657ef736f3aeccca3d02d2f9f6ff6d43d36ffaca",
+      "parents": [
+        "b3c915a0ffd388f2336f93e1978cbca6405138a5"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 144,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001/001-action-started-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e2327b9241011e81546169e01c8dd0d8575c3914"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "START_RECORDED",
+      "change_and_technical_impact": "Records generation-one FDA challenge start.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2715,
+      "sha": "05f79e441bed5fba4d5210c638f8d03a1c706335",
+      "parents": [
+        "657ef736f3aeccca3d02d2f9f6ff6d43d36ffaca"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 145,
+      "proof": [
+        {
+          "path": "research/research_os/assessments/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fdc1f6c980d929cb0569858f9588a02b141b4df2"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "PARK",
+      "change_and_technical_impact": "Blocks data and claim because current public page and intended deadline cannot establish first historical availability. No integration handoff.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2716,
+      "sha": "bebd519d95149e36bc736189b58a91717fbfef22",
+      "parents": [
+        "05f79e441bed5fba4d5210c638f8d03a1c706335"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 146,
+      "proof": [
+        {
+          "path": "research/research_os/receipts/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "24c834e917f26a34617aae3bf0867abe4e561bef"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "RECEIPT_RECORDED",
+      "change_and_technical_impact": "Persists FDA briefing validation receipt with exact task identity.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2717,
+      "sha": "35171ff9911f77d04143a87edeb3abd5e1122e34",
+      "parents": [
+        "bebd519d95149e36bc736189b58a91717fbfef22"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 147,
+      "proof": [
+        {
+          "path": "research/research_os/events/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001/002-action-completed-g1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "70d46ac2a0b89f86991e7815c4ac19a5d828a6e5"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "COMPLETION_RECORDED",
+      "change_and_technical_impact": "Records FDA challenge completion carrying PARK_DATA, both blocks and queue UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2718,
+      "sha": "d0dc70f5dd71f3e6cb8097d2f15807bb99ebc8ec",
+      "parents": [
+        "35171ff9911f77d04143a87edeb3abd5e1122e34"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 148,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-EVENT-FDA-ADCOM-BRIEFING-CLOCK-001.json",
+          "old_blob": "b42bb6d56bf189d92921c6b23bc7a4bd52c3476a",
+          "new_blob": "34c8640c6070c514c7c5d1fbf534a2d2a1fee1b4"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TASK_CLOSED",
+      "change_and_technical_impact": "Closes FDA validation referencing bounded assessment.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2721,
+      "sha": "39d59c7c49878bd3f8cfcc05760ac233fe75553c",
+      "parents": [
+        "a9efc53f8ebae4c179b003acf8de309f76b020c9"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 151,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/continuous_research/20261017/oracle/OWNER_HOST_EVIDENCE_20261018.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "d41e3d70e2e4f8f70ba57f0be23eb413b3658115"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CONNECTIVITY_RECORDED",
+      "change_and_technical_impact": "Records Oracle instance resources and distinction between launch SSH and console credentials; original key access UNKNOWN.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2722,
+      "sha": "8583ea6e46b123e831e8af489ad1043b810a0cf4",
+      "parents": [
+        "39d59c7c49878bd3f8cfcc05760ac233fe75553c"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 152,
+      "proof": [
+        {
+          "path": "research/live_lab_ux/continuous_research/20261017/ROUTE_ORACLE_12GO.md",
+          "old_blob": "bacc8022b327b42f9b12a0cc521c4a63d689083a",
+          "new_blob": "0b2f809b9686d255f03c710e0a507fe071a9e3af"
+        },
+        {
+          "path": "research/live_lab_ux/continuous_research/20261017/oracle/OWNER_HOST_EVIDENCE_20261018.json",
+          "old_blob": "d41e3d70e2e4f8f70ba57f0be23eb413b3658115",
+          "new_blob": "212129935639e8ad4094843805ce9b142d693832"
+        },
+        {
+          "path": "research/live_lab_ux/continuous_research/20261017/oracle/run-command-diagnostic.sh",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "abb70a292a0a8f250c105e69d177a3b83d8ba6ac"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD_AND_REPORTED_TEST",
+      "change_and_technical_impact": "Prepares guest diagnostic. Syntax and mock CLI flow reported PASS; real execution remains separate.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2728,
+      "sha": "35d3b8a9faba2015b05b54477f61fff7268d7d20",
+      "parents": [
+        "e980d201d3c84d16d7d91fde0d27a06c9a2c3121"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 158,
+      "proof": [
+        {
+          "path": "deploy/oci_one_shot.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "93310289a93e0da35bfd70fd00aa0866c8866c73"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds resumable one-shot release installer with Python floor and matching release SHA receipt guard.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2729,
+      "sha": "b29026794a3d3f3b2c1582c10531b4b1a2f80a15",
+      "parents": [
+        "35d3b8a9faba2015b05b54477f61fff7268d7d20"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 159,
+      "proof": [
+        {
+          "path": "deploy/oci_one_shot.py",
+          "old_blob": "93310289a93e0da35bfd70fd00aa0866c8866c73",
+          "new_blob": "6b5a2866864712c061fd45dd102c1b1c41c1a742"
+        },
+        {
+          "path": "tests/test_oci_one_shot_install.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e73f4ef121fdaa2d8d995cd98ceaf661d7422ca2"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds instance-scoped IAM preparation and fixture, without claiming cloud deployment from code.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2730,
+      "sha": "6e8ea155b05086f8e5eabcf830a5f835d3e3d09c",
+      "parents": [
+        "b29026794a3d3f3b2c1582c10531b4b1a2f80a15"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 160,
+      "proof": [
+        {
+          "path": "deploy/oci_one_shot.py",
+          "old_blob": "6b5a2866864712c061fd45dd102c1b1c41c1a742",
+          "new_blob": "d3d8b9c7407ad8d50c3ba84fdad900a202d7e56c"
+        },
+        {
+          "path": "tests/test_oci_one_shot_install.py",
+          "old_blob": "e73f4ef121fdaa2d8d995cd98ceaf661d7422ca2",
+          "new_blob": "a9cb3c1a05f872560509cc88b293d2f28077b33f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD_AND_TEST",
+      "change_and_technical_impact": "Treats only successful list empty responses as empty; preserves failed requests and empty GET as errors.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2731,
+      "sha": "d95b52feb0c0fd75b33d1140c89ed4fc9c355489",
+      "parents": [],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 161,
+      "proof": [
+        {
+          "path": "MANIFEST.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "0a26b2cfb7563e12bdbf9c6f16e81833b06cbf16"
+        },
+        {
+          "path": "README.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "1e21f99bdb228b77249787c897843954ccf9c730"
+        },
+        {
+          "path": "RESUME.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8f14b5b8e657c96f4d97d3bdb520b918f658cbce"
+        },
+        {
+          "path": "checkpoint.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "54fcf8582edf6733a1278d5598f73fb2ce2d842f"
+        },
+        {
+          "path": "refs-initial.csv",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fa53948c87d6373562e75b7e70d47717b99b0744"
+        },
+        {
+          "path": "refs-initial.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "3422aeef4085952d292dc2617780a8905dabe871"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "ARCHIVE_CHECKPOINT",
+      "change_and_technical_impact": "Records 259/259 frozen references structurally inventoried and leaves individual semantic review open.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2732,
+      "sha": "8a1bdadc9bc52c4889ee19d0472bcee61fe24318",
+      "parents": [
+        "d0dc70f5dd71f3e6cb8097d2f15807bb99ebc8ec"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 162,
+      "proof": [
+        {
+          "path": "research/research_os/runtime/VM_AUTONOMY_CHECKPOINT_20261019.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "b83465758c5e7069a8f3a793396242ab63cec7ce"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Pins Oracle autonomy rail and repeats closed authority conditions at the historical checkpoint.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2733,
+      "sha": "1c4ba096a1c486feddd0c45344f42e8b667944ff",
+      "parents": [
+        "d0dc70f5dd71f3e6cb8097d2f15807bb99ebc8ec"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 163,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/ECON_TEST_FLOW_UST_AUCTION_CP1_20261019.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "7cae2b34f5957a4018f12e3ab9c4d9b74b62997d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "SELECTED_FOR_DESIGN",
+      "change_and_technical_impact": "Selects distinct frozen UST auction thesis for gated path, conditional on pre-outcome checks.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2734,
+      "sha": "ea9299e9a09444b6474f89f9a5d449cf2220c745",
+      "parents": [
+        "1c4ba096a1c486feddd0c45344f42e8b667944ff"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 164,
+      "proof": [
+        {
+          "path": "research/research_os/tasks/VALIDATE-FLOW-UST-PRIMARY-DEALER-AUCTION-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "dec9b06bc09619c0d766a8687584edad67fedd18"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "VALIDATION_MANDATE",
+      "change_and_technical_impact": "Scopes UST validation to bounded design, forbids tuning after observed outcomes.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2735,
+      "sha": "1eebd6acf2eb63fadea2b74a3f815c91cb780d65",
+      "parents": [
+        "ea9299e9a09444b6474f89f9a5d449cf2220c745"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 165,
+      "proof": [
+        {
+          "path": "research/research_os/assessments/VALIDATE-FLOW-UST-PRIMARY-DEALER-AUCTION-001.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "4959346e69060e2c1255b5c23521c8af62e09343"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "BOUNDED_PASS",
+      "change_and_technical_impact": "Independent assessment documents dealer participation constraint and reconstructable auction inputs. Bounded PASS to design.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2736,
+      "sha": "7b843ddd551c6770c0ff5941cf5cb1ffb74b8452",
+      "parents": [
+        "1eebd6acf2eb63fadea2b74a3f815c91cb780d65"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 166,
+      "proof": [
+        {
+          "path": "research/research_os/artifacts/FLOW-UST-PRIMARY-DEALER-AUCTION-001/frozen-economic-screen-v1.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "86069a57da75b6cf34fada9373b92704b9d0fff2"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "PROTOCOL_FROZEN",
+      "change_and_technical_impact": "Freezes UST 10Y butterfly study with one-sided t-test, 0.25 bp materiality floor and secondary descriptive reversal metric.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2737,
+      "sha": "ac3b32ffa8ff4d768525c6da2a7ae3f9e2cdddc7",
+      "parents": [
+        "7b843ddd551c6770c0ff5941cf5cb1ffb74b8452"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 167,
+      "proof": [
+        {
+          "path": "research/research_os/architecture/work_receipts/ECON_TEST_FLOW_UST_AUCTION_CP2_POST_FREEZE.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "6e60ed77ea3d28c3c5519403db6f032590cd2e1d"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Pins UST screen frozen sample and thresholds before outcome acquisition.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2738,
+      "sha": "d69298b70c832955cf3bac7e0475dc7208412fc5",
+      "parents": [
+        "ac3b32ffa8ff4d768525c6da2a7ae3f9e2cdddc7"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 168,
+      "proof": [
+        {
+          "path": "research/research_os/runtime/ORACLE_ECONOMIC_LOOP_RECOVERY_20261019.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a97e9d1c0e0ff136362769e0948c431f572b1f14"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Pins Oracle recovery baseline under unchanged governance restrictions.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2739,
+      "sha": "46390f4fa5d042894202ab76da2e75cd43897930",
+      "parents": [
+        "d95b52feb0c0fd75b33d1140c89ed4fc9c355489"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 169,
+      "proof": [
+        {
+          "path": "CHECKPOINT_002.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "408b83ac77d61199e652c5343dbf9573c42cba2f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "AUDIT",
+      "change_and_technical_impact": "Records remote/PR1/OCI delta, including full-window PEAD surprise threshold as historical methodology limitation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2740,
+      "sha": "b59466c40547cb75511a912e5a6e8a5ad0dd5abd",
+      "parents": [
+        "46390f4fa5d042894202ab76da2e75cd43897930"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 170,
+      "proof": [
+        {
+          "path": "checkpoint-002.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "5ec90f98cfe616ad40ce1a6a9377f7369b470e4e"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Publishes machine-readable second remote/PR1/OCI audit checkpoint.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2741,
+      "sha": "fcae88b81afb9fdd8b86f8243bad9cae35fcbda5",
+      "parents": [
+        "b59466c40547cb75511a912e5a6e8a5ad0dd5abd"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 171,
+      "proof": [
+        {
+          "path": "CHECKPOINT_003.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "41aac9f9c0441d7686fb1426f3a64433c291bc4b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BLOCKER_RECORDED",
+      "change_and_technical_impact": "Records executor gap and UST authority conflict, with existing pipeline proven only synthetic in cited scope.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2742,
+      "sha": "b7f8cb27c535bfd5d785cf2c55589f3fcc11cd56",
+      "parents": [
+        "fcae88b81afb9fdd8b86f8243bad9cae35fcbda5"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 172,
+      "proof": [
+        {
+          "path": "checkpoint-003.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "81dad21b2f9a4ebb23afaefe0fd2e3f5e49f9ec4"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Publishes machine-readable checkpoint 003 carrying executor and UST authority blockers.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2743,
+      "sha": "7ca919c9542bc434f84f57e66814db7c16f36082",
+      "parents": [
+        "b7f8cb27c535bfd5d785cf2c55589f3fcc11cd56"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 173,
+      "proof": [
+        {
+          "path": "CHECKPOINT_004.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "86ac5341325df920552083a0965cbfd1c82b7d70"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CORRECTION",
+      "change_and_technical_impact": "Clarifies external agent execution architecture while retaining checkpoint 003 blockers.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2744,
+      "sha": "622c0d1b221de421660226dcde6036630459143a",
+      "parents": [
+        "7ca919c9542bc434f84f57e66814db7c16f36082"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 174,
+      "proof": [
+        {
+          "path": "checkpoint-004.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "62d8e3e28785db5405614af7e39c96f6c8102701"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Publishes checkpoint 004 and separates individual historical verdicts from family evidence and unknown multiplicity.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2745,
+      "sha": "806a9eed0da25e6bfe8a18e1b7df3cb845a27e96",
+      "parents": [
+        "622c0d1b221de421660226dcde6036630459143a"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 175,
+      "proof": [
+        {
+          "path": "PR1_SCIENTIFIC_IDENTITY_MAP.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "0be56fbfe292fe460cd5df1e6e8801af5d5bfbba"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "AUDIT",
+      "change_and_technical_impact": "Maps PR1 campaigns and same-mechanism hazards without assigning one aggregate historical verdict.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2746,
+      "sha": "7fb2c653dac077c1a4176d8b33c2a80ce50dc9cd",
+      "parents": [
+        "806a9eed0da25e6bfe8a18e1b7df3cb845a27e96"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 176,
+      "proof": [
+        {
+          "path": "PR1_RESEARCH_OS_CROSSWALK.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "d31aa5ad35f4b7b78d9b3c454588c2e48ccf298f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "AUDIT",
+      "change_and_technical_impact": "Crosswalks PR1 against live hypotheses, withholding transfer of calendar/volatility verdicts to Russell/LETF mechanisms.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2747,
+      "sha": "acf6bbf7adc4d091c9716423cc4178b6f400493f",
+      "parents": [
+        "7fb2c653dac077c1a4176d8b33c2a80ce50dc9cd"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 177,
+      "proof": [
+        {
+          "path": "CHECKPOINT_005.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "7533b157f2f0ff7986a978f84f00d3a10e53edfb"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "BLOCKER_RECORDED",
+      "change_and_technical_impact": "Identifies absence of committed imported Legacy ledger and silent empty fallback with no manifest count check.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2748,
+      "sha": "1ff248ed54a7b5d479b169de430d512f4c40207e",
+      "parents": [
+        "acf6bbf7adc4d091c9716423cc4178b6f400493f"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 178,
+      "proof": [
+        {
+          "path": "CHECKPOINT_006.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "367f2cdc9dcb6ea1cc9a6bf14793f7d6e32ed0bc"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "CORRECTION",
+      "change_and_technical_impact": "Shows multi-engine CI materializes pinned Legacy ephemerally, narrowing earlier empty-Legacy allegation. External path and fallback remain fail-open.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2749,
+      "sha": "3e64a61ae351ba6590f43cfc796262c51b12deff",
+      "parents": [
+        "1ff248ed54a7b5d479b169de430d512f4c40207e"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 179,
+      "proof": [
+        {
+          "path": "CHECKPOINT_007.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "5e76bff53d6dc885e223f9117abae0cf23524f32"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "CHALLENGE",
+      "change_and_technical_impact": "Finds bounded ASML G1 and capacity-pricing theses share the same mechanism on independent assessments and records current-lineage dedup gap.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2750,
+      "sha": "4aa7a0aefc6e4529da98926478a59d49116fa8f9",
+      "parents": [
+        "3e64a61ae351ba6590f43cfc796262c51b12deff"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 180,
+      "proof": [
+        {
+          "path": "CHECKPOINT_008.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "99db48a6db4148a1bdc0fa4417e48c8c524ba318"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "ACCEPTANCE_FROZEN",
+      "change_and_technical_impact": "Sets fail-closed anti-redetection and Oracle criteria, including malformed or empty Legacy evidence.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2751,
+      "sha": "df27181887dfa3a0998e54bf1a88cc41cd8047d6",
+      "parents": [
+        "4aa7a0aefc6e4529da98926478a59d49116fa8f9"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 181,
+      "proof": [
+        {
+          "path": "CHECKPOINT_009.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "74857603310ba43e81f13e99e215422fa4b2cd4c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "QUALIFICATION_REVIEW",
+      "change_and_technical_impact": "Rates VM design as aligned but distinguishes existing offered rails, access and effective qualification.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2752,
+      "sha": "c745e21b89366074f21141a959499b92684455ef",
+      "parents": [
+        "d69298b70c832955cf3bac7e0475dc7208412fc5"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 182,
+      "proof": [
+        {
+          "path": "deploy/oracle_release_install.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "fa75429389e99cfe2d3f1f21156751fe01f1e752"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds fail-closed release installer materializing pinned Legacy and validating preflight.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2753,
+      "sha": "cdaf87eab6550bc26e64c8499e57d679c6a92828",
+      "parents": [
+        "c745e21b89366074f21141a959499b92684455ef"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 183,
+      "proof": [
+        {
+          "path": "deploy/oracle_release_install.py",
+          "old_blob": "fa75429389e99cfe2d3f1f21156751fe01f1e752",
+          "new_blob": "06eddaf113e34e18200d8379585ad9fe8cbc9b07"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Uses actual materialized record count and rejects invalid manifest count invariants.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2754,
+      "sha": "035a42fe74af9e1e8228d25bdfa97a3dfbea2507",
+      "parents": [
+        "cdaf87eab6550bc26e64c8499e57d679c6a92828"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 184,
+      "proof": [
+        {
+          "path": "tests/test_oracle_release_install.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "38d0dbc40dce1f6b254c2a58b0f7feb57794a661"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds fail-closed release tests across authority, Legacy and immutability fixtures.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2755,
+      "sha": "d4b23872459ab36594fce2c17622cb9c41b9a20a",
+      "parents": [
+        "035a42fe74af9e1e8228d25bdfa97a3dfbea2507"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 185,
+      "proof": [
+        {
+          "path": "deploy/oci_research_os_deploy.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "f7d91e0ec5e5b6bb99489f58ac5399ea4c502a5b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds explicit-SHA OCI deployment orchestrator with typed blocking errors.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2756,
+      "sha": "3820b11571fe5ade0e8069d140dbb173f6430cb8",
+      "parents": [
+        "d4b23872459ab36594fce2c17622cb9c41b9a20a"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 186,
+      "proof": [
+        {
+          "path": "tests/test_oci_research_os_deploy.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "b9c617af52d190b50899a6789dad958c9ff1637a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds OCI deployment tests for exact identity and fail-closed behavior.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2757,
+      "sha": "a6ea3200eddb0ec441638850281f323cdd98b34a",
+      "parents": [
+        "3820b11571fe5ade0e8069d140dbb173f6430cb8"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 187,
+      "proof": [
+        {
+          "path": "deploy/oracle_release_install.py",
+          "old_blob": "06eddaf113e34e18200d8379585ad9fe8cbc9b07",
+          "new_blob": "6f5668a2d4a855bd08bd6a7028932da872a8c208"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Uses atomic receipt publication and matched SHA verification for recoverable release.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2758,
+      "sha": "2539fb5c27ca526298f78a1daa71027dea66b791",
+      "parents": [
+        "a6ea3200eddb0ec441638850281f323cdd98b34a"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 188,
+      "proof": [
+        {
+          "path": ".github/workflows/oracle-economic-loop-recovery-ci.yml",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "57746f898f4706583e9156d6e45b10a76c1f376c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CI_CONFIG",
+      "change_and_technical_impact": "Adds exact-head Oracle recovery CI and guards against scheduler activation in CP1.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2759,
+      "sha": "cf655d02b47545a43af3b20f3ddd0bd8df098cd0",
+      "parents": [
+        "2539fb5c27ca526298f78a1daa71027dea66b791"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 189,
+      "proof": [
+        {
+          "path": "research/research_os/runtime/ORACLE_ECONOMIC_LOOP_CP1_20261019.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "df383c2b0e36ea132c71fb16c435fc3092cfac0c"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "CHECKPOINT",
+      "change_and_technical_impact": "Freezes CP1 recovery reconciliation, distinguishes census count 33 from actual ledger objects and records future worker gate.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2760,
+      "sha": "69a26acabc74b661485afdfaa7fc6c98a8f25020",
+      "parents": [
+        "cf655d02b47545a43af3b20f3ddd0bd8df098cd0"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 190,
+      "proof": [
+        {
+          "path": "research/research_os/worker_preflight.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "de9c1ea75f8b1bd52209f6132a6c12c724cb3c83"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds scientific worker preflight with canonical hash and blocking errors.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2761,
+      "sha": "a92990be8a771c57486f437c0502825942913160",
+      "parents": [
+        "69a26acabc74b661485afdfaa7fc6c98a8f25020"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 191,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_worker_preflight.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "5f471fe7ff0f619beb71576e871b44b15fddd067"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Adds corpus normalization and ASML duplicate-regression coverage.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2762,
+      "sha": "64cabfdf89b02f623a747c51c0c50a8e097ad87a",
+      "parents": [
+        "a92990be8a771c57486f437c0502825942913160"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 192,
+      "proof": [
+        {
+          "path": ".github/workflows/oracle-economic-loop-recovery-ci.yml",
+          "old_blob": "57746f898f4706583e9156d6e45b10a76c1f376c",
+          "new_blob": "b29935aa90908eaab4b966965ecd2af7c6caa979"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "CI_CONFIG",
+      "change_and_technical_impact": "Adds worker preflight regression into Oracle workflow source paths and test commands.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2763,
+      "sha": "bedd71f843d576f570e75846c46cc8910162bb87",
+      "parents": [
+        "64cabfdf89b02f623a747c51c0c50a8e097ad87a"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 193,
+      "proof": [
+        {
+          "path": "research/research_os/worker_preflight.py",
+          "old_blob": "de9c1ea75f8b1bd52209f6132a6c12c724cb3c83",
+          "new_blob": "fd91437248c5e79303646afea017babf601dcc41"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Normalizes explicit candidate_id schema at worker preflight.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2764,
+      "sha": "8b5f89e5b28fbaef7007fca077ae6f774c1e4806",
+      "parents": [
+        "bedd71f843d576f570e75846c46cc8910162bb87"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 194,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_worker_preflight.py",
+          "old_blob": "5f471fe7ff0f619beb71576e871b44b15fddd067",
+          "new_blob": "0b301534df9318f1439d8340b00674f34b7021e8"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Asserts candidate ID normalization and exact filename match across hypothesis files.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2765,
+      "sha": "950614312a7b137f01be5f987bbb3a0b198370cd",
+      "parents": [
+        "8b5f89e5b28fbaef7007fca077ae6f774c1e4806"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 195,
+      "proof": [
+        {
+          "path": "research/research_os/worker_preflight.py",
+          "old_blob": "fd91437248c5e79303646afea017babf601dcc41",
+          "new_blob": "0fb700bb5ad07e786e8508580d81df0a7d35269a"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Adds candidate-specific current corpus overlap screening with typed BLOCK reasons.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2766,
+      "sha": "f217665cdae138b4ad2615e06d420ceba1f279ab",
+      "parents": [
+        "950614312a7b137f01be5f987bbb3a0b198370cd"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 196,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_worker_preflight.py",
+          "old_blob": "0b301534df9318f1439d8340b00674f34b7021e8",
+          "new_blob": "7181f950303c315ec2f0bca29a5393d95cd4f91b"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Asserts ASML rewording is blocked without blanket current-corpus rejection.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2767,
+      "sha": "60c648752dab78c2db481e9c379c521786066c05",
+      "parents": [
+        "f217665cdae138b4ad2615e06d420ceba1f279ab"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 197,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_worker_preflight.py",
+          "old_blob": "7181f950303c315ec2f0bca29a5393d95cd4f91b",
+          "new_blob": "cbf001773e5845c3428494f41156db57333ae661"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_CHANGED",
+      "change_and_technical_impact": "Aligns expected high-overlap review label for scoped structural identity case.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2768,
+      "sha": "9da14af4c23a0dd3c4219e25b01fce9aabb99af8",
+      "parents": [
+        "60c648752dab78c2db481e9c379c521786066c05"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 198,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/economic_test_readiness_v1.py",
+          "old_blob": "c42ab719b76b059e9fdb28b3dc82f271831419d8",
+          "new_blob": "c261dbf2ac4b7fa1beaeb59fe30ed2f478c92f71"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Blocks independent readiness on unresolved structural portfolio overlap without estimating empirical correlation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2769,
+      "sha": "c92898aef1c485b7773b160f89a2caec77ec1acb",
+      "parents": [
+        "9da14af4c23a0dd3c4219e25b01fce9aabb99af8"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 199,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_readiness_integration.py",
+          "old_blob": "c9504a1b98463c3e539650ca60938a52cdf78b60",
+          "new_blob": "4992e69a76f14066fa70b671e15a3489b90fca9f"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_CHANGED",
+      "change_and_technical_impact": "Exercises structural duplication with no fabricated empirical allocation or correlation.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2770,
+      "sha": "4175449eab729c75b41f39ea9689ef34694b435a",
+      "parents": [
+        "c92898aef1c485b7773b160f89a2caec77ec1acb"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 200,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_readiness_integration.py",
+          "old_blob": "4992e69a76f14066fa70b671e15a3489b90fca9f",
+          "new_blob": "992bd84e8e61ce75519c60d593f5a9899b2324f1"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_CHANGED",
+      "change_and_technical_impact": "Revises overlap fixture to make structural high-overlap conditions and unknown clock explicit.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2771,
+      "sha": "dea18828970a7758d1a0b3c3036283edea0448a7",
+      "parents": [
+        "4175449eab729c75b41f39ea9689ef34694b435a"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 201,
+      "proof": [
+        {
+          "path": "research/research_os/expansion/economic_test_readiness_v1.py",
+          "old_blob": "c261dbf2ac4b7fa1beaeb59fe30ed2f478c92f71",
+          "new_blob": "924307b22febb7592077cf54adbfccad0e79762c"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "BUILD",
+      "change_and_technical_impact": "Blocks unknown-clock case where payer and mechanism match.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2772,
+      "sha": "4c96a2a4fd37f9d994df8be4afd8d28edfab6189",
+      "parents": [
+        "dea18828970a7758d1a0b3c3036283edea0448a7"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 202,
+      "proof": [
+        {
+          "path": "research/research_os/tests/test_economic_readiness_integration.py",
+          "old_blob": "992bd84e8e61ce75519c60d593f5a9899b2324f1",
+          "new_blob": "612ab38f27e59077a8ebd418195ebc3e52d35432"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "TEST_ADDED",
+      "change_and_technical_impact": "Checks readiness-specific SAME_PAYER_MECHANISM_CLOCK_UNKNOWN trace.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2773,
+      "sha": "d40376d346a6e2a630ea807a3ef698a7a01a91a8",
+      "parents": [
+        "4c96a2a4fd37f9d994df8be4afd8d28edfab6189"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 203,
+      "proof": [
+        {
+          "path": "research/research_os/runtime/CODEX_OWNER_AUTHORIZATION_20261019.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "92ba7438ffc92b4a498f6a9a2ae2f3eee8fe3ace"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "AUTHORIZATION_RECORDED",
+      "change_and_technical_impact": "Records conditional Owner authority for autonomous Oracle H24 completion after lease/idempotence gates.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2774,
+      "sha": "fb831cf26060cbe6487dd953b8683dcbe82a07db",
+      "parents": [
+        "d40376d346a6e2a630ea807a3ef698a7a01a91a8"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 204,
+      "proof": [
+        {
+          "path": "research/research_os/runtime/CODEX_ORACLE_H24_HANDOFF_20261019.md",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "8768ed105e3fb2f4fbfeb980b7f6b6c57511f488"
+        }
+      ],
+      "proof_scope": "Retained first-parent diff excerpt and exact path/blob binding",
+      "disposition": "HANDOFF",
+      "change_and_technical_impact": "Pins Oracle H24 recovery handoff and reports success of cited recovery runs.",
+      "economic_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 2775,
+      "sha": "8ce219fa5415fd3cc53ab7ba89cf46bd4f3094c4",
+      "parents": [
+        "fb831cf26060cbe6487dd953b8683dcbe82a07db"
+      ],
+      "index": "04-20261016-20261019.csv",
+      "csv_line": 205,
+      "proof": [
+        {
+          "path": "deploy/oracle_model_inventory.py",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "de66adf96a04b98545aac6152c6c988e669b9534"
+        },
+        {
+          "path": "research/research_os/runtime/CP2B_0_LOCAL_MODEL_INVENTORY_20261019.json",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "28ab7dc8683de10bd796186ecf0fc3ebfc1d4ad2"
+        }
+      ],
+      "proof_scope": "Changed paths and first-parent patch excerpts plus scoped material assertion reread from exact blob",
+      "disposition": "BUILD_AND_CHECKPOINT",
+      "change_and_technical_impact": "Adds read-only VM inventory, records recovery CI success and separate SEC P0 failure. Model compatibility remains pending bounded inference.",
+      "economic_impact": "UNKNOWN"
+    }
+  ],
+  "decision_edges": [
+    {
+      "from": "f48bcd0760776ac4e7ead415c3ad58802ce38aec",
+      "to": "90c092b7d4d09b86cb1060b07db92b3a528affd2",
+      "from_ordinal": 2668,
+      "to_ordinal": 2669,
+      "type": "handoff",
+      "basis": "Exact frozen TSMC N2 hypothesis handed to validation"
+    },
+    {
+      "from": "90c092b7d4d09b86cb1060b07db92b3a528affd2",
+      "to": "49c97a1ffe1c3014e7e732c30276935f2190b6b6",
+      "from_ordinal": 2669,
+      "to_ordinal": 2675,
+      "type": "assessment",
+      "basis": "Documentary premise only under exact TSMC task"
+    },
+    {
+      "from": "49c97a1ffe1c3014e7e732c30276935f2190b6b6",
+      "to": "13e3cd6c8644549297d25272b9a4238458933f45",
+      "from_ordinal": 2675,
+      "to_ordinal": 2677,
+      "type": "claim_restriction",
+      "basis": "Red Team bounds N2 mechanism"
+    },
+    {
+      "from": "13e3cd6c8644549297d25272b9a4238458933f45",
+      "to": "53f948b6b0ce6f81904164487d4c519cc2e97bd2",
+      "from_ordinal": 2677,
+      "to_ordinal": 2678,
+      "type": "claim_scope",
+      "basis": "Only commercial significance and current margin dilution retained"
+    },
+    {
+      "from": "178bdd2ca720bf2c116b8b948ac50d6e9b7b2b72",
+      "to": "81a3cffc38aad67ef400ed52af3d7820efc1fa16",
+      "from_ordinal": 2692,
+      "to_ordinal": 2693,
+      "type": "handoff",
+      "basis": "Frozen LETF hypothesis to matching validator"
+    },
+    {
+      "from": "81a3cffc38aad67ef400ed52af3d7820efc1fa16",
+      "to": "f0db2eff875514f4fb2ec6b3262a2a81d73b6c66",
+      "from_ordinal": 2693,
+      "to_ordinal": 2699,
+      "type": "blocked_assessment",
+      "basis": "Same hypothesis accepted at mechanism level, data blocked"
+    },
+    {
+      "from": "63321b90c062df4b39395c0e8554bf1aaa057cb6",
+      "to": "660383ecec530dcf2bf88b0eca4aad4e9354e360",
+      "from_ordinal": 2708,
+      "to_ordinal": 2709,
+      "type": "handoff",
+      "basis": "Frozen FDA documentary clock candidate to validation"
+    },
+    {
+      "from": "660383ecec530dcf2bf88b0eca4aad4e9354e360",
+      "to": "05f79e441bed5fba4d5210c638f8d03a1c706335",
+      "from_ordinal": 2709,
+      "to_ordinal": 2715,
+      "type": "blocked_assessment",
+      "basis": "First-public historical availability not proved"
+    },
+    {
+      "from": "14200e42d440e29ff9b0111cc65032b373727491",
+      "to": "1c4ba096a1c486feddd0c45344f42e8b667944ff",
+      "from_ordinal": 2685,
+      "to_ordinal": 2733,
+      "type": "selection",
+      "basis": "Same UST auction thesis selected for gated design"
+    },
+    {
+      "from": "1c4ba096a1c486feddd0c45344f42e8b667944ff",
+      "to": "1eebd6acf2eb63fadea2b74a3f815c91cb780d65",
+      "from_ordinal": 2733,
+      "to_ordinal": 2735,
+      "type": "assessment",
+      "basis": "UST documented constraint leads to bounded design PASS"
+    },
+    {
+      "from": "1eebd6acf2eb63fadea2b74a3f815c91cb780d65",
+      "to": "7b843ddd551c6770c0ff5941cf5cb1ffb74b8452",
+      "from_ordinal": 2735,
+      "to_ordinal": 2736,
+      "type": "predeclaration",
+      "basis": "Design clearance precedes frozen 10Y butterfly study"
+    },
+    {
+      "from": "7b843ddd551c6770c0ff5941cf5cb1ffb74b8452",
+      "to": "fcae88b81afb9fdd8b86f8243bad9cae35fcbda5",
+      "from_ordinal": 2736,
+      "to_ordinal": 2741,
+      "type": "authority_conflict",
+      "basis": "Frozen study remains blocked on executor and authority reconciliation"
+    },
+    {
+      "from": "acf6bbf7adc4d091c9716423cc4178b6f400493f",
+      "to": "1ff248ed54a7b5d479b169de430d512f4c40207e",
+      "from_ordinal": 2747,
+      "to_ordinal": 2748,
+      "type": "correction",
+      "basis": "CI materializes pinned dependency ephemerally, fail-open fallback remains"
+    },
+    {
+      "from": "f5dedb73322e62e2b9b3598bed04f365c3c80d41",
+      "to": "3e64a61ae351ba6590f43cfc796262c51b12deff",
+      "from_ordinal": 2393,
+      "to_ordinal": 2749,
+      "type": "cross_lineage_challenge",
+      "basis": "Audit compares bounded ASML G1 mechanism with capacity pricing"
+    },
+    {
+      "from": "1b49af4b8a2abfeb660cf41d1a4837c46fecd5ff",
+      "to": "3e64a61ae351ba6590f43cfc796262c51b12deff",
+      "from_ordinal": 2493,
+      "to_ordinal": 2749,
+      "type": "cross_lineage_challenge",
+      "basis": "Second ASML candidate does not establish independent mechanism"
+    },
+    {
+      "from": "3e64a61ae351ba6590f43cfc796262c51b12deff",
+      "to": "f217665cdae138b4ad2615e06d420ceba1f279ab",
+      "from_ordinal": 2749,
+      "to_ordinal": 2766,
+      "type": "regression_target",
+      "basis": "Explicit ASML candidate-specific overlap regression"
+    },
+    {
+      "from": "9da14af4c23a0dd3c4219e25b01fce9aabb99af8",
+      "to": "dea18828970a7758d1a0b3c3036283edea0448a7",
+      "from_ordinal": 2768,
+      "to_ordinal": 2771,
+      "type": "guard_hardening",
+      "basis": "Same payer and mechanism with unknown clock blocks independence"
+    },
+    {
+      "from": "dea18828970a7758d1a0b3c3036283edea0448a7",
+      "to": "4c96a2a4fd37f9d994df8be4afd8d28edfab6189",
+      "from_ordinal": 2771,
+      "to_ordinal": 2772,
+      "type": "test_target",
+      "basis": "Specific unknown clock trace"
+    },
+    {
+      "from": "7b843ddd551c6770c0ff5941cf5cb1ffb74b8452",
+      "to": "eae8eaef0cdf56ba195d1afa94431e113bdaea3a",
+      "from_ordinal": 2736,
+      "to_ordinal": 4886,
+      "type": "later_documentary_disposition",
+      "basis": "Assistant later finds unmatched authority and no proof historical screen was executed"
+    }
+  ],
+  "limits": [
+    "Git ancestry is given by the parents array. Typed decision links refer to documentary identity or a named contract; economic causality is UNKNOWN.",
+    "Static configuration, added tests and recorded events do not establish deployment or successful historical runs. No new market tests. Actual PNL UNKNOWN."
+  ],
+  "validation": {
+    "exact_frozen_csv_join": "PASS",
+    "unique_new_shas": 100,
+    "disjoint_from_prior_known_dispositions": "PASS",
+    "local_batch_sha256": "c7c6a1e6e116eff2d1b8db8a57c6a9f5a980a00d8799b2b041f681e8a67f4c8d",
+    "local_deterministic_source_blobs": {
+      "local-worker-wake-exact-receipts-20261212.jsonl.gz": "569aad9b4615e63fb7495d8805da4c646a30f45e",
+      "heartbeat-classification-20261212.json": "047690b47d20e6853684ffa9d05ac2974a38596f",
+      "feed-receipt-classification-20261212.json": "6f97a58dc293264090c855a6725404767728d95a",
+      "tree-identity-and-feed-exception-20261212.json": "21bd2d80668ba11842e43e82bd4079f451dcab53"
+    }
+  },
+  "metrics": {
+    "wall_seconds": 77.557,
+    "wall_start": "before isolated batch preparation request",
+    "wall_end": "candidate receipt assembled after semantic review, prior to publication",
+    "new_individual": 100,
+    "exact_exclusions": 7,
+    "local_extraction_seconds": 1.0085863469867036,
+    "bounded_interpretations_per_wall_minute": 77.36245600010315,
+    "tokens": "UNKNOWN"
+  },
+  "next": {
+    "ordinal": 2776,
+    "sha": "c23531e838a0a9e974de0d304c0becc5bd4fe692",
+    "utc": "2026-10-19T14:16:24Z",
+    "parents": [
+      "8ce219fa5415fd3cc53ab7ba89cf46bd4f3094c4"
+    ],
+    "title": "checkpoint CP2b.1: add model-agnostic bounded local GPT-OSS backend",
+    "refs": "code project",
+    "index": "04-20261016-20261019.csv",
+    "csv_line": 206,
+    "index_blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b"
+  },
+  "totals": {
+    "bounded_individual": 2698,
+    "deterministic": 2351,
+    "disjoint": 5049,
+    "remaining": 1755,
+    "frontier": 2775
+  }
+}
