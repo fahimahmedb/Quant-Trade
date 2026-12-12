@@ -119,7 +119,7 @@ Complément de continuité : EDGE #57 bloqué avant recherche par accès/quota n
 ## Détail et preuves à charger seulement si utiles
 
 - [Annexes de preuves et lignées](ECONOMIC_FOCUS_EVIDENCE.md) : 11 annexes, dont les 9 annexes antérieures conservées textuellement, Fast Rail et dédoublonnage Oracle.
-- [PR1 — 113 cycles exacts](ECONOMIC_FOCUS_PR1_DETAIL.md) : 111 résultats, 110 prereg, 222 audits/anti-cheat ouverts; deux cycles non exécutés. 53 PASS rapportés, 56 FAIL, 1 FAIL reclassé, 1 mixte, 2 non testés. Les PASS ne constituent pas une validation indépendante (expositions adaptatives, correction SPA/DSR).
+- [PR1 — 113 cycles exacts](ECONOMIC_FOCUS_PR1_DETAIL.md) : 111 résultats, 110 prereg, 222 audits/anti-cheat ouverts; deux cycles non exécutés. Campagnes ML : 10 résultats retrouvés (0 PASS), 50 erreurs techniques, 1 200 configurations déclarées indexées par script/ID, 20 candidats cross-market corrigés (0/20). 53 PASS rapportés, 56 FAIL, 1 FAIL reclassé, 1 mixte, 2 non testés. Les PASS ne constituent pas une validation indépendante (expositions adaptatives, correction SPA/DSR).
 - Les 12 priorités A sont des lacunes documentaires, non 12 expériences autorisées. Vérifier propriétaire de mission, identité, droit d’accès, fenêtre admissible et preuve discriminante dans le router existant avant toute affectation. Pas de relance OR/H2, pas de nouveau test.
 
 ## Limites, continuation et décision
