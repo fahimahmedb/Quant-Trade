@@ -1,13 +1,13 @@
 {
   "schema": "quant-trade-decision-graph-consolidated-delta-v1",
-  "status": "PARTIAL_NOT_CLOSED",
-  "source_head": "9ca8172db5f5356bf3a77c214f75e1cc3b112f65",
+  "status": "HISTORICAL_DISPOSITION_COVERAGE_COMPLETE_BOUNDED",
+  "source_head": "8cfd230bb35a988a8d0e5b4f4e36e7294f5cebb2",
   "coverage": {
-    "dispositions": 6729,
+    "dispositions": 6804,
     "frozen_total": 6804,
-    "remaining": 75,
-    "frontier": 4017,
-    "delta_rows": 908
+    "remaining": 0,
+    "frontier": 6804,
+    "delta_rows": 983
   },
   "existing_graphs": [
     {
@@ -92,6 +92,14 @@
     {
       "path": "assistant-history-validation-4289-4451-20261212.json",
       "blob": "16560dff2e0d5cab5c6210623d212ea5e082875e"
+    },
+    {
+      "path": "assistant-history-validation-4018-4500-20261212.json",
+      "blob": "a4eba759b75537e7b3dc1a52e64be6c69c19d6ba"
+    },
+    {
+      "path": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
     }
   ],
   "node_refs": [
@@ -7358,6 +7366,606 @@
       "receipt": "assistant-history-4289-4451-10a8740d85b5.json",
       "blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
       "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4018,
+      "sha": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e",
+      "decision": "Lie la qualification au contrôle des outcomes imbriqués (PNL, Sharpe); PASS dans le workflow n'est pas un run exécuté.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4019,
+      "sha": "9ddc7a01e300372a15b06727a0e4e70386973d48",
+      "decision": "Ajoute un workflow de rafraîchissement du statut depuis le générateur, non une qualification.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4020,
+      "sha": "bab911f45e6fe8a889c5acb8da24bc48790c1f50",
+      "decision": "Corrige les assertions textuelles du contrat Multi-Source; aucune preuve d'intégration.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4021,
+      "sha": "c1f0ae08a0b148b89c6f328e5064f2fd002a0525",
+      "decision": "Bloque les payloads d'idéation contenant des champs économiques imbriqués.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4022,
+      "sha": "b8110b39d611c7813b937cacb5727247149a516e",
+      "decision": "Répare les assertions textuelles de qualification C2; ne modifie pas à lui seul la membrane runtime.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4023,
+      "sha": "aa92f38f17f61c8a3c1ef72e91b43e3d30b11485",
+      "decision": "Lie reçu brut et artefact exact; ferme les outcomes imbriqués avant admission.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4024,
+      "sha": "a52d924299481f8ef73ea90541ea05a93fab0257",
+      "decision": "Ajoute une gate cumulative distinguant ELIGIBLE_FOR_DISCOVERY de BLOCKED_BEFORE_PRODUCER.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4025,
+      "sha": "699256f7de051c3f7271bd64713f2739c47ac889",
+      "decision": "Ajoute des assertions négatives sur PNL et message de refus; construction de test.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4026,
+      "sha": "08246ef163117afc3fd9cda5f625f7f213d116da",
+      "decision": "Retire le workflow ponctuel de rafraîchissement; ne prouve pas sa réussite.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4027,
+      "sha": "79562f2d6c12c09381c9e45f4f7dee288f1d8e18",
+      "decision": "Lie identités de cycle au contexte gelé et maintient OUTCOME_ACCESSED=false.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4029,
+      "sha": "a20983f151bcd95197164fa1844b1933687e4d76",
+      "decision": "Aligne l'assertion de source-law sur l'interdiction d'émettre WAVE2_INTEGRATED_SHA.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4030,
+      "sha": "a905acf1a76eb0759224793d669caa6ea2974903",
+      "decision": "Refuse la contradiction entre décision passive et éligibilité déclarée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4031,
+      "sha": "9b93d5249aa0f50e617a6aee6de9ee5c0289166c",
+      "decision": "Interdit récursivement les clés opérationnelles dans le Proposal Ledger.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4032,
+      "sha": "67cebd3db4d264bae95e69bede73c85cf2a380b4",
+      "decision": "Rafraîchit l'inventaire découvert 799→1096; pas un décompte de tests réussis.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4033,
+      "sha": "92073b18da6e7c0448380e309accd9dfa0721f14",
+      "decision": "Retire le rejet global qui empêchait le sentinel explicite NOT_OBSERVED; portée limitée au ledger.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4034,
+      "sha": "f49bedd242bc18c4e176a2167d2a09ad69a6b97a",
+      "decision": "Converge assertions sur provenance imbriquée, reçu du contexte gelé et disposition passive.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4035,
+      "sha": "00a3a4fb7aa34949be24dd51aafc4078fd9a7e3e",
+      "decision": "Inventaire documentaire 799→1088; les 35 assertions E2E restent un inventaire.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4037,
+      "sha": "c4b023c82b4e9c11ee5ca0078aad2b4cfaadab4f",
+      "decision": "Distingue sentinels passifs de vérité scientifique ou économique observée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4038,
+      "sha": "26715e3ca08de4568eb68a9d61f6bb0d69362b90",
+      "decision": "Construit des tests positifs sur sentinels et négatifs sur verdict PASS imbriqué.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4039,
+      "sha": "c9753460eeabfe2315e05a90495f319e57083ea3",
+      "decision": "Réintroduit le workflow ponctuel de régénération avant qualification.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4040,
+      "sha": "6f2f2279fba6f6b18a763930482fb77e15d61f81",
+      "decision": "Inventaire de tests découverts corrigé 1088→1070, non résultats d'exécution.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4041,
+      "sha": "3b41e3831aabeff5fced5bd8741471a58e1b29c1",
+      "decision": "Retire le workflow de rafraîchissement ponctuel.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4042,
+      "sha": "be3513a72637c3790fc417bc9e8a9e363aa99b0c",
+      "decision": "Ajoute contrôles ledger contre les verdicts et PNL imbriqués, tests construits.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4044,
+      "sha": "5ed85857e988ef86c0f08f930dd8f37cfa9b9305",
+      "decision": "Renforce le ledger durable avec outcome_access=false et statuts passifs exclusivement; remanie les assertions.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4045,
+      "sha": "e15740a0a933a3f15c8e4d6b2825bb35203788bf",
+      "decision": "Inventaire découvert 1096→1106; aucun résultat E2E nouveau déduit.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4046,
+      "sha": "b14ebad070dd6d1d52139b34a69788085a3baffc",
+      "decision": "Ajoute diagnostic ciblé préservant la conclusion d'échec.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4047,
+      "sha": "e43615ba46a26e0eaba9dd458525659fc18798f0",
+      "decision": "Corrige l'import de l'ensemble privé des clés outcome; réparation d'import, non validation.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4048,
+      "sha": "4886a620be3ff77cffcce9e15889cf6754e13396",
+      "decision": "Déclencheur documentaire de diagnostic ponctuel; exécution non vérifiée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4049,
+      "sha": "f968226a3a1f4677a0d5e0579c032105fae40dc8",
+      "decision": "Remplace l'alias privé par OUTCOME_BEARING_KEYS canonique pour le firewall.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4050,
+      "sha": "4f17c8a30c0e4345ad054a37e2fa922d50310446",
+      "decision": "Renomme le diagnostic en vérification de réparation; aucun run déduit.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4051,
+      "sha": "e90c2b2fc9cc6259d04a411cb94cc3db638485af",
+      "decision": "Restreint le test cross-lane aux symboles d'implémentation plutôt qu'aux mots documentaires.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4052,
+      "sha": "3b13a86248bd77a28e568a2324a1ed91301e1a93",
+      "decision": "Marque le dernier diagnostic ciblé; ne prouve pas son résultat.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4053,
+      "sha": "5bc467ad1b5f4948470a7f084646466ff00999be",
+      "decision": "Supprime le diagnostic ponctuel; le titre rapporte un PASS, run non relu.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4055,
+      "sha": "3b89e67cb18a5bebf13f21907299bfab8441c1cb",
+      "decision": "Préserve la compatibilité des métadonnées de vérité absentes, ajoute une gate de dérive source future.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4056,
+      "sha": "f37cf4cab9f316a92bf4435ef45d784f7c172d0d",
+      "decision": "Réintroduit la régénération du statut après réparations ciblées.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4057,
+      "sha": "9a9a1738f4a6e08f428adb7ee2bafb766024747b",
+      "decision": "Inventaire découvert 1070→1090, non réussite de tests.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4058,
+      "sha": "79fa904e109332ac4dd6070491be44521ef32c15",
+      "decision": "Inventaire découvert 1106→1107, assertions E2E inchangées.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4059,
+      "sha": "7d7c7af5dc0f401de4ab532287bc1b42126182c7",
+      "decision": "Retire le workflow ponctuel après régénération rapportée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4062,
+      "sha": "bbdea6a794377f8cab54fa8bcb6ad2242616e426",
+      "decision": "Manifest final rapporte PASS de qualification sur exact head 7d7c7af5; qualification rapportée distincte d'intégration.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4087,
+      "sha": "2c129a64f299d89d95350be017e32828a924a200",
+      "decision": "Détache le snapshot historique et conserve les conflits d'identité sans gagnant arbitraire; tests construits.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4088,
+      "sha": "a7bd3e79f75b63058608f9e2f5626887e07e7790",
+      "decision": "Rend le refus Red Team monotone: PASS isolé ne doit pas annuler un blocage Validator.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4089,
+      "sha": "08585a1a25ae8baa4eb61c0268ba3ef74533abc8",
+      "decision": "Détache les projections de panel, refuse les barres dupliquées et fractions non finies.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4090,
+      "sha": "bb513a0cda2defab06ca3d29ab185562b37c13ef",
+      "decision": "Revalide preuve acquisition et horloge explicite; test de champs interdits à toute profondeur.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4092,
+      "sha": "5b1128928a233731f27cbb503ad668d6e226db6f",
+      "decision": "Renforce registre PIT contre manifeste étranger rehashé et blanchiment d'autorité; tests construits.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4093,
+      "sha": "9e606c6cf585852e440ddf1818ed9931247176a3",
+      "decision": "Préserve les blockers précis du Validator plutôt qu'un refus indifférencié lorsque les checks sont cohérents.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4094,
+      "sha": "f298e0654a23d6b6f9e4148bfd94207e908f7889",
+      "decision": "Refuse identité/politique de route ambiguë; construit cas sentinel et replay de contexte.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4095,
+      "sha": "f6f0cc84a156c33de68875573a404c203182726f",
+      "decision": "Conserve les états UNKNOWN/CONFLICTED imbriqués comme non qualifiés à l'admission.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4096,
+      "sha": "28fc242b2bdb8a55bc5f2fb680c8973b24351b9f",
+      "decision": "Refuse les enregistrements négatifs canoniques mal formés ou sans contexte/scope qualifié.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4097,
+      "sha": "56744528c74f9f514e0540d2237fb7d88c6c6d1f",
+      "decision": "Axes d'identité économique ambigus non qualifiés; collections de tags strictes.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4098,
+      "sha": "c56007c5fc27284a9721f33850e407f30a11da5f",
+      "decision": "Refuse nombres JSON non finis et identités de schéma booléennes/flottantes; contrôle des budgets.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4100,
+      "sha": "ef85ec5172abc9094fd0f8a28de6bf73e387148b",
+      "decision": "Exige identité forward complète; construit des tests de registre contre identité partielle et races.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4101,
+      "sha": "ea50f6cf1caa1eba6eb141d9d62aa0107de91300",
+      "decision": "Ajoute falsification transversale: drapeaux Owner exact false et conditions explicites de decay.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4207,
+      "sha": "352bd51cb638cb4e829d9d136e1a3a412b2cb8c2",
+      "decision": "Refuse chemins Git non canoniques avant ACK atomique; test d'écriture ignorée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4209,
+      "sha": "b5a35ef7560cc031becf4440e6f0ab3d9e3af8d2",
+      "decision": "Bloque protocoles non finis au freeze; teste l'absence de hash gelé pour déclaration mal formée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4210,
+      "sha": "44bc9206b009c1ba1e3c96f480f820fd4c5ff9e7",
+      "decision": "Archive CP018–031 avec résultats avant/après rapportés; suites recouvrantes, pas de cumul ni nouvelle exécution.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4256,
+      "sha": "f54985e0ab1e16dbd326d4dcb25ce0602ca58bcc",
+      "decision": "Copie profondément contrat forward et qualification source avant publication; isolation des entrées.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4258,
+      "sha": "ebc72b9fd14f91420c37e0b7607f9bfb584a289a",
+      "decision": "Ré-ancre les gates cumulatives sur bbdea6a7, manifeste de clôture annoncé; pas de runtime déduit.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4259,
+      "sha": "7c975dd728c199638dbc42010206258c577d5ec4",
+      "decision": "Refuse champs de qualification adapter ambigus; tests d'identité et publication de registre.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4260,
+      "sha": "9eecfc9d1faa3e15727016f117760637ecfe0573",
+      "decision": "Détache plan/inputs de l'exécution documentaire liée au PREPARED; contrôle outcome false.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4261,
+      "sha": "6e3517e231312811d51f9ab7bd95fafb660d2f0b",
+      "decision": "Détache le bundle avant qualification pour maintenir identité du contenu scanné.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4262,
+      "sha": "ff29ff04a0524e1170ddb781f40c9491b369848e",
+      "decision": "Étend la recherche de champs outcome aux extensions du record acquisition et au record PIT entier.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4264,
+      "sha": "d15c2588a39928643c5f299790dc1abb886e1534",
+      "decision": "Capture envelope, qualifications et métadonnées avant dérivation des hashes imbriqués.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4265,
+      "sha": "2c899f8df8a0e6488ec3b3437a09d6758ff42ead",
+      "decision": "Archive CP032–037 et rapporte échecs initiaux puis qualifications ciblées; portée limitée aux invariants testés.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4266,
+      "sha": "97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+      "decision": "Normalise les espaces des diagnostics pytest archivés, sans nouveau test.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4270,
+      "sha": "18beb0fb823199074a3d563e2daa1d33d25f600e",
+      "decision": "Lie la projection d'observabilité à la copie scannée; test de mutation concurrente après scan.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4272,
+      "sha": "8ebd4f8b60735ce6264138bb57f1dc8b72aa93ae",
+      "decision": "Documente clôture Phase-A au label CP100 demandé; résultats de replay rapportés, profondeur contestée ultérieurement en 4274.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4274,
+      "sha": "bd86b47eb71b96ec3ed4b5d4a2299b9079cc4bcf",
+      "decision": "Rétracte explicitement 62 labels de profondeur (CP038–060 et 062–100); logs réels ≠ qualification verticale acceptée.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4276,
+      "sha": "d0ba3db096fda73b57720437909f3b127e966d29",
+      "decision": "Revalide plan reconstruit avec mode dry-run et protocole gelé requis; refuse replay contournant multiplicité.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4278,
+      "sha": "e7e73e79989e8125b0801ef961bd06b4918a3782",
+      "decision": "Construit test de terminaison de publisher et récupération fresh-process avec destination complète seulement.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4279,
+      "sha": "628d78150800b58286882b170bf5c497069daa40",
+      "decision": "Copie le payload exporté avant scan; teste la mutation concurrente après garde.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4280,
+      "sha": "1cc7aba361d33d58ab5c9229fda59ba2303a59ab",
+      "decision": "Copie les payloads avant admission/hash Core; contrôle mutation après vérification d'identité.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4282,
+      "sha": "ad8b2d3d039b2c87af1bd12a25ccd95f634cd1fc",
+      "decision": "Remplace labels replay CP038–041 par falsification substantielle et archive résultat CP039 rapporté.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4283,
+      "sha": "f39b1bbce95942f2cd719ed719f3427f0944ccb2",
+      "decision": "Normalisation documentaire des espaces des diagnostics optimisés; pas de nouvelle qualification.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4286,
+      "sha": "58ff147aa515a632189fa7e04b460eb586064a4f",
+      "decision": "Valide forme du document campaign et clôt les écritures périmées; tests heartbeat et budget.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
+    },
+    {
+      "ordinal": 4287,
+      "sha": "2fce769a8ad8622b5c82e80d95dba3a58823bcef",
+      "decision": "Documente CP042 concurrence/récupération avec élargissement de couverture déclaré; résultats historiques seulement.",
+      "receipt": "assistant-history-4018-4500-5d11f560ae5e.json",
+      "blob": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "financial_impact": "UNKNOWN"
     }
   ],
   "git_parent_edges": [
@@ -12844,6 +13452,462 @@
       "child": "4efadddf694eff0c0df00925b5b4b89194f32f8e",
       "child_ordinal": 4451,
       "receipt_blob": "760dd489f9f874f57495b0a71bdabdeec266d6a4"
+    },
+    {
+      "parent": "3fd35279559a01dad0433ecf59bfdeff5669a82d",
+      "child": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e",
+      "child_ordinal": 4018,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "b344e868096f36e80abc2bec79ee6e5ad8edcdfa",
+      "child": "9ddc7a01e300372a15b06727a0e4e70386973d48",
+      "child_ordinal": 4019,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "82244483f5dfcb581b3dfbf23fb636c65d868f7d",
+      "child": "bab911f45e6fe8a889c5acb8da24bc48790c1f50",
+      "child_ordinal": 4020,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "9ddc7a01e300372a15b06727a0e4e70386973d48",
+      "child": "c1f0ae08a0b148b89c6f328e5064f2fd002a0525",
+      "child_ordinal": 4021,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "82244483f5dfcb581b3dfbf23fb636c65d868f7d",
+      "child": "b8110b39d611c7813b937cacb5727247149a516e",
+      "child_ordinal": 4022,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "bab911f45e6fe8a889c5acb8da24bc48790c1f50",
+      "child": "b8110b39d611c7813b937cacb5727247149a516e",
+      "child_ordinal": 4022,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e",
+      "child": "aa92f38f17f61c8a3c1ef72e91b43e3d30b11485",
+      "child_ordinal": 4023,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "b8110b39d611c7813b937cacb5727247149a516e",
+      "child": "a52d924299481f8ef73ea90541ea05a93fab0257",
+      "child_ordinal": 4024,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "aa92f38f17f61c8a3c1ef72e91b43e3d30b11485",
+      "child": "699256f7de051c3f7271bd64713f2739c47ac889",
+      "child_ordinal": 4025,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "c1f0ae08a0b148b89c6f328e5064f2fd002a0525",
+      "child": "08246ef163117afc3fd9cda5f625f7f213d116da",
+      "child_ordinal": 4026,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "08246ef163117afc3fd9cda5f625f7f213d116da",
+      "child": "79562f2d6c12c09381c9e45f4f7dee288f1d8e18",
+      "child_ordinal": 4027,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "a52d924299481f8ef73ea90541ea05a93fab0257",
+      "child": "a20983f151bcd95197164fa1844b1933687e4d76",
+      "child_ordinal": 4029,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "79562f2d6c12c09381c9e45f4f7dee288f1d8e18",
+      "child": "a905acf1a76eb0759224793d669caa6ea2974903",
+      "child_ordinal": 4030,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "a905acf1a76eb0759224793d669caa6ea2974903",
+      "child": "9b93d5249aa0f50e617a6aee6de9ee5c0289166c",
+      "child_ordinal": 4031,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "a20983f151bcd95197164fa1844b1933687e4d76",
+      "child": "67cebd3db4d264bae95e69bede73c85cf2a380b4",
+      "child_ordinal": 4032,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "9b93d5249aa0f50e617a6aee6de9ee5c0289166c",
+      "child": "92073b18da6e7c0448380e309accd9dfa0721f14",
+      "child_ordinal": 4033,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "67cebd3db4d264bae95e69bede73c85cf2a380b4",
+      "child": "f49bedd242bc18c4e176a2167d2a09ad69a6b97a",
+      "child_ordinal": 4034,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "92073b18da6e7c0448380e309accd9dfa0721f14",
+      "child": "00a3a4fb7aa34949be24dd51aafc4078fd9a7e3e",
+      "child_ordinal": 4035,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "00a3a4fb7aa34949be24dd51aafc4078fd9a7e3e",
+      "child": "c4b023c82b4e9c11ee5ca0078aad2b4cfaadab4f",
+      "child_ordinal": 4037,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "c4b023c82b4e9c11ee5ca0078aad2b4cfaadab4f",
+      "child": "26715e3ca08de4568eb68a9d61f6bb0d69362b90",
+      "child_ordinal": 4038,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "26715e3ca08de4568eb68a9d61f6bb0d69362b90",
+      "child": "c9753460eeabfe2315e05a90495f319e57083ea3",
+      "child_ordinal": 4039,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "c9753460eeabfe2315e05a90495f319e57083ea3",
+      "child": "6f2f2279fba6f6b18a763930482fb77e15d61f81",
+      "child_ordinal": 4040,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "6f2f2279fba6f6b18a763930482fb77e15d61f81",
+      "child": "3b41e3831aabeff5fced5bd8741471a58e1b29c1",
+      "child_ordinal": 4041,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f49bedd242bc18c4e176a2167d2a09ad69a6b97a",
+      "child": "be3513a72637c3790fc417bc9e8a9e363aa99b0c",
+      "child_ordinal": 4042,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "be3513a72637c3790fc417bc9e8a9e363aa99b0c",
+      "child": "5ed85857e988ef86c0f08f930dd8f37cfa9b9305",
+      "child_ordinal": 4044,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "5ed85857e988ef86c0f08f930dd8f37cfa9b9305",
+      "child": "e15740a0a933a3f15c8e4d6b2825bb35203788bf",
+      "child_ordinal": 4045,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "3b41e3831aabeff5fced5bd8741471a58e1b29c1",
+      "child": "b14ebad070dd6d1d52139b34a69788085a3baffc",
+      "child_ordinal": 4046,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "b14ebad070dd6d1d52139b34a69788085a3baffc",
+      "child": "e43615ba46a26e0eaba9dd458525659fc18798f0",
+      "child_ordinal": 4047,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "e43615ba46a26e0eaba9dd458525659fc18798f0",
+      "child": "4886a620be3ff77cffcce9e15889cf6754e13396",
+      "child_ordinal": 4048,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "4886a620be3ff77cffcce9e15889cf6754e13396",
+      "child": "f968226a3a1f4677a0d5e0579c032105fae40dc8",
+      "child_ordinal": 4049,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f968226a3a1f4677a0d5e0579c032105fae40dc8",
+      "child": "4f17c8a30c0e4345ad054a37e2fa922d50310446",
+      "child_ordinal": 4050,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "4f17c8a30c0e4345ad054a37e2fa922d50310446",
+      "child": "e90c2b2fc9cc6259d04a411cb94cc3db638485af",
+      "child_ordinal": 4051,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "e90c2b2fc9cc6259d04a411cb94cc3db638485af",
+      "child": "3b13a86248bd77a28e568a2324a1ed91301e1a93",
+      "child_ordinal": 4052,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "3b13a86248bd77a28e568a2324a1ed91301e1a93",
+      "child": "5bc467ad1b5f4948470a7f084646466ff00999be",
+      "child_ordinal": 4053,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "e15740a0a933a3f15c8e4d6b2825bb35203788bf",
+      "child": "3b89e67cb18a5bebf13f21907299bfab8441c1cb",
+      "child_ordinal": 4055,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "5bc467ad1b5f4948470a7f084646466ff00999be",
+      "child": "f37cf4cab9f316a92bf4435ef45d784f7c172d0d",
+      "child_ordinal": 4056,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f37cf4cab9f316a92bf4435ef45d784f7c172d0d",
+      "child": "9a9a1738f4a6e08f428adb7ee2bafb766024747b",
+      "child_ordinal": 4057,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "3b89e67cb18a5bebf13f21907299bfab8441c1cb",
+      "child": "79fa904e109332ac4dd6070491be44521ef32c15",
+      "child_ordinal": 4058,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "9a9a1738f4a6e08f428adb7ee2bafb766024747b",
+      "child": "7d7c7af5dc0f401de4ab532287bc1b42126182c7",
+      "child_ordinal": 4059,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "7d7c7af5dc0f401de4ab532287bc1b42126182c7",
+      "child": "bbdea6a794377f8cab54fa8bcb6ad2242616e426",
+      "child_ordinal": 4062,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "455112c523b99c1e55520ff056190cc2c60c1ad3",
+      "child": "2c129a64f299d89d95350be017e32828a924a200",
+      "child_ordinal": 4087,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "2c129a64f299d89d95350be017e32828a924a200",
+      "child": "a7bd3e79f75b63058608f9e2f5626887e07e7790",
+      "child_ordinal": 4088,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "a7bd3e79f75b63058608f9e2f5626887e07e7790",
+      "child": "08585a1a25ae8baa4eb61c0268ba3ef74533abc8",
+      "child_ordinal": 4089,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "08585a1a25ae8baa4eb61c0268ba3ef74533abc8",
+      "child": "bb513a0cda2defab06ca3d29ab185562b37c13ef",
+      "child_ordinal": 4090,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "bb513a0cda2defab06ca3d29ab185562b37c13ef",
+      "child": "5b1128928a233731f27cbb503ad668d6e226db6f",
+      "child_ordinal": 4092,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "5b1128928a233731f27cbb503ad668d6e226db6f",
+      "child": "9e606c6cf585852e440ddf1818ed9931247176a3",
+      "child_ordinal": 4093,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "9e606c6cf585852e440ddf1818ed9931247176a3",
+      "child": "f298e0654a23d6b6f9e4148bfd94207e908f7889",
+      "child_ordinal": 4094,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f298e0654a23d6b6f9e4148bfd94207e908f7889",
+      "child": "f6f0cc84a156c33de68875573a404c203182726f",
+      "child_ordinal": 4095,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f6f0cc84a156c33de68875573a404c203182726f",
+      "child": "28fc242b2bdb8a55bc5f2fb680c8973b24351b9f",
+      "child_ordinal": 4096,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "28fc242b2bdb8a55bc5f2fb680c8973b24351b9f",
+      "child": "56744528c74f9f514e0540d2237fb7d88c6c6d1f",
+      "child_ordinal": 4097,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "56744528c74f9f514e0540d2237fb7d88c6c6d1f",
+      "child": "c56007c5fc27284a9721f33850e407f30a11da5f",
+      "child_ordinal": 4098,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "c56007c5fc27284a9721f33850e407f30a11da5f",
+      "child": "ef85ec5172abc9094fd0f8a28de6bf73e387148b",
+      "child_ordinal": 4100,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "ef85ec5172abc9094fd0f8a28de6bf73e387148b",
+      "child": "ea50f6cf1caa1eba6eb141d9d62aa0107de91300",
+      "child_ordinal": 4101,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "ea50f6cf1caa1eba6eb141d9d62aa0107de91300",
+      "child": "352bd51cb638cb4e829d9d136e1a3a412b2cb8c2",
+      "child_ordinal": 4207,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "352bd51cb638cb4e829d9d136e1a3a412b2cb8c2",
+      "child": "b5a35ef7560cc031becf4440e6f0ab3d9e3af8d2",
+      "child_ordinal": 4209,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "b5a35ef7560cc031becf4440e6f0ab3d9e3af8d2",
+      "child": "44bc9206b009c1ba1e3c96f480f820fd4c5ff9e7",
+      "child_ordinal": 4210,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "44bc9206b009c1ba1e3c96f480f820fd4c5ff9e7",
+      "child": "f54985e0ab1e16dbd326d4dcb25ce0602ca58bcc",
+      "child_ordinal": 4256,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f4534b8ebaf45f41cc1c69adf93c0579e1b43d28",
+      "child": "ebc72b9fd14f91420c37e0b7607f9bfb584a289a",
+      "child_ordinal": 4258,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f54985e0ab1e16dbd326d4dcb25ce0602ca58bcc",
+      "child": "7c975dd728c199638dbc42010206258c577d5ec4",
+      "child_ordinal": 4259,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "7c975dd728c199638dbc42010206258c577d5ec4",
+      "child": "9eecfc9d1faa3e15727016f117760637ecfe0573",
+      "child_ordinal": 4260,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "9eecfc9d1faa3e15727016f117760637ecfe0573",
+      "child": "6e3517e231312811d51f9ab7bd95fafb660d2f0b",
+      "child_ordinal": 4261,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "6e3517e231312811d51f9ab7bd95fafb660d2f0b",
+      "child": "ff29ff04a0524e1170ddb781f40c9491b369848e",
+      "child_ordinal": 4262,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "ff29ff04a0524e1170ddb781f40c9491b369848e",
+      "child": "d15c2588a39928643c5f299790dc1abb886e1534",
+      "child_ordinal": 4264,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "d15c2588a39928643c5f299790dc1abb886e1534",
+      "child": "2c899f8df8a0e6488ec3b3437a09d6758ff42ead",
+      "child_ordinal": 4265,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "2c899f8df8a0e6488ec3b3437a09d6758ff42ead",
+      "child": "97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+      "child_ordinal": 4266,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+      "child": "18beb0fb823199074a3d563e2daa1d33d25f600e",
+      "child_ordinal": 4270,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "18beb0fb823199074a3d563e2daa1d33d25f600e",
+      "child": "8ebd4f8b60735ce6264138bb57f1dc8b72aa93ae",
+      "child_ordinal": 4272,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "8ebd4f8b60735ce6264138bb57f1dc8b72aa93ae",
+      "child": "bd86b47eb71b96ec3ed4b5d4a2299b9079cc4bcf",
+      "child_ordinal": 4274,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "bd86b47eb71b96ec3ed4b5d4a2299b9079cc4bcf",
+      "child": "d0ba3db096fda73b57720437909f3b127e966d29",
+      "child_ordinal": 4276,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "d0ba3db096fda73b57720437909f3b127e966d29",
+      "child": "e7e73e79989e8125b0801ef961bd06b4918a3782",
+      "child_ordinal": 4278,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "e7e73e79989e8125b0801ef961bd06b4918a3782",
+      "child": "628d78150800b58286882b170bf5c497069daa40",
+      "child_ordinal": 4279,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "628d78150800b58286882b170bf5c497069daa40",
+      "child": "1cc7aba361d33d58ab5c9229fda59ba2303a59ab",
+      "child_ordinal": 4280,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "1cc7aba361d33d58ab5c9229fda59ba2303a59ab",
+      "child": "ad8b2d3d039b2c87af1bd12a25ccd95f634cd1fc",
+      "child_ordinal": 4282,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "ad8b2d3d039b2c87af1bd12a25ccd95f634cd1fc",
+      "child": "f39b1bbce95942f2cd719ed719f3427f0944ccb2",
+      "child_ordinal": 4283,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "f39b1bbce95942f2cd719ed719f3427f0944ccb2",
+      "child": "58ff147aa515a632189fa7e04b460eb586064a4f",
+      "child_ordinal": 4286,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
+    },
+    {
+      "parent": "58ff147aa515a632189fa7e04b460eb586064a4f",
+      "child": "2fce769a8ad8622b5c82e80d95dba3a58823bcef",
+      "child_ordinal": 4287,
+      "receipt_blob": "49e360623d3274d36d394ff8b90c6b912a93816d"
     }
   ],
   "decision_edges": [
@@ -16309,12 +17373,82 @@
       "kind": "ASSISTANT_PROPOSED_RELATION_NOT_SEMANTICALLY_CERTIFIED",
       "source_receipt": "760dd489f9f874f57495b0a71bdabdeec266d6a4",
       "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4018,
+      "from_sha": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e",
+      "to": 4021,
+      "to_sha": "c1f0ae08a0b148b89c6f328e5064f2fd002a0525",
+      "relation": "FIREWALL_IMPLEMENTATION",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4021,
+      "from_sha": "c1f0ae08a0b148b89c6f328e5064f2fd002a0525",
+      "to": 4023,
+      "to_sha": "aa92f38f17f61c8a3c1ef72e91b43e3d30b11485",
+      "relation": "FURTHER_CONTEXT_RECEIPT_HARDENING",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4033,
+      "from_sha": "92073b18da6e7c0448380e309accd9dfa0721f14",
+      "to": 4037,
+      "to_sha": "c4b023c82b4e9c11ee5ca0078aad2b4cfaadab4f",
+      "relation": "SENTINEL_POLICY_REPAIR",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4047,
+      "from_sha": "e43615ba46a26e0eaba9dd458525659fc18798f0",
+      "to": 4049,
+      "to_sha": "f968226a3a1f4677a0d5e0579c032105fae40dc8",
+      "relation": "CANONICAL_IMPORT_CORRECTION",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4062,
+      "from_sha": "bbdea6a794377f8cab54fa8bcb6ad2242616e426",
+      "to": 4258,
+      "to_sha": "ebc72b9fd14f91420c37e0b7607f9bfb584a289a",
+      "relation": "EXACT_MANIFEST_HEAD_REBIND",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4272,
+      "from_sha": "8ebd4f8b60735ce6264138bb57f1dc8b72aa93ae",
+      "to": 4274,
+      "to_sha": "bd86b47eb71b96ec3ed4b5d4a2299b9079cc4bcf",
+      "relation": "DEPTH_CLAIM_RETRACTION",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
+    },
+    {
+      "from": 4274,
+      "from_sha": "bd86b47eb71b96ec3ed4b5d4a2299b9079cc4bcf",
+      "to": 4282,
+      "to_sha": "ad8b2d3d039b2c87af1bd12a25ccd95f634cd1fc",
+      "relation": "SUBSTANTIVE_FALSIFICATION_REPLACEMENT",
+      "kind": "ASSISTANT_PROPOSED_NOT_SEMANTICALLY_CERTIFIED",
+      "source_receipt": "49e360623d3274d36d394ff8b90c6b912a93816d",
+      "economic_causality": "UNKNOWN"
     }
   ],
   "unresolved_edge_endpoints": [],
   "cross_range_links_pending": [],
   "economic_causal_edges": [],
-  "limits": "Delta references existing canonical evidence, no second disposition ledger. Parent edge distinct from decision edge, version continuity and economic causality. Reported tests and simulated metrics are historical. No new economic causal claims or real PNL. Missing 75 transferred dispositions and final historical graph reconciliation remain open.",
+  "limits": "All frozen dispositions covered. Selected decision relations, proposed links explicitly not certified; no claim of exhaustive causal graph. Parent edges, version continuity, decisions and historical effect evidence are separate. No new experiments or real PNL proof.",
   "cross_range_links_verified": [
     {
       "from_ordinal": 3296,
@@ -16395,6 +17529,73 @@
       "decision_claim": "Adds proposal identity and foreign proposal rejection regression test.",
       "semantic_status": "PROPOSED_UNLESS_SEPARATELY_PROVED",
       "economic_causality": "UNKNOWN"
+    }
+  ],
+  "frozen_git_ancestry": {
+    "nodes": 6804,
+    "internal_parent_edges": 7416,
+    "external_parent_edges": 5,
+    "acyclic": true,
+    "index_blobs": [
+      {
+        "path": "01-20260910-20260920.csv",
+        "blob": "3ef7aa36cd123bfee2307f2a2e6eaa651708541e"
+      },
+      {
+        "path": "02-20260921-20261010.csv",
+        "blob": "d7055642d4e720d21956899c9248186b5a692160"
+      },
+      {
+        "path": "03-20261011-20261015.csv",
+        "blob": "85f188cfc9fe479884dfd04c0dca6cf20f0cd3df"
+      },
+      {
+        "path": "04-20261016-20261019.csv",
+        "blob": "983b6828010cc9870585ede8bc44fb4ce2579e8b"
+      },
+      {
+        "path": "05-20261020-20261021.csv",
+        "blob": "0e3ee7680317c6c3497baf1d8fed801a17406bd0"
+      },
+      {
+        "path": "06-20261022-20261026.csv",
+        "blob": "0b5d39535d70908a40bf1dbf188e1cbfba0b1e70"
+      },
+      {
+        "path": "07-20261027-20261031.csv",
+        "blob": "89541df0a15a2f31bd8c1ba23205cb8f23664458"
+      },
+      {
+        "path": "08-20261101-20261210.csv",
+        "blob": "087611267ac12a2fce66a9e3d9d2e4522bcea838"
+      },
+      {
+        "path": "09-extra-refs.csv",
+        "blob": "c846ed073c0778d79a533d1e93caad958b5f174e"
+      }
+    ],
+    "scope": "Frozen Git parent graph, not decision/causal proof"
+  },
+  "historical_effect_evidence": [
+    {
+      "path": "causal-economic-20261125-20261211.json",
+      "blob": "1675e6c23de2f85bde95a520e6a9ffc488f97b8a",
+      "scope": "Existing bounded economic/technical evidence; preserve its own tested scope and uncertainty. Not new causal qualification."
+    },
+    {
+      "path": "causal-economic-20261126-20261211.json",
+      "blob": "bafcb99eaa737078deffb2b00f8bd7d0dc1f7449",
+      "scope": "Existing bounded economic/technical evidence; preserve its own tested scope and uncertainty. Not new causal qualification."
+    },
+    {
+      "path": "local-economic-result-register-20261212.json",
+      "blob": "d0a1f98a9241de94bd5c5c4d67c8c5b9e4820644",
+      "scope": "Existing bounded economic/technical evidence; preserve its own tested scope and uncertainty. Not new causal qualification."
+    },
+    {
+      "path": "local-causal-findings-20261212.md",
+      "blob": "d118b31d65d4939b427fe90391336c34289d272c",
+      "scope": "Existing bounded economic/technical evidence; preserve its own tested scope and uncertainty. Not new causal qualification."
     }
   ]
 }

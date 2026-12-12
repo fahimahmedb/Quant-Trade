@@ -1,0 +1,145 @@
+{
+  "head": "8cfd230bb35a988a8d0e5b4f4e36e7294f5cebb2",
+  "base_prefix": 2220,
+  "base_individual_excluding_extra_refs": 2088,
+  "base_deterministic": 2351,
+  "sources": [
+    [
+      "individual-depth-consolidation-009-20261212.json",
+      "e2b1216d9a8d2c4334f65b58a7b2707ea608c767",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0010-20261212.json",
+      "5e680e94904afeb17de3abb2cdc5290de6bb8dfe",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0011-20261212.json",
+      "e896c874ed6af1d78b0d93028502fa61187a74b8",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0012-20261212.json",
+      "f90867d32b7109727498c2f09ace050144540994",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0013-20261212.json",
+      "44581322f9d5cdedc684e903766f5422a4e5a7fd",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0014-20261212.json",
+      "effc1cb0a3591033585c8b406da9247ee3e18af6",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0015-20261212.json",
+      "1f6223fd39ca79e06134de654d9f09c56041a884",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0016-20261212.json",
+      "c4d7692d97a02d4c020e8fe7741bf103233df9bc",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0017-20261212.json",
+      "242d2c9471d85d49de9b29e8df64038756fd9bbe",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0018-20261212.json",
+      "03c7fb14754e0f09cbf397623f24f22a240332ef",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0019-20261212.json",
+      "c92b58bdaea69b9a23be01defb9d6837e4ea4851",
+      100
+    ],
+    [
+      "individual-depth-consolidation-0020-20261212.json",
+      "4f99373fdb32393c7d0a952226bb40f4c6eb5a92",
+      141
+    ],
+    [
+      "assistant-history-4739-5680-8166962acb29.json",
+      "638b8c3aad3c6b62cb83943acde2000aefb037b6",
+      100
+    ],
+    [
+      "assistant-history-5681-5865-5fd8379d4adf.json",
+      "c60c175cc86ad6df139ad074cbfa3b79d3120623",
+      100
+    ],
+    [
+      "assistant-history-5866-6041-d860dc6bf05f.json",
+      "0cd3844a19ebfae581cd0d1c2bf5fa215e92f20d",
+      116
+    ],
+    [
+      "assistant-history-6042-6154-5ec82a5b54c2.json",
+      "23ce8e8991fc530ebf8db0f88caba6f223352364",
+      100
+    ],
+    [
+      "assistant-history-6155-6485-c470c3679794.json",
+      "781ea4d9b360817c27d7293cbe7382b01737db3b",
+      100
+    ],
+    [
+      "assistant-history-validation-6486-6794-9e07c9d2aa2e.json",
+      "1aaa4a57f8ecaed4cb1f28f268d127cca0d93e4f",
+      156
+    ],
+    [
+      "assistant-history-validation-3645-4017-20261212.json",
+      "ca5e7c85db9c3338e38e59c84412f55111927b3b",
+      347
+    ],
+    [
+      "assistant-history-validation-deletion-correction-20261212.json",
+      "ea693407fa3805a09bab7756066812f818adbfa0",
+      3
+    ],
+    [
+      "assistant-history-validation-4289-4451-20261212.json",
+      "16560dff2e0d5cab5c6210623d212ea5e082875e",
+      17
+    ],
+    [
+      "assistant-history-validation-4018-4500-20261212.json",
+      "a4eba759b75537e7b3dc1a52e64be6c69c19d6ba",
+      75
+    ],
+    [
+      "recovered-extra-ref-commits-20261212.json",
+      "3de6109eb723f79d85eb12a2ae3a55f6e47bb3e1",
+      10
+    ],
+    [
+      "individual-depth-consolidation-0008-20261212.json",
+      "95f5984db0c57a2d614f2d259a5f54bda62ed9df",
+      "base certificate"
+    ]
+  ],
+  "unique_ordinals": 6804,
+  "unique_sha": 6804,
+  "duplicates": 0,
+  "missing": 0,
+  "membership_sha256": "c781cb53655e20e58a40f17a2cdcae33bff2a5c6436673376c436737d56d43d8",
+  "graph_checks": {
+    "frozen_csv_rows": 6804,
+    "internal_parents": 7416,
+    "external_parents": 5,
+    "acyclic_nodes": 6804,
+    "delta_nodes": 983,
+    "delta_parent_edges": 990,
+    "delta_decision_edges": 297,
+    "unresolved_endpoints": 0,
+    "cross_range_confirmed": 5,
+    "economic_causality_new": 0
+  }
+}
