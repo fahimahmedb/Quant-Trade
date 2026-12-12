@@ -1,0 +1,3834 @@
+{
+  "schema": "quant-trade-history-assistant-bounded-interpretation-v1",
+  "role": "ASSISTANT",
+  "mandate_blob": "08f99b463e20a43766d2589545bd421663f3365d",
+  "source_project_head": "fb96a56106fc30c880df85466eba4fd261582b95",
+  "transfer_readme_blob": "8e730c389bc628fe6d033247f9fba420e35bceb0",
+  "prior_assistant_receipt_blob": "264d6072fcc24be9abad09ccbead5365aaa581a9",
+  "range": [
+    4289,
+    4451
+  ],
+  "assigned_range": [
+    3645,
+    4500
+  ],
+  "frozen_index": [
+    {
+      "path": "06-20261022-20261026.csv",
+      "blob": "0b5d39535d70908a40bf1dbf188e1cbfba0b1e70"
+    }
+  ],
+  "exclusions": [
+    {
+      "fields": [
+        "ordinal",
+        "sha",
+        "receipt_blob"
+      ],
+      "rows": [
+        [
+          4290,
+          "d2efe101abc3b8c03c76a2cda6114cbedc276521",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4292,
+          "bc9e2fa3e8610141bc8acf3ff9e53e819095f0ee",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4294,
+          "419391e14026c572d7468636824d0fd181518fda",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4295,
+          "4f2772d546230813d6d3821f9679a4fdb5520602",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4296,
+          "18b4f4fc8d1c28ddab6109e969edf772d8db345e",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4297,
+          "8e6fdcbec8655227f27d918ad020aeba5d3455db",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4298,
+          "a41755cb1e766790f465898ed2f82cf9a70e8a6d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4299,
+          "03ea75664fd569203d88f61861200a78803b88a2",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4300,
+          "d277da930c88d5bf872db516edfce513552ac624",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4301,
+          "273c8ba5c58911b5c42d2ee4e0980d6d61bfa24b",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4302,
+          "8a18a927777af17f22c07b3161b0dbd6d3ceb5fb",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4303,
+          "f1560550ec1aad144de026b5e4bfb7469088a7f7",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4304,
+          "5720799d89f700646ded86a7ccf6d136c30237e7",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4305,
+          "8b2110928dffa428afa23795c4dfd6b325a606c5",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4306,
+          "6776cd8f7c71b34ee6496fb95f252bfc74315a41",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4307,
+          "23436e0950a2efc5f00dd6dd3774de84fa98ad97",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4308,
+          "5015b40eee1d4e33e44deaf247625042d1a33de6",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4309,
+          "85b0e855cd6321fffc0f6fcbbcc902d5a20c8a02",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4310,
+          "037035c121db84816e0dd85f50073e59b5807ad5",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4311,
+          "9f9e0995359d879176fe0469a738c10e54c01875",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4312,
+          "68e8c13c15ba4756db8ae08187995eb1c3333a64",
+          "6f97a58dc293264090c855a6725404767728d95a"
+        ],
+        [
+          4313,
+          "e165efd823d83178f22591885ef2040d099bc832",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4314,
+          "1ed25be58889fef575d49e4f00f0e7896702980d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4315,
+          "72c3f8d0e3c65a341e7c4f26055980ac26940177",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4316,
+          "2ac47e848c01fa4b66aeb24df32a7ad32ca8a7d1",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4317,
+          "4ab87d27a35be8d1a40c57118aedddfc63d0afe2",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4318,
+          "6173737b940ed30faa454800d6391f84dc3f9110",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4319,
+          "172de8aa79d0c3f2d2929f9a17278d3b9fa2b8f6",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4320,
+          "6b37284c8763e1f60c9ffd3be8bf9960d45ab820",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4321,
+          "18a3bf9aec23f6602994cc3059653606819180ba",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4322,
+          "fa9da9190738c5b9e2d3a67100b4f37950a58c89",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4323,
+          "1c98bca6a077e00f6efe992ea31cf652ab809690",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4324,
+          "b1d523398341b3640294a091077c24f50c9c1a12",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4325,
+          "5b3cca49bb0ccb666c78c4be8b8608defd83d8f6",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4326,
+          "865ac86792654e1f48a4fb984d81da4a57d3a04c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4327,
+          "30d9abeb6395e6555d5a57f4439d9b4765a54d79",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4328,
+          "b954083374d49108eea3bcdcadee756f4102927c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4329,
+          "265a1cd1d59f80ab0e5117d7884725517b8ca91a",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4330,
+          "1ba146c2289a583de8a30c4268bbb61b94da4872",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4331,
+          "e321ef6ab6bdb28a98c90c465d0a44a976751f2b",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4332,
+          "e135e8e696c0144a676e6665765c10309d7ab8a3",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4333,
+          "1307f1cb918b71270c77161fcd8cc18511d217e1",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4334,
+          "de964d63358dbc1faea37e9c3b025e010f4fe851",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4335,
+          "34f96362a5dba18dd8a262cecba7bb83ec134f88",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4336,
+          "49680a2e7ceb476f5a371b762f6f129ee4e1e56c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4337,
+          "a1de02de6e2d24e13e7629916c48e31b9ae4342d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4338,
+          "577ae3aa7cde40556daf0cb1673c40a65a51c3cc",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4339,
+          "716b0f87247bda8dc1fc1ad15e0483a1588b0e43",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4340,
+          "943c8fc5b50d98978478cdc0be6be1ebc46da646",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4341,
+          "3bfa98085fd112d8b565f2240b5cf59ee89189fb",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4342,
+          "4ecb3a9f5c4fd5c5e5e88f409af000521639a84e",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4343,
+          "f6e92685e5705404f0baeb139b914e8e1fad9ca3",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4344,
+          "f29cc74ab089e34f875507e38955246052cf4038",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4345,
+          "dbfc395608c93e925f340850ca2455ea91a4c3f3",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4346,
+          "ed72d39045c14a46c15c559918cd8e509e009deb",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4347,
+          "0e126bbd72daa456d28341a4d8b1f908fc083aba",
+          "6f97a58dc293264090c855a6725404767728d95a"
+        ],
+        [
+          4348,
+          "a5179cc905a3b1a55d627f2942b9de94ca13ca29",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4349,
+          "a312c9400b3772a89dd11585ea0dd4b9b9589dfe",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4350,
+          "4561103fa2e6e606adf03b82dadf462a1816a57e",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4351,
+          "a94a6304cfa67084b0026e9d6ffec7e28aefb5b9",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4352,
+          "55917e1c31c6051e13338816be0a4624b7f06d00",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4353,
+          "d4fa4068009094c0a7811244bebd4dd9627c7f3a",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4354,
+          "72c6e8d153a3c65df3d52737e494af496047101f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4355,
+          "02f6db1054fdc4429fd535db12e28c8e165986b3",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4356,
+          "2679e887d156b80609eb64287a79820582e8c32b",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4357,
+          "94ee96e0e8011cd4c766e3297a59563e5ee5b5df",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4358,
+          "578241ec083e00343e0da2e5f6d20f74e9044e1c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4359,
+          "1796c381c854901fa397ac715da7f2e18edd9b91",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4360,
+          "b3149b619d260e7b7614e7c67ab0a0841220bca3",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4361,
+          "672be2b13e678b083f568e94520bbdc571971252",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4362,
+          "b34cd8810b8b0589cd741b6a6113df4e34bf677d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4363,
+          "33b9b4b3b35f8b4941d9372891ecafce13b5a280",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4364,
+          "0d229e498625cad0de1eb44017b0bd2671320a54",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4365,
+          "04702321a062203c6b07ee9924a0ed08a0180b48",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4366,
+          "8bbad6e25d8621379d109302d371b69c5813f77f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4367,
+          "712c542c73ee347987c5774128088c1d138d22ef",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4368,
+          "4de378a388c58fb1d830ec8a2d52cfd40e510594",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4369,
+          "0ef5eb1d19bf880ca7e24e0fb13918bcec514b21",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4370,
+          "5146d4301e2a5c4d0c6b117fbf3e0267b0672dcf",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4371,
+          "5266720223ac387032621fe713084fbfdb4c479f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4372,
+          "a74e51d143cd31b4591063efc04ffd0b31dde6db",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4373,
+          "7173a03244a9361f2fac9d0fba89dbcc08ab9964",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4374,
+          "fd0ab1abe6ad88de2bb31ebf317b1f9cb36a9808",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4375,
+          "35acb5202fa1fa139fcd1a2915d83054503e5d07",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4376,
+          "a88e5c6d9dd7044ea4afad694f0fcd63b9aca48f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4377,
+          "13dc7231b5ab066f8152aee367b4b8879c54dc5f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4378,
+          "f7532741eff07bed00f04ca58e1365677cd68e5d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4379,
+          "c39d018c6d0a9dfa2528b216bc9b210227f3ed32",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4380,
+          "0b88aa981063d39228b7068166f476151d46a78b",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4381,
+          "882acf09e34d7e9587883873ca4c55d03f7fc253",
+          "6f97a58dc293264090c855a6725404767728d95a"
+        ],
+        [
+          4382,
+          "833ea9fddcb066580613403cbaab25fcce518d6f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4383,
+          "847cbef86ed654aa0ca01f3a888a5af0c531cbe4",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4384,
+          "00cd19563a06111d4dac82267682639cb1756d79",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4385,
+          "75a0ec98d8f9377500202a3a514469ff0ccc4670",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4386,
+          "8e096476a9be13e34176d55477264bfc7a628b3e",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4387,
+          "398dad21e2ad31b4b933da08650c0aa646552ddb",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4388,
+          "73e572649ea4c7f30548e9881abfc39c26a14877",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4389,
+          "3350740c219fb6330b8f1662d7e3cf658a98e94f",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4390,
+          "9b082f5421b8ca1513dce074e8cbc8bad851ef24",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4391,
+          "0541d031a5cc9d0cdcaa09cfec54504aeca4355c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4392,
+          "18803688c9cd474c19e8601d2a980a9a89e31635",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4393,
+          "25852f0f9a71290518dbe41c97bab7cc80c125cf",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4394,
+          "7c16b11340db9dd78c255afa00303aaa35799e64",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4395,
+          "e7aba101f66f5c5003413a38efbf16cc23ebb948",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4396,
+          "a7c782d3601817629ff7d167a6f485094721e3c1",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4397,
+          "0708de87aa6a72ba2202ab17ba4ed4b5ed850f7c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4398,
+          "ca343562abdec88a4a205935b183eea2cb0049f8",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4399,
+          "c4853e9ff1fd8aa46ec3f3c0dcc2f2b18b33f3d2",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4400,
+          "db55fac2ebecaddc247f039bf901fb6fc97371a5",
+          "6f97a58dc293264090c855a6725404767728d95a"
+        ],
+        [
+          4401,
+          "5a5d9fe19feb0e4376a4e1eb1cfdef29faeae950",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4402,
+          "0edf8672b6129e4d7357c825028f223d5e130c65",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4403,
+          "ba342f2d342fc10fe33fc81b574a0a971733e982",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4404,
+          "9c3361440e3a97836f960da09e0321f9760134f8",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4405,
+          "665ff372f702c05c1b895c3e2b7e9e3c7e264e1d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4406,
+          "12630c66018517ad76453bad8fc98c63a40d18a8",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4407,
+          "b2bd5114a92dce378fcbf3b2dfadc3906dc48789",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4408,
+          "b7a14c4074a810af130452393222f39121699539",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4409,
+          "d0ca121f3bfaadb76368a24e6367806a39402871",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4410,
+          "6c9857112a70c8ee5432051c8eb92fcd2cb545de",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4411,
+          "32a326b94468e36c31b6d91033e45f71f13fc39e",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4412,
+          "e09bf580b879c57083b84d553cb04493fa3e3217",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4413,
+          "949ba0f4e313344c1ce2ad68823095aab23cfdc5",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4414,
+          "5b64cd0076943242876df0d617238f586fb889fb",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4415,
+          "c9acdfbd44f9c434f6d10f1b34b770979a171f8d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4416,
+          "aca9d62c20bc9e0b51f2113701aebf92e4c30129",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4417,
+          "0c0b8d15c59611d801e730fe9b2d71881abf32a1",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4418,
+          "4fbb13a2ba6e94a39bf763c3734fb46e88fd6ceb",
+          "6f97a58dc293264090c855a6725404767728d95a"
+        ],
+        [
+          4419,
+          "a7408ec82c4f535a4e7eeaf3d7401b207f88c763",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4420,
+          "b485f799dbf87ba8135f739c65509e332530ce95",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4421,
+          "b39debb94b56b6e6a6730e7500c8456d4d07a98c",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4422,
+          "f51115825d34fd0c848bd0d590e25107d878dda2",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4423,
+          "9417e5c54489bb2179e05ac390dcb68fe7439af1",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4424,
+          "d15cbcfd8fc711f8c27ef095653ce38b11b5c4aa",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4425,
+          "3707a4e3be8c45c103cfaf1b932e3ab73b86eb8a",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4426,
+          "e7aff3e1c54b401bd965aed895da5dfed1345d6a",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4427,
+          "06709e5b558b1adba3c94ad2027171d1ca29ceea",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4428,
+          "06809db6f34328d95b5bfd6973fda3f045c853ab",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4429,
+          "dc8b60344a95c39d52cfb94224d591a838e13d33",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4430,
+          "c03e68ab45962fd78e2eaf2546f81b236ccf4aaa",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4431,
+          "3ee92f537b0027613152bead6f76a590e32535e0",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4432,
+          "1ab4cff383fd7cf79747f309f29e80bdaeefa504",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4433,
+          "2a72dcac505071398266e60e871b9e9fa7913e5d",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4434,
+          "f3dd6ec35644c0cfe695de7c7784416a2662a5c8",
+          "6f97a58dc293264090c855a6725404767728d95a"
+        ],
+        [
+          4438,
+          "b467817c384d34ee53fa973f621d49414058681b",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4443,
+          "2bc24530e9b128c06ed591366b6485aff801299e",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ],
+        [
+          4450,
+          "46db5eab29be49795e62f108558b10cd7aafc251",
+          "569aad9b4615e63fb7495d8805da4c646a30f45e"
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "screened": 163,
+    "previously_dispositioned": 146,
+    "proposed_new_dispositions": 17,
+    "bounded_individual_interpretations": 17,
+    "exact_deterministic_dispositions": 0,
+    "principal_validation": "PENDING",
+    "financial_impacts_unknown": 17
+  },
+  "rows": [
+    {
+      "ordinal": 4289,
+      "sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+      "parents": [
+        "2fce769a8ad8622b5c82e80d95dba3a58823bcef"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 209,
+      "decision": "Répare l'alias mutable des preuves PIT et des legs d'actions corporate par copie en tuples à l'admission. La validation des conteneurs reste incomplète à ce SHA (contre-épreuve 4291).",
+      "technical_impact": "Répare l'alias mutable des preuves PIT et des legs d'actions corporate par copie en tuples à l'admission. La validation des conteneurs reste incomplète à ce SHA (contre-épreuve 4291).",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+          "target_ordinal": 4291,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 3,
+        "path_blobs": [
+          [
+            "src/quant/dataplane/corporate_actions.py",
+            "c64601428471bdffa0868121f6bca33678be9037"
+          ],
+          [
+            "src/quant/dataplane/identity.py",
+            "8a7d969b37560de4412147e8cb115fc530442abc"
+          ],
+          [
+            "tests/test_vertical_pit_contract_immutability.py",
+            "d9011df41ff40606594a130e28b2c1e95b42de79"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "src/quant/dataplane/corporate_actions.py",
+            "blob": "c64601428471bdffa0868121f6bca33678be9037",
+            "post_blob": "c64601428471bdffa0868121f6bca33678be9037",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                72,
+                "object.__setattr__(self, \"evidence_hashes\", tuple(self.evidence_hashes))"
+              ],
+              [
+                "+",
+                73,
+                "object.__setattr__(self, \"legs\", tuple(self.legs))"
+              ]
+            ],
+            "diff_extracts": [
+              "+        object.__setattr__(self, \"evidence_hashes\", tuple(self.evidence_hashes))",
+              "+        object.__setattr__(self, \"legs\", tuple(self.legs))"
+            ]
+          },
+          {
+            "path": "src/quant/dataplane/identity.py",
+            "blob": "8a7d969b37560de4412147e8cb115fc530442abc",
+            "post_blob": "8a7d969b37560de4412147e8cb115fc530442abc",
+            "side": "after",
+            "extracts": [
+              [
+                "-",
+                50,
+                "def _validate_lineage(values: tuple[str, ...]) -> None:"
+              ],
+              [
+                "+",
+                50,
+                "def _validate_lineage(values: tuple[str, ...]) -> tuple[str, ...]:"
+              ]
+            ],
+            "diff_extracts": [
+              "-def _validate_lineage(values: tuple[str, ...]) -> None:",
+              "-    if not values:",
+              "+def _validate_lineage(values: tuple[str, ...]) -> tuple[str, ...]:",
+              "+    frozen = tuple(values)",
+              "+    if not frozen:",
+              "-    for value in values:",
+              "+    for value in frozen:",
+              "+    return frozen",
+              "-        _validate_lineage(self.evidence_hashes)",
+              "+        object.__setattr__(self, \"evidence_hashes\", _validate_lineage(self.evidence_hashes))",
+              "-        _validate_lineage(self.evidence_hashes)",
+              "+        object.__setattr__(self, \"evidence_hashes\", _validate_lineage(self.evidence_hashes))",
+              "-        _validate_lineage(self.evidence_hashes)",
+              "+        object.__setattr__(self, \"evidence_hashes\", _validate_lineage(self.evidence_hashes))",
+              "-        _validate_lineage(self.evidence_hashes)",
+              "+        object.__setattr__(self, \"evidence_hashes\", _validate_lineage(self.evidence_hashes))",
+              "-        _validate_lineage(self.evidence_hashes)",
+              "+        object.__setattr__(self, \"evidence_hashes\", _validate_lineage(self.evidence_hashes))"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4291,
+      "sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+      "parents": [
+        "10a8740d85b517f09a5352b20119f67b54228ebf"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 211,
+      "decision": "Corrige la première réparation 4289 : seuls list/tuple admissibles pour lineage, preuves et legs; mapping/set refusés pour éviter perte silencieuse de métadonnées/ordre.",
+      "technical_impact": "Corrige la première réparation 4289 : seuls list/tuple admissibles pour lineage, preuves et legs; mapping/set refusés pour éviter perte silencieuse de métadonnées/ordre.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+          "target_ordinal": 4289,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 3,
+        "path_blobs": [
+          [
+            "src/quant/dataplane/corporate_actions.py",
+            "b3b67031da435cfcd2c56be2880186033c71b8d2"
+          ],
+          [
+            "src/quant/dataplane/identity.py",
+            "775cfe55c38751d8fa872ab93ff1d25099417803"
+          ],
+          [
+            "tests/test_vertical_pit_contract_immutability.py",
+            "cd22ffe9f2939ace53589e3ecf17b2db285c13f0"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "src/quant/dataplane/corporate_actions.py",
+            "blob": "b3b67031da435cfcd2c56be2880186033c71b8d2",
+            "post_blob": "b3b67031da435cfcd2c56be2880186033c71b8d2",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                73,
+                "raise ValueError(\"corporate-action evidence must be a sequence\")"
+              ],
+              [
+                "+",
+                75,
+                "raise ValueError(\"corporate-action legs must be a sequence\")"
+              ]
+            ],
+            "diff_extracts": [
+              "+        if not isinstance(self.evidence_hashes, (list, tuple)):",
+              "+            raise ValueError(\"corporate-action evidence must be a sequence\")",
+              "+        if not isinstance(self.legs, (list, tuple)):",
+              "+            raise ValueError(\"corporate-action legs must be a sequence\")"
+            ]
+          },
+          {
+            "path": "src/quant/dataplane/identity.py",
+            "blob": "775cfe55c38751d8fa872ab93ff1d25099417803",
+            "post_blob": "775cfe55c38751d8fa872ab93ff1d25099417803",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                52,
+                "raise ValueError(\"identity lineage must be a sequence\")"
+              ]
+            ],
+            "diff_extracts": [
+              "+    if not isinstance(values, (list, tuple)):",
+              "+        raise ValueError(\"identity lineage must be a sequence\")"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4293,
+      "sha": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+      "parents": [
+        "21a16038e4d712adf3c9d9cb0c71f03f79de25cd"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 213,
+      "decision": "CP043 atteste la falsification de la première réparation puis la correction 4291 : logs historiques avant 34 failed/13 passed, après 78 passed; première réparation échoue sur 14 adversaires de forme. Qualification synthétique PIT bornée, pas de nouveau marché.",
+      "technical_impact": "CP043 atteste la falsification de la première réparation puis la correction 4291 : logs historiques avant 34 failed/13 passed, après 78 passed; première réparation échoue sur 14 adversaires de forme. Qualification synthétique PIT bornée, pas de nouveau marché.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "10a8740d85b517f09a5352b20119f67b54228ebf",
+          "target_ordinal": 4289,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        },
+        {
+          "target_sha": "21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+          "target_ordinal": 4291,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 32,
+        "path_blobs": [
+          [
+            "VERTICAL_CP043_20261021.md",
+            "181064980f558fbcd83dc516574e3e486ad1b46d"
+          ],
+          [
+            "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "b2a3d75e8d45da460c26edd9afa66742e8f4ca50"
+          ],
+          [
+            "VERTICAL_PREWAVE2_FINAL_20261021.md",
+            "606d1c0e14a698c4d404e69b26429cd71df1dc96"
+          ],
+          [
+            "VERTICAL_SYSTEM_SURVEY_20261021.md",
+            "c02923a6eef789def12353a52392ae6d371966d0"
+          ],
+          [
+            "research/vertical_depth/20261021/CP038_100_INDEX.json",
+            "58722d125f11756739940296efd7c59ed6f4aa6a"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_MUTATION_RUNNER.txt",
+            "2622d431684ad7198dd03bdca5d14069b09a81a3"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_PROVENANCE.json",
+            "aecbfad876aa0f0125eed064b768ebf5e8cda528"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_after.txt",
+            "e5834a65b5a69e16c0c08a1c346024be501b4a1f"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_before.txt",
+            "285efc2632b0617c9f89c13a02545b0a6eccdafb"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_first_repair_FINAL_core_receipt.json",
+            "432203feae03c9224f1ca5c6a418c9d0fa6515b5"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_first_repair_FINAL_research_os.txt",
+            "dcb014dfc1fe07b6611426ac2e36def83d0dcf64"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_first_repair_FINAL_root.txt",
+            "5393a8ff3c3a49f34798516880c0da2a241e6036"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_intermediate_deeper_falsification.txt",
+            "eb3bb144967163a873a7ee9da97a363a08c377ca"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_IssuerIdentity.txt",
+            "0ac4d3fd45748b5a36f3762a5533953b90f15792"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_IssuerNameInterval.txt",
+            "4b92f1c935213e594345bde30408435dce70503e"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_ListingInterval.txt",
+            "b10a413899527822131fb9537af9f10a086e02dc"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_SecurityIdentity.txt",
+            "85bb54cc95094879eb74c1c548dcac18a07ea7a7"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_TickerInterval.txt",
+            "9935e712d779fd6f9f20beccb99069492b873057"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_action_evidence_container.txt",
+            "ff8a8588447a2089658c01b0f346bb9928736ea1"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_action_legs.txt",
+            "dae8088dc83f913b74b460764395a4c68c35cb8c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_action_legs_container.txt",
+            "a60800bba7c41c4dc53808668890fbdfff6cbb94"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_action_lineage.txt",
+            "00ea24ddbc5f1222102b67d775aca92d629f09a9"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutant_identity_container.txt",
+            "3f311235ed87f5ea1fcfa21dd991c16c419a69bd"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_mutation_results.json",
+            "d5cbe0ab9c2b64569b7515779104a69127ef0d38"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_optimized.txt",
+            "771276700fbaba0e57e26c9c66eb83684c395522"
+          ],
+          [
+            "research/vertical_depth/20261021/CP043_runtime_optimized.txt",
+            "b67edb4e3bc9ba1e8a619d276ce7b64bcdd2ecb6"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_core_receipt.json",
+            "7defd4105985d650a3b667dfb36fa2a4c6cf98e4"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_qualification.json",
+            "e81d6e9cb1ec9f6735de1a24fbbdc8a4dd47092b"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_research_os.txt",
+            "c931085e768fa81bc14f58f28c79174c799b9ed4"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_root.txt",
+            "be0584adb1d9e7a890173de6e4ba18a237c9b824"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_static_checks.txt",
+            "0ef60c69a84fd2230be8b38324bd18595a6f0271"
+          ],
+          [
+            "research/vertical_depth/20261021/VERIFY_CURRENT_DEPTH.txt",
+            "3e88e0106d58a3f689695dc227145d019227aba2"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "VERTICAL_CP043_20261021.md",
+            "blob": "181064980f558fbcd83dc516574e3e486ad1b46d",
+            "post_blob": "181064980f558fbcd83dc516574e3e486ad1b46d",
+            "side": "after",
+            "extracts": [
+              [
+                "-",
+                49,
+                "- standard: `3 passed, 43 subtests passed in 0.03s`; exit 0; `research/vertical_depth/20261021/CP043_standard.txt`."
+              ],
+              [
+                "-",
+                50,
+                "- optimized: `3 passed, 1 warning, 43 subtests passed in 0.06s`; exit 0; `research/vertical_depth/20261021/CP043_optimized.txt`."
+              ],
+              [
+                "+",
+                71,
+                "Final before proof: **34 failed / 13 passed**, restoring the exact two previous"
+              ]
+            ],
+            "diff_extracts": [
+              "-# Diagnostic label CP043 — feedback authorization: existing-test runtime replay",
+              "+# Vertical CP043 — Admitted PIT lineage and action terms cannot change through source containers",
+              "-MISSION_CHECKPOINT_ACCEPTED=FALSE",
+              "-EVIDENCE_CLASS=EXISTING_TEST_RUNTIME_REPLAY",
+              "-NEW_ADVERSARIAL_CASES=0",
+              "-PRODUCT_REPAIR=NONE",
+              "-NEW_DEPTH_QUALIFICATION=NONE",
+              "+BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "+HEAD_SHA=21a16038e4d712adf3c9d9cb0c71f03f79de25cd",
+              "+MISSION_CHECKPOINT_ACCEPTED=TRUE_SCOPED_EVIDENCE",
+              "+REPLACES_INSUFFICIENT_RUNTIME_REPLAY_LABEL=TRUE",
+              "-Correction following Owner review: this numbered entry is insufficient for the",
+              "-requested vertical-depth checkpoint standard. It reuses existing tests with",
+              "-changed runtime flags/hash seed. It does not demonstrate a new implementation",
+              "-descent, a localized failure search, or a new deep invariant qualification.",
+              "-Keep the logs as supplemental regression evidence; do not count this label as",
+              "-completed substantive vertical work. No defect is required to earn a checkpoint,",
+              "-but a meaningful new falsification investigation is required and absent here.",
+              "+Modules: existing identity.py and corporate_actions.py in src/quant/dataplane.",
+              "+Capabilities: frozen issuer/security/name/ticker/listing evidence contracts;",
+              "+frozen corporate-action consideration/lineage; PIT resolution and wire replay.",
+              "+North Star basis: stable identity and evidence provenance must survive admission,",
+              "+lookup and reconstruction without importing unvalidated source changes.",
+              "+Starting depth: PIT interval/resolution and CP009 clock/numeric tests; these",
+              "+container aliases and malformed container reconstruction were not qualified.",
+              "+The old CP043 runtime replay entry is not justification for this checkpoint.",
+              "-BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "-HEAD_SHA=97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+              "-TESTED_STANDARD_AND_OPTIMIZED_SHA=97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+              "-CONTINUATION_DATE=2026-10-23"
+            ]
+          },
+          {
+            "path": "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "blob": "b2a3d75e8d45da460c26edd9afa66742e8f4ca50",
+            "post_blob": "b2a3d75e8d45da460c26edd9afa66742e8f4ca50",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                150,
+                "numeric entries remain rejected, and mission completion is false."
+              ],
+              [
+                "+",
+                148,
+                "reject mapping/set containers. Identifier dictionaries, custom callbacks and"
+              ]
+            ],
+            "diff_extracts": [
+              "-to the 41 explicit capability units below the table.",
+              "+to the 43 explicit capability units below the table.",
+              "+| Identity assertion admitted lineage snapshot and wire reconstruction | D2 | CP043 |",
+              "+| Corporate-action admitted consideration/provenance sequences | D2 | CP043 |",
+              "+",
+              "+",
+              "+CP043 adds two scoped D2 PIT sequence/lineage units, with 47 new cases and ten",
+              "+detected guard removals. The first repair was itself falsified and narrowed to",
+              "+reject mapping/set containers. Identifier dictionaries, custom callbacks and",
+              "+whole identity storage remain outside that qualification. Next CP044; 56 old",
+              "+numeric entries remain rejected, and mission completion is false."
+            ]
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP043_before.txt",
+            "blob": "285efc2632b0617c9f89c13a02545b0a6eccdafb",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                757,
+                "FAILED tests/test_vertical_pit_contract_immutability.py::test_lineage_container_cannot_silently_drop_metadata_or_order[set-action]"
+              ],
+              [
+                758,
+                "FAILED tests/test_vertical_pit_contract_immutability.py::test_consideration_container_cannot_be_silently_reinterpreted_as_leg_sequence[mapping]"
+              ],
+              [
+                759,
+                "FAILED tests/test_vertical_pit_contract_immutability.py::test_consideration_container_cannot_be_silently_reinterpreted_as_leg_sequence[set]"
+              ],
+              [
+                760,
+                "34 failed, 13 passed in 0.19s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP043_after.txt",
+            "blob": "e5834a65b5a69e16c0c08a1c346024be501b4a1f",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1,
+                "........................................................................ [ 92%]"
+              ],
+              [
+                2,
+                "......                                                                   [100%]"
+              ],
+              [
+                3,
+                "78 passed in 0.16s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4435,
+      "sha": "696e330000eeae1f4fa17efbb63706db83f9a259",
+      "parents": [
+        "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 355,
+      "decision": "Sérialise les mises à jour d'activité et de pause par RLock, interdit réouverture de PAUSED/STOPPED, recontrôle avant réservation; settlement/ACK perdu ne doit pas annuler le contrôle opérateur. Un worker déjà réservé peut finir.",
+      "technical_impact": "Sérialise les mises à jour d'activité et de pause par RLock, interdit réouverture de PAUSED/STOPPED, recontrôle avant réservation; settlement/ACK perdu ne doit pas annuler le contrôle opérateur. Un worker déjà réservé peut finir.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 2,
+        "path_blobs": [
+          [
+            "src/autonomous_research/orchestrator.py",
+            "1300209377e64aa29ba439d26fb26cec99192774"
+          ],
+          [
+            "tests/test_vertical_campaign_pause_depth.py",
+            "4d0f5c8154ab412f4cfe1c78aea197c4f1af223d"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "src/autonomous_research/orchestrator.py",
+            "blob": "1300209377e64aa29ba439d26fb26cec99192774",
+            "post_blob": "1300209377e64aa29ba439d26fb26cec99192774",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                100,
+                "def _set_activity_status(self, status: str, *, pause_reason: str | None = None) -> bool:"
+              ],
+              [
+                "-",
+                136,
+                "task.status = \"FAILED\""
+              ],
+              [
+                "+",
+                149,
+                "task.status = \"FAILED\""
+              ]
+            ],
+            "diff_extracts": [
+              "+from threading import RLock",
+              "+        self._control_lock = RLock()",
+              "+    def _set_activity_status(self, status: str, *, pause_reason: str | None = None) -> bool:",
+              "+        \"\"\"Activity may advance, but cannot reopen an operator-closed campaign.\"\"\"",
+              "+        with self._control_lock:",
+              "+            if self.state.status in {\"PAUSED\", \"STOPPED\"}:",
+              "+                return False",
+              "+            self.state.status = status",
+              "+            self.state.pause_reason = pause_reason if status == \"PAUSED\" else None",
+              "+            self.state.stop_reason = None",
+              "+            return True",
+              "+",
+              "-        if self.state.status == \"PAUSED\" and self.state.pause_reason:",
+              "+        if self.state.status == \"PAUSED\":",
+              "-        self.state.pause_reason = None",
+              "-        self.state.stop_reason = None",
+              "-            self.state.status = \"PAUSED\"",
+              "-            self.state.pause_reason = \"configured cycle budget exhausted\"",
+              "+            self._set_activity_status(\"PAUSED\", pause_reason=\"configured cycle budget exhausted\")",
+              "-            return \"PAUSED\"",
+              "+            return self.state.status",
+              "-            self.state.status = \"IDLE\"",
+              "+            self._set_activity_status(\"IDLE\")",
+              "-            return \"IDLE\"",
+              "+            return self.state.status",
+              "-        self.state.status = \"RUNNING\"",
+              "-        task.status = \"RUNNING\"",
+              "-        task.attempts += 1",
+              "-        task.updated_at = utc_now()",
+              "-        self.queue.save()"
+            ]
+          },
+          {
+            "path": "tests/test_vertical_campaign_pause_depth.py",
+            "blob": "4d0f5c8154ab412f4cfe1c78aea197c4f1af223d",
+            "post_blob": "4d0f5c8154ab412f4cfe1c78aea197c4f1af223d",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                20,
+                "return {'ticket_id': t.task_id, 'lesson': 'synthetic control only', 'outcome': 'SYNTHETIC_ONLY'}"
+              ],
+              [
+                "+",
+                25,
+                "def test_pause_without_explanation_stays_closed_until_explicit_resume(tmp_path, reason, restart):"
+              ],
+              [
+                "+",
+                38,
+                "assert campaign.run_once() == 'PAUSED'"
+              ]
+            ],
+            "diff_extracts": [
+              "+\"\"\"CP044: a durable pause is control state, including during worker settlement.\"\"\"",
+              "+from concurrent.futures import ThreadPoolExecutor",
+              "+import json",
+              "+import threading",
+              "+from unittest.mock import patch",
+              "+",
+              "+import pytest",
+              "+",
+              "+from autonomous_research import runtime",
+              "+from autonomous_research.orchestrator import ResearchCampaign",
+              "+from autonomous_research.runtime import ResearchTask",
+              "+from quant.state import write_json",
+              "+",
+              "+",
+              "+def task(name, priority=1):",
+              "+    return ResearchTask(name, 'synthetic', priority, 'local control fixture', 'fake', data_fingerprint='v1')",
+              "+",
+              "+",
+              "+def result(t):",
+              "+    return {'ticket_id': t.task_id, 'lesson': 'synthetic control only', 'outcome': 'SYNTHETIC_ONLY'}",
+              "+",
+              "+",
+              "+@pytest.mark.parametrize('reason', ['', None, 'maintenance'])",
+              "+@pytest.mark.parametrize('restart', [False, True])",
+              "+def test_pause_without_explanation_stays_closed_until_explicit_resume(tmp_path, reason, restart):",
+              "+    calls = []",
+              "+    worker = lambda t: (calls.append(t.task_id), result(t))[1]",
+              "+    campaign = ResearchCampaign(tmp_path, workers={'fake': worker})",
+              "+    campaign.enqueue(task('one'))",
+              "+    campaign.pause('maintenance' if reason is None else reason)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4436,
+      "sha": "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b",
+      "parents": [
+        "696e330000eeae1f4fa17efbb63706db83f9a259"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 356,
+      "decision": "CP044 rattache à 4435 le contrôle synthétique de pause, dispatch et settlement; logs historiques 31 failed/6 passed avant, 85 passed après. La première réparation est falsifiée par deux cas supplémentaires. Pause ≠ annulation du travail déjà réservé.",
+      "technical_impact": "CP044 rattache à 4435 le contrôle synthétique de pause, dispatch et settlement; logs historiques 31 failed/6 passed avant, 85 passed après. La première réparation est falsifiée par deux cas supplémentaires. Pause ≠ annulation du travail déjà réservé.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "696e330000eeae1f4fa17efbb63706db83f9a259",
+          "target_ordinal": 4435,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        },
+        {
+          "target_sha": "58ff147aa515a632189fa7e04b460eb586064a4f",
+          "target_ordinal": 4286,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        },
+        {
+          "target_sha": "2fce769a8ad8622b5c82e80d95dba3a58823bcef",
+          "target_ordinal": 4287,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 26,
+        "path_blobs": [
+          [
+            "VERTICAL_CP044_20261021.md",
+            "207dfd7128cb7973b584d70c7370d6862125756e"
+          ],
+          [
+            "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "fed78b81f05ecb74be96a1bc1b1880df629d4670"
+          ],
+          [
+            "VERTICAL_PREWAVE2_FINAL_20261021.md",
+            "4a6af5abd370a5d48ff1d7756ae8941b98f775ea"
+          ],
+          [
+            "VERTICAL_SYSTEM_SURVEY_20261021.md",
+            "8a5686badb7132da136b8ab3017c8fa16018908d"
+          ],
+          [
+            "research/vertical_depth/20261021/CP038_100_INDEX.json",
+            "32022f701f24744e944f10d151b386f92f6ec150"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_MUTATION_RUNNER.txt",
+            "843f94b6132b3cc6d6d3050870d3c54e35198406"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_PROVENANCE.json",
+            "254aa04665dfcb06351c49eb7e90710bdcbfa1ca"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_after.txt",
+            "dc3f837af1e9d9c7bd7a3e45fba2ea12707f663e"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_before.txt",
+            "4a3e1f6a9875327343589e6e5c2f11b83a9f0157"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_intermediate_settlement_falsification.txt",
+            "819bbf5ecfab22913d2304c11a9c9386cc1ec248"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_activity_reopens_pause.txt",
+            "bf35eba73f68b8b25a86c04827e142904d36b890"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_completion_reopens_pause.txt",
+            "0e2725f73cc339f823f25ed499cfdd7a93b00deb"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_failed_worker_reopens_pause.txt",
+            "0833248d49e6089987d20e5c47956bd927661457"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_idle_reopens_pause.txt",
+            "540a6f0e8949333d13812a4a452e417b6e3d9655"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_pause_requires_reason.txt",
+            "f270afd874223f3d6e3f320960105ca385ad4814"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_pause_unsynchronized.txt",
+            "ca9d13c4792fd40077cb6b65142713cae5e6d2bf"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutant_success_settlement_unsynchronized.txt",
+            "0b81a9a6d3606be5c84be18da6b4cd366b1e8700"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_mutation_results.json",
+            "096df5440a9f493879306aa2f0ec092d8ca3168d"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_optimized.txt",
+            "83fa0b4a6a4acbc957f8263814ce72c91ac0beab"
+          ],
+          [
+            "research/vertical_depth/20261021/CP044_runtime_optimized.txt",
+            "740ec1a6c061889bc60fe853d58c239b1b6fc7b8"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_core_receipt.json",
+            "eaaf977d86d932b42251c52bdd75a66d8b24c76d"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_qualification.json",
+            "3e1ec8f3315fb1d82561cfa5b3987402fbf44d6d"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_research_os.txt",
+            "ef42a80ddc9d1888258a7a0fb3311936c0cab398"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_root.txt",
+            "2be3e1bc0267f0ce8ac6104290fb8bb60ed38144"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_static_checks.txt",
+            "3a921ce6b7b58f8e1d7e7f468b4fa084020e567f"
+          ],
+          [
+            "research/vertical_depth/20261021/VERIFY_CURRENT_DEPTH.txt",
+            "0b16739c06e2ad4dc5f4a4484262700d092889ef"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "VERTICAL_CP044_20261021.md",
+            "blob": "207dfd7128cb7973b584d70c7370d6862125756e",
+            "post_blob": "207dfd7128cb7973b584d70c7370d6862125756e",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                30,
+                "3. The first phase-preservation repair passed 34 new cases. Further falsification"
+              ],
+              [
+                "-",
+                54,
+                "- standard: `8 passed, 66 subtests passed in 0.07s`; exit 0; `research/vertical_depth/20261021/CP044_standard.txt`."
+              ],
+              [
+                "-",
+                55,
+                "- optimized: `8 passed, 1 warning, 66 subtests passed in 0.08s`; exit 0; `research/vertical_depth/20261021/CP044_optimized.txt`."
+              ]
+            ],
+            "diff_extracts": [
+              "-# Diagnostic label CP044 — evaluation membrane admission: existing-test runtime replay",
+              "+# Vertical CP044 — Pause survives dispatch, settlement and lost acknowledgement",
+              "-MISSION_CHECKPOINT_ACCEPTED=FALSE",
+              "-EVIDENCE_CLASS=EXISTING_TEST_RUNTIME_REPLAY",
+              "-NEW_ADVERSARIAL_CASES=0",
+              "-PRODUCT_REPAIR=NONE",
+              "-NEW_DEPTH_QUALIFICATION=NONE",
+              "+BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "+HEAD_SHA=696e330000eeae1f4fa17efbb63706db83f9a259",
+              "+MISSION_CHECKPOINT_ACCEPTED=TRUE_SCOPED_EVIDENCE",
+              "+REPLACES_INSUFFICIENT_RUNTIME_REPLAY_LABEL=TRUE",
+              "-Correction following Owner review: this numbered entry is insufficient for the",
+              "-requested vertical-depth checkpoint standard. It reuses existing tests with",
+              "-changed runtime flags/hash seed. It does not demonstrate a new implementation",
+              "-descent, a localized failure search, or a new deep invariant qualification.",
+              "-Keep the logs as supplemental regression evidence; do not count this label as",
+              "-completed substantive vertical work. No defect is required to earn a checkpoint,",
+              "-but a meaningful new falsification investigation is required and absent here.",
+              "+Module: existing autonomous_research.ResearchCampaign.",
+              "+Capability: persistent operator pause/resume around existing local work dispatch,",
+              "+worker completion/failure and configured completed-cycle budget.",
+              "+North Star basis: Research Control Plane leases/permissions/budgets and Control /",
+              "+Clock state must describe acknowledged control truth. OPERATING_MODEL defines",
+              "+PAUSED as intentional suspension. This is synthetic engineering work only.",
+              "+Starting depth: basic named-pause/restart, successful worker, budget exhaustion",
+              "+and interrupted worker tests; no proof for an unexplained pause or concurrent",
+              "+pause publication and settlement. CP042 qualified the lower state writer, not",
+              "+this scheduler's unsynchronized field updates. Old CP044 replay is rejected.",
+              "-BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "-HEAD_SHA=97d2da61e93ac22b47a6d68be99d72efc574ba4a"
+            ]
+          },
+          {
+            "path": "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "blob": "fed78b81f05ecb74be96a1bc1b1880df629d4670",
+            "post_blob": "fed78b81f05ecb74be96a1bc1b1880df629d4670",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                155,
+                "removals, including deeper failure of the first phase-preservation repair. No"
+              ],
+              [
+                "+",
+                157,
+                "55 rejected numeric labels remain. Mission active."
+              ]
+            ],
+            "diff_extracts": [
+              "-to the 43 explicit capability units below the table.",
+              "+to the 44 explicit capability units below the table.",
+              "+| Campaign pause/resume through local dispatch, settlement and publication/ACK recovery | D3 | CP044 |",
+              "+",
+              "+",
+              "+CP044 adds a scoped D3 pause-control unit: 37 new cases, seven detected guard",
+              "+removals, including deeper failure of the first phase-preservation repair. No",
+              "+whole campaign transaction or multi-controller ownership proof. Next CP045;",
+              "+55 rejected numeric labels remain. Mission active."
+            ]
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP044_before.txt",
+            "blob": "4a3e1f6a9875327343589e6e5c2f11b83a9f0157",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1746,
+                "FAILED tests/test_vertical_campaign_pause_depth.py::test_pause_publication_and_worker_settlement_do_not_erase_each_other[success]"
+              ],
+              [
+                1747,
+                "FAILED tests/test_vertical_campaign_pause_depth.py::test_pause_publication_and_worker_settlement_do_not_erase_each_other[before_write]"
+              ],
+              [
+                1748,
+                "FAILED tests/test_vertical_campaign_pause_depth.py::test_pause_publication_and_worker_settlement_do_not_erase_each_other[after_write]"
+              ],
+              [
+                1749,
+                "31 failed, 6 passed in 0.41s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP044_after.txt",
+            "blob": "dc3f837af1e9d9c7bd7a3e45fba2ea12707f663e",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1,
+                "........................................................................ [ 84%]"
+              ],
+              [
+                2,
+                ".............                                                            [100%]"
+              ],
+              [
+                3,
+                "85 passed in 2.65s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4437,
+      "sha": "4868b150c1020b54f1814c9173ed188d98da5b32",
+      "parents": [
+        "61e45e88a4812f489ee14c6c0df0cbe6ab25fd8b"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 357,
+      "decision": "Durées finies non négatives et horloges UTC qualifiées; absence, horloge future/naïve et égalité à expiration rendent la lease stale. Diagnostic conservateur, pas révocation/retry ni liveness de production.",
+      "technical_impact": "Durées finies non négatives et horloges UTC qualifiées; absence, horloge future/naïve et égalité à expiration rendent la lease stale. Diagnostic conservateur, pas révocation/retry ni liveness de production.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 2,
+        "path_blobs": [
+          [
+            "src/autonomous_research/watchdog.py",
+            "f0a6ef6ba2f3436a9a2b07518597f8d949b2bb39"
+          ],
+          [
+            "tests/test_vertical_watchdog_clock_depth.py",
+            "4ae08559f41b76c710cbbec5cf6269ca159e48fc"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "src/autonomous_research/watchdog.py",
+            "blob": "f0a6ef6ba2f3436a9a2b07518597f8d949b2bb39",
+            "post_blob": "f0a6ef6ba2f3436a9a2b07518597f8d949b2bb39",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                11,
+                "def _qualified_duration(value) -> bool:"
+              ],
+              [
+                "+",
+                21,
+                "\"\"\"Unknown, naive or future clocks cannot provide positive liveness proof.\"\"\""
+              ],
+              [
+                "+",
+                48,
+                "raise ValueError(\"heartbeat timeout must be a finite nonnegative number\")"
+              ]
+            ],
+            "diff_extracts": [
+              "+import math",
+              "+def _qualified_duration(value) -> bool:",
+              "+    if type(value) not in (int, float):",
+              "+        return False",
+              "+    try:",
+              "+        return math.isfinite(value) and value >= 0",
+              "+    except OverflowError:",
+              "+        return False",
+              "+",
+              "+",
+              "+def _elapsed_seconds(timestamp, now: datetime) -> float | None:",
+              "+    \"\"\"Unknown, naive or future clocks cannot provide positive liveness proof.\"\"\"",
+              "+    try:",
+              "+        if not isinstance(timestamp, str) or not isinstance(now, datetime):",
+              "+            return None",
+              "+        recorded = datetime.fromisoformat(timestamp)",
+              "+        if recorded.utcoffset() is None or now.utcoffset() is None:",
+              "+            return None",
+              "+        elapsed = (now.astimezone(timezone.utc) - recorded.astimezone(timezone.utc)).total_seconds()",
+              "+        return elapsed if elapsed >= 0 else None",
+              "+    except (TypeError, ValueError, OverflowError):",
+              "+        return None",
+              "+",
+              "+",
+              "-    \"\"\"A running worker is healthy until its lease expires.",
+              "+    \"\"\"A worker is healthy only with a qualified, unexpired start/duration.",
+              "-    A task with no recorded start cannot prove it is alive, so it is treated as",
+              "-    stale. That is the conservative direction: it raises an alert rather than",
+              "-    hiding a genuinely dead worker.",
+              "+    Missing, malformed, future or timezone-ambiguous proof raises an alert rather"
+            ]
+          },
+          {
+            "path": "tests/test_vertical_watchdog_clock_depth.py",
+            "blob": "4ae08559f41b76c710cbbec5cf6269ca159e48fc",
+            "post_blob": "4ae08559f41b76c710cbbec5cf6269ca159e48fc",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                43,
+                "assert is_lease_stale(running(start, 0.25), NOW) is False"
+              ],
+              [
+                "+",
+                18,
+                "return ResearchTask('running', 'synthetic', 1, 'clock proof only', 'fake',"
+              ],
+              [
+                "+",
+                36,
+                "def test_unqualified_lease_duration_cannot_prove_worker_health(lease):"
+              ]
+            ],
+            "diff_extracts": [
+              "+\"\"\"Existing watchdog cannot infer liveness from ambiguous time or duration proof.\"\"\"",
+              "+from dataclasses import asdict",
+              "+from datetime import datetime, timedelta, timezone",
+              "+import json",
+              "+from types import SimpleNamespace",
+              "+from unittest.mock import patch",
+              "+from zoneinfo import ZoneInfo",
+              "+",
+              "+import pytest",
+              "+",
+              "+from autonomous_research.runtime import CampaignState, PersistentQueue, ResearchTask",
+              "+from autonomous_research.watchdog import inspect_health, is_lease_stale",
+              "+",
+              "+NOW = datetime(2026, 10, 24, 12, tzinfo=timezone.utc)",
+              "+",
+              "+",
+              "+def running(start, lease=600):",
+              "+    return ResearchTask('running', 'synthetic', 1, 'clock proof only', 'fake',",
+              "+                        status='RUNNING', started_at=start, lease_seconds=lease)",
+              "+",
+              "+",
+              "+@pytest.mark.parametrize('age,stale', [(599.999999, False), (600, True), (600.000001, True), (0, False), (-0.000001, True)])",
+              "+def test_lease_expiry_has_an_exact_boundary_and_no_future_start(age, stale):",
+              "+    assert is_lease_stale(running((NOW - timedelta(seconds=age)).isoformat()), NOW) is stale",
+              "+",
+              "+",
+              "+@pytest.mark.parametrize('start', [None, '', 'not-a-clock', '2026-10-24',",
+              "+                                   '2026-10-24T11:59:59', 123, {}, [], True,",
+              "+                                   '2026-10-24T11:59:60+00:00'])",
+              "+def test_missing_malformed_or_timezone_ambiguous_start_is_conservatively_stale(start):"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4439,
+      "sha": "b4eeceb1f9637a0ed153da25be1e83d269d945c2",
+      "parents": [
+        "4868b150c1020b54f1814c9173ed188d98da5b32"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 359,
+      "decision": "CP045 rattache à 4437 une qualification historique de watchdog : 43 failed/13 passed avant, 138 passed après, sept mutations de garde détectées selon rapport. Aucun worker réel exécuté.",
+      "technical_impact": "CP045 rattache à 4437 une qualification historique de watchdog : 43 failed/13 passed avant, 138 passed après, sept mutations de garde détectées selon rapport. Aucun worker réel exécuté.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "4868b150c1020b54f1814c9173ed188d98da5b32",
+          "target_ordinal": 4437,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 26,
+        "path_blobs": [
+          [
+            "VERTICAL_CP045_20261021.md",
+            "c72a907e70a6c1b7505f431b2d987c4a50de14ff"
+          ],
+          [
+            "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "45f5356d75c4c8b67afdb9a84a54b4c7d72564d4"
+          ],
+          [
+            "VERTICAL_PREWAVE2_FINAL_20261021.md",
+            "b4885e677101fc2f4bbbcd8ebc33a7928a1603fe"
+          ],
+          [
+            "VERTICAL_SYSTEM_SURVEY_20261021.md",
+            "10195b0883ec569131465aa10eeed0708b7e3d25"
+          ],
+          [
+            "research/vertical_depth/20261021/CP038_100_INDEX.json",
+            "38962303d6d6e0d0f5b01c4f24516d810077e83d"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_MUTATION_RUNNER.txt",
+            "37efe3dd841417a9b7d150a20c44d874ba4d048c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_PROVENANCE.json",
+            "0056e0bfc3d40a5706362800fe2ac923d9185bad"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_after.txt",
+            "18ae78bda7c72b2bbfb391136d4e5c403ed679dd"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_before.txt",
+            "9efaa386fe090776901ba94fe62706efb088891f"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_initial_before.txt",
+            "63618819fd0427e2255cbfb982df51af18b10077"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_duration_admission.txt",
+            "ede413b5b50707ed6161c27cf09523dc8026470c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_future_clock_admission.txt",
+            "4f34dd969be43a4c326bca3a3109aa44e52780c2"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_heartbeat_expiry_equality.txt",
+            "25c7db9f1a44968916e41b4cfa92e41cda1f99d8"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_lease_expiry_equality.txt",
+            "bce0dea7f478cc4e5bf2ec8d61b0f230da75dbdf"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_malformed_clock_recovery.txt",
+            "781013a3122abe473595f9db0b8d0758b096f6a2"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_timeout_configuration_admission.txt",
+            "2d5dc553d01a36e580c0a7aba3a293965dd34164"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutant_timezone_admission.txt",
+            "4624a1e93f2503ec68117f373ca83c3348eebb7c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_mutation_results.json",
+            "19e13603d86ec97c264a58c729648ca6a0770bb3"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_optimized.txt",
+            "c3c4fe8821e3c3200267845077a74e0bb14f4631"
+          ],
+          [
+            "research/vertical_depth/20261021/CP045_runtime_optimized.txt",
+            "2f8784fc05931fc44640dfec619c674a1809378b"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_core_receipt.json",
+            "5b9d1ad92e210cb5aa12f023415be1ea6a2d421f"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_qualification.json",
+            "dc93b1eb76a5c4acc2443cd2ee4b6fc6e3d28565"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_research_os.txt",
+            "20df7276e3962343e28b8b73b0da28c4d47f01cb"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_root.txt",
+            "c42d5db41423be9d16ccb5caad9989ec72b9fbd0"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_static_checks.txt",
+            "8a0989939325e8b73f3abaf0e41e296a45592657"
+          ],
+          [
+            "research/vertical_depth/20261021/VERIFY_CURRENT_DEPTH.txt",
+            "514fe461af93d58e833c8e0366db5e589ffbf384"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "VERTICAL_CP045_20261021.md",
+            "blob": "c72a907e70a6c1b7505f431b2d987c4a50de14ff",
+            "post_blob": "c72a907e70a6c1b7505f431b2d987c4a50de14ff",
+            "side": "after",
+            "extracts": [
+              [
+                "-",
+                50,
+                "- standard: `4 passed, 55 subtests passed in 0.04s`; exit 0; `research/vertical_depth/20261021/CP045_standard.txt`."
+              ],
+              [
+                "-",
+                51,
+                "- optimized: `4 passed, 1 warning, 55 subtests passed in 0.04s`; exit 0; `research/vertical_depth/20261021/CP045_optimized.txt`."
+              ],
+              [
+                "+",
+                66,
+                "Focused after: **138 passed**, combining the new tests with original runtime and"
+              ]
+            ],
+            "diff_extracts": [
+              "-# Diagnostic label CP045 — scientific claim admission: existing-test runtime replay",
+              "+# Vertical CP045 — Watchdog liveness requires qualified time proof",
+              "-MISSION_CHECKPOINT_ACCEPTED=FALSE",
+              "-EVIDENCE_CLASS=EXISTING_TEST_RUNTIME_REPLAY",
+              "-NEW_ADVERSARIAL_CASES=0",
+              "-PRODUCT_REPAIR=NONE",
+              "-NEW_DEPTH_QUALIFICATION=NONE",
+              "+BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "+HEAD_SHA=4868b150c1020b54f1814c9173ed188d98da5b32",
+              "+MISSION_CHECKPOINT_ACCEPTED=TRUE_SCOPED_EVIDENCE",
+              "+REPLACES_INSUFFICIENT_RUNTIME_REPLAY_LABEL=TRUE",
+              "-Correction following Owner review: this numbered entry is insufficient for the",
+              "-requested vertical-depth checkpoint standard. It reuses existing tests with",
+              "-changed runtime flags/hash seed. It does not demonstrate a new implementation",
+              "-descent, a localized failure search, or a new deep invariant qualification.",
+              "-Keep the logs as supplemental regression evidence; do not count this label as",
+              "-completed substantive vertical work. No defect is required to earn a checkpoint,",
+              "-but a meaningful new falsification investigation is required and absent here.",
+              "+Module: autonomous_research.watchdog, already present on immutable base.",
+              "+Capability: read-only stale lease / missing heartbeat detection, preserving other",
+              "+existing health alerts. North Star Research Control Plane leases and Control /",
+              "+Clock liveness/fault state; no future E Runtime service is added.",
+              "+Starting depth: D1 broad fault-class test; no malformed clock, finite duration,",
+              "+UTC-equivalence, exact expiry or healthy-neighbor controls.",
+              "+## Concrete failures and root causes",
+              "-BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "-HEAD_SHA=97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+              "-TESTED_STANDARD_AND_OPTIMIZED_SHA=97d2da61e93ac22b47a6d68be99d72efc574ba4a",
+              "-CONTINUATION_DATE=2026-10-23",
+              "-"
+            ]
+          },
+          {
+            "path": "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "blob": "45f5356d75c4c8b67afdb9a84a54b4c7d72564d4",
+            "post_blob": "45f5356d75c4c8b67afdb9a84a54b4c7d72564d4",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                162,
+                "failed/13 passed, focused 138 passed, seven guard removals detected. Three"
+              ],
+              [
+                "+",
+                164,
+                "Next CP046; 54 numeric labels remain rejected. Mission active."
+              ]
+            ],
+            "diff_extracts": [
+              "-to the 44 explicit capability units below the table.",
+              "+to the 45 explicit capability units below the table.",
+              "+| Watchdog qualified time/duration proof and isolated liveness alerts | D2 | CP045 |",
+              "+",
+              "+",
+              "+CP045 adds 56 cases for existing watchdog clock/duration liveness. Before 43",
+              "+failed/13 passed, focused 138 passed, seven guard removals detected. Three",
+              "+grouped repairs; one scoped D2 unit. No runtime lease service or D3 claim.",
+              "+Next CP046; 54 numeric labels remain rejected. Mission active."
+            ]
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP045_before.txt",
+            "blob": "9efaa386fe090776901ba94fe62706efb088891f",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1160,
+                "FAILED tests/test_vertical_watchdog_clock_depth.py::test_invalid_timeout_configuration_is_explicit_not_a_healthy_inspection[None]"
+              ],
+              [
+                1161,
+                "FAILED tests/test_vertical_watchdog_clock_depth.py::test_one_malformed_running_task_does_not_suppress_other_worker_alerts"
+              ],
+              [
+                1162,
+                "FAILED tests/test_vertical_watchdog_clock_depth.py::test_zero_timeout_explicitly_expires_current_heartbeat"
+              ],
+              [
+                1163,
+                "43 failed, 13 passed in 0.48s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP045_after.txt",
+            "blob": "18ae78bda7c72b2bbfb391136d4e5c403ed679dd",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1,
+                "........................................................................ [ 52%]"
+              ],
+              [
+                2,
+                "..................................................................       [100%]"
+              ],
+              [
+                3,
+                "138 passed in 2.48s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4440,
+      "sha": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+      "parents": [
+        "b4eeceb1f9637a0ed153da25be1e83d269d945c2"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 360,
+      "decision": "Remplace le chargement permissif de la queue par lecture stricte sans champs dupliqués, nombres non finis, snapshot détaché et fencing/recovery; le traitement du null et champs racine inconnus reste à corriger en 4441.",
+      "technical_impact": "Remplace le chargement permissif de la queue par lecture stricte sans champs dupliqués, nombres non finis, snapshot détaché et fencing/recovery; le traitement du null et champs racine inconnus reste à corriger en 4441.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 2,
+        "path_blobs": [
+          [
+            "src/autonomous_research/runtime.py",
+            "52e7304f5040ed86917e7ead64d5195ac71aba1e"
+          ],
+          [
+            "tests/test_vertical_queue_document_depth.py",
+            "4a02c5974a3e1bcb72403c7b84b6c9067c80cdde"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "src/autonomous_research/runtime.py",
+            "blob": "52e7304f5040ed86917e7ead64d5195ac71aba1e",
+            "post_blob": "52e7304f5040ed86917e7ead64d5195ac71aba1e",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                221,
+                "raise ValueError(\"queue tasks must be a list\")"
+              ],
+              [
+                "+",
+                196,
+                "def _unique_fields(pairs):"
+              ],
+              [
+                "+",
+                200,
+                "raise ValueError(\"duplicate queue field: \" + name)"
+              ]
+            ],
+            "diff_extracts": [
+              "-from quant.state import read_json, write_json as _write_json",
+              "+from quant.state import write_json as _write_json",
+              "-        self.tasks: dict[str, ResearchTask] = {}",
+              "-        observed = read_json(path)",
+              "-        self._persisted = deepcopy(observed)",
+              "-        if path.exists():",
+              "+        self._install_document(self._read_document())",
+              "+",
+              "+    @staticmethod",
+              "+    def _unique_fields(pairs):",
+              "+        document = {}",
+              "+        for name, value in pairs:",
+              "+            if name in document:",
+              "+                raise ValueError(\"duplicate queue field: \" + name)",
+              "+            document[name] = value",
+              "+        return document",
+              "+",
+              "+    def _read_document(self) -> dict[str, Any] | None:",
+              "+        try:",
+              "+            document = json.loads(self.path.read_text(encoding=\"utf-8\"), object_pairs_hook=self._unique_fields)",
+              "+        except FileNotFoundError:",
+              "+            return None",
+              "+        json.dumps(document, allow_nan=False)",
+              "+        return document",
+              "+",
+              "+    def _install_document(self, observed: dict[str, Any] | None) -> None:",
+              "+        # Prepare the entire recovered snapshot before replacing live fields.",
+              "+        restored: dict[str, ResearchTask] = {}",
+              "+        if observed is not None:",
+              "-            payload = observed"
+            ]
+          },
+          {
+            "path": "tests/test_vertical_queue_document_depth.py",
+            "blob": "4a02c5974a3e1bcb72403c7b84b6c9067c80cdde",
+            "post_blob": "4a02c5974a3e1bcb72403c7b84b6c9067c80cdde",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                15,
+                "return ResearchTask(name, 'synthetic', 1, 'durable proof only', 'fake', attempts=0,"
+              ],
+              [
+                "+",
+                38,
+                "def test_typed_only_external_change_fences_stale_writer_and_retries_from_readback(tmp_path, field, operation):"
+              ],
+              [
+                "+",
+                55,
+                "assert 'next' not in queue.tasks"
+              ]
+            ],
+            "diff_extracts": [
+              "+\"\"\"Typed queue CAS and ambiguous/corrupt durable input cannot erase observed truth.\"\"\"",
+              "+from copy import deepcopy",
+              "+from dataclasses import asdict",
+              "+import json",
+              "+from unittest.mock import patch",
+              "+",
+              "+import pytest",
+              "+",
+              "+from autonomous_research import runtime",
+              "+from autonomous_research.runtime import PersistentQueue, QueueConflict, ResearchTask",
+              "+from quant.state import write_json",
+              "+",
+              "+",
+              "+def task(name='original'):",
+              "+    return ResearchTask(name, 'synthetic', 1, 'durable proof only', 'fake', attempts=0,",
+              "+                        lease_seconds=600, metadata={'identity': {'sequence': 0}}, data_fingerprint='v1')",
+              "+",
+              "+",
+              "+def setup_queue(tmp_path):",
+              "+    queue = PersistentQueue(tmp_path / 'queue.json')",
+              "+    queue.add(task())",
+              "+    return queue",
+              "+",
+              "+",
+              "+def typed_change(document, field):",
+              "+    if field == 'priority':",
+              "+        document['tasks'][0]['priority'] = True",
+              "+    elif field == 'attempts':",
+              "+        document['tasks'][0]['attempts'] = False",
+              "+    elif field == 'lease':"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4441,
+      "sha": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+      "parents": [
+        "2b02e5245f9e4be8c272affe257a4cabe9571f6b"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 361,
+      "decision": "Distingue fichier absent et racine JSON invalide : objet strict version/tasks; null et champ inconnu refusés sans réécriture du fichier. Correction de la réparation 4440.",
+      "technical_impact": "Distingue fichier absent et racine JSON invalide : objet strict version/tasks; null et champ inconnu refusés sans réécriture du fichier. Correction de la réparation 4440.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+          "target_ordinal": 4440,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 2,
+        "path_blobs": [
+          [
+            "src/autonomous_research/runtime.py",
+            "c70adc7289e6601ed0fa554aa261ba4b5388b9c9"
+          ],
+          [
+            "tests/test_vertical_queue_document_depth.py",
+            "001dd28e2f686136faf42749c857c3ad5d626d56"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "src/autonomous_research/runtime.py",
+            "blob": "c70adc7289e6601ed0fa554aa261ba4b5388b9c9",
+            "post_blob": "c70adc7289e6601ed0fa554aa261ba4b5388b9c9",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                210,
+                "raise ValueError(\"queue state must be an object\")"
+              ],
+              [
+                "+",
+                221,
+                "raise ValueError(\"unknown or missing queue state fields\")"
+              ]
+            ],
+            "diff_extracts": [
+              "+        if not isinstance(document, dict):",
+              "+            raise ValueError(\"queue state must be an object\")",
+              "+            if set(observed) != {\"version\", \"tasks\"}:",
+              "+                raise ValueError(\"unknown or missing queue state fields\")"
+            ]
+          },
+          {
+            "path": "tests/test_vertical_queue_document_depth.py",
+            "blob": "001dd28e2f686136faf42749c857c3ad5d626d56",
+            "post_blob": "001dd28e2f686136faf42749c857c3ad5d626d56",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                184,
+                "def test_existing_null_or_unknown_root_is_not_a_missing_or_rewritable_queue(tmp_path, kind):"
+              ],
+              [
+                "+",
+                190,
+                "assert queue.path.read_bytes() == before"
+              ]
+            ],
+            "diff_extracts": [
+              "+    if kind == 'null_root':",
+              "+        return 'null'",
+              "+    if kind == 'unknown_root_field':",
+              "+        document = deepcopy(document)",
+              "+        document['future_receipt'] = {'source': 'unrecognized extension'}",
+              "+        return json.dumps(document)",
+              "-                                  'invalid_tasks_shape', 'truncated'])",
+              "+                                  'invalid_tasks_shape', 'truncated', 'null_root', 'unknown_root_field'])",
+              "+",
+              "+",
+              "+@pytest.mark.parametrize('kind', ['null_root', 'unknown_root_field'])",
+              "+def test_existing_null_or_unknown_root_is_not_a_missing_or_rewritable_queue(tmp_path, kind):",
+              "+    queue = setup_queue(tmp_path)",
+              "+    queue.path.write_text(corrupt_document(json.loads(queue.path.read_text()), kind))",
+              "+    before = queue.path.read_bytes()",
+              "+    with pytest.raises(ValueError):",
+              "+        PersistentQueue(queue.path)",
+              "+    assert queue.path.read_bytes() == before"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4442,
+      "sha": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+      "parents": [
+        "e98a1b22f98935302c26a749fdb84638ffbeac41"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 362,
+      "decision": "CP046 rapporte 45 failed/4 passed avant et 159 passed après 4441; six adversaires null/root ont falsifié la première réparation. STOP demandé par Owner après ce checkpoint, pas d'extension de la preuve à un runtime de production.",
+      "technical_impact": "CP046 rapporte 45 failed/4 passed avant et 159 passed après 4441; six adversaires null/root ont falsifié la première réparation. STOP demandé par Owner après ce checkpoint, pas d'extension de la preuve à un runtime de production.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "2b02e5245f9e4be8c272affe257a4cabe9571f6b",
+          "target_ordinal": 4440,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        },
+        {
+          "target_sha": "e98a1b22f98935302c26a749fdb84638ffbeac41",
+          "target_ordinal": 4441,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 30,
+        "path_blobs": [
+          [
+            "VERTICAL_CP046_20261021.md",
+            "1945cfdb655f92950a94cfb6cab50222b2477e0d"
+          ],
+          [
+            "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "0a80d33dab9f44a65857a123a039697948496926"
+          ],
+          [
+            "VERTICAL_PREWAVE2_FINAL_20261021.md",
+            "853c49219c856b7d16060838522b99105b0c746c"
+          ],
+          [
+            "VERTICAL_SYSTEM_SURVEY_20261021.md",
+            "3d68344738cbbeb67e0ee7a586e34f4519c28331"
+          ],
+          [
+            "research/vertical_depth/20261021/CP038_100_INDEX.json",
+            "4b6e96c6153951c71d169b4aa758dab6df68c24a"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_MUTATION_RUNNER.txt",
+            "898a5b77ac84b87fc241ff5721ece69aef29eb73"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_PROVENANCE.json",
+            "e5a8040af8fd0a96a86693fc68f5b652658358e6"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_after.txt",
+            "a26c5966f1a86d52c4497b3f417c8bb4699055a5"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_before.txt",
+            "893b9edf65a3e30318d0159206ab9824dbab1a9c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_first_repair_focused.txt",
+            "4a3b4c00a7b2fc9d8e226590d1e9a881324dbe1c"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_initial_before.txt",
+            "ebad93436010398bf640ce5384b83f66d89335f2"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_intermediate_deeper_falsification.txt",
+            "a7e120af36b2430b521805bc127e962c7166edd5"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_duplicate_field_admission.txt",
+            "66163e623564ad608da38d1df26e42e40ff32d9e"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_durable_readback.txt",
+            "d0fafc7c1a007864a00bf474dbb89fadb369839b"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_existing_null_document_admission.txt",
+            "b9e819f0c3d8b47cfa684c9e4f71994a19b0d4f6"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_finite_document_admission.txt",
+            "a9ad8ae6dbd26e2339a2fdc2257746c5ac512045"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_trusted_recovery.txt",
+            "ae17334f5d3edde836ef7304633dd56bda69fe45"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_typed_stale_fence.txt",
+            "b92b55dd89c6ab6ee848253d209d39c4115967a2"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutant_unknown_root_admission.txt",
+            "3f962bbc418d38d7ed1dfedb489bbe07ad97efc1"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_mutation_results.json",
+            "8c2aaa4f3eeec123cfe205a04fc3fccb79d1b487"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_optimized.txt",
+            "1ce39f319b6899b9ca934c06802173488b991a01"
+          ],
+          [
+            "research/vertical_depth/20261021/CP046_runtime_optimized.txt",
+            "679e3e83f03d6e924c08e1f2a1ff1b7697a42a60"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_core_receipt.json",
+            "a92de3ed745aed5fa2957c26f4f89ec954c1c679"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_live_lab_js.txt",
+            "7a6dc01c1b227cb7f47213a76cd5b5da30131b50"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_platform.txt",
+            "315e7a332a8ef17d14460af2f362147e3a8632a6"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_qualification.json",
+            "4a6947b3ad1b81b3a3e20c942007bd1a81fe8ede"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_research_os.txt",
+            "1bc5ada1b9717c9c020840c03cc18b334eede866"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_root.txt",
+            "7cb3c81787eb923904a9a82494c4bb37c616e965"
+          ],
+          [
+            "research/vertical_depth/20261021/FINAL_static_checks.txt",
+            "78dbf24777b6eb025f4100f4e68e68ad74483cb1"
+          ],
+          [
+            "research/vertical_depth/20261021/VERIFY_CURRENT_DEPTH.txt",
+            "9669b9d9346c8925e05d0e7b09fccb0c2c228591"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "VERTICAL_CP046_20261021.md",
+            "blob": "1945cfdb655f92950a94cfb6cab50222b2477e0d",
+            "post_blob": "1945cfdb655f92950a94cfb6cab50222b2477e0d",
+            "side": "after",
+            "extracts": [
+              [
+                "-",
+                54,
+                "- standard: `8 passed, 7 subtests passed in 0.20s`; exit 0; `research/vertical_depth/20261021/CP046_standard.txt`."
+              ],
+              [
+                "-",
+                55,
+                "- optimized: `8 passed, 1 warning, 7 subtests passed in 0.11s`; exit 0; `research/vertical_depth/20261021/CP046_optimized.txt`."
+              ],
+              [
+                "+",
+                38,
+                "Initial 43-case fixture: **40 failed / 3 passed**. The first repair passed those"
+              ]
+            ],
+            "diff_extracts": [
+              "-# Diagnostic label CP046 — readiness provenance admission: existing-test runtime replay",
+              "+# Vertical CP046 — Typed queue fencing and trustworthy recovery from invalid documents",
+              "-MISSION_CHECKPOINT_ACCEPTED=FALSE",
+              "-EVIDENCE_CLASS=EXISTING_TEST_RUNTIME_REPLAY",
+              "-NEW_ADVERSARIAL_CASES=0",
+              "-PRODUCT_REPAIR=NONE",
+              "-NEW_DEPTH_QUALIFICATION=NONE",
+              "+BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c",
+              "+HEAD_SHA=e98a1b22f98935302c26a749fdb84638ffbeac41",
+              "+MISSION_CHECKPOINT_ACCEPTED=TRUE_SCOPED_EVIDENCE",
+              "+REPLACES_INSUFFICIENT_RUNTIME_REPLAY_LABEL=TRUE",
+              "+OWNER_REQUESTED_STOP_AFTER_THIS_CHECKPOINT=TRUE",
+              "-Correction following Owner review: this numbered entry is insufficient for the",
+              "-requested vertical-depth checkpoint standard. It reuses existing tests with",
+              "-changed runtime flags/hash seed. It does not demonstrate a new implementation",
+              "-descent, a localized failure search, or a new deep invariant qualification.",
+              "-Keep the logs as supplemental regression evidence; do not count this label as",
+              "-completed substantive vertical work. No defect is required to earn a checkpoint,",
+              "-but a meaningful new falsification investigation is required and absent here.",
+              "+Module: existing autonomous_research.runtime.PersistentQueue.",
+              "+Capabilities: observed-document conflict fencing, v1 JSON admission, rollback,",
+              "+publication readback and idempotent add/retry. North Star Research Control Plane",
+              "+queue/priorities/leases and persistent Clock/recovery truth. No future E Runtime,",
+              "+distributed ownership or cross-module queue/state transaction is implemented.",
+              "+Starting depth: CP007 D2 admission and CP015 D3 cooperative writer/recovery tests.",
+              "+Those proofs did not distinguish typed-equal JSON changes, reject duplicate or",
+              "+nonfinite JSON at initial load, or preserve a trusted snapshot after corrupt",
+              "+external state. This checkpoint extends those same two units; it adds no unit",
+              "+merely because a new checkpoint number exists. The old CP046 replay is rejected.",
+              "-BASE_SHA=01c2e520fa4116645870f96acf6770ea83f1881c"
+            ]
+          },
+          {
+            "path": "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "blob": "0a80d33dab9f44a65857a123a039697948496926",
+            "post_blob": "0a80d33dab9f44a65857a123a039697948496926",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                167,
+                "CP046 adds 49 queue document/fencing/recovery cases. Final before 45 failed/4"
+              ],
+              [
+                "+",
+                168,
+                "passed; focused 159 passed; seven guard removals detected. The first repair was"
+              ],
+              [
+                "+",
+                172,
+                "Next CP047; 53 numeric labels remain rejected. Mission active."
+              ]
+            ],
+            "diff_extracts": [
+              "+",
+              "+",
+              "+CP046 adds 49 queue document/fencing/recovery cases. Final before 45 failed/4",
+              "+passed; focused 159 passed; seven guard removals detected. The first repair was",
+              "+falsified by six deeper null/root-extension cases. Three grouped repairs extend",
+              "+existing D2 admission and D3 queue publication/retry units without inflating unit",
+              "+counts. This is the final checkpoint under the Owner's stop instruction.",
+              "+Next CP047; 53 numeric labels remain rejected. Mission active.",
+              "+",
+              "+",
+              "+Owner-requested stop after qualified CP046. No substantive CP047 work is opened.",
+              "+Phase A is incomplete; prior continuation routing is historical."
+            ]
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP046_before.txt",
+            "blob": "893b9edf65a3e30318d0159206ab9824dbab1a9c",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1179,
+                "FAILED tests/test_vertical_queue_document_depth.py::test_invalid_durable_recovery_restores_last_trusted_snapshot_without_repairing_disk[add-null_root]"
+              ],
+              [
+                1180,
+                "FAILED tests/test_vertical_queue_document_depth.py::test_invalid_durable_recovery_restores_last_trusted_snapshot_without_repairing_disk[add-unknown_root_field]"
+              ],
+              [
+                1181,
+                "FAILED tests/test_vertical_queue_document_depth.py::test_existing_null_or_unknown_root_is_not_a_missing_or_rewritable_queue[unknown_root_field]"
+              ],
+              [
+                1182,
+                "45 failed, 4 passed in 0.36s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          },
+          {
+            "path": "research/vertical_depth/20261021/CP046_after.txt",
+            "blob": "a26c5966f1a86d52c4497b3f417c8bb4699055a5",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1,
+                "........................................................................ [ 45%]"
+              ],
+              [
+                2,
+                "........................................................................ [ 90%]"
+              ],
+              [
+                3,
+                "...............                                                          [100%]"
+              ],
+              [
+                4,
+                "159 passed in 3.84s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4444,
+      "sha": "5d628db2949144ca6abf94327de3146f3983ecea",
+      "parents": [
+        "4d806279d23b9ce43d79e3f0f2a8a325a9d92363"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 364,
+      "decision": "Consolide l'arrêt CP046 et la couverture par capacité sans assimiler profondeur locale à module entier; sélection/claim local non atomique, reboot production non prouvé. Synthèse documentaire des mêmes preuves, pas nouveau test.",
+      "technical_impact": "Consolide l'arrêt CP046 et la couverture par capacité sans assimiler profondeur locale à module entier; sélection/claim local non atomique, reboot production non prouvé. Synthèse documentaire des mêmes preuves, pas nouveau test.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "4d806279d23b9ce43d79e3f0f2a8a325a9d92363",
+          "target_ordinal": 4442,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 3,
+        "path_blobs": [
+          [
+            "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "1cda8163928b6bdeca4b89f514bd78b6f71561b9"
+          ],
+          [
+            "VERTICAL_PREWAVE2_FINAL_20261021.md",
+            "feb74f43c099b5118ec192bbf0e17a82f6ea26d8"
+          ],
+          [
+            "VERTICAL_SYSTEM_SURVEY_20261021.md",
+            "efc06af4a059bb659ecf52c3065f1fba57bc2fcb"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "VERTICAL_MODULE_COVERAGE_20261021.md",
+            "blob": "1cda8163928b6bdeca4b89f514bd78b6f71561b9",
+            "post_blob": "1cda8163928b6bdeca4b89f514bd78b6f71561b9",
+            "side": "after",
+            "extracts": [
+              [
+                "-",
+                17,
+                "| Control/clock | local runtime, GitHubStateStore, native worker; oracle_worker/scheduler and V2 worker tests | CP007/CP015 local clocks, stale/termin"
+              ],
+              [
+                "+",
+                17,
+                "| Control/clock | local runtime, GitHubStateStore, native worker; oracle_worker/scheduler and V2 worker tests | CP007/CP015 local clocks, stale/termin"
+              ],
+              [
+                "-",
+                162,
+                "failed/13 passed, focused 138 passed, seven guard removals detected. Three"
+              ]
+            ],
+            "diff_extracts": [
+              "-| Control/clock | local runtime, GitHubStateStore, native worker; oracle_worker/scheduler and V2 worker tests | CP007/CP015 local clocks, stale/terminal fencing and shared-instance publication recovery. CP030 refuses Git paths ignored by the index. Existing real local-Git lease races, expiry, owner rewind, lost ACK and restart tests pass. Local selection/claim is not atomic. No production reboot proof. |",
+              "+| Control/clock | local runtime, GitHubStateStore, native worker; oracle_worker/scheduler and V2 worker tests | CP007/CP015 local clocks, stale/terminal fencing and shared-instance publication recovery. CP042 adds state CAS/recovery; CP044 preserves pause through settlement; CP045 qualifies watchdog clocks; CP046 qualifies typed queue CAS/strict reads. CP030 refuses Git paths ignored by the index. Existing real local-Git lease races, expiry, owner rewind, lost ACK and restart tests pass. Local selection/claim is not atomic. No production reboot proof. |",
+              "-| Local queue clock/schema/identity admission | D2 | CP007 |",
+              "-| Local queue durable publication/retry and stale writer fencing | D3 | CP007/CP015 |",
+              "+| Local queue clock/strict durable schema/identity admission | D2 | CP007/CP046 |",
+              "+| Local queue typed publication/retry, trusted recovery and stale writer fencing | D3 | CP007/CP015/CP046 |",
+              "-CP038–CP100 add 63 numbered entries (62 insufficient-depth runtime diagnostics and CP061): each runs an existing",
+              "-structured adversarial suite normally and under Python -OO with another hash",
+              "-seed. The 714 per-mode existing tests overlap the full regression. Only CP061",
+              "-adds a repaired scoped capability unit and six new cases; the other 62 audits do",
+              "-not inflate capability/defect counts. See CP038_100_INDEX.json for the exact",
+              "-source revisions and invocations. Owner stopping boundary: CP100; no CP101 opened.",
+              "+## Current checkpoint disposition",
+              "+The old paired runtime replays in CP038_100_INDEX.json are supplemental regression",
+              "+only. After the Owner's correction, CP038–CP046 have been rebuilt with 339 new",
+              "+implementation-specific adversarial cases. They replace nine rejected labels;",
+              "+CP061 was already separately repair-bearing. There are 47 accepted scoped entries",
+              "+and 53 rejected labels. Reused runtime variants add no capability/depth units.",
+              "-## Correction after Owner review",
+              "-",
+              "-CP038–CP060 and CP062–CP100 are insufficient-depth runtime replay diagnostics.",
+              "-Their D2-requalification wording is withdrawn; they do not count as 62 completed",
+              "-vertical checkpoints. Reusing existing suites with -OO/hash-seed changes does not",
+              "-establish the required new internal descent/invariant falsification. CP061 is the",
+              "-one repair-bearing checkpoint in this continuation. The 39 scoped-unit table is",
+              "-unchanged; no diagnostic label contributes to it. Numeric CP100 was reached,",
+              "-but substantive CP100 depth completion was not established. Work remains stopped;",
+              "-no CP101 is opened. See VERTICAL_DEPTH_CLAIM_CORRECTION_20261023.md.",
+              "-",
+              "-"
+            ]
+          },
+          {
+            "path": "VERTICAL_PREWAVE2_FINAL_20261021.md",
+            "blob": "feb74f43c099b5118ec192bbf0e17a82f6ea26d8",
+            "post_blob": "feb74f43c099b5118ec192bbf0e17a82f6ea26d8",
+            "side": "after",
+            "extracts": [
+              [
+                "-",
+                40,
+                "input-snapshot repairs. Before failures are CP038 64/73, CP040 6/10, CP041 11/16;"
+              ],
+              [
+                "-",
+                329,
+                "facts; the first tuple repair then failed 14 deeper container adversaries and was"
+              ],
+              [
+                "-",
+                330,
+                "refined before qualification. Final before: 34 failed/13 passed; focused after:"
+              ]
+            ],
+            "diff_extracts": [
+              "-**Subsequent rebuilding after Owner clarification:** “until CP100” meant sustained",
+              "-substantive work, not a filename quota. The mission is active; the numbered labels",
+              "-are not a stopping/completion criterion. CP038–CP041 now replace their old replay",
+              "-entries with implementation-specific evidence: 116 newly added cases, actual",
+              "-process-death/restart tests, three grouped frozen-plan weaknesses and two shared",
+              "-input-snapshot repairs. Before failures are CP038 64/73, CP040 6/10, CP041 11/16;",
+              "-CP039's 17 new process cases reproduce no defect. Fifteen deliberate guard removals",
+              "-are detected by the new fixtures. Focused counts overlap the full regression.",
+              "-",
+              "-There are now 42 substantive scoped checkpoint entries (CP001–CP041 plus the",
+              "-previous out-of-sequence CP061); 41 contain repair items and CP039 has no reproduced",
+              "-defect. These are bounded claims, not independent whole-module qualifications.",
+              "-The remaining CP042–CP060 and CP062–CP100 (58 labels) remain rejected as depth",
+              "-checkpoints. Earlier correction paragraphs below describe the prior delivery;",
+              "-they do not retroactively validate the discarded replay work. Next work must",
+              "-continue implementation-specific descent rather than fill these filenames.",
+              "+**Current disposition after rebuilding and the Owner's stop instruction:**",
+              "+CP038–CP046 replace their rejected replay labels with implementation-specific",
+              "+falsification and 339 new cases. CP039 supplies actual process-death/restart proof",
+              "+without a reproduced product defect. The other rebuilt checkpoints contain",
+              "+localized repairs, before failures, focused requalification and sensitivity checks.",
+              "+There are 47 substantive checkpoint entries (CP001–CP046 plus the previously",
+              "+qualified, out-of-sequence CP061); 46 contain repair items. CP047–CP060 and",
+              "+CP062–CP100 remain 53 rejected diagnostic labels. The Owner requested completion",
+              "+and stop at CP046. No substantive CP047 work is opened; Phase A is incomplete.",
+              "-Latest substantive continuation: CP042 adds 34 new cases and repairs three grouped",
+              "-CampaignState weaknesses: stale saves could undo pause/stop/completion, failed",
+              "-publication lacked coherent object recovery, and reads accepted ambiguous/nonfinite",
+              "-JSON. New unit D3 is bounded to local observed-body publication/recovery and real",
+              "-process restart. Seven guard-removal mutants are detected. Totals now describe"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4445,
+      "sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+      "parents": [
+        "ebc72b9fd14f91420c37e0b7607f9bfb584a289a"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 365,
+      "decision": "GIGA Q construit réparation des handoffs vérité, mémoire, outcome, queue et qualification exact-head sur branche dédiée; workflows et logs de falsification archivés, mais qualification globale/production non inférée. Corpus CP043 référencé explicitement.",
+      "technical_impact": "GIGA Q construit réparation des handoffs vérité, mémoire, outcome, queue et qualification exact-head sur branche dédiée; workflows et logs de falsification archivés, mais qualification globale/production non inférée. Corpus CP043 référencé explicitement.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+          "target_ordinal": 4293,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 52,
+        "path_blobs": [
+          [
+            ".github/workflows/giga-q-final-qualification.yml",
+            "cc063c71b538f93a1466eafeac601f748bc0fc0b"
+          ],
+          [
+            ".github/workflows/sec-p0-pre-t0-gate.yml",
+            "8e88db050b2732440a452772815e6a3efaeac5db"
+          ],
+          [
+            ".github/workflows/wave2-c2-mega-e-qualification.yml",
+            "cf430deebe7182cf938080154dec19d2521669f5"
+          ],
+          [
+            "POST_WAVE2_FINAL_CAPABILITY_MATRIX.md",
+            "a4e2828dcd14388b5dfe74393271854c4e84a6ca"
+          ],
+          [
+            "POST_WAVE2_FINAL_DEPTH_MATRIX.md",
+            "25331f62caeda3f4b7cc863ab9660a0ad8d17858"
+          ],
+          [
+            "POST_WAVE2_FINAL_LONGITUDINAL_MATRIX.md",
+            "3863dc9fc09e9d68423eaf772fba23c476d83dc3"
+          ],
+          [
+            "POST_WAVE2_FINAL_QUALIFICATION_MANIFEST.md",
+            "84df1e3f32647f093ff5cc70e3d0d04ca1d5c044"
+          ],
+          [
+            "POST_WAVE2_FINAL_REPAIR_MANIFEST.md",
+            "49beb82b98c61b0552b5f8dc8c852e6b86a3258d"
+          ],
+          [
+            "POST_WAVE2_FINAL_SECOND_TRUTH_AUDIT.md",
+            "1f76601be1fc9ee4b702b8235f2c3b79b8776120"
+          ],
+          [
+            "STATE.md",
+            "ee34c8f1d9f4cc92718b1e704a8c07bb6bac5fe7"
+          ],
+          [
+            "deploy/oracle_live_projection.py",
+            "2bb0c500c219a14eac5c10efaa0249c2a48566b7"
+          ],
+          [
+            "governance/giga_q/evidence/auxiliary-red.log.gz",
+            "a690c91c50f059395c9d81125bc28e142df63825"
+          ],
+          [
+            "governance/giga_q/evidence/baseline-historical-cases.json",
+            "a7efef8eda5370d9290f50cd4e0a08da90b0620e"
+          ],
+          [
+            "governance/giga_q/evidence/core-memory-red.log.gz",
+            "35868ea76ae97c424042fc6a48901ffea687ec3a"
+          ],
+          [
+            "governance/giga_q/evidence/failed-state-red.log.gz",
+            "5a1162bcfb26f03f688beaa1a835b35b106b5703"
+          ],
+          [
+            "governance/giga_q/evidence/frozen-economic-focused.log.gz",
+            "57a49a913619b20ce9508138b556d2d56b770760"
+          ],
+          [
+            "governance/giga_q/evidence/frozen-economic-red.log.gz",
+            "270b730b8f5a1a0c5195ac757a5c4e44299c7f7a"
+          ],
+          [
+            "governance/giga_q/evidence/git-red.log.gz",
+            "dbd8e79269fde5681b14d24b0fd279cea6dc5f4d"
+          ],
+          [
+            "governance/giga_q/evidence/historical-replay.log.gz",
+            "472421b843ee138494db380a631ef6d9bc845efa"
+          ],
+          [
+            "governance/giga_q/evidence/index.json",
+            "20e02e3bfedb3e009dcfdb703ed2768fc2482a03"
+          ],
+          [
+            "governance/giga_q/evidence/ledger-focused.log.gz",
+            "8765e467a735e7b895b7e109893867655301f3cb"
+          ],
+          [
+            "governance/giga_q/evidence/ledger-neighbors.log.gz",
+            "eab8abf71a255195504d09c636500b4a735bc117"
+          ],
+          [
+            "governance/giga_q/evidence/ledger-red.log.gz",
+            "42908c3be8c12e4a38e3f08d1ccf138eb716105f"
+          ],
+          [
+            "governance/giga_q/evidence/live-focused.log.gz",
+            "324fed9dd36629929361d07fab1f7558e06cb853"
+          ],
+          [
+            "governance/giga_q/evidence/live-node.log.gz",
+            "57fe46e1c067054739221144d8c0d1ba81e71a53"
+          ],
+          [
+            "governance/giga_q/evidence/live-red.log.gz",
+            "adbfc3cd90d2fdf5a0da14f91f22cd1898fcd383"
+          ],
+          [
+            "governance/giga_q/evidence/q-cumulative-focused.log.gz",
+            "5c3b62c9c243e80be1f3beea9f32a567d57282e7"
+          ],
+          [
+            "governance/giga_q/evidence/q-neighbors.log.gz",
+            "a49a32917e834486c56f2638ffba56257ce52e84"
+          ],
+          [
+            "governance/giga_q/evidence/q-red.log.gz",
+            "70fbbb8a81948a92035c4fb6b3ef365a29b8275e"
+          ],
+          [
+            "governance/giga_q/evidence/q-second-red.log.gz",
+            "a03b5c14a0b371aae4cf0d710a60f049e040d115"
+          ],
+          [
+            "governance/giga_q/evidence/wave1-wave2-functions.log.gz",
+            "86f17164d4625b87509d7e5b8b5a7bf09003368d"
+          ],
+          [
+            "research/research_os/contracts/expansion-auxiliary.schema.json",
+            "03bee777ca4d9ba1121656a81deda111dbe90aa6"
+          ],
+          [
+            "research/research_os/expansion/canonical_spine.py",
+            "452b4b1d25ff25d5aafa1c265c2b18ae30af957b"
+          ],
+          [
+            "research/research_os/expansion/economic_lifecycle.py",
+            "965b3f0d63053abbc932cd450b1afe4743891a9c"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py",
+            "a5cefa2347a7031f03874a24111de2a815c68b9e"
+          ],
+          [
+            "research/research_os/expansion/experiment_outcome_firewall.py",
+            "8c946d9bb6d74ffba0830358caa5b4c2218730a8"
+          ],
+          [
+            "research/research_os/expansion/v2_core.py",
+            "a342a520779954032833620cdfe58a9ea75cb367"
+          ],
+          [
+            "research/research_os/expansion/v2_pipeline.py",
+            "f211c5b310124ee5c953dfc0fafc10e87cbc91a9"
+          ],
+          [
+            "research/research_os/expansion/wave2_scientific_economic_bridge.py",
+            "da90a8aaed333881319a501068d414869c8e0ee8"
+          ],
+          [
+            "research/research_os/github_state.py",
+            "ec541265e43211babec183a097b9e27f57fea22c"
+          ],
+          [
+            "research/research_os/multi_source_ideation_hardening.py",
+            "ad8dcf8ae60da5fed058ed2a9aead3debd886f10"
+          ],
+          [
+            "research/research_os/queue_replenisher.py",
+            "c59ed0ded1f5d52cbbafadc6f76f67ed07f6710b"
+          ],
+          [
+            "research/research_os/scientific_store.py",
+            "aa3671428f0c66a55f9c0b17ad99b20e8db2b601"
+          ],
+          [
+            "research/research_os/tests/test_economic_readiness_integration.py",
+            "9611a989307d6838792e4b9d987fbcb06092c091"
+          ],
+          [
+            "scripts/qualify_giga_q.py",
+            "36d815bb7fcb15e95a302e6aca1563299fec87f7"
+          ],
+          [
+            "tests/requirements-giga-q.txt",
+            "db1b62f59e0ec77ec1531e0912eb5fe7f081965f"
+          ],
+          [
+            "tests/test_giga_q_auxiliary_contracts.py",
+            "4ff4ade9d8f91f45f46fd27a5a15c6adde3b7953"
+          ],
+          [
+            "tests/test_giga_q_core_identity.py",
+            "bc4ef8b822c724a1cfe9a1a9eb860a3267c0c0aa"
+          ],
+          [
+            "tests/test_giga_q_git_publication.py",
+            "fd15298404a52069c66f0674be00727a35e38eae"
+          ],
+          [
+            "tests/test_giga_q_negative_memory.py",
+            "c3fdede967f24926d11c38d51173586adc9bcb98"
+          ],
+          [
+            "tests/test_giga_q_scientific_ledger.py",
+            "4cee9511026e41c82193a31e816f01ba7e2a87aa"
+          ],
+          [
+            "tests/test_giga_q_truth_continuity.py",
+            "f25bc05dc22aefb62b729267d173932a60b37226"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "tests/test_giga_q_scientific_ledger.py",
+            "blob": "4cee9511026e41c82193a31e816f01ba7e2a87aa",
+            "post_blob": "4cee9511026e41c82193a31e816f01ba7e2a87aa",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                33,
+                "def test_trial_export_does_not_mutate_ledger():"
+              ],
+              [
+                "+",
+                42,
+                "def test_bad_payload_cannot_append(payload):"
+              ],
+              [
+                "+",
+                51,
+                "def test_bad_kind_cannot_append(kind):"
+              ]
+            ],
+            "diff_extracts": [
+              "+import copy",
+              "+import json",
+              "+from concurrent.futures import ThreadPoolExecutor",
+              "+",
+              "+import pytest",
+              "+",
+              "+from research.research_os.scientific_store import AppendOnlyHashLedger, build_scientific_ledgers",
+              "+",
+              "+",
+              "+def ledger():",
+              "+    result = AppendOnlyHashLedger()",
+              "+    result.append('TEST', {'nested': {'values': [1]}})",
+              "+    return result",
+              "+",
+              "+",
+              "+def test_input_alias_is_detached():",
+              "+    payload = {'nested': [1]}",
+              "+    result = AppendOnlyHashLedger()",
+              "+    result.append('TEST', payload)",
+              "+    payload['nested'].append(2)",
+              "+    assert result.verify()",
+              "+    assert result.entries[0]['payload'] == {'nested': [1]}",
+              "+",
+              "+",
+              "+def test_return_alias_is_detached():",
+              "+    result = AppendOnlyHashLedger()",
+              "+    entry = result.append('TEST', {'nested': [1]})",
+              "+    entry['payload']['nested'].append(2)",
+              "+    entry['entry_hash'] = 'changed'",
+              "+    assert result.verify()"
+            ]
+          },
+          {
+            "path": ".github/workflows/giga-q-final-qualification.yml",
+            "blob": "cc063c71b538f93a1466eafeac601f748bc0fc0b",
+            "post_blob": "cc063c71b538f93a1466eafeac601f748bc0fc0b",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                1,
+                "name: GIGA Q exact-head whole-system qualification"
+              ],
+              [
+                "+",
+                3,
+                "on:"
+              ],
+              [
+                "+",
+                4,
+                "push:"
+              ]
+            ],
+            "diff_extracts": [
+              "+name: GIGA Q exact-head whole-system qualification",
+              "+",
+              "+on:",
+              "+  push:",
+              "+    branches: [builder/giga-q-final-whole-system-hardening-20261023]",
+              "+  workflow_dispatch:",
+              "+",
+              "+permissions:",
+              "+  contents: read",
+              "+",
+              "+jobs:",
+              "+  qualify:",
+              "+    runs-on: ubuntu-latest",
+              "+    timeout-minutes: 60",
+              "+    steps:",
+              "+      - uses: actions/checkout@v4",
+              "+        with:",
+              "+          fetch-depth: 0",
+              "+      - uses: actions/setup-python@v5",
+              "+        with:",
+              "+          python-version: '3.12'",
+              "+      - uses: actions/setup-node@v4",
+              "+        with:",
+              "+          node-version: '24'",
+              "+      - name: Install the proven test dependency",
+              "+        run: python3 -m pip install --disable-pip-version-check -r tests/requirements-giga-q.txt",
+              "+      - name: Reacquire immutable historical attack corpus",
+              "+        run: git fetch --no-tags origin 92c4ee0a5e2d9387167f6deec24e7edec1c15b6d",
+              "+      - name: Exact-head checks and mandatory falsification",
+              "+        run: |"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4446,
+      "sha": "37082255db99b24b71ccb40353063ecb0e240721",
+      "parents": [
+        "ba1adbf3625a4979db24f655af50eba963bf5866"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 366,
+      "decision": "Empêche l'expression gelée d'écraser l'identité documentaire exacte : overlay uniquement si synthetic_only true et candidate_hash concordant. Matrices déclarent liaison documentaire/native encore ouverte; aucun avantage économique prouvé.",
+      "technical_impact": "Empêche l'expression gelée d'écraser l'identité documentaire exacte : overlay uniquement si synthetic_only true et candidate_hash concordant. Matrices déclarent liaison documentaire/native encore ouverte; aucun avantage économique prouvé.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+          "target_ordinal": 4445,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 6,
+        "path_blobs": [
+          [
+            "POST_WAVE2_FINAL_DEPTH_MATRIX.md",
+            "47d840b7a5fa37341fff53d82d417b7cc3295db7"
+          ],
+          [
+            "POST_WAVE2_FINAL_LONGITUDINAL_MATRIX.md",
+            "312419208f2310a7dcb15f63557887bc34f01848"
+          ],
+          [
+            "POST_WAVE2_FINAL_REPAIR_MANIFEST.md",
+            "10c9d2b89e96bcdd5e908c5b813b729bfc089c89"
+          ],
+          [
+            "governance/giga_q/evidence/documentary-neighbors.log.gz",
+            "85722d21a08457c67a8353d8edd8bfbeb599ed48"
+          ],
+          [
+            "governance/giga_q/evidence/index.json",
+            "32b8b56fc7933ae36ea609d817de33a4e2b9da84"
+          ],
+          [
+            "research/research_os/expansion/economic_test_readiness_v1.py",
+            "1a6b48c389d34f8ae98c530bb25c2f8e3140f51f"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "POST_WAVE2_FINAL_DEPTH_MATRIX.md",
+            "blob": "47d840b7a5fa37341fff53d82d417b7cc3295db7",
+            "post_blob": "47d840b7a5fa37341fff53d82d417b7cc3295db7",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                20,
+                "| Frozen declaration-to-economic view | D4 synthetic metadata continuity guard | Q aligned positive control and conflicting horizon refusal; Candidate"
+              ]
+            ],
+            "diff_extracts": [
+              "-| Frozen declaration-to-economic view | D4 continuity guard | Q aligned positive control and conflicting horizon refusal; Candidate hash retained | Native/shared wire binding and full documentary breadth remain open. |",
+              "+| Frozen declaration-to-economic view | D4 synthetic metadata continuity guard | Q aligned positive control and conflicting horizon refusal; Candidate hash retained | Documentary identity must remain an exact dossier reconstruction; native/shared wire binding and documentary declaration transmission remain open. |"
+            ]
+          },
+          {
+            "path": "POST_WAVE2_FINAL_LONGITUDINAL_MATRIX.md",
+            "blob": "312419208f2310a7dcb15f63557887bc34f01848",
+            "post_blob": "312419208f2310a7dcb15f63557887bc34f01848",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                24,
+                "| Frozen experiment -> Economic Identity | Frozen protocol -> existing readiness composer/native identity | Q's synthetic metadata path preserves inst"
+              ]
+            ],
+            "diff_extracts": [
+              "-| Frozen experiment -> Economic Identity | Frozen protocol -> existing readiness composer/native identity | Q preserves instrument/universe/entry clock/horizon with frozen-protocol provenance, does not mutate Candidate | Historical H-C1 L001 reproduced and repaired; conflicting Candidate horizon BLOCKS. |",
+              "+| Frozen experiment -> Economic Identity | Frozen protocol -> existing readiness composer/native identity | Q's synthetic metadata path preserves instrument/universe/entry clock/horizon with frozen-protocol provenance, does not mutate Candidate | Historical H-C1 L001 reproduced and repaired in its metadata-only scope; conflicting Candidate horizon BLOCKS. Documentary identity retains exact dossier reconstruction; its declaration handoff remains partial. |"
+            ]
+          },
+          {
+            "path": "research/research_os/expansion/economic_test_readiness_v1.py",
+            "blob": "1a6b48c389d34f8ae98c530bb25c2f8e3140f51f",
+            "side": "after",
+            "diff_extracts": [
+              "-    if frozen_protocol.get(\"candidate_hash\") == sha256_json(output[\"candidate\"]):",
+              "+    # Documentary identities are exact reconstructions of source dossiers.",
+              "+    # Their authority ceiling is owned by economic_identity_v1; a declared",
+              "+    # execution plan must not change that documentary evidence object.",
+              "+    if output.get(\"synthetic_only\") is True and frozen_protocol.get(\"candidate_hash\") == sha256_json(output[\"candidate\"]):"
+            ]
+          },
+          {
+            "path": "governance/giga_q/evidence/documentary-neighbors.log.gz",
+            "blob": "85722d21a08457c67a8353d8edd8bfbeb599ed48",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1,
+                "................................                                           [100%]"
+              ],
+              [
+                2,
+                "32 passed, 70 subtests passed in 0.66s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4447,
+      "sha": "02919f9f0ce0c5dc226c30531d0d2729238080f9",
+      "parents": [
+        "ebc72b9fd14f91420c37e0b7607f9bfb584a289a"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 367,
+      "decision": "Construit GIGA F registre de seeds, exposition, ingestion bornée et feeder ; politique IDEA_FEED_POLICY enabled=false au commit. Configuration et workflow ne prouvent pas activation ni exploitation.",
+      "technical_impact": "Construit GIGA F registre de seeds, exposition, ingestion bornée et feeder ; politique IDEA_FEED_POLICY enabled=false au commit. Configuration et workflow ne prouvent pas activation ni exploitation.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 31,
+        "path_blobs": [
+          [
+            ".github/workflows/giga-f-qualification.yml",
+            "9c4c5fb0be71f337fd11872073d9ab6f1ad9c636"
+          ],
+          [
+            "GIGA_F_ARCHITECTURE.md",
+            "a22735fb5a0b595052b49b85c5c48f68a78a5e69"
+          ],
+          [
+            "GIGA_F_AUTONOMOUS_FEEDER_SPEC.md",
+            "3b47dc0be5ad7d3a6a7620fc037ee26d2d97b880"
+          ],
+          [
+            "GIGA_F_DENOMINATOR_SPEC.md",
+            "fbb85b41198aea00438fceee77852257ea004b94"
+          ],
+          [
+            "GIGA_F_FINAL_MANIFEST.md",
+            "25adb04c5f080cd57874549ab24b7cec717374af"
+          ],
+          [
+            "GIGA_F_RESEARCH_EXPOSURE_SPEC.md",
+            "e9a22f4a0f1cad65142153306f19862d03d42ea6"
+          ],
+          [
+            "GIGA_F_SOURCE_FEDERATION_MATRIX.md",
+            "a734707293787a309883e13f746b2cad380453ac"
+          ],
+          [
+            "GIGA_F_TEST_MATRIX.md",
+            "ae5c46a765f9443ed4f6130e28ceacfc2fac034d"
+          ],
+          [
+            "STATE.md",
+            "ee34c8f1d9f4cc92718b1e704a8c07bb6bac5fe7"
+          ],
+          [
+            "research/research_os/github_state.py",
+            "aa286f9e98804b0203e2edf83985d663ba954e61"
+          ],
+          [
+            "research/research_os/idea_feed/__init__.py",
+            "f1d6dc17bd76976248f05ea455e5fce1e99d8d44"
+          ],
+          [
+            "research/research_os/idea_feed/contracts.py",
+            "d7bd5ae20c49b43249ecc79c5c6cf8e4ff9635ef"
+          ],
+          [
+            "research/research_os/idea_feed/evidence/deterministic_demo.json",
+            "168fb457c7e8be4d8ae2755cb3210143f7732170"
+          ],
+          [
+            "research/research_os/idea_feed/feeder.py",
+            "6b96cef3b2501884a2c48ce1286e87f05c7d2a0f"
+          ],
+          [
+            "research/research_os/idea_feed/intake.py",
+            "72594456782c7b37d8161561f9ec13462b8bb9f3"
+          ],
+          [
+            "research/research_os/idea_feed/registry.py",
+            "fc6a4fb1d11c3d4224a416f9c853b1b21a8f97f8"
+          ],
+          [
+            "research/research_os/idea_feed/sources.py",
+            "e184742554d39977770c177ed4bc1b4baf004971"
+          ],
+          [
+            "research/research_os/oracle_worker.py",
+            "b9b2173c713334bd6b3b78e54b74cfa6c9781f24"
+          ],
+          [
+            "research/research_os/runtime/IDEA_FEED_POLICY.json",
+            "09e368ae0d2079fcaf78aef403e8c0c60494c8af"
+          ],
+          [
+            "research/research_os/runtime/WORKFLOW_LANES.json",
+            "253c4a048fe13237d584d4aafb6171e960febde8"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f1.json",
+            "3e8d7be3e11cab73a53e52486317bb186519a6a4"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f2.json",
+            "8c396f9bd5fbcf1cb66e4f8c1447ee776ea4109c"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f3.json",
+            "b2a6026ccf76bfdaae39d1ef17cb9ee84632a9ec"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f4.json",
+            "cc384d0cec32362bd67f1710de9ba7954a4dc828"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f5.json",
+            "7096596b7c1ec846d76d34402a52640e9d9ecc52"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f6.json",
+            "b1549bc6cf30c17f0bce111c962cb74fd7d2d795"
+          ],
+          [
+            "research/research_os/sources/giga_f_fixture_f7.json",
+            "210af4553c9ae383afb039e0be143761755ecff4"
+          ],
+          [
+            "research/research_os/worker_stages.py",
+            "f10fb6765d1d14e8ad03ec90cb599e09752442e4"
+          ],
+          [
+            "scripts/demo_giga_f_idea_feed.py",
+            "4c468b68044a3fff6ec03a9a90b775096253b36e"
+          ],
+          [
+            "scripts/qualify_giga_f.py",
+            "a67c8a3735b6a0592282093c02f5f12d74c9bca4"
+          ],
+          [
+            "tests/test_giga_f_idea_feed.py",
+            "de33bff52013136f4268c4270e4d4d740e6475f1"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "research/research_os/runtime/IDEA_FEED_POLICY.json",
+            "blob": "09e368ae0d2079fcaf78aef403e8c0c60494c8af",
+            "post_blob": "09e368ae0d2079fcaf78aef403e8c0c60494c8af",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                3,
+                "\"enabled\": false,"
+              ],
+              [
+                "+",
+                1,
+                "{"
+              ],
+              [
+                "+",
+                2,
+                "\"schema_version\": \"idea-feed-policy-v1\","
+              ]
+            ],
+            "diff_extracts": [
+              "+{",
+              "+  \"schema_version\": \"idea-feed-policy-v1\",",
+              "+  \"enabled\": false,",
+              "+  \"cohort\": \"giga-f-deterministic-20261023\",",
+              "+  \"authority\": {",
+              "+    \"economic_experiment_authorized\": false,",
+              "+    \"prospective_observation_authorized\": false,",
+              "+    \"real_capital_authorized\": false,",
+              "+    \"live_trading_authorized\": false,",
+              "+    \"outcome_accessed\": false",
+              "+  },",
+              "+  \"priority\": 70,",
+              "+  \"max_requests_per_wake\": 1,",
+              "+  \"minimum_exploration_allocation\": 1,",
+              "+  \"thresholds\": {",
+              "+    \"eligible_target\": 20,",
+              "+    \"max_unprocessed\": 50,",
+              "+    \"max_discovery_backlog\": 20,",
+              "+    \"max_candidate_backlog\": 20,",
+              "+    \"max_experiment_backlog\": 5,",
+              "+    \"research_capacity\": 1,",
+              "+    \"validation_capacity\": 1,",
+              "+    \"max_age_seconds\": 86400,",
+              "+    \"min_source_diversity\": 7,",
+              "+    \"min_mechanism_diversity\": 3,",
+              "+    \"max_blocked_fraction\": 0.9,",
+              "+    \"max_duplicate_fraction\": 0.9",
+              "+  },",
+              "+  \"sources\": [",
+              "+    {"
+            ]
+          },
+          {
+            "path": ".github/workflows/giga-f-qualification.yml",
+            "blob": "9c4c5fb0be71f337fd11872073d9ab6f1ad9c636",
+            "post_blob": "9c4c5fb0be71f337fd11872073d9ab6f1ad9c636",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                1,
+                "name: GIGA F Exact Head Qualification"
+              ],
+              [
+                "+",
+                2,
+                "on:"
+              ],
+              [
+                "+",
+                3,
+                "push:"
+              ]
+            ],
+            "diff_extracts": [
+              "+name: GIGA F Exact Head Qualification",
+              "+on:",
+              "+  push:",
+              "+    branches: [builder/giga-f-idea-federation-autonomous-feed-20261023]",
+              "+  workflow_dispatch:",
+              "+permissions:",
+              "+  contents: read",
+              "+jobs:",
+              "+  exact-head:",
+              "+    runs-on: ubuntu-latest",
+              "+    timeout-minutes: 40",
+              "+    steps:",
+              "+      - uses: actions/checkout@v4",
+              "+        with:",
+              "+          fetch-depth: 0",
+              "+          ref: ${{ github.ref_name }}",
+              "+      - uses: actions/setup-python@v5",
+              "+        with: {python-version: '3.12'}",
+              "+      - uses: actions/setup-node@v4",
+              "+        with: {node-version: '20'}",
+              "+      - run: python -m pip install --disable-pip-version-check pytest",
+              "+      - run: test \"$(git rev-parse HEAD)\" = \"$GITHUB_SHA\"",
+              "+      - run: python scripts/qualify_giga_f.py --remote-check --output /tmp/giga-f-exact-head.json",
+              "+      - uses: actions/upload-artifact@v4",
+              "+        if: always()",
+              "+        with:",
+              "+          name: giga-f-qualification-${{ github.sha }}",
+              "+          path: |",
+              "+            /tmp/giga-f-exact-head.json",
+              "+            /tmp/giga-f-qualification-logs/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4448,
+      "sha": "63baf2cb82d8892841932f394a58e351be960414",
+      "parents": [
+        "02919f9f0ce0c5dc226c30531d0d2729238080f9"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 368,
+      "decision": "Refuse exécution si source/cohorte hors policy ou task_id non lié au hash; recontrôle budgets source et cohorte avant lecture, retourne NOOP_BACKPRESSURE. Ne prouve pas exécution réelle du feeder.",
+      "technical_impact": "Refuse exécution si source/cohorte hors policy ou task_id non lié au hash; recontrôle budgets source et cohorte avant lecture, retourne NOOP_BACKPRESSURE. Ne prouve pas exécution réelle du feeder.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "02919f9f0ce0c5dc226c30531d0d2729238080f9",
+          "target_ordinal": 4447,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 2,
+        "path_blobs": [
+          [
+            "research/research_os/idea_feed/feeder.py",
+            "af1b4f0e444c76bdf7f31c5e57a3c2b3cca2ebc2"
+          ],
+          [
+            "tests/test_giga_f_idea_feed.py",
+            "e774b93cef844c00376bdcd9fd4d3a202975aa55"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "research/research_os/idea_feed/feeder.py",
+            "blob": "af1b4f0e444c76bdf7f31c5e57a3c2b3cca2ebc2",
+            "post_blob": "af1b4f0e444c76bdf7f31c5e57a3c2b3cca2ebc2",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                136,
+                "raise ValueError('SOURCE_REQUEST_OUTSIDE_QUALIFIED_POLICY')"
+              ],
+              [
+                "+",
+                139,
+                "raise ValueError('SOURCE_REQUEST_TASK_IDENTITY_MISMATCH')"
+              ]
+            ],
+            "diff_extracts": [
+              "+    descriptor=request['source']",
+              "+    if request['cohort']!=policy['cohort'] or descriptor not in policy['sources']:",
+              "+        raise ValueError('SOURCE_REQUEST_OUTSIDE_QUALIFIED_POLICY')",
+              "+    key=canonical_hash({'cohort':request['cohort'],'source':descriptor,'policy':request['policy_hash']})",
+              "+    if task['task_id']!='IDEA-FEED-'+key[:24]:",
+              "+        raise ValueError('SOURCE_REQUEST_TASK_IDENTITY_MISMATCH')",
+              "+        used=Counter()",
+              "+        for event in registry.events:",
+              "+            if event['kind']=='SOURCE_WORK_COMPLETED' and event['payload']['cohort']==request['cohort']:",
+              "+                used[event['payload']['source_id']]+=event['payload']['budget_charged']",
+              "+        charge=descriptor['max_seeds_per_request']",
+              "+        if (used[descriptor['source_id']]+charge>descriptor['budget']",
+              "+                or sum(used.values())+charge>policy['max_compute_units_per_cohort']):",
+              "+            return {'status':'NOOP_BACKPRESSURE','reason':'EXECUTION_BUDGET_RECHECK'},{},'COMPLETE'",
+              "-        descriptor=request['source']; source=read_source(snapshot,descriptor,at)",
+              "+        source=read_source(snapshot,descriptor,at)"
+            ]
+          },
+          {
+            "path": "tests/test_giga_f_idea_feed.py",
+            "blob": "e774b93cef844c00376bdcd9fd4d3a202975aa55",
+            "post_blob": "e774b93cef844c00376bdcd9fd4d3a202975aa55",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                264,
+                "from research.research_os.idea_feed.feeder import execute_stage"
+              ],
+              [
+                "+",
+                265,
+                "request=derive_request(snapshot,self.policy,AT)['task']"
+              ],
+              [
+                "+",
+                266,
+                "altered=deepcopy(request)"
+              ]
+            ],
+            "diff_extracts": [
+              "+            from research.research_os.idea_feed.feeder import execute_stage",
+              "+            request=derive_request(snapshot,self.policy,AT)['task']",
+              "+            altered=deepcopy(request)",
+              "+            altered['inputs']['idea_feed_request']['source']['max_seeds_per_request']+=1",
+              "+            with self.assertRaisesRegex(ValueError,'OUTSIDE_QUALIFIED_POLICY'):",
+              "+                execute_stage(snapshot,altered,'source_ingestion',AT,FixtureModel())",
+              "+            altered=deepcopy(request); altered['task_id']='ALTERED-TASK-IDENTITY'",
+              "+            with self.assertRaisesRegex(ValueError,'TASK_IDENTITY'):",
+              "+                execute_stage(snapshot,altered,'source_ingestion',AT,FixtureModel())"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4449,
+      "sha": "79329f15bbf02c25fa61e5d5ef6028e5abfb1493",
+      "parents": [
+        "63baf2cb82d8892841932f394a58e351be960414"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 369,
+      "decision": "Refuse horodatage source non texte/vide via INVALID_TIMESTAMP; test du published_at numérique. Pas preuve de l'exactitude de l'horloge source.",
+      "technical_impact": "Refuse horodatage source non texte/vide via INVALID_TIMESTAMP; test du published_at numérique. Pas preuve de l'exactitude de l'horloge source.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "63baf2cb82d8892841932f394a58e351be960414",
+          "target_ordinal": 4448,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 2,
+        "path_blobs": [
+          [
+            "research/research_os/idea_feed/contracts.py",
+            "c2a25ed8219c32bd0ce0221d2033fa9d6e28cfa9"
+          ],
+          [
+            "tests/test_giga_f_idea_feed.py",
+            "093daf987c987b53d81f629e4f61a2613d46f00e"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "research/research_os/idea_feed/contracts.py",
+            "blob": "c2a25ed8219c32bd0ce0221d2033fa9d6e28cfa9",
+            "post_blob": "c2a25ed8219c32bd0ce0221d2033fa9d6e28cfa9",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                32,
+                "raise ValueError('INVALID_TIMESTAMP')"
+              ]
+            ],
+            "diff_extracts": [
+              "+    if not isinstance(value,str) or not value.strip():",
+              "+        raise ValueError('INVALID_TIMESTAMP')"
+            ]
+          },
+          {
+            "path": "tests/test_giga_f_idea_feed.py",
+            "blob": "093daf987c987b53d81f629e4f61a2613d46f00e",
+            "post_blob": "093daf987c987b53d81f629e4f61a2613d46f00e",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                109,
+                "malformed=source(); malformed['published_at']=123"
+              ],
+              [
+                "+",
+                110,
+                "with self.assertRaisesRegex(ValueError,'INVALID_TIMESTAMP'):"
+              ],
+              [
+                "+",
+                111,
+                "generate(malformed,at=AT,cohort='malformed',budget=1)"
+              ]
+            ],
+            "diff_extracts": [
+              "+        malformed=source(); malformed['published_at']=123",
+              "+        with self.assertRaisesRegex(ValueError,'INVALID_TIMESTAMP'):",
+              "+            generate(malformed,at=AT,cohort='malformed',budget=1)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 4451,
+      "sha": "4efadddf694eff0c0df00925b5b4b89194f32f8e",
+      "parents": [
+        "37082255db99b24b71ccb40353063ecb0e240721"
+      ],
+      "index": "06-20261022-20261026.csv",
+      "index_line": 371,
+      "decision": "Répare verify_p0.py : les sous-processus python3 utilisent sys.executable malgré PATH contraint. Log historique red 1 failed puis 110 passed/44 subtests au focused runtime. Correction d'environnement de qualification, pas résultat économique.",
+      "technical_impact": "Répare verify_p0.py : les sous-processus python3 utilisent sys.executable malgré PATH contraint. Log historique red 1 failed puis 110 passed/44 subtests au focused runtime. Correction d'environnement de qualification, pas résultat économique.",
+      "financial_impact": "UNKNOWN",
+      "disposition": "BOUNDED_INDIVIDUAL_INTERPRETATION",
+      "decision_links": [
+        {
+          "target_sha": "ba1adbf3625a4979db24f655af50eba963bf5866",
+          "target_ordinal": 4445,
+          "kind": "documented related change / proposed causal edge; not parent inference"
+        }
+      ],
+      "evidence": {
+        "level": "B",
+        "scope": "Exact local Git commit hash, parents, path-to-blob and blob bytes checked; test construction not execution; selected diff only, no economic or deployment proof",
+        "first_parent_paths": 6,
+        "path_blobs": [
+          [
+            "POST_WAVE2_FINAL_REPAIR_MANIFEST.md",
+            "97cdaf61b2631e5286baca2bc8b26fdd8351a923"
+          ],
+          [
+            "governance/giga_q/evidence/index.json",
+            "9d02fbfe6d5b3d62154974dfd925e13ccb230ad5"
+          ],
+          [
+            "governance/giga_q/evidence/q-final-focused-runtime.log.gz",
+            "3a44494db31aedfc5e1afa9f2a4566b064a95399"
+          ],
+          [
+            "governance/giga_q/evidence/qualification-runtime-red.log.gz",
+            "8bddaf24922e288a7442c900d4c76c1705edf15d"
+          ],
+          [
+            "scripts/verify_p0.py",
+            "e1cf27a00ca758a04740b33f4458c7e4eb03d7a1"
+          ],
+          [
+            "tests/test_giga_q_qualification_runtime.py",
+            "72646b4a786eab38f3f0d2ffd4bd659b458448f2"
+          ]
+        ],
+        "selected": [
+          {
+            "path": "POST_WAVE2_FINAL_REPAIR_MANIFEST.md",
+            "blob": "97cdaf61b2631e5286baca2bc8b26fdd8351a923",
+            "post_blob": "97cdaf61b2631e5286baca2bc8b26fdd8351a923",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                21,
+                "| Q13 V/qualification | Legacy verifier replaces PATH and silently runs a different system Python, losing the installed test dependencies | The interp"
+              ]
+            ],
+            "diff_extracts": [
+              "+| Q13 V/qualification | Legacy verifier replaces PATH and silently runs a different system Python, losing the installed test dependencies | The interpreter running the qualification owns its dependency environment | Existing verifier resolves its Python subprocess commands to `sys.executable`; an actual subprocess identity assertion is red before and green after. The separate SEC run on the prior code head exposed this at verification-artifact generation after its ordinary suites passed. |"
+            ]
+          },
+          {
+            "path": "governance/giga_q/evidence/index.json",
+            "blob": "9d02fbfe6d5b3d62154974dfd925e13ccb230ad5",
+            "post_blob": "9d02fbfe6d5b3d62154974dfd925e13ccb230ad5",
+            "side": "after",
+            "extracts": [
+              [
+                "+",
+                119,
+                "},"
+              ],
+              [
+                "+",
+                120,
+                "{"
+              ],
+              [
+                "+",
+                121,
+                "\"path\": \"governance/giga_q/evidence/qualification-runtime-red.log.gz\","
+              ]
+            ],
+            "diff_extracts": [
+              "+    },",
+              "+    {",
+              "+      \"path\": \"governance/giga_q/evidence/qualification-runtime-red.log.gz\",",
+              "+      \"uncompressed_sha256\": \"51e3d1e291542cae624afa841c09ce69e5a327cd4d99750c62314ae94f21863d\",",
+              "+      \"compressed_sha256\": \"3650a7a8176ba93aed9c3eb440e3d95dd8f0e6ddc5a1e9c058127ae8bb0eba41\",",
+              "+      \"bytes\": 1039",
+              "+    },",
+              "+    {",
+              "+      \"path\": \"governance/giga_q/evidence/q-final-focused-runtime.log.gz\",",
+              "+      \"uncompressed_sha256\": \"e14d808549e4ee6bd30a311141ed75c14e3d45b84559e15ed8d4860a0c3fcb4a\",",
+              "+      \"compressed_sha256\": \"3cb6f370900b75d51b97f3f189c6761b0eefc1091cfe29b92cec61d8357c3e0f\",",
+              "+      \"bytes\": 236"
+            ]
+          },
+          {
+            "path": "scripts/verify_p0.py",
+            "blob": "e1cf27a00ca758a04740b33f4458c7e4eb03d7a1",
+            "side": "after",
+            "diff_extracts": [
+              "+    # Dependency installation and verification must use the same interpreter.",
+              "+    # PATH below intentionally constrains tools, but must not select a second",
+              "+    # system Python with a different site-packages set.",
+              "+    command = [sys.executable, *command[1:]] if command and command[0] == \"python3\" else command"
+            ]
+          },
+          {
+            "path": "governance/giga_q/evidence/qualification-runtime-red.log.gz",
+            "blob": "8bddaf24922e288a7442c900d4c76c1705edf15d",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                16,
+                "tests/test_giga_q_qualification_runtime.py:11: AssertionError"
+              ],
+              [
+                17,
+                "=========================== short test summary info ============================"
+              ],
+              [
+                18,
+                "FAILED tests/test_giga_q_qualification_runtime.py::test_legacy_verification_keeps_the_qualifying_python_interpreter"
+              ],
+              [
+                19,
+                "1 failed in 0.08s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          },
+          {
+            "path": "governance/giga_q/evidence/q-final-focused-runtime.log.gz",
+            "blob": "3a44494db31aedfc5e1afa9f2a4566b064a95399",
+            "side": "after",
+            "historical_log_tail": [
+              [
+                1,
+                "........................................................................ [ 65%]"
+              ],
+              [
+                2,
+                ".................................. [ 96%]"
+              ],
+              [
+                3,
+                "....                                                               [100%]"
+              ],
+              [
+                4,
+                "110 passed, 44 subtests passed in 1.05s"
+              ]
+            ],
+            "scope": "archived historical output, not rerun"
+          }
+        ]
+      }
+    }
+  ],
+  "quality": {
+    "checks": "unique ordinal/SHA; exact prior receipt blobs; remote CSV; local commit and blob hashes/parent/path associations; selected assertion/diff evidence; no tests executed",
+    "utc_start": "2026-12-12T01:16:16.195265+00:00",
+    "validation_seconds": 14.428,
+    "scope": "validation and assembly only; earlier interpretation time not measured; tokens UNKNOWN; suffix chosen to avoid overlap with observed active prior assistant; no new assigned range"
+  },
+  "next_eligible": {
+    "ordinal": 4018,
+    "sha": "5d11f560ae5e086c7d4c8f7c146bbdd7829e962e"
+  },
+  "park": [
+    "document track PARK; economic/realized PNL UNKNOWN; no new tests"
+  ]
+}
