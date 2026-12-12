@@ -1,20 +1,19 @@
 ---
 name: quant-handoff
-description: Produce a compact, audit-ready handoff after a Quant milestone without repeating the whole project story.
+description: Record a compact exact-subject handoff or checkpoint in the existing Quant memory.
 disable-model-invocation: true
-context: fork
-effort: medium
 ---
 
-Produce an audit-ready handoff from repository truth.
+# Handoff
 
-Return only these sections:
+Use AGENTS.md and the existing canonical method and continuation surfaces.
+Do not create a second ledger, summarize the whole history, or equate a
+checkpoint with a final handoff.
 
-- HEAD SHA / branch / PR
-- fixes or capabilities completed
-- tests and demonstrations actually run
-- recomputed research or paper/shadow results, if any
-- remaining known limitations and external blockers
-- files that contain the authoritative evidence
-
-Keep it concise. Do not restate the North Star, narrate the work session, or claim capabilities that are only represented by enums, docs, stubs, fixtures or unexercised code paths.
+Record mission/owner, fresh project/code SHA and router, admission identity
+if required, exact subject, changes, tests actually executed and their results,
+primary evidence, scoped decision and claim ceiling, blockers/UNKNOWN,
+next bounded action and reopen/stop condition. Distinguish an original
+historical result from newly executed evidence and simulated from real PNL.
+Publish only within existing authority and verify remote readback before
+claiming durable completion. No automatic dispatch or implied promotion.

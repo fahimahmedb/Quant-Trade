@@ -1,19 +1,21 @@
 ---
 name: quant-orient
-description: Reconstruct the current Quant branch, mission and highest-value next action without rereading the whole repository.
+description: Resolve the current canonical Quant mission and next action without reopening history.
 disable-model-invocation: true
-context: fork
-effort: medium
 ---
 
-Orient on the current repository state efficiently.
+# Orient
 
-1. Inspect branch, HEAD and working-tree status.
-2. Read `QUANT_NORTH_STAR.md`, `governance/CURRENT_GOVERNANCE_STATE_2026-09-20.md`, `handoff/BLUE_MASTER_V2_STATE_2026-09-20.md`, and `handoff/BLUE_CONTEXT_REACQUISITION_2026-09-20.md`.
-3. Resolve the exact mission/handoff for the current branch and verify its pinned base/SHA.
-4. Treat `STATE.md`, `CHIEF_BRIEF.md` and `CLAUDE_CURRENT_MISSION.md` as supporting/router surfaces, never as stronger authority than current Blue governance.
-5. Inspect the current diff/recent commits and exact CI relevant to the mission.
-6. Read only the code/tests needed to understand the active work.
-7. Return a compact orientation: authority, current branch/HEAD, mission, proof domain, proven capabilities, known blockers, files likely to change, and next action.
+Read only. Follow the repository AGENTS.md mandatory bootstrap for material work:
+fresh project/canonical and code/canonical, project North Star, canonical
+working method (including its JSON contract), current project-state router
+and exact identities. Inspect only decision-relevant evidence.
 
-Do not propose a new architecture unless the current implementation conflicts with the North Star.
+Use historical checkpoints, old Blue handoffs and local notes as evidence only.
+Do not infer authority from a branch, a chat or a historical PASS. Classify
+REUSE / CONNECT / REPAIR / BUILD_REQUIRED / UNKNOWN and identify the smallest
+decisive action, existing admission requirement, active seam and concurrency.
+
+Return exact heads/router, mission owner, current blocker, relevant primary
+evidence, what is already closed, scope/authority, and next bounded action.
+Do not modify, dispatch, open market outcomes or restart the historical audit.

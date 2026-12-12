@@ -117,6 +117,34 @@ The bounded engineering/autonomy finish contract is F0–F6 in `governance/AI_WO
 
 Every proposed material task must identify which finish gate or current blocker it changes. Do not expand architecture merely to create activity.
 
+
+## Role and skill routing (responsibilities, not new authority)
+
+A role is a bounded responsibility, not a permanently running agent. Reuse the
+existing Builder, Reviewer, Research, Operator and coordinator roles. Apply the
+same project method and admission gate; no role or skill grants permissions.
+
+| Responsibility | Scope and output | Skill (load only when useful) |
+|---|---|---|
+| Coordinator | Resolve current priority, duplicate work and handoffs; no independent scientific PASS. | quant-orient, quant-handoff |
+| Research principal | Own one economic question and its scoped disposition; recover prior evidence before proposing a new experiment. | quant-research-recovery |
+| Research assistant / data sourcing | Delegated Research function: identify exact source, rights, clocks and coverage; no outcome access or scientific validation without separate authority. | quant-research-recovery |
+| Builder | Repair or connect the exact admitted seam, test and publish. No new architecture without a demonstrated gap. | quant-orient, quant-handoff |
+| Independent Reviewer | Read-only challenge of the exact published subject; scoped evidence-based verdict, not repeated global audit. | quant-audit, quant-proof |
+| Operator | Existing runbook and authorized runtime actions only; report actual host evidence, not CI as deployment. | quant-proof, quant-handoff |
+
+For any AI host, read the selected `.claude/skills/<name>/SKILL.md` directly if
+automatic skill discovery is unavailable. These are reusable instructions, not
+a second router, role registry, or permission layer. Do not load all skills.
+Do not start a subagent or paid dispatch merely because a role is listed.
+
+For recovering research, preserve original result and trial identity, separate
+a rejected expression from a blocked source and a positive exploratory signal,
+and attach one exact reopen condition and next action. Reuse the existing
+scientific ledgers and the closed historical audit; no second experiment ledger.
+The 2026-12-12 Git history closure is historical evidence, not authority to
+reopen frozen outcomes. A completed lot is not a completed admitted mission.
+
 ## Reporting
 
 A completion report must state:

@@ -1,19 +1,21 @@
 ---
 name: quant-proof
-description: Run the project verification gate and challenge the current milestone with adversarial evidence before it is called complete.
+description: Verify an admitted Quant milestone on its exact subject using relevant proof.
 disable-model-invocation: true
-context: fork
-effort: high
 ---
 
-Verify the current milestone rather than summarizing it.
+# Proof
 
-1. Read current Blue governance, resolve the exact branch-specific mission/handoff and identify each explicit invariant. `CLAUDE_CURRENT_MISSION.md` may help route but is not the authority.
-2. Bind every proof claim to the exact candidate SHA/proof domain before running verification.
-3. Run the repository's normal verification commands.
-4. Inspect the tests that claim to prove each invariant; distinguish existence tests from behavioral/adversarial proof.
-5. Reproduce the most dangerous restart, timeline, attribution, transformation and liveness edge cases relevant to the mission.
-6. Compare generated status/brief claims against persistent state where relevant.
-7. Return PASS / FAIL / UNPROVEN for every mission invariant, with exact SHA, proof domain, evidence or failing test.
+Resolve fresh canonical heads, AGENTS.md, the current router and method.
+Bind the exact candidate SHA, admission identity, claim scope and applicable
+test. Confirm the test is authorized and can change the decision.
 
-Do not modify code during this skill. Its purpose is independent proof.
+Reuse valid exact-subject proof. Where necessary and authorized, run only the
+relevant tests; challenge one material counterexample. Separate test planned,
+executed, passed, and not run. Distinguish built, qualified, integrated,
+promoted, active, used and end-to-end proved. A hosted green run is not
+deployment or economic evidence.
+
+Return exact SHA, proof scope, test/run/log, result, limits and next action.
+No edits, economic look, prospective collection, deployment, or live trading
+authority is created by this skill.

@@ -1,0 +1,29 @@
+---
+name: quant-research-recovery
+description: Recover and rank existing Quant economic research candidates before any new discovery.
+disable-model-invocation: true
+---
+
+# Research recovery (documentary until separately admitted)
+
+Follow AGENTS.md, the current router, scientific exposure accounting and
+AI_WORKING_METHOD_V1 sections 5.1 and 5.2. Start from the closed
+project/canonical historical register at
+governance/forensic-20261031/decision-history-20261210/README.md, its
+local-economic-result-register-20261212.json, the existing scientific memory
+index/ledgers and research/edge_lab/discovery results. Use the same candidate
+identity and original protocol/result SHA; find later supersession and
+prospective records. Do not reopen the history audit.
+
+For each candidate recover the question, mechanism, exact source/result,
+actual test status, net effect and comparison, uncertainty, costs, data
+rights/availability, prior exposure and current blocker. Distinguish rejected
+expression, positive exploratory result, inadequate power, source BLOCK,
+unexecuted protocol and missing evidence. A positive result is not alpha;
+a source failure is not a failed mechanism. Rank by decision value, feasible
+data and marginal cost, not historical PNL alone. Return REUSE / CONNECT /
+REPAIR / PARK / STOP / UNKNOWN, one exact next action and stop/reopen condition.
+Use the existing ledger if an admitted publication is authorized; no new
+canonical registry. This skill does not authorize an economic test, outcome
+access, retuning, retrospective backfill, prospective observation, external
+dispatch, spending, production or real capital.
