@@ -1,4 +1,6 @@
-# Point de reprise canonique — convergence code qualifiée, preuve VM bloquée sur accès host
+# Reprise historique — convergence
+
+> **Archive documentaire, non routeur courant.** Les statuts ci-dessous sont ceux de ce checkpoint. Reprendre depuis [README.md](README.md), [CURRENT_PROJECT_STATE.md](governance/CURRENT_PROJECT_STATE.md) et les deux HEAD frais.
 
 STATUT : `CANONICAL_CODE_ENGINEERING_QUALIFIED_VM_MULTI_WAKE_BLOCKED_EXTERNAL_HOST_ACCESS`.
 
