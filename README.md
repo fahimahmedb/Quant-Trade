@@ -2,11 +2,11 @@
 
 Quant exists to increase real capital by repeatedly discovering, selecting and exploiting genuine market edge.
 
-Read **`QUANT_NORTH_STAR.md` first**. It is the highest-level product specification for this repository.
+Read the canonical [QUANT_NORTH_STAR.md on project/canonical](https://github.com/fahimahmedb/Quant-Trade/blob/project/canonical/QUANT_NORTH_STAR.md) first. It is the highest-level product specification.
 
 ## Current project / restart surface
 
-Read [AGENTS.md](AGENTS.md) and the fresh [migration state on project/canonical](https://github.com/fahimahmedb/Quant-Trade/blob/project/canonical/governance/cleanup-20261101/FINAL_MIGRATION_STATE.json). Project decisions and scientific memory live there; this branch owns executable product, workflows and tests. Dated Blue handoffs remain historical evidence. `STATE.md` is generated state, not project authority.
+Start with [AGENTS.md](AGENTS.md) for role selection and the existing [skills](.claude/skills), then follow the [canonical project entrypoint](https://github.com/fahimahmedb/Quant-Trade/blob/project/canonical/README.md), [current router](https://github.com/fahimahmedb/Quant-Trade/blob/project/canonical/governance/CURRENT_PROJECT_STATE.md) and [working method](https://github.com/fahimahmedb/Quant-Trade/blob/project/canonical/governance/AI_WORKING_METHOD_V1.md). Resolve both fresh canonical heads. `project/canonical` owns objective, decisions, scientific memory and next action; `code/canonical` owns executable product, workflows and tests. Dated migration states, Blue handoffs, `NEXT_BUILD_MISSION.md` and generated `STATE.md` are evidence, not current project authority. No economic experiment, prospective observation, runtime activation or capital authority follows from these links.
 
 Quant is not a backtester, a scanner, an LLM wrapper or a collection of strategies. The target is a persistent system combining:
 
@@ -64,7 +64,7 @@ See `SOURCE_BASIS.md`.
 4. `MISSION.md` — terminal economic objective and autonomy rules.
 5. `SOURCE_BASIS.md` — source-derived ideas versus project adaptations.
 6. `PIPELINE.md` — Research Factory sub-pipeline, not the whole product.
-7. `STATE.md` — current implementation/research frontier.
+7. `STATE.md` — generated implementation snapshot; reconcile with the canonical project router.
 
 Lower-level documents and code must not silently redefine the North Star.
 
