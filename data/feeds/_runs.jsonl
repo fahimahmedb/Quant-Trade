@@ -357,3 +357,4 @@
 {"report": {"odds_api": {"duplicate": 84, "observation": 104, "restatement": 0, "status": "OK"}}, "run_at": "2026-12-26T16:40:51+00:00"}
 {"report": {"odds_api": {"duplicate": 70, "observation": 90, "restatement": 4, "status": "OK"}}, "run_at": "2026-12-26T20:29:59+00:00"}
 {"report": {"odds_api": {"duplicate": 66, "observation": 79, "restatement": 2, "status": "OK"}}, "run_at": "2026-12-27T00:08:31+00:00"}
+{"report": {"odds_api": {"duplicate": 62, "observation": 57, "restatement": 0, "status": "OK"}}, "run_at": "2026-12-27T06:38:20+00:00"}
