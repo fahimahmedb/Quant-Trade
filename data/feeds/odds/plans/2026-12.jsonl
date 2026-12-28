@@ -76,3 +76,4 @@
 {"key": "2026-12-27T19:11:54+00:00", "kind": "observation", "observed_at": "2026-12-27T19:11:54+00:00", "record": {"last_remaining": 391, "plan": [["soccer_epl", "anchor"]], "used_month": 109, "used_today": 4}}
 {"key": "2026-12-27T23:18:04+00:00", "kind": "observation", "observed_at": "2026-12-27T23:18:04+00:00", "record": {"last_remaining": 390, "plan": [["basketball_nba", "closing:2026-12-28T00:10:00+00:00"]], "used_month": 110, "used_today": 5}}
 {"key": "2026-12-28T03:23:06+00:00", "kind": "observation", "observed_at": "2026-12-28T03:23:06+00:00", "record": {"last_remaining": 389, "plan": [["americanfootball_ncaaf", "anchor"]], "used_month": 111, "used_today": 0}}
+{"key": "2026-12-28T12:31:18+00:00", "kind": "observation", "observed_at": "2026-12-28T12:31:18+00:00", "record": {"last_remaining": 388, "plan": [["soccer_epl", "anchor"], ["basketball_nba", "anchor"]], "used_month": 112, "used_today": 1}}
